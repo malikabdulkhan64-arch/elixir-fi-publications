@@ -26,6 +26,9 @@ import sys
 
 import shutil
 import tempfile
+import time
+import functools
+print = functools.partial(print, flush=True)
 
 try:
     import requests
@@ -43,13 +46,23 @@ def clean_html(text):
 
 
 def list_records(community, query, count):
-    params = {"communities": community, "sort": "newest", "size": max(count, 1)}
-    if query:
-        params["q"] = query
-        params["sort"] = "bestmatch"
-    r = requests.get(API, params=params, headers=HEADERS, timeout=30)
-    r.raise_for_status()
-    return r.json().get("hits", {}).get("hits", [])[:count]
+    """Zenodo allows at most 25 records per page without a login, so page through."""
+    hits, page = [], 1
+    while len(hits) < count:
+        params = {"communities": community, "sort": "newest", "size": min(25, count - len(hits)), "page": page}
+        if query:
+            params["q"] = query
+            params["sort"] = "bestmatch"
+        r = requests.get(API, params=params, headers=HEADERS, timeout=30)
+        if r.status_code >= 400:
+            print(f"Zenodo answered {r.status_code}: {r.text[:300]}")
+        r.raise_for_status()
+        batch = r.json().get("hits", {}).get("hits", [])
+        if not batch:
+            break
+        hits += batch
+        page += 1
+    return hits[:count]
 
 
 def get_record(rec_id):
@@ -58,17 +71,25 @@ def get_record(rec_id):
     return r.json()
 
 
-def pdf_text(path):
-    try:
-        from pypdf import PdfReader
-        reader = PdfReader(path)
-        return "\n".join((p.extract_text() or "") for p in reader.pages)
-    except ImportError:
+def pdf_text(path, limit=120):
+    """Extract text, at most `limit` seconds per PDF (pdftotext first, it is much faster)."""
+    if shutil.which("pdftotext"):
         try:
-            return subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True,
-                                  text=True, timeout=120).stdout
-        except Exception as e:
-            return f"[text extraction failed: {e}]"
+            out = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True,
+                                 text=True, timeout=limit).stdout
+            if out.strip():
+                return out
+        except subprocess.TimeoutExpired:
+            return "[text extraction took too long and was skipped]"
+        except Exception:
+            pass
+    code = ("import sys\nfrom pypdf import PdfReader\nr=PdfReader(sys.argv[1])\n"
+            "print('\\n'.join((p.extract_text() or '') for p in r.pages[:200]))")
+    try:
+        return subprocess.run([sys.executable, "-c", code, path], capture_output=True,
+                              text=True, timeout=limit).stdout
+    except subprocess.TimeoutExpired:
+        return "[text extraction took too long and was skipped]"
     except Exception as e:
         return f"[text extraction failed: {e}]"
 
@@ -96,7 +117,7 @@ def from_mirror(mirror, query, count, ids, out):
         words = [w.lower() for w in re.findall(r"\w+", query) if len(w) > 2]
         def score(m):
             txt = " ".join([m["title"], m["description"], " ".join(m.get("keywords") or [])]).lower()
-            tf = os.path.join(tmp, m.get("text_file") or "")
+            tf = os.path.join(rec_dir, os.path.basename(m.get("text_file") or ""))
             body = open(tf, encoding="utf-8").read().lower() if m.get("text_file") and os.path.exists(tf) else ""
             return sum(3 * txt.count(w) + min(body.count(w), 10) for w in words)
         manifest = [m for m in sorted(manifest, key=score, reverse=True) if score(m) > 0]
@@ -107,12 +128,13 @@ def from_mirror(mirror, query, count, ids, out):
     for m in manifest:
         new_pdfs = []
         for pth in m.get("pdfs", []):
-            src = os.path.join(tmp, pth)
+            src = os.path.join(rec_dir, os.path.basename(pth))
             if os.path.exists(src):
                 dst = os.path.join(out, os.path.basename(pth)); shutil.copy(src, dst); new_pdfs.append(dst)
         m["pdfs"] = new_pdfs
-        if m.get("text_file") and os.path.exists(os.path.join(tmp, m["text_file"])):
-            dst = os.path.join(out, os.path.basename(m["text_file"])); shutil.copy(os.path.join(tmp, m["text_file"]), dst); m["text_file"] = dst
+        src_txt = os.path.join(rec_dir, os.path.basename(m.get("text_file") or ""))
+        if m.get("text_file") and os.path.exists(src_txt):
+            dst = os.path.join(out, os.path.basename(src_txt)); shutil.copy(src_txt, dst); m["text_file"] = dst
         print(f"✓ {m['date']}  {m['title'][:80]}  ({len(m['pdfs'])} PDF, from GitHub copy)")
     last = os.path.join(rec_dir, "LAST_SYNC")
     when = open(last).read().strip() if os.path.exists(last) else "unknown"
@@ -140,6 +162,8 @@ def main():
     ap.add_argument("--out", default="./zenodo_pubs")
     ap.add_argument("--mirror", default=os.environ.get("ELIXIR_ZENODO_MIRROR", ""))
     ap.add_argument("--mirror-only", action="store_true")
+    ap.add_argument("--max-mb", type=float, default=MAX_PDF_MB, help="skip PDFs larger than this")
+    ap.add_argument("--text-only", action="store_true", help="keep only the extracted text, delete the PDFs")
     a = ap.parse_args()
     if a.mirror and (a.mirror_only or not zenodo_reachable()):
         if not a.mirror_only:
@@ -174,18 +198,26 @@ def main():
             link = file_link(f)
             if not name.lower().endswith(".pdf") or not link:
                 continue
-            if (f.get("size") or 0) > MAX_PDF_MB * 1024 * 1024:
-                print(f"  skipped large file {name}")
+            if (f.get("size") or 0) > a.max_mb * 1024 * 1024:
+                print(f"  skipped large file {name} ({(f.get('size') or 0) / 1e6:.0f} MB)")
+                entry.setdefault("skipped_files", []).append(name)
                 continue
             path = os.path.join(a.out, f"{rid}_{re.sub(r'[^A-Za-z0-9._-]', '_', name)}")
             try:
-                with requests.get(link, headers=HEADERS, timeout=120, stream=True) as r:
+                start = time.time()
+                with requests.get(link, headers=HEADERS, timeout=60, stream=True) as r:
                     r.raise_for_status()
                     with open(path, "wb") as fh:
                         for chunk in r.iter_content(1 << 16):
                             fh.write(chunk)
-                entry["pdfs"].append(path)
+                            if time.time() - start > 180:
+                                raise TimeoutError("download took over 3 minutes")
                 texts.append(pdf_text(path))
+                entry.setdefault("pdf_urls", []).append(link)
+                if a.text_only:
+                    os.remove(path)
+                else:
+                    entry["pdfs"].append(path)
             except Exception as e:
                 print(f"  could not download {name}: {e}")
         if texts:
@@ -194,12 +226,4 @@ def main():
                 fh.write("\n\n".join(texts))
             entry["text_file"] = tf
         manifest.append(entry)
-        print(f"✓ {entry['date']}  {entry['title'][:80]}  ({len(entry['pdfs'])} PDF)")
-
-    with open(os.path.join(a.out, "manifest.json"), "w", encoding="utf-8") as fh:
-        json.dump(manifest, fh, ensure_ascii=False, indent=2)
-    print(f"\nWrote {len(manifest)} records to {a.out}/manifest.json")
-
-
-if __name__ == "__main__":
-    main()
+        print(f"✓ {entry['date']}  {entry['title'][:80]}
