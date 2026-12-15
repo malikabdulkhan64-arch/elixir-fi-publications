@@ -7,7 +7,7 @@ on:
     inputs:
       count:
         description: "How many newest records to keep"
-        default: "30"
+        default: "25"
 
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
       - name: Download newest records from Zenodo
         env:
           COMMUNITY: elixir-fi
-          COUNT: ${{ github.event.inputs.count || '30' }}
+          COUNT: ${{ github.event.inputs.count || '25' }}
         run: |
           pip install -q requests pypdf
           rm -rf records_new
