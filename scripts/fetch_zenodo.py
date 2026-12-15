@@ -7,6 +7,7 @@ Examples:
   python fetch_zenodo.py --query "sensitive data" --count 5 --out pubs
   python fetch_zenodo.py --ids 24523556 23732587 --out pubs
   python fetch_zenodo.py --mirror owner/repo --count 5 --out pubs
+  python fetch_zenodo.py --all --incremental --text-only --out records
 
 With --mirror, Zenodo is tried first. If it cannot be reached,
 the records are read from the GitHub copy instead.
@@ -81,7 +82,7 @@ def pdf_text(path, limit=120):
     skipped = "[text extraction took too long]"
     if shutil.which("pdftotext"):
         try:
-            cmd = ["pdftotext", "-layout", path, "-"]
+            cmd = ["pdftotext", path, "-"]
             res = subprocess.run(cmd, capture_output=True,
                                  text=True, timeout=limit)
             if res.stdout.strip():
@@ -249,10 +250,61 @@ def make_entry(rec):
         "doi": rec.get("doi") or m.get("doi", ""),
         "url": links.get("html")
         or "https://zenodo.org/records/" + rid,
+        "updated": rec.get("updated", ""),
         "pdfs": [],
         "pdf_urls": [],
         "text_file": "",
     }
+
+
+def save_manifest(entries, out):
+    rows = sorted(entries.values(),
+                  key=lambda m: m.get("date", ""), reverse=True)
+    tmp = os.path.join(out, "manifest.json.part")
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(rows, fh, ensure_ascii=False, indent=2)
+    os.replace(tmp, os.path.join(out, "manifest.json"))
+
+
+def load_manifest(out):
+    path = os.path.join(out, "manifest.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as fh:
+        return {m["id"]: m for m in json.load(fh)}
+
+
+def fetch_record(rec, a):
+    entry = make_entry(rec)
+    rid = entry["id"]
+    texts = []
+    for f in rec.get("files") or []:
+        name = f.get("key") or f.get("filename") or ""
+        link = file_link(f)
+        if not name.lower().endswith(".pdf") or not link:
+            continue
+        size = f.get("size") or 0
+        if size > a.max_mb * 1024 * 1024:
+            print("  skipped large file", name)
+            continue
+        safe = re.sub(r"[^A-Za-z0-9._-]", "_", name)
+        path = os.path.join(a.out, rid + "_" + safe)
+        try:
+            download(link, path)
+            texts.append(pdf_text(path))
+            entry["pdf_urls"].append(link)
+            if a.text_only:
+                os.remove(path)
+            else:
+                entry["pdfs"].append(path)
+        except Exception as e:
+            print("  could not download", name, e)
+    if texts:
+        tf = os.path.join(a.out, rid + ".txt")
+        with open(tf, "w", encoding="utf-8") as fh:
+            fh.write("\n\n".join(texts))
+        entry["text_file"] = tf
+    return entry
 
 
 def main():
@@ -260,6 +312,12 @@ def main():
     ap.add_argument("--community", default="elixir-fi")
     ap.add_argument("--query", default="")
     ap.add_argument("--count", type=int, default=5)
+    ap.add_argument("--all", action="store_true",
+                    help="every record in the community")
+    ap.add_argument("--incremental", action="store_true",
+                    help="keep records already in --out")
+    ap.add_argument("--max-new", type=int, default=0,
+                    help="stop after this many new records")
     ap.add_argument("--ids", nargs="*", default=[])
     ap.add_argument("--out", default="./zenodo_pubs")
     ap.add_argument("--mirror",
@@ -278,49 +336,43 @@ def main():
         sys.exit("Install first: pip install requests pypdf")
     os.makedirs(a.out, exist_ok=True)
 
+    count = 10 ** 6 if a.all else a.count
     if a.ids:
         records = [get_record(i) for i in a.ids]
     else:
-        records = list_records(a.community, a.query, a.count)
+        records = list_records(a.community, a.query, count)
+    print("Zenodo lists", len(records), "records")
 
-    manifest = []
+    entries = load_manifest(a.out) if a.incremental else {}
+    new = kept = 0
     for rec in records:
-        entry = make_entry(rec)
-        rid = entry["id"]
-        texts = []
-        for f in rec.get("files") or []:
-            name = f.get("key") or f.get("filename") or ""
-            link = file_link(f)
-            if not name.lower().endswith(".pdf") or not link:
-                continue
-            size = f.get("size") or 0
-            if size > a.max_mb * 1024 * 1024:
-                print("  skipped large file", name)
-                continue
-            safe = re.sub(r"[^A-Za-z0-9._-]", "_", name)
-            path = os.path.join(a.out, rid + "_" + safe)
-            try:
-                download(link, path)
-                texts.append(pdf_text(path))
-                entry["pdf_urls"].append(link)
-                if a.text_only:
-                    os.remove(path)
-                else:
-                    entry["pdfs"].append(path)
-            except Exception as e:
-                print("  could not download", name, e)
-        if texts:
-            tf = os.path.join(a.out, rid + ".txt")
-            with open(tf, "w", encoding="utf-8") as fh:
-                fh.write("\n\n".join(texts))
-            entry["text_file"] = tf
-        manifest.append(entry)
+        rid = str(rec.get("id"))
+        old = entries.get(rid)
+        same = old and old.get("updated") == rec.get("updated", "")
+        if a.incremental and same:
+            kept += 1
+            continue
+        if a.max_new and new >= a.max_new:
+            print("Reached --max-new; the rest come next run")
+            break
+        entry = fetch_record(rec, a)
+        entries[rid] = entry
+        new += 1
         print("OK", entry["date"], entry["title"][:80])
+        save_manifest(entries, a.out)
 
-    out_file = os.path.join(a.out, "manifest.json")
-    with open(out_file, "w", encoding="utf-8") as fh:
-        json.dump(manifest, fh, ensure_ascii=False, indent=2)
-    print("Wrote", len(manifest), "records")
+    complete = not a.max_new or new < a.max_new
+    if a.all and not a.query and not a.ids and complete:
+        listed = {str(r.get("id")) for r in records}
+        for rid in [r for r in entries if r not in listed]:
+            print("removed from community:", rid)
+            tf = os.path.join(a.out, rid + ".txt")
+            if os.path.exists(tf):
+                os.remove(tf)
+            del entries[rid]
+    save_manifest(entries, a.out)
+    print("Wrote", len(entries), "records:", new, "new or updated,",
+          kept, "unchanged")
 
 
 if __name__ == "__main__":
