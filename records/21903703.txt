@@ -1,0 +1,268 @@
+The Same Genetic Variant, Different Diseases
+– Mitochondrial Research Seeks Answers
+The same genetic variant may manifest as epilepsy in one person and Parkinson’s disease in another.
+Together with her research group, Academy Professor Anu Wartiovaara is investigating why
+mitochondrial dysfunction appears so differently in different individuals – and how it might be influenced.
+
+
+
+
+Fluorescence image of a mouse retina. The blue colour shows the retinal nerve cell layers, while the red colour highlights glial cells, whose role in
+mitochondrial diseases is being studied.
+
+“The mitochondrion is the powerhouse               ents are scarce, or repairs and builds its tis-       An intriguing example is MIRAS disease,
+of the cell.” Many people remember this            sues when nutrients are available.                 discovered in 2005. This disease, inherited
+phrase from secondary school biology les-            And this affects almost everything in the        from a single founder mutation dating back
+sons. It has even occasionally been used           body. As a result, even minor errors in mito-      to the Viking Age, affects how the body rep-
+humorously as an example of how schools            chondrial function can lead to severe meta-        licates mitochondrial DNA.
+teach things that seem far removed from            bolic diseases.
+everyday life.
+  However, the importance of mitochondria          The Same Genetic Variant, Ten
+is far from trivial, says Academy Professor        Different Diseases
+Anu Wartiovaara.                                   Mitochondrial diseases are serious, but they
+  “Mitochondria are the engine that drives         are also difficult to understand. Even when
+our lives. Without mitochondria, life would        the disease-causing genetic variant is the
+most likely never have evolved beyond sin-         same, it may manifest as Parkinson’s disease
+gle-celled organisms.”                             in one patient, epilepsy in another, and heart
+  Mitochondria are distinct structures with-       disease or muscle weakness in a third.
+in cells, possessing their own DNA. They are         This is what interests Wartiovaara, Pro-
+believed to have evolved from single-celled        fessor of Clinical Molecular Medicine at the
+bacteria that entered into a symbiotic rela-       University of Helsinki.
+tionship inside cells.                               “Research on mitochondria has made us in-
+  Within the cell, mitochondria regulate me-       terested in why diseases manifest in certain
+                                                                                                      Academy Professor Anu Wartiovaara works
+tabolism – in other words, how the cell either     tissues in the first place, but not in others.”    at the Department of Clinical Molecular
+burns sugars and fats from food when nutri-                                                           Medicine at the University of Helsinki.
+  Approximately one in a hundred Finns car-          Research is also being advanced by rapid             Together with her group, Wartiovaara is
+ries the genetic variant that causes MIRAS,        developments in measurement technologies:            trying to understand the regulatory points
+but the disease develops only if the variant is    with current methods, biochemical reactions          that determine how the patterns in the ka-
+inherited from both parents.                       taking place within cells can be measured vir-       leidoscope change.
+  The disease nevertheless appears in many         tually in real time.                                   “If we can identify the right regulatory
+forms: as teenage-onset epilepsy in one per-         This generates enormous amounts of data.           molecules, we may be able to influence them
+son, balance problems in adulthood in anoth-       For example, a single tissue or blood sample         and restore the overall metabolic system to-
+er, and Parkinson’s disease in middle age in       can simultaneously yield more than a thou-           wards its proper form.”
+a third. Because the genetic variant is the        sand different molecular markers.
+same, Wartiovaara’s group concluded that             Wartiovaara refers to this as a metabolic          Light Sensors Inside Cells
+external factors must explain the different        fingerprint.                                         Wartiovaara’s multidisciplinary research
+manifestations.                                                                                         group includes physicians, biologists and
+  By testing potential factors, the group                                                               biochemists alike. In recent years, computer
+found that viral infections affecting the                                                               scientists have also taken on an increasingly
+nervous system, such as herpes, tick-borne                                                              central role.
+encephalitis and SARS-CoV-2, promoted the                                                                 Wartiovaara’s group makes use of
+onset of the disease at a young age.                                                                    high-performance computing in many ways.
+  Because of the genetic alteration, cells fail                                                         First, they use it to model protein structures
+to detect the virus in time, allowing it to mul-                                                        and suitable molecules that bind to them,
+tiply. This is followed by an overactive inflam-                                                        which could be used as biosensors to meas-
+matory response that particularly damages                                                               ure the movement of metabolic products
+cells responsible for inhibiting activity in the                                                        within the body.
+nervous system.                                                                                           When the group wants to determine
+  “Our results seem to indicate that                                                                    where a particular metabolic product trav-
+MIRAS-related epilepsy is associated with          Metabolic fingerprint of healthy muscle tissue.      els within the body, they seek to model the
+                                                   Researchers compare metabolic profiles to identify
+a reduction in cells that suppress neuronal                                                             type of protein to which the compound binds.
+                                                   changes associated with different diseases.
+activity. The clinical picture resembles viral                                                          They then screen vast open molecular librar-
+encephalitis,” Wartiovaara explains.                 “Each person’s fingerprint is slightly dif-        ies to identify other protein structures with
+  “There is therefore probably a great deal in     ferent, but among healthy individuals they           similar binding sites.
+common between the mechanisms.”                    resemble one another.”                                 The libraries operate according to the
+                                                     Even a small genetic defect can significant-       so-called FAIR principles*, making it easy
+Thousands of Biomarkers from a                     ly alter the fingerprint. Wartiovaara com-           to search them for potential molecules that
+Single Blood Sample                                pares the situation to a kaleidoscope. The           could be used as sensors.
+Wartiovaara’s research spans the entire            thousands of metabolic products within a cell          “An ideal sensor molecule does not affect
+field of medicine, as mitochondrial diseas-        are like pieces of coloured glass in a kaleido-      the functioning of the body but binds to the
+es occur in every medical specialty. Some-         scope, arranging themselves into their own           molecule we are looking for and signals its
+times the research is conducted using large        symmetrical patterns in each tissue. The pat-        presence, for example by producing light,”
+patient databases, such as FinnGen, which          tern in muscle differs from that in the heart,       Wartiovaara explains.
+includes data from 500,000 Finns.                  and the pattern in the brain differs from that         Such molecules make it possible to study
+  Nevertheless, the primary focus of interest      in the liver, and so on.                             the functioning of living cells.
+is metabolism at the molecular level – the un-       “When disease strikes, it disrupts this bal-         Finding these molecules requires not only
+derlying causes of disease. These are studied      ance and the pattern rearranges itself into          extensive molecular databases but also the
+using a wide range of disease models, from         a new form that is no longer optimal for the         high-performance computing resources,
+cell cultures to flies and mice.                   function of that particular tissue.”                 such as SD Desktop, Puhti, Allas and ePouta,
+                                                                                                        provided by CSC – IT Center for Science.
+   Fingerprints Lead to Treatments                         ers of biological data. When information on           Why Does the Same Defect
+   Substantial computing power is also need-               proteins, metabolic products and gene ex-             Manifest Differently?
+   ed to compare metabolic fingerprints. Once              pression is obtained separately from a sin-           “Mitochondria convey signals about the
+   metabolic profiles have been established for            gle tissue sample, multiple layers of data are        availability of nutrients in our bodies and
+   rare diseases, machine learning could be                generated, and the volume of data becomes             shape the growth and energy balance of our
+   used to compare the profiles of unknown                 enormous.                                             cells. The nature of these signals changes,
+   diseases with them. This makes it possible                Wartiovaara’s group is testing ways to              either primarily or secondarily, in all dis-
+   to make broader use of knowledge gained                 combine this volume of data using compu-              eases.”
+   from rare diseases.                                     tational capacity, and even to predict how              The same genetic variant can manifest
+      “If, for example, some patients with Parkin-         metabolism is likely to occur in a given tissue       differently across patients . In addition, its
+   son’s disease resemble a known mitochon-                and how it changes as disease progresses.             manifestation may be influenced by nutri-
+   drial disease that also manifests as Parkin-              Overall, developments in data science               tion, environmental toxins, viruses, or some
+   son’s disease in terms of their metabolic               have revolutionised basic medical research            combination of these factors. As a result, re-
+   fingerprint, this may help guide treatment              over the past couple of decades, Wartiovaara          search into mitochondrial mechanisms gen-
+   for similar types of disease.”                          says.                                                 erates enormous amounts of data and signif-
+      High-performance computing is also need-                                                                   icant computational resources.
+   ed for integrating and analysing multiple lay-                                                                  “Although we are constantly making pro-
+                                                                                                                 gress, new questions continue to emerge all
+                                                                                                                 the time. That is what makes this so enor-
+                                                                                                                 mously fascinating.”
+
+
+
+
+                                                                                                                                               Text: Juha Merimaa
+    Anu Wartiovaara studies mitochondrial function and the mechanisms underlying metabolic diseases.                   Photos: Juha Merimaa and Anu Wartiovaara’s
+                                                                                                                                                    research group
+                                                                                                                                                  11 August 2026
+
+                                                                      MORE INFORMATION
+
+   FAIR-DATA*                                              CSC – IT Center for Science Ltd                       ELIXIR
+   ELIXIR promotes the FAIR principles, according to       is a non-profit limited company owned by the state    is a distributed European infrastructure serving life
+   which research data should be Findable, Accessible,     and administered by the Ministry of Education and     science research. It offers, in a combined way, data
+   Interoperable and Reusable.                             Culture. CSC maintains and develops the state-owned   resources, software tools, training, cloud services
+                                                           centralised information technology infrastructure.    and high-performance computing resources from
+   Shared standards enable the efficient use of research                                                         23 countries and the European Molecular Biology
+   datasets. For example, the UniProt database used by     csc.fi                                                Laboratory EMBL. Its Finnish node is CSC – IT Center
+   Wartiovaara contains sequence and annotation data       research.csc.fi/cloud-computing                       for Science Ltd.
+   on more than 120 million proteins.
+                                                                                                                 elixir-finland.org
+   faircookbook.elixir-europe.org                                                                                elixir-europe.org
+   elixir-europe.org/what-we-offer/guidelines/data-
+   management
+
+
+
+ELIXIR FINLAND                                                                   ELIXIR HEAD OFFICE
+Tel. +358 9 457 28 21 | e-email: servicedesk@csc.fi                              EMBL-European Bioinformatics Institute
+www.elixir-europe.org/about-us/who-we-are/nodes/finland                          www.elixir-europe.org
+
+www.elixir-finland.org
+
+
+Sama geenivirhe, eri sairaus
+– mitokondriotutkimus etsii syitä
+Sama geenivirhe voi ilmetä toisella epilepsiana, toisella Parkinsonin tautina. Akatemiaprofessori Anu
+Wartiovaara selvittää ryhmänsä kanssa, miksi mitokondrioiden toimintahäiriöt näkyvät eri ihmisillä
+niin eri tavoin – ja miten niihin voitaisiin vaikuttaa.
+
+
+
+
+Fluoresenssikuva hiiren verkkokalvosta. Sininen väri kuvaa hermosolukerroksia ja punainen tukisoluja eli gliasoluja, joiden toimintaa tutkitaan
+mitokondriosairauksissa.
+
+Mitokondrio on solun voimanlähde. Lause          vähän, tai korjaa ja rakentaa kudoksiamme,          Hyvän esimerkin tarjoaa vuonna 2005
+on jäänyt moneen mieleen yläkoulun biolo-        kun ravintoa on saatavilla.                       löydetty MIRAS-tauti. Yhdestä ainoasta
+gian tunnilta. Joskus kuvausta mitokondrion        Ja tämä vaikuttaa elimistössä melkein           viikinkiaikana tapahtuneesta mutaatiosta
+roolista on jopa käytetty humoristisena esi-     kaikkeen. Niinpä pienetkin virheet mitokon-       periytyvä tauti vaikuttaa siihen, miten eli-
+merkkinä siitä, että koulussa opetetaan pal-     drioiden toiminnassa voivat johtaa vakaviin       mistö kahdentaa mitokondrioiden DNA:ta.
+jon elämälle vieraita asioita.                   aineenvaihduntasairauksiin.
+  Mitokondrioiden merkitys on kuitenkin
+kaukana turhasta, kertoo akatemiaprofes-         Sama geenivirhe, kymmenen eri
+sori Anu Wartiovaara.                            sairautta
+  ”Mitokondriot ovat elämämme käynnis-           Mitokondriosairaudet ovat vakavia, mutta
+sä pitävä moottori. Todennäköisesti ilman        samalla ne ovat vaikeita ymmärtää. Vaikka
+mitokondrioita elämä ei koskaan olisi kehit-     sairauden aiheuttava geenivirhe olisi sama,
+tynyt yksisoluisia organismeja pidemmälle.”      voi se ilmetä yhdellä potilaalla Parkinsonin
+  Mitokondriot ovat soluissa omia koko-          tautina, toisella epilepsiana ja kolmannella
+naisuuksiaan, joilla on oma DNA:nsa. Nii-        sydänsairauksina tai lihasheikkoutena.
+den uskotaankin kehittyneen yksisoluisista         Tämä kiinnostaa Helsingin yliopiston
+bakteereista, jotka päätyivät solujen sisälle    kliinisen molekyylilääketieteen professori
+symbioottiseen suhteeseen.                       Wartiovaaraa.
+  Solussa mitokondriot säätelevät aineen-          ”Mitokondrioiden tutkimus on saanut
+vaihduntaa, eli sitä miten solu joko polttaa     meidät kiinnostumaan siitä, miksi ylipään-
+                                                                                                   Akatemiaprofessori Anu Wartiovaara
+ravinnon sokeria ja rasvoja, kun ravintoa on     sä taudit ilmenevät tietyissä kudoksissa, ja      työskentelee Helsingin yliopiston kliinisen
+                                                 toisissa eivät.”                                  molekyylilääketieteen laitoksella.
+MIRAS-tautia aiheuttavaa geenivirhettä            lisia reaktioita voidaan mitata käytännössä          lit, voimme ehkä vaikuttaa niihin ja korjata
+kantaa noin joka sadas suomalainen, mutta         reaaliajassa.                                        aineenvaihdunnan kokonaisuutta kohti oi-
+sairastuminen edellyttää virheen perimistä          Tästä syntyy valtavasti dataa. Esimerkiksi         keaa muotoa.”
+molemmilta vanhemmilta.                           yhdestä kudos- tai verinäytteestä voidaan
+  Sairaus ilmenee monissa muodoissa: yh-          saada jopa yli tuhat erilaista molekyylimerk-        Valosensoreita solujen sisälle
+dellä teini-iän epilepsiana, toisella aikui-      kiä samanaikaisesti.                                 Wartiovaaran tutkimusryhmään kuuluu niin
+suuden tasapaino-ongelmina ja kolmannel-            Wartiovaara kutsuu tätä metaboliseksi              lääkäreitä, biologeja kuin biokemistejäkin.
+la Parkinsonin tautina keski-iässä. Koska         sormenjäljeksi.                                      Viime vuosina myös tietojenkäsittelytie-
+geenivirhe on sama, Wartiovaaran ryhmä              ”Jokaisella ihmisellä tuo sormenjälki on           teilijät ovat nousseet yhä keskeisempään
+päätteli, että eri ilmenemismuotojen syynä        hieman omanlaisensa, mutta terveillä ihmi-           rooliin.
+ovat ulkopuoliset tekijät.                        sillä ne muistuttavat toisiaan.”                       Ryhmä hyödyntää suurteholaskentaa
+  Testaamalla mahdollisia tekijöitä, ryhmä                                                             monin tavoin. Ensinnäkin he käyttävät sitä
+huomasi, että hermostoon vaikuttavat viru-                                                             mallintaakseen proteiinirakenteita ja niihin
+sinfektiot, kuten herpes, puutiaisaivokuume                                                            sitoutuvia sopivia molekyylejä, joita voisi
+ja SARS-CoV-2, edistivät taudin puhkeamis-                                                             käyttää biosensoreina mittaamaan aineen-
+ta nuorena.                                                                                            vaihduntatuotteiden liikkeitä elimistössä.
+  Geenimuutoksen vuoksi solut eivät ha-                                                                  Kun ryhmä haluaa selvittää, mihin jokin
+vaitse virusta ajoissa ja virus ehtii monistua.                                                        tietty aineenvaihduntatuote elimistössä
+Tätä seuraa yliaktiivinen tulehdusreaktio,                                                             kulkee, he pyrkivät mallintamaan, millaiseen
+joka vaurioittaa erityisesti hermoston toi-                                                            proteiiniin tuote kiinnittyy. Sitten he käyvät
+mintaa hillitseviä soluja.                                                                             läpi valtavia avoimia molekyylikirjastoja sel-
+  ”Tuloksemme viittaavat siihen, että MI-                                                              vittääkseen, millä muilla proteiinirakenteilla
+RAS-epilepsia liittyy hermosoluja hillit-                                                              olisi vastaavia sitoutumiskohtia.
+sevien solujen vähenemiseen. Oirekuva                                                                    Kirjastot toimivat niin sanottujen
+muistuttaa virusaivotulehdusta”, Wartio-          Metabolinen sormenjälki terveestä                    FAIR-periaatteiden* mukaisesti, joten niis-
+                                                  lihaskudoksesta. Tutkijat vertaavat
+vaara kertoo.                                                                                          tä on helppo etsiä mahdollisia molekyylejä
+                                                  aineenvaihduntaprofiileja löytääkseen sairauksille
+  ”Mekanismissa on siis luultavasti paljon        tyypillisiä muutoksia.                               sensoreiksi.
+samaa.”                                                                                                  ”Ihanteellinen sensorimolekyyli ei vai-
+                                                    Pienikin geenivirhe voi muuttaa sormen-            kuta elimistön toimintaan, mutta sitoo et-
+Tuhansia biomarkkereita                           jälkeä merkittävästi. Wartiovaara vertaa ti-         simämme molekyylin ja antaa siitä merkin
+yhdestä verinäytteestä                            lannetta kaleidoskooppiin. Solun tuhannet            esimerkiksi tuottamalla valoa”, Wartiovaara
+Wartiovaaran tutkimus kattaa koko lääke-          aineenvaihduntatuotteet ovat kuin kalei-             selittää.
+tieteen kentän, sillä mitokondriotauteja on       doskoopin lasinpalasia, jotka asettuvat jo-            Tällaiset molekyylit mahdollistavat elävän
+jokaisella lääketieteen erikoisalalla. Joskus     kaisessa kudoksessa omaan symmetriseen               solun toiminnan tutkimisen. Niiden löytämi-
+tutkimusta tehdään laajojen potilastieto-         kuvioonsa. Lihaksessa kuvio on toisenlainen          seen tarvitaan paitsi laajoja molekyylitieto-
+kantojen, kuten 500 000 suomalaista kat-          kuin sydämessä, aivoissa toisenlainen kuin           kantoja myös tieteen tietotekniikan keskus
+tavan FinnGenin avulla.                           maksassa ja niin edespäin.                           CSC:n tarjoamaa suurteholaskentaa, ku-
+  Tärkeimpänä kiinnostuksen kohteena on             ”Kun sairaus iskee, se horjuttaa tätä ta-          ten esimerkiksi SD Desktop-, Puhti-, Allas-
+silti molekyylitason aineenvaihdunta, eli         sapainoa ja kuvio asettuu uuteen muotoon,            ja ePouta-palveluita.
+tautien perimmäiset syyt. Niitä tutkitaan         joka ei enää ole optimaalinen kyseisen ku-
+monenlaisilla tautimalleilla soluviljelmistä      doksen toiminnalle.”                                 Sormenjäljet johtavat hoitoihin
+kärpäsiin ja hiiriin.                               Wartiovaara ryhmineen yrittää ymmär-               Suurta laskentatehoa tarvitaan myös me-
+  Tutkimusta edistää myös mittausteknii-          tää, mitkä ovat ne säätelykohdat, joiden             tabolisten sormenjälkien vertailussa. Kun
+koiden kehittyminen harppauksin: nykyisillä       varassa kaleidoskoopin kuviot muuttuvat.             harvinaisista taudeista saadaan luotua ai-
+menetelmillä solussa tapahtuvia biokemial-          ”Jos löydämme oikeat säätelymolekyy-               neenvaihduntaprofiileja, koneoppimisella
+   voitaisiin verrata tuntemattomien sairauksi-              distää tuota datamäärää käyttäen lasken-                 signaalien luonne muuttuu ensi- tai toissijai-
+   en profiileja niihin. Tämä mahdollistaa harvi-            takapasiteettia, ja jopa ennustamaan miten               sesti kaikissa sairauksissamme.”
+   naisista taudeista saadun tiedon laajemman                aineenvaihdunta todennäköisesti tapahtuu                   Sama geenivirhe voi näkyä eri potilaissa
+   hyödyntämisen.                                            tietyssä kudoksessa ja miten se muuttuu                  eri tavoin. Lisäksi sen ilmenemiseen voivat
+      ”Jos esimerkiksi osa Parkinsonin tautia                sairauden myötä.                                         vaikuttaa niin ravinto, elinympäristön myr-
+   sairastavista muistuttaa metaboliselta sor-                 Datatieteiden kehitys on mullistanut lää-              kyt kuin virukset tai jonkinlainen yhdistelmä
+   menjäljeltään tunnettua sellaista mitokon-                ketieteellisen perustutkimuksen viimeisten               näitä. Niinpä mitokondriomekanismien tut-
+   driotautia, joka myös ilmenee Parkinsonin                 parinkymmenen vuoden aikana[AW1.1],                      kimus tuottaa valtavia datamääriä ja vaatii
+   tautina, se voi ohjata hoitoa samankaltaisille            Wartiovaara kertoo.                                      laskentakapasiteettia.
+   tautityypeille.”                                                                                                     ”Vaikka etenemme jatkuvasti, myös uusia
+      Suurteholaskentaa tarvitaan myös biolo-                Miksi sama virhe näkyy eri                               kysymyksiä avautuu kaiken aikaa. Siksi tämä
+   gisen datan yhdistelyssä ja analysoinnissa.               tavoin?                                                  on niin valtavan kiinnostavaa.”
+   Kun yhdestä kudoksesta saadaan erikseen                   ”Mitokondriot välittävät ravinnon määrän
+   proteiinitietoa, aineenvaihduntatuotetie-                 signaalia kehossamme ja muokkaavat so-
+   toa ja geenien luentatietoa, kerroksia tulee              lujemme kasvua ja energiataloutta. Näiden
+   useita ja datamäärä kasvaa valtavaksi.
+      Wartiovaaran ryhmä testaa tapoja yh-
+
+
+
+
+                                                                                                                                                  Teksti: Juha Merimaa
+    Anu Wartiovaara tutkii mitokondrioiden toimintaa ja aineenvaihduntasairauksien mekanismeja.                                Kuvat: Juha Merimaa ja Anu Wartiovaaran
+                                                                                                                                                        tutkimusryhmä
+                                                                                                                                                     11. elokuuta 2026
+
+                                                                               LISÄTIETOJA
+
+   FAIR-DATA*                                                CSC – Tieteen tietotekniikan keskus Oy                   ELIXIR
+   ELIXIR edistää FAIR-periaatteita, eli tutkimusdatan       on valtion omistama, opetus- ja kulttuuriministeriön     on hajautettu eurooppalainen bioalan tutkimusta
+   löydettävyyttä, saavutettavuutta sekä yhteis- ja uudel-   hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC     palveleva infrastruktuuri. Se yhdistää 23 maan ja
+   leenkäytettävyyttä.                                       ylläpitää ja kehittää keskitettyä tietotekniikkainfra-   Euroopan molekyylibiologian laboratorion EMBL:n
+                                                             struktuuria.                                             dataresursseja, ohjelmistotyökaluja, koulutusta, pilvi-
+   Yhteiset standardit mahdollistavat tutkimusaineisto-                                                               palveluita ja suurteholaskentaresursseja. Sen Suomen
+   jen tehokkaan hyödyntämisen. Esimerkiksi Wartiovaa-       csc.fi                                                   keskus on CSC – Tieteen tietotekniikan keskus Oy.
+   ran käyttämä UniProt-tietokanta sisältää sekvenssi- ja    research.csc.fi/cloud-computing
+   annotaatiotietoa yli 120 miljoonasta proteiinista.                                                                 elixir-finland.org
+                                                                                                                      elixir-europe.org
+   faircookbook.elixir-europe.org
+   elixir-europe.org/what-we-offer/guidelines/data-
+   management
+
+
+
+SUOMEN ELIXIR                                                                       ELIXIR PÄÄMAJA
+Puh. +358 9 457 28 21 | e-email: servicedesk@csc.fi                                 EMBL-Eupean Bioinformatics Institute
+www.elixir-europe.org/about-us/who-we-are/nodes/finland                             www.elixir-europe.org
+
+www.elixir-finland.org
+

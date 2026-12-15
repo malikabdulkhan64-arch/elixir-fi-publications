@@ -1,0 +1,281 @@
+Blood donors’ genes help identify compatible
+tissue types and rare blood groups
+The Finnish Red Cross Blood Service Biobank holds genomic data from approximately 60,000 blood
+donors. Researchers use these data to identify donors with rare blood groups and compatible tissue
+types for patients and, for the first time, have informed donors about their risk of a hereditary iron
+overload disorder. The success of organ transplants is studied using separate datasets by comparing
+the genomes of patients and donors. Sensitive data are processed in CSC’s secure environments.
+
+
+
+
+Researchers from the Blood Service pictured together. From left: Kati Hyvärinen, Jari Kätsyri, Jarmo Ritari, Jonna Clancy,
+Jarkko Toivonen and Mikko Arvas.
+
+
+Recently, 82 blood donors received a letter        these donors are no longer offered iron sup-    around 60,000 of them through the FinnGen
+from the Blood Service Biobank. The letter         plements when donating blood.                   research project.
+informed them of an increased risk of devel-                                                         “In practice, these are very experienced
+oping an iron overload disorder known as           More than coffee and snacks                     donors who donate blood frequently and
+haemochromatosis and encouraged them                 The haemochromatosis letters marked the       over a long period of time,” says Mikko
+to undergo medical examinations.                   first time in Finland that blood donors par-    Arvas, who leads the Blood Service’s blood
+  Haemochromatosis is a hereditary disease         ticipating in a biobank were provided with      supply chain research team.
+in which excessive amounts of iron accumu-         information about a hereditary disease risk.      “This group forms an exceptional biobank
+late in the body. The symptoms of untreated        This changed the traditional arrangement of     dataset: whereas many biobanks are based
+haemochromatosis vary: iron accumulation           blood donation: in Finland, donors have tra-    on samples from patients, blood donors are
+can cause fatigue or joint pain and, in the        ditionally received information about their     healthier than the general population on av-
+worst cases, even damage to internal organs.       blood type, along with coffee and snacks, but   erage and carry genetic factors that protect
+  “For most of those who received the letter,      now the donors themselves also benefited.       against diseases,” Clancy explains. There are
+the information came as a surprise, and after        Biobank donors are a fairly select group.     only a few comparable blood donor datasets
+undergoing examinations, more than a third         Only three per cent of people of eligible       in the world.
+of the recipients reported having received a       blood-donation age donate blood each year.        The samples and data held by the Blood
+diagnosis,” says Jonna Clancy, Senior Spe-         In total, approximately 70,000 donors have      Service Biobank have been collected with
+cialist at the Biobank. The finding is also tak-   given their consent to participate in the bi-   the consent given by donors to participate
+en into account in future blood donations:         obank, and genomic data are available for       in the biobank. Their use in research is gov-
+                                                                                                      must be extended further afield: worldwide,
+                                                                                                      44.3 million donors have been registered.
+
+                                                                                                      Using the genome to make
+                                                                                                      predictions
+                                                                                                      Research into tissue compatibility is, how-
+                                                                                                      ever, entering a new era. Hyvärinen and
+                                                                                                      Senior Researcher Jarmo Ritari lead a pro-
+                                                                                                      ject examining the entire genomes of pa-
+                                                                                                      tients and donors. HLA genes make up only
+                                                                                                      a small part of the genome. The research
+                                                                                                      aims to determine whether other genetic
+                                                                                                      differences affect whether the body rejects
+                                                                                                      a transplant.
+At the Blood Service Biobank, blood components are separated by centrifugation. The
+photograph shows the different blood components separated into sample tubes.                             The goal is to develop a predictive model
+Photo: Noe Anttonen / Finnish Red Cross Blood Service.                                                that could identify high-risk patients and en-
+                                                                                                      able more individualised treatment for them.
+erned by the Finnish Biobank Act (688/2012)         of transplant.”                                      A person’s HLA type can also be inferred
+and strict data-protection regulations. The           Particularly close HLA matching is re-          computationally from the biobank’s genom-
+Blood Service’s own researchers must apply          quired in stem cell transplants, where the        ic data. This approach is used to screen for
+for access in the same way as anyone else.          challenge is the opposite: if the HLA type of     potentially suitable blood donors for leu-
+                                                    the transplant is incompatible, immune cells      kaemia patients whose immune systems
+A molecule reveals transplant                       transferred with it may attack the patient’s      have become sensitised to foreign HLA
+compatibility                                       own tissues.                                      types. Producing equivalent information in
+Almost everyone is familiar with the Finnish          A good match is therefore essential. The        the laboratory for the entire dataset would
+Red Cross Blood Service, but fewer people           Finnish Stem Cell Registry, maintained by the     cost millions.
+know that, in addition to collecting, process-      Blood Service, has more than 80,000 volun-           The same idea can be applied to blood
+ing, testing, storing and distributing blood,       teers, but a suitable donor cannot always be      groups. Many of us learned at school that
+the Blood Service also conducts active re-          found even there. In such cases, the search       there are four blood groups: A, B, AB and O.
+search, which has resulted in, among other
+things, 75 doctoral dissertations.
+  One key area of research is the function
+of HLA molecules, which are part of our im-
+mune system. HLA molecules present frag-
+ments of a cell’s proteins on its surface. If the
+immune system recognises them as foreign,
+it destroys the cell. This is beneficial if the
+cell is, for example, infected with a virus or
+is a cancer cell, but harmful if it is part of a
+transplanted organ that the body may reject.
+  “People have different HLA types,” ex-
+plains Kati Hyvärinen, Senior Researcher at
+the Blood Service. “The more closely the HLA
+types of two people match, the less likely the
+transplant is to cause a rejection reaction in      The HLA region on chromosome 6 stands out from the rest of the genome. Compared with the
+                                                    genomic average, it contains up to several tens of times more genetic variation linked to tissue
+the patient. However, the importance of HLA         compatibility, disease, gene regulation and drug safety. Only a handful of other individual
+compatibility varies between different types        regions in the entire genome are as important. Illustration: Finnish Red Cross Blood Service.
+   In reality, there are dozens of blood-group                involve hundreds of gigabytes of data and             New technology could enable
+   systems and more than 400 blood-group an-                  tens of millions of genetic variants. These
+                                                                                                                    donor genotyping
+   tigens. In Finland, donors’ blood is routinely             require greater computing capacity, which             A major question for the future of blood
+   typed for three systems: ABO, Rh and Kell.                 CSC’s research environments provide.                  donation is whether blood donors could be
+      Genomic data also help here: even if a per-               Because information about a person’s ge-            genotyped more extensively. An interna-
+   son’s blood has never undergone extensive                  netic characteristics is sensitive and subject        tional consortium has already developed
+   typing, a machine-learning model can predict               to the EU General Data Protection Regula-             a method that would simultaneously type
+   blood-group antigens from DNA with an ac-                  tion, the analyses are carried out in CSC’s           blood groups, HLA and genetic variants
+   curacy of over 95 per cent.                                ePouta cloud and SD Desktop service. SD               related to donation. However, the method
+      “This is not yet sufficient for blood-group             Connect is used for storing and transfer-             does not yet have the CE marking required
+   determination, but it helps screen potential               ring sensitive data. All three services are de-       for its use outside research activities.
+   donors for a patient,” Hyvärinen explains.                 signed for the secure processing of sensitive           “The benefits would be clear,” Arvas notes.
+      In practice, donors with rare blood types               research data.                                        Introducing the method could generate cost
+   have been identified by searching the bio-                   Blood Service researchers praise CSC:               savings for healthcare and enable, for exam-
+   bank’s genomic data for certain rare blood-                “Few organisations in Finland can offer such          ple, more individualised intervals between
+   group antigens. The biobank has then sent                  a comprehensive and reliable environment              donations.
+   those donors who are likely to have a rare                 for processing sensitive data.”                         Health information obtained through
+   blood type a request for consent to confirm                  “They have always helped us whenever we             blood donation, such as a hereditary risk of
+   this through laboratory testing. This has led              have asked. And they have also provided us            an iron overload disorder, could provide add-
+   to the identification of several donors who                with a great deal of training,” Arvas notes.          ed value for both new and existing blood do-
+   have a rare blood-group antigen that is im-                  According to Arvas, however, the bottle-            nors. At least 22,000 new donors are needed
+   portant for blood transfusions.                            neck in data processing at the Blood Service          each year, but the larger the group of people
+                                                              is generally not computing power but the in-          who donate, the less frequently each individ-
+   Sensitive data require a reliable                          tegration of different datasets.                      ual would need to give blood.
+   environment                                                  “Hospital registers were designed for pa-             “It has been calculated in Denmark that if
+   Inferring both tissue types and blood groups               tient administration, not for research. But           everyone donated blood once in their life-
+   from genomic data requires computing                       of course, the mere fact that these datasets          time, no one would need to donate more
+   power. If only a few genetic variants are be-              are available at all with research permits is a       than once,” Arvas says.
+   ing studied, the analysis can be run on an or-             huge improvement compared with the situ-
+   dinary laptop, but whole-genome analyses                   ation ten years ago, for example.”
+
+                                                                                                                                                   Text: Juha Merimaa
+                                                                                                                                  Photos: Juha Merimaa, Noe Anttonen
+                                                                                                                              & FinnishRed Cross Blood Service dataset.
+                                                                                                                                                   24 November 2026
+
+                                                                         MORE INFORMATION
+
+   Finnish Red Cross Blood Service Biobank                    CSC – IT Center for Science Ltd                       ELIXIR
+   The Blood Service Biobank collects samples and data        is a non-profit limited company owned by the state    is a distributed European infrastructure serving life
+   from blood donors for research purposes. The material      and administered by the Ministry of Education and     science research. It offers, in a combined way, data
+   is used in research on blood groups, tissue compatibili-   Culture. CSC maintains and develops the state-owned   resources, software tools, training, cloud services
+   ty and hereditary diseases, among other areas.             centralised information technology infrastructure.    and high-performance computing resources from
+                                                                                                                    23 countries and the European Molecular Biology
+   veripalvelu.fi                                             csc.fi                                                Laboratory EMBL. Its Finnish node is CSC – IT Center
+                                                              research.csc.fi/cloud-computing                       for Science Ltd.
+
+                                                                                                                    elixir-finland.org
+                                                                                                                    elixir-europe.org
+
+
+
+
+ELIXIR FINLAND                                                                      ELIXIR HEAD OFFICE
+Tel. +358 9 457 28 21 | email: servicedesk@csc.fi                                   EMBL-European Bioinformatics Institute
+www.elixir-europe.org/about-us/who-we-are/nodes/finland                             www.elixir-europe.org
+
+www.elixir-finland.org
+
+
+Verenluovuttajien geenit auttavat löytämään
+sopivan kudostyypin ja harvinaisen veren
+Veripalvelun biopankissa on genomitieto noin 60 000 verenluovuttajalta. Sen avulla tutkijat etsivät
+potilaille harvinaisia veriryhmiä ja sopivia kudostyyppejä ja kertoivat ensimmäistä kertaa luovuttajille
+perinnöllisestä raudankertymäsairauden riskistä. Elinsiirtojen onnistumista tutkitaan erillisissä
+aineistoissa vertailemalla potilaiden ja luovuttajien perimää. Arkaluonteinen data käsitellään CSC:n
+suojatuissa ympäristöissä.
+
+
+
+
+Veripalvelun tutkijoita yhteiskuvassa. Vasemmalta Kati Hyvärinen, Jari Kätsyri, Jarmo Ritari, Jonna Clancy, Jarkko Toivonen ja Mikko Arvas.
+
+
+Hiljattain 82 verenluovuttajaa sai kirjeen        luovuttajille ei tarjota rautalisää tulevien    60 000:lta on genomitieto FinnGen-tutki-
+Veripalvelun biopankista. Kirjeessä ker-          verenluovutusten yhteydessä.                    mushankkeen kautta.
+rottiin kohonneesta riskistä sairastua rau-                                                         ”Käytännössä kyseessä ovat hyvin ru-
+dankertymätautiin eli hemokromatoosiin,           Ei vain pullaa ja pikkupurtavaa                 tinoituneet luovuttajat, jotka luovuttavat
+ja luovuttajia kehotettiin hakeutumaan tut-       Hemokromatoosikirjeet olivat ensimmäi-          verta usein ja pitkään”, kertoo Veripalvelun
+kimuksiin.                                        nen kerta, kun Suomessa palautettiin bio-       verihuoltoketjututkimuksen tiimiä vetävä
+  Hemokromatoosi on perinnöllinen sai-            pankkiin kuuluville verenluovuttajille tietoa   Mikko Arvas.
+raus, jossa elimistöön kertyy liikaa rautaa.      perinnöllisestä sairausriskistä. Tämä muutti    ”Tämä joukko muodostaa poikkeuksellisen
+Hoitamattomana taudin oireet vaihtele-            verenluovutuksen asetelmaa: perinteisesti       biopankkiaineiston: siinä missä monet bio-
+vat: raudan kertyminen voi aiheuttaa vä-          verenluovutuksesta on Suomessa saanut           pankit perustuvat potilaiden näytteisiin,
+symystä tai nivelkipuja, pahimmillaan jopa        tiedon omasta veriryhmästä sekä kahvit ja       verenluovuttajat ovat keskimäärin muuta
+sisäelinvaurioita.                                pikkupurtavaa, mutta nyt luovuttajat hyö-       väestöä terveempiä ja kantavat sairauksil-
+  ”Suurimmalle osalle kirjeen saaneista tie-      tyivät itsekin.                                 ta suojaavia perintötekijöitä”, kertoo Clan-
+to tuli yllätyksenä, ja tutkimusten jälkeen yli     Biopankkiluovuttajissa on kyse melko va-      cy. Vastaavia verenluovuttaja-aineistoja on
+kolmannes vastaanottajista kertoi saaneen-        likoituneesta joukosta. Vain kolme prosent-     maailmassa vain muutama.
+sa diagnoosin”, sanoo biopankin vanhempi          tia luovutusikäisistä luovuttaa verta vuosit-     Veripalvelun biopankin näytteet ja tiedot
+asiantuntija Jonna Clancy. Lisäksi tieto ote-     tain. Kaikkiaan biopankkisuostumuksen on        on kerätty luovuttajien antamalla biopank-
+taan huomioon verenluovutuksessa: näille          antanut noin 70 000 luovuttajaa, joista noin    kisuostumuksella. Aineiston käyttöä tutki-
+                                                                                                 lurekisterissä on yli 80 000 vapaaehtoista,
+                                                                                                 mutta sieltäkään ei aina löydy sopivaa luo-
+                                                                                                 vuttajaa. Silloin pitää katsoa kauemmas:
+                                                                                                 maailmanlaajuisesti luovuttajia on rekiste-
+                                                                                                 röity 44,3 miljoonaa.
+
+                                                                                                 Genomin avulla ennustamaan
+                                                                                                 Kudossopivuuden tutkimuksessa ollaan kui-
+                                                                                                 tenkin menossa kohti uutta aikaa. Hyväri-
+                                                                                                 nen ja vanhempi tutkija Jarmo Ritari vetä-
+                                                                                                 vät hanketta, jossa tarkastellaan potilaan
+                                                                                                 ja luovuttajan koko genomia. HLA-geenit
+                                                                                                 ovat vain pieni osa perimää. Tutkimuksessa
+Veripalvelun biopankissa veren osat erotellaan sentrifugoimalla. Kuvassa veren eri osat          pyritään selvittämään, vaikuttavatko muut
+erottuvat näyteputkissa. Kuva: Noe Anttonen / Suomen Punaisen Ristin Veripalvelu.                geneettiset erot siihen, hylkiikö elimistö
+                                                                                                 siirteen.
+muksessa ohjaavat Suomen biopankkilaki           köisemmin siirre aiheuttaa potilaalle hylki-      Tavoitteena on ennustemalli, jolla kor-
+(688/2012) ja tarkat tietosuojasäännöt.          misreaktion. HLA-yhteensopivuuden mer-          kean riskin potilaat voitaisiin tunnistaa
+Myös Veripalvelun omat tutkijat hakevat          kitys kuitenkin vaihtelee siirtotyypeittäin.”   ja heille voitaisiin tarjota yksilöllisempää
+aineiston käyttöön luvan samoin ehdoin             Erityisen tarkkaa HLA-tyyppien vastaa-        hoitoa.
+kuin muut tutkijat.                              vuus on kantasolusiirroissa, joissa ongelma       Myös ihmisen HLA-tyyppi voidaan pää-
+                                                 on päinvastainen: jos siirteen HLA-tyyppi ei    tellä laskennallisesti biopankin genomitie-
+Molekyyli kertoo siirteen                        sovi, sen mukana tulevat immuunisolut voi-      dosta. Päättelyä käytetään, kun seulotaan
+sopivuudesta                                     vat hyökätä potilaan omia kudoksia vastaan.     mahdollisia sopivia verenluovuttajia leuke-
+Lähes kaikki tuntevat Suomen Punaisen              Niinpä vastaavuuden pitää olla hyvä. Ve-      miapotilaille, joiden elimistö on herkistynyt
+Ristin Veripalvelun, mutta harvempi tietää,      ripalvelun ylläpitämässä Suomen Kantaso-        vieraille HLA-tyypeille. Vastaavan tiedon
+että veren keräämisen, käsittelyn, testauk-
+sen, varastoinnin ja jakelun lisäksi Veripal-
+velussa tehdään myös aktiivista tutkimus-
+ta, jonka tuloksena on valmistunut mm. 75
+väitöskirjaa. Keskeinen tutkimuskohde on
+esimerkiksi immuunijärjestelmäämme kuu-
+luvien HLA-molekyylien toiminta. HLA-mo-
+lekyylit esittelevät solujen pinnalla paloja
+solun proteiineista. Jos immuunijärjestelmä
+tunnistaa ne vieraiksi, se tuhoaa solun. Tämä
+on hyödyllistä, jos kyseessä on vaikkapa vi-
+ruksen infektoima solu tai syöpäsolu, mutta
+haitallista, jos kyseessä on elinsiirre, jonka
+elimistö voi hylkiä.
+  ”Ihmisten HLA-tyypit vaihtelevat”, se-
+                                                 HLA-alue kromosomissa 6 erottuu muusta perimästä. Genomin keskitasoon verrattuna
+littää Veripalvelun vanhempi tutkija Kati
+                                                 siellä on jopa monikymmenkertaisesti kudossopivuuteen, sairauksiin, geeninsäätelyyn ja
+Hyvärinen. ”Mitä lähempänä ihmisten              lääketurvallisuuteen liittyvää geenivaihtelua. Vain muutama muu yksittäinen alue koko
+HLA-tyypit ovat toisiaan, sitä epätodennä-       perimässä on yhtä tärkeä. Kuva: Veripalvelu.
+                                                                                                                     Uusi teknologia tyypittäisi
+   tuottaminen laboratoriossa koko aineis-                  tutkitaan muutamaa geenimuotoa, ajo on-
+                                                                                                                     luovuttajat
+   tosta maksaisi miljoonia.                                nistuu tavallisella läppärilläkin, mutta koko
+      Samaa ajatusta voi soveltaa veriryhmiin.              genomin analyyseissa käsitellään satoja                  Verenluovutustoiminnan tulevaisuuden
+   Moni meistä on oppinut koulussa, että ve-                gigatavuja ja kymmeniä miljoonia geeniva-                kannalta iso kysymys on, voitaisiinko ve-
+   riryhmiä on neljä: A, B, AB ja O. Todellisuu-            riantteja. Niihin tarvitaan enemmän lasken-              renluovuttajia genotyypittää laajemmin.
+   dessa veriryhmäjärjestelmiä on kymmeniä                  takapasiteettia, jota CSC:n tutkimusympä-                Kansainvälinen konsortio on jo kehittänyt
+   ja veriryhmätekijöitä yli 400. Suomessa luo-             ristöt tarjoavat.                                        menetelmän, joka tyypittäisi yhtä aikaa ve-
+   vuttajien veri tyypitetään rutiininomaisesti               Koska tieto ihmisen perintötekijöistä                  riryhmät, HLA:n ja luovutukseen liittyvät
+   kolmen järjestelmän osalta: ABO, Rh ja Kell.             on sensitiivistä ja EU:n tietosuoja-ase-                 geenivariantit. Menetelmällä ei kuitenkaan
+      Genomitieto auttaa tässäkin: vaikka                   tuksen alaista, laskennat tehdään CSC:n                  vielä ole CE-merkintää, jota sen käyttö tut-
+   ihmisen verta ei olisi koskaan tyypitetty                ePouta-pilvessä ja SD Desktop -palvelus-                 kimustoiminnan ulkopuolella edellyttäisi.
+   laajasti, koneoppimismalli voi ennustaa                  sa. Arkaluonteisen datan tallentamiseen                    ”Hyödyt olisivat selviä”, Arvas huomaut-
+   veriryhmätekijät DNA:sta yli 95 prosentin                ja siirtämiseen käytetään SD Connect -pal-               taa. Menetelmän käyttöönotto voisi tuoda
+   tarkkuudella.                                            velua. Kaikki nämä palvelut on suunniteltu               terveydenhuollolle kustannussäästöjä ja
+      ”Tämä ei vielä riitä veriryhmämäärityk-               sensitiivisen tutkimusdatan turvalliseen                 mahdollistaisi esimerkiksi yksilöllisemmät
+   seen, mutta auttaa seulomaan potilaalle po-              käsittelyyn.                                             luovutusvälit.
+   tentiaalisia luovuttajia”, Hyvärinen selittää.             Veripalvelun tutkijat kiittelevät CSC:tä:                Verenluovutuksen myötä saatava terve-
+      Käytännössä harvinaisia luovuttajia on                ”Suomessa harva toimija tarjoaa yhtä katta-              ystieto, kuten raudankertymätaudin pe-
+   löydetty etsimällä biopankin genomitiedois-              vaa ja luotettavaa ympäristöä sensitiiviselle            rinnöllinen riski, voisi tuoda lisäarvoa niin
+   ta muutamia harvinaisia veriryhmätekijöi-                datalle.”                                                uusille kuin vanhoillekin verenluovuttajille.
+   tä. Sen jälkeen biopankki on lähettänyt niille             ”Aina on autettu, kun on pyydetty. Ja he               Uusia luovuttajia tarvitaan vähintään 22
+   luovuttajille, joilla harvinainen veriryhmä on           ovat myös kouluttaneet meitä paljon”, Arvas              000 vuodessa, mutta mitä suurempi joukko
+   todennäköinen, suostumuspyynnön asian                    huomauttaa.                                              luovuttaisi, sitä harvemmin jokaisen heistä
+   varmistamiseen laboratoriotutkimuksella.                   Datan käsittelyn pullonkaula ei Veripalve-             täytyisi luovuttaa.
+   Näin on löydetty useita luovuttajia, joilla on           lussa kuitenkaan yleensä ole laskentateho                  ”Tanskassa on laskettu, että jos jokainen
+   verensiirtojen kannalta tärkeä, harvinainen              vaan erilaisten aineistojen yhdistäminen,                luovuttaisi verta kerran elämässään, kenen-
+   veriryhmätekijä.                                         Arvas kertoo.                                            kään ei tarvitsisi luovuttaa useampaa ker-
+                                                              ”Sairaalarekisterit on tehty potilashallin-            taa”, Arvas kertoo.
+   Sensitiivinen data tarvitsee                             toa eikä tutkimusta varten. Mutta toki jo se,
+   luotettavan ympäristön                                   että aineistot ylipäänsä ovat tutkimusluvilla
+                                                                                                                                                  Teksti: Juha Merimaa
+   Sekä kudostyyppien että veriryhmien päät-                saatavilla, on huima parannus esimerkiksi                              Kuvat: Juha Merimaa, Noe Anttonen
+   tely genomista vaatii laskentatehoa. Jos                 kymmenen vuoden takaiseen tilanteeseen.”                    ja Suomen Punaisen Ristin Veripalvelun aineisto.
+                                                                                                                                                24. marraskuuta 2026
+
+                                                                              LISÄTIETOJA
+
+   Veripalvelun biopankki                                   CSC – Tieteen tietotekniikan keskus Oy                   ELIXIR
+   Veripalvelun biopankki kerää verenluovuttajien näyt-     on valtion omistama, opetus- ja kulttuuriministeriön     on hajautettu eurooppalainen bioalan tutkimusta
+   teitä ja tietoja tutkimuskäyttöön. Aineistoa hyödynne-   hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC     palveleva infrastruktuuri. Se yhdistää 23 maan ja
+   tään muun muassa veriryhmien, kudossopivuuden ja         ylläpitää ja kehittää keskitettyä tietotekniikkainfra-   Euroopan molekyylibiologian laboratorion EMBL:n
+   perinnöllisten sairauksien tutkimuksessa.                struktuuria.                                             dataresursseja, ohjelmistotyökaluja, koulutusta, pilvi-
+                                                                                                                     palveluita ja suurteholaskentaresursseja. Sen Suomen
+   veripalvelu.fi                                           csc.fi                                                   keskus on CSC – Tieteen tietotekniikan keskus Oy.
+                                                            research.csc.fi/cloud-computing
+                                                                                                                     elixir-finland.org
+                                                                                                                     elixir-europe.org
+
+
+
+
+SUOMEN ELIXIR                                                                      ELIXIR PÄÄMAJA
+Puh. +358 9 457 28 21 | email: servicedesk@csc.fi                                  EMBL-European Bioinformatics Institute
+www.elixir-europe.org/about-us/who-we-are/nodes/finland                            www.elixir-europe.org
+
+www.elixir-finland.org
+

@@ -1,0 +1,279 @@
+The Mystery of Brain Development
+Brain researcher Jetro J. Tuulari is interested in nearly everything that shapes a child’s developing
+brain. To explore these questions, he relies on large datasets and substantial computing power.
+
+
+
+
+Preparations are carried out in advance for MRI visits of five-year-old children, designed to ensure the experience is comfortable for children and
+their families. In the image, a child is being positioned in the MRI scanner for imaging. Photo: Susanne Sinisalo. Read more on the topic on the
+FinnBrain research blog: https://sites.utu.fi/finnbrain/iltaunia-ja-seikkailua-lasten-ehdoilla-aivojen-mysteerien-jaljilla/
+
+A small boy experiences maltreatment                The mechanism remains unknown, as does          at the University of Turku, he leads the Fin-
+in childhood. He becomes anxious and              the longer term implications, but the associ-     nBrain Neuroimaging Lab, which is part of
+stressed.                                         ation was clear in our study and a follow up      a large FinnBrain Birth cohort that investi-
+  Decades later, the boy becomes a father.        study that found associations between child-      gates children’s brain development.
+Although his later life has been calmer, the      hood maltreatment and sperm epigenome,               FinnBrain research was launched at the
+stress of childhood still might have left an      says neuroscientist Jetro J. Tuulari. Based,      University of Turku in 2010, and its purpose
+intergenerational imprint. In a study, Finn-
+ish researchers found a positive association
+between paternal maltreatment experiences
+and fractional anisotropy of their newborn
+baby, which implies faster pace of organiza-
+tion within the white matter.
+  Could the father’s childhood stress have
+accelerated the development of the child’s
+brain? And what might that imply for later life
+of the neonate?
+  At first glance, a causal link between the
+father’s early experiences and the newborn’s
+brain may seem almost implausible. Genet-
+ics cannot explain it: the father’s genome was
+fixed long before his childhood experiences.
+The sperm cell that initiated the child devel-    Neuroscientist Jetro Tuulari works at the University of Turku in the
+oped long after those early adversities.          FinnBrain Neuroimaging Lab.
+                                                                                                  ing correlation: the dynamic properties in
+                                                                                                  well-established functional brain network
+                                                                                                  at ages 9–10 appeared to be associated with
+                                                                                                  current body weight and weight gain later in
+                                                                                                  adolescence.
+                                                                                                    “Dynamic network properties do not ex-
+                                                                                                  plain the whole phenomenon as they capture
+                                                                                                  around 20 per cent. Even so, that is clearly
+                                                                                                  more than previous models using functional
+                                                                                                  MRI data have found.”
+                                                                                                    The research does not yet explain why
+                                                                                                  network dynamics influence weight gain.
+                                                                                                  Possible hypotheses include differences in
+                                                                                                  impulse control or in the sensation of hunger.
+                                                                                                    “Even so, it could be relevant, for example
+Functional connectome harmonics of the preadolescent brain. The figure depicts gradient           in identifying risk groups,” Tuulari says.
+patterns of functional organization of the brain that are one of the cutting edge methods that
+are used to get derived brain measures for applied studies. Figure created by Isabella Mariani
+Wigley, Aurora Berto, and Jetro J. Tuulari.
+                                                                                                  Brains on a Growth Curve
+                                                                                                  Another topic that has recently interested
+is to study the combined influence of envi-      ticipants are around 16 or 17, depending on      Tuulari is how brain size develops from birth
+ronmental and genetic factors on child de-       funding.                                         to adulthood, which he has had the chance
+velopment and later health outcomes. The            In addition to FinnBrain data, Tuulari also   to study as part of the Lifespan Brain Chart
+interest of this research touches one of the     uses large international datasets, such as the   Consortium that is led by Richard Bethle-
+central questions of human development:          American Adolescent Brain Cognitive De-          hem from the University of Cambridge and
+what matters more – genes or environment?        velopment dataset, which includes biannual       Jakob Seidlitz from the University of Penn-
+  From that starting point, the research has     brain imaging of 12,000 individuals.             sylvania.
+expanded in many directions, including to           These data are large in scale, but he would     “The idea is to define growth curves for the
+fathers.                                         prefer datasets that are even larger.            brain structure somewhat like the height/
+  “I tend to branch out a bit in my research.       “I would like to move from datasets of        weight curves used in pediatric settings,”
+For example, from brains MRIs to sperm cell      thousands of people to datasets of tens of       Tuulari explains.
+epigenetics,” Tuulari says.                      thousands.”                                        “In other words, if a newborn’s brain is im-
+                                                    Achieving this requires harmonizing and       aged, can we predict from that image how
+Brain Imaging Predicts Weight                    combining brain imaging datasets collected       large the brain will be in young adulthood?”
+Gain                                             worldwide. Artificial intelligence helps in        The question is not simple. Brain growth
+Research on intergenerational exposures          solving these challenges by for instance en-     in primary school age appears to involve
+in fathers is only one of Tuulari’s many in-     hancing image resolution based on existing       growth spurts of different parts of the brain
+terests. His work has two main pillars: brain    models.                                          similar to the adolescent height spurt: if the
+imaging and large datasets.                         Large datasets make it possible to explore    brain grows rapidly in the pre-teen years,
+  In FinnBrain, his primary research benefits    many research questions. Ever since his          growth may stop earlier, whereas slow-
+from roughly 4,000 families enrolled in Finn-    doctoral dissertation that focused on brain      er-growing brains may ultimately become
+Brain from Southwest Finland and Åland. We       changes of obesity in adults, Tuulari has been   larger.
+have scanned ca. 200 children with brain MR      interested in the relationship between chil-       But what would be the purpose of pre-
+imaging at two weeks, five years and eleven      dren’s brain development and weight. In his      dicting brain growth? Would it be to identify
+years of age. The hope is to perform follow      latest study that is available as a preprint,    those that are at risk for later life outcomes ?
+up imaging in the coming years, when par-        he and his colleagues identified an intrigu-
+      “Not at this stage,” Tuulari says. Even the     science developed a method for converting           The research shows clear evidence of both.
+   relationship between brain size health is not      brain images into table format. One three-di-     Genetics influences a child’s development,
+   straightforward, apart from neurodegener-          mensional brain image becomes a table with        but findings such as the effect of a father’s
+   ative diseases that are known to cause at-         about 192,000 entries. On the other hand,         childhood maltreatment on the child’s brain
+   rophy in the brain. In young children, for ex-     when we process functional MRI scans, imag-       show that environmental influences may in-
+   ample, larger brains have been linked to an        es are taken every 1-2.5 seconds, and a ses-      fluence development in subtle ways and even
+   increased risk of autism so that bigger is not     sion may last up to ten minutes. One series       extend across generations.
+   always better.                                     therefore might produce around millions of          Even so, Tuulari leans toward genetics dur-
+      “Primarily, this is basic research at the mo-   data points.                                      ing early life.
+   ment. But like the growth charts used in child       When thousands upon thousands of brain            “Just think about how complex an organ
+   health clinics, brain charts have substantial      images are compared, the number of data           the brain is. When a foetus develops, the
+   potential for future clinical applications.”       points increases rapidly. Supercomputers          entire programme for building the brain is
+      Functional connectome harmonics of the          are therefore needed for the data process-        encoded in the genome and chains of ami-
+   preadolescent brain. The figure depicts gra-       ing and statistical modeling.                     no acids forming proteins that are used to
+   dient patterns of functional organization of         Tuulari uses both the University of Cam-        build a completely new individual. It is a true
+   the brain that are one of the cutting edge         bridge supercomputer and CSC – IT Center          miracle.”
+   methods that are used to get derived brain         for Science’s Puhti supercomputer. Each has         “The genome contains the instructions for
+   measures for applied studies. Figure created       its advantages.                                   what the structure of the hand is, as well as
+   by Isabella Mariani Wigley, Aurora Berto, and        “We have found the CSC services highly          the blueprint for functional brain tissue. That
+   Jetro J. Tuulari.                                  flexible and suitable for our tailored software   is why, in my view, genes are more important
+      Tuulari works with large neuroimaging da-       and tools. “                                      during the first phases in a child’s develop-
+   tasets containing vast amounts of informa-                                                           ment, and perhaps lifestyle and other factors
+   tion. A typical dataset consists of three-di-      The Genes are Important for                       would have more relevance during later life.”
+   mensional brain images that contain vast           Early Development
+   amounts of information. Typically, tens or         But what about the biggest question of all?
+   even hundreds to thousands of such images          Based on vast brain imaging datasets, a           FinnBrain
+   would be available for a study.                    slightly more than a decade of experience         The University of Turku’s FinnBrain Birth
+      One of the most recent studies has fo-          in studying the developing brain, what con-       Cohort Study aims to assess the role that
+                                                                                                        environmental and hereditary factors play in
+   cused on combining neuroimaging data for-          clusion does Tuulari draw? Which is more          the development of children. The study involves
+   mats with widely used statistical tools. Tuu-      relevant for development: genes or envi-          over 4,000 families with children who are moni-
+                                                                                                        tored from the onset of pregnancy until late in
+   lari and Harri Merisaari, PhD in computer          ronment?                                          adulthood.
+
+
+
+                                                                MORE INFORMATION
+
+   Text, Jetro Tuulari’s photograph and video:        CSC – IT Center for Science Ltd                   ELIXIR
+   Juha Merimaa 31.3.2026                             is a non-profit limited company owned by the      is a distributed European infrastructure serving
+                                                      state and administered by the Ministry of         life science research. It offers, in a combined
+                                                      Education and Culture. CSC maintains and de-      way, data resources, software tools, training,
+                                                      velops the state-owned centralised information    cloud services and high-performance compu-
+                                                      technology infrastructure.                        ting resources from 23 countries and the Euro-
+                                                                                                        pean Molecular Biology Laboratory EMBL. Its
+                                                      http://www.csc.fi/                                Finnish node is CSC – IT Center for Science Ltd.
+                                                      https://research.csc.fi/cloud-computing
+                                                                                                        https://www.elixir-finland.org/
+                                                                                                        http://www.elixir-europe.org/
+
+
+
+ELIXIR FINLAND                                                            ELIXIR HEAD OFFICE
+Tel. +358 9 457 28 21 | e-email: servicedesk@csc.fi                       EMBL-European Bioinformatics Institute
+www.elixir-europe-org/about-us/who-we-are/nodes/finland                   www.elixir-europe.org
+
+www.elixir-finland.org
+
+
+Aivojen kehityksen arvoitus
+Aivotutkija Jetro Tuulari on kiinnostunut melkein kaikesta mikä vaikuttaa lapsen aivojen kehitykseen.
+Niinpä hän tarvitsee isoja aineistoja ja paljon laskentatehoa.
+
+
+
+
+Viisivuotiaiden lasten MRI-käyntejä varten tehdään etukäteen valmisteluja, jotka on suunniteltu lapsille ja perheille sopiviksi. Kuvassa lapsi
+siirtyy MRI-kameraan kuvantamista varten. Kuva: Susanne Sinisalo. Lue lisää aiheesta FinnBrain-tutkimuksen blogista: https://sites.utu.fi/
+finnbrain/iltaunia-ja-seikkailua-lasten-ehdoilla-aivojen-mysteerien-jaljilla/
+
+Pieni poika kokee lapsuudessaan kovia.            le kehitykselle ei vielä ymmärretä, mutta         hitystä laajoilla aineistoilla kartoittavan
+Häntä kohdellaan kaltoin. Hän ahdistuu ja         yhteys oli selvästi havaittavissa sekä vas-       FinnBrain-tutkimuksen aivokuvantamisen
+stressaantuu.                                     tasyntyneen aivoihin että toisessa tut-           osatutkimusryhmää.
+  Vuosikymmeniä myöhemmin pojasta tu-             kimuksessa siittiöiden epigenetiikkaan,             FinnBrain-tutkimus on Turun yliopistos-
+lee isä. Lapsuuden stressi on vaihtunut rau-      kertoo aivotutkija Jetro Tuulari. Hän ve-         sa vuonna 2010 aloitettu tutkimus, jonka
+hallisempaan aikuisuuteen, mutta silti se         tää Turun yliopistossa lasten aivojen ke-         tarkoituksena on selvittää ympäristön ja
+on voinut jättää ylisukupolvisen merkkinsä.
+Kaltoinkohtelukokemusten todettiin olevan
+yhteydessä vastasyntyneen lapsen valkean
+aineen korkeampaan eheyteen, joka yleensä
+liittyy aivojen varhaiseen kehitykseen.
+  Onko isän lapsena kokema stressi ehkä
+nopeuttanut aivojen kehitystä? Ja mitä tämä
+mahdollisesti voisi tarkoittaa?
+  Nopeasti ajateltuna syy-seuraussuhde
+isän vanhojen kokemusten ja vastasynty-
+neen aivojen välillä kuulostaa liki uskomat-
+tomalta. Kyse ei voi olla perimästä: isän
+perimä on lyöty lukkoon jo ennen hänen
+lapsuuttaan. Lapsen alkuun pannut siittiö
+taas on muodostunut kauan lapsuuden ah-
+distuksen jälkeen.                                Aivotutkija Jetro Tuulari työskentelee Turun yliopistossa FinnBrain-tutkimuksen
+  Mekanismia tai merkitystä myöhemmäl-            aivokuvantamisen tutkimusryhmässä.
+                                                                                                  muutokset 9–10-vuotiaana liittyvät lapsen
+                                                                                                  painonnousuun myöhemmin teini-iässä.
+                                                                                                    ”Dynaamisuudesta kertovat muuttujat
+                                                                                                  eivät selitä koko ilmiötä, vaan sen selitys-
+                                                                                                  voima painon osalta on noin 20 prosentin
+                                                                                                  luokkaa. Se on kuitenkin selvästi enemmän
+                                                                                                  kuin aiemmin raportoiduilla toiminnallisen
+                                                                                                  kuvantamisen selitysmalleilla.”
+                                                                                                    Siitä, miksi verkostojen dynaamisuus
+                                                                                                  vaikuttaa painonnousuun, tutkimus ei vielä
+                                                                                                  kerro. Mahdollisia hypoteeseja voivat olla
+                                                                                                  yllykkeiden säätelyn tai näläntunteen erot.
+                                                                                                    ”Silti sillä voisi olla merkitystä esimer-
+                                                                                                  kiksi riskiryhmien tunnistamisessa”, Tuulari
+                                                                                                  kertoo.
+Aivojen verkostoja, jotka on tunnistettu uusilla, aivojen järjestäytymistä kuvaavilla
+menetelmillä. Näistä toiminnallisen järjestäytymisen gradienteista on laskettu muuttujia          Aivomuuttujat kasvukäyrällä
+soveltavaan tutkimukseen kuten kehon painoa selittäviin malleihin.
+Kuva: Isabella Mariani Wigley, Aurora Berto ja Jetro Tuulari.                                     Toinen Tuularia viime aikoina kiinnostanut
+                                                                                                  asia on aivojen koon kehitys vastasynty-
+perimän vaikutusta lapsen kehitykseen ja         ja, esimerkiksi yhdysvaltalaista Adolescent      neestä aikuisuuteen yhteistyössä Cambrid-
+terveyteen. Sen taustalla piilee yksilönke-      Brain Cognitive Developmentin aineistoa,         gen ja Pennsylvanian yliopiston tutkijoiden
+hityksen suuri kysymys: kumpi merkitsee          jossa on aivokuvattu 12 000 ihmistä joka         ja heidän johtamansa kansainvälisen kon-
+enemmän, perimä vai ympäristö?                   toinen vuosi.                                    sortion kanssa.
+  Lähtökohdasta on kuitenkin edetty mo-            Silti hän haluaisi yhä suurempia aineistoja.     ”Ideana on määrittää kasvukäyrän hie-
+neen suuntaan. Kuten esimerkiksi isiin.            ”Toivoisin pääseväni tuhansien ihmis-          man samaan tapaan kuin vaikka pituudelle”,
+  ”Minulla on vähän tapana lähteä rönsyi-        ten aineistoista kymmenien tuhansien             Tuulari kertoo.
+lemään tutkimusaiheiden kanssa. Kuten            aineistoihin.”                                     ”Että jos vastasyntyneen aivot kuvataan,
+vaikka aivoista siittiötutkimukseen” Tuula-        Tällainen vaatii erilaisten, ympäri maail-     voidaanko kuvasta päätellä, minkä kokoiset
+ri kertoo.                                       maa kerättyjen aivokuvantamisaineistojen         aivot nuorella on aikuisena.”
+                                                 yhtenäistämistä ja yhdistelemistä. Apuna           Kysymys ei ole ihan suoraviivainen. Aivo-
+Aivokuva ennakoi painon kasvua                   käytetään tekoälyä, joka voi tarvittaessa        jen kasvuun alakouluiässä näyttäisi liittyvän
+Isätutkimus on vain yksi monista Tuularin        paikata aineistojen puutteita terävöittä-        samanlainen kasvupyrähdys kuin pituuteen
+kiinnostuksen kohteista. Niitä yhdistävät        mällä kuvien resoluutiota valmiiden malli-       teini-iässä: jos aivot kasvavat nopeasti lap-
+aivokuvantaminen ja suuret aineistot.            en pohjalta.                                     suudessa ja esiteininä, voi kasvu tyssätä sii-
+  FinnBrainissa hänen tärkein tutkimusai-          Suuret aineistot mahdollistavat monen-         hen, kun taas hitaammin kasvavista aivoista
+neistonsa on noin 4 000 varsinaissuomalai-       laiset tutkimuskysymykset ja luotettavam-        voi tulla suuremmat.
+sen ja ahvenanmaalaisen perheen tutkimus-        pia tutkimustuloksia. Väitöksestään lähtien        Mutta mitä merkitystä aivojen kasvuen-
+ryhmä, josta on aivokuvattu noin 200 lapsen      Tuulari on ollut kiinnostunut lasten aivojen     nusteella sitten olisi? Olisiko ajatuksena
+kohortit kahden viikon, viiden vuoden ja         ja painon kehityksen yhteydestä. Tuoreim-        seuloa todennäköisesti isoaivoisimmat jo
+10–11 vuoden iässä. Toiveena olisi kuvata        massa tutkimuksessa hän havaitsi kiinnos-        varhaislapsuudessa?
+uusi ikäpiste lähivuosina, tutkittavien olles-   tavan korrelaation: aivoissa on erilaisia          ”Ei ole tässä vaiheessa”, Tuulari vakuuttaa.
+sa ehkä 16 tai 17, riippuen siitä, mihin saa-    toiminnallisia hermoverkkoja, jotka aktivoi-     Edes aivojen koon suhde älykkyyteen ei ole
+daan rahoitusta.                                 tuvat ja menevät päälle yksilöllisesti vaih-     yksinkertainen, vaikka esimerkiksi muisti-
+  FinnBrain-tutkimuksen aineiston lisäksi        televilla nopeuksilla. Näiden aivoverkkojen      sairaudet aivoja kutistavatkin. Esimerkiksi
+Tuulari käyttää suuria ulkomaisia aineisto-      uusilla menetelmillä määritetyt dynaamiset
+   pikkulapsilla isojen aivojen on todettu lisää-    nopeasti. Niinpä laskemiseen tarvitaan             ”Ajattele vaikka, miten monimutkainen
+   vän autismin riskiä.                              supertietokoneita.                               elin aivot ovat. Kun sikiö kehittyy, koko
+      ”Ensisijaisesti tämä on perustutkimusta.         Tuulari kertoo käyttävänsä työssään sekä       ohjelma aivojen rakentamiseen on siellä
+   Mutta hieman neuvolan kasvukäyrän ta-             Cambridgen yliopiston supertietokonetta          perimässä, koodattuna DNA:sta syntyvien
+   paan ennuste olisi yksi tapa seurata kehi-        että CSC Tieteen tietotekniikan keskuksen        aminohappojen ketjuun. Se on suoranainen
+   tystä ja antaa mahdollisuus huomata, jos          Puhti-konetta. Kummassakin on puolensa.          ihme.”
+   kehitys ei mene odotusten mukaan. Aivojen           ”Cambridgen palvelimella jonotusajat             ”Perimässä on ohje siitä, mikä on käden
+   kasvukäyrät toivottavasti johtavat kliinisiin     ovat lyhyemmät, mutta CSC:n palveluiden          muoto ja millaiset ovat toimivat aivot. Ja
+   sovelluksiin.”                                    kanssa asioiminen on monella tapaa mut-          ne tiedot ovat meillä jo syntymässä. Siksi
+      Tutkimuksessaan Tuulari käyttää suuria         kattomampaa. Aineistojen lisäksi tarvitsem-      geenit ovat nähdäkseni lapsen aivojen ke-
+   aineistoja, joissa on paljon dataa. Tyypillistä   me usein meitä varten optimoituja ohjelmis-      hityksessä ykkössijalla. Me aikuiset sitten
+   tutkimusaineistoa ovat kolmiulotteiset ai-        toja. Niiden saaminen supertietokoneelle ei      voimme toki elämäntavoillamme vaikut-
+   vokuvat, joissa on valtavasti informaatiota.      aina ole ihan helppoa, mutta CSC on ollut        taa paljonkin siihen, miten niiden pohjalta
+   Ja näitä tarvitaan mieluiten kymmeniä tai         näissä todella joustava.”                        pärjäämme.”
+   satoja tuhansia.
+      Läheskään kaikki ohjelmistot eivät pys-        Perimän valtava vaikutus
+   ty käsittelemään kuvia. Niinpä Tuulari on         Mutta entä se suurin kysymys? Mihin joh-
+   yhdessä tietojenkäsittelytieteen tohtorin         topäätökseen Tuulari on päässyt valtavien
+   Harri Merisaaren kanssa kehittänyt ta-            aivokuvantamisaineistojen, vuosikymmeniä
+   paa muuttaa aivokuvia taulukkomuotoon.            pitkien seurantatutkimusten ja oman Finn-
+   Yksi kolmiulotteinen aivokuva muutetaan           Brain-aineistonsa pohjalta? Kumman mer-
+   tauluksi, jossa on noin 192 000 solua. Tämä       kitys on suurempi, perimän vai ympäristön?
+   uusi tiedostomuoto mahdollistaa useat so-           Tutkimuksessa näkyy merkkejä molem-
+   vellukset. Jos taas seurataan aivojen toimin-     mista. Perimä vaikuttaa lapsen kehitykseen,
+   taa, kuvia otetaan 1–3 sekunnin välein ja ku-     mutta esimerkiksi tulos isän kaltoinkohte-
+   vauksen pituus voi olla jopa 10 minuuttia.        lun vaikutuksesta lapsen aivoihin osoittaa,
+   Niinpä yhdestä kolmiulotteisesta kuvasar-         että ympäristö voi vaikuttaa jopa sukupol-
+                                                                                                      FinnBrain
+   jasta tulee 4 800 000 datapistettä.               vien yli.
+                                                                                                      Turun yliopiston FinnBrain-syntymäkohorttitut-
+      Kun vertailussa voi olla tuhansia ja tuhan-      Silti Tuularin oma arvio painaa vaakaku-       kimuksessa selvitetään ympäristön ja perimän
+   sia aivokuvia, nousee datapisteiden määrä         pin perimän puolelle.                            vaikutusta lapsen kehitykseen. Mukana on yli 4
+                                                                                                      000 lapsiperhettä, joita seurataan raskausajasta
+                                                                                                      pitkälle aikuisuuteen.
+
+
+
+                                                                     LISÄTIETOJA
+
+   Teksti, Tuularin valokuva ja video:               CSC – Tieteen tietotekniikan keskus Oy           ELIXIR
+   Juha Merimaa 31.3.2026                            on valtion omistama, opetus- ja kulttuurimi-     on hajautettu eurooppalainen bioalan tutki-
+                                                     nisteriön hallinnoima, voittoa tavoittelematon   musta palveleva infrastruktuuri. Se tarjoaa
+                                                     osakeyhtiö. CSC ylläpitää ja kehittää valtion    yhdistetysti 23 maan ja Euroopan molekyyli-
+                                                     omistamaa keskitettyä tietotekniikkainfra-       biologian laboratorion EMBL:n dataresursseja,
+                                                     struktuuria.                                     ohjelmistotyökaluja, koulutusta, pilvipalveluita
+                                                                                                      ja suurteholaskentaresursseja. Sen Suomen kes-
+                                                     http://www.csc.fi/                               kus on CSC – Tieteen tietotekniikan keskus Oy.
+                                                     https://research.csc.fi/cloud-computing
+                                                                                                      https://www.elixir-finland.org/
+                                                                                                      http://www.elixir-europe.org/
+
+
+
+SUOMEN ELIXIR                                                            ELIXIR PÄÄMAJA
+Puh. +358 9 457 28 21 | e-email: servicedesk@csc.fi                      EMBL-Eupean Bioinformatics Institute
+www.elixir-europe-org/about-us/who-we-are/nodes/finland                  www.elixir-europe.org
+
+www.elixir-finland.org
+

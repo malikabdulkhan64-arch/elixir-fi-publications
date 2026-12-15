@@ -1,0 +1,175 @@
+Alkaloids derived from tree bark destroy cancer cells
+Tree bark acts as an important chemical defence mechanism against pests. When a plant comes un-
+der threat from bacteria or an insect, alkaloids secreted by the plant may, for example, inhibit cell
+division or the activity of DNA in the insect, preventing reproduction. This is the operating mecha-
+nism of paclitaxel and camptothecin, two compounds isolated from the bark of different trees and
+developed into effective anticancer drugs. Data analyses and databases have now become available
+to help identify bioactive compounds in trees and other plants.
+
+
+
+
+There are half a million plants in the world,   te (NCI) screened more than 35,000 plant        Camptothecin and its derivatives
+of which an estimated 7% are used for medi-     samples in a research programme that start-     Research Triangle Institute’s chemists Mon-
+cinal purposes. Around 25% of prescription      ed in 1956 and continued until 1981. The        roe E. Wall and Mansukh C. Wani received
+medicines in use today are plant-based. This    aim of the programme was to identify plant      samples of Camptotheca acuminata for stu-
+refers to medicines consisting of natural       compounds that could be used to prevent         dy. Known as the Happy Tree in China, Camp-
+compounds isolated from plants and synt-        or treat cancers.                               totheca acuminata grows naturally on wet
+hetic derivatives developed from them. Pre-          The ambitious programme also drew on       banks of the Yangtze River. In traditional
+serving biodiversity is also of paramount im-   ethnobotany and history. Programme dire-        Chinese medicine, its leaves and bark have
+portance for pharmaceuticals, as new plant      ctor Jonathan Hartwell compiled an exten-       been used to treat various inflammations
+species are constantly being discovered and     sive collection of ancient Chinese, Egyptian,   and infections.
+the chemical composition of even known          Greek and Roman texts on the medicinal              Wall and Wani discovered that the com-
+plants is largely unknown.                      uses of plants. To find the samples and ob-     pounds in C. acuminata were highly active in
+    Paclitaxel and camptothecin are             tain accurate botanical information, Hartwell   the L1210 mouse leukaemia cell line, mea-
+examples of anticancer drugs that were          turned to the U.S. Department of Agricultu-     ning that its effects were seen in cancer cells.
+discovered when samples from potential          re (USDA). USDA botanists began collecting      The L1210 line is commonly used in cancer
+medicinal plants were systematically sc-        plants from around the world to be analysed     research and for testing new anticancer the-
+reened. The US National Cancer Institu-         in laboratories.                                rapeutics. It was isolated from a mouse with
+lymphocytic leukaemia. Wall and Wani iso-
+lated an active compound from wood, which
+was named camptothecin. It was found to
+be highly effective against leukaemia cells.
+    Camptothecin binds to an important cel-
+lular enzyme, topoisomerase I, and to DNA
+complexes. This prevents cancer cells from
+replicating their DNA, resulting in cell de-
+ath. Despite its effectiveness, camptothecin
+has serious side effects and poor solubility.
+A drug being soluble in water is important
+because it affects the absorption and distri-
+bution of the therapeutic agent in the body.
+Later, derivatives of camptothecin were de-
+veloped that were water-soluble and better
+tolerated and retained their efficacy. These
+include topotecan and irinotecan. Topotecan
+(Hycamtin) is used for ovarian, lung and cer-
+vical cancer, while irinotecan (Camptosar) is
+used primarily for colon and rectal cancers.
+
+Paclitaxel:
+one of the most important
+cytostatic agents globally                       Pacific yew. Paclitaxel isolated from it is one of the most commonly used medicines for breast,
+                                                 ovarian and lung cancers.
+Wall and Wani continued to study the plant
+samples after the discovery of camptothe-
+cin. They were asked to analyse samples of
+Pacific yew (Taxus brevifolia).                                              Developing Irinotecan
+     The Pacific yew is one of five genera in
+the Taxaceae family. It is a slow-growing tree          Synthetic derivatives developed from a natural compound can be sig-
+native to North America, where it is found in           nificantly more effective than the original compound.
+the shade of giant conifers on the banks of             In the 1980s, the Japanese company Yakult Honsha developed irinote-
+streams, in deep ravines and in wet passes.
+                                                        can, a derivative of camptothecin. It was then discovered that its active
+Its wood is hard but of limited use. The tree
+                                                        form in the body is its metabolic product 7-ethyl-10-hydroxycampto-
+has few natural pests because most parts
+of it are poisonous. In 1971, Wall, Wani and            thecin, which is about 100 to 1,000 times more active than irinotecan
+their colleagues published a study in which             itself. The compound was given the name SN-38, which stands for the
+they presented a compound isolated from                 pharmaceutical company code ”SmithKline Number 38”. It is not active
+the bark of the yew tree. It prevents micro-            as such, but acts as a prodrug. SN-38 is a potent anticancer agent that
+tubules from breaking down, stopping can-               is produced in the body when irinotecan is converted to its active form.
+cer cells from dividing. The compound was               Conversion to SN-38 takes place in the liver and other tissues. It is there-
+named paclitaxel (Taxol).
+                                                        fore a modified version of naturally occurring camptothecin with added
+     Paclitaxel was an effective cancer drug,
+                                                        ethyl and hydroxyl groups. These changes resulted in a highly effective
+but there were environmental concerns.
+The extraction of the compound from the                 therapeutic agent. Some individuals carry the UGT1A1*28 mutation.
+yew tree killed the rare tree. As the natural           A mutation in the UGT1A1 gene (such as UGT1A1*28) may reduce the
+source (yew tree bark) was not sufficient               activity of the enzyme and slow down the elimination of SN-38, there-
+for large-scale production of the drug, a se-           by increasing its toxicity. This may increase the drug’s side effects. The
+mi-synthetic method was developed in the                Ensembl database can be used to study the UGT1A1 gene, its mutations
+1990s using 10-deacetylbaccatin from the                and possible effects on SN-38 metabolism, for example.
+needle of the yew tree as the raw material.
+The compound (10-DAB) is a precursor to
+paclitaxel, and by adding benzylamine to it,
+Sharing common data. INSDC (International Nucleotide Sequence Database Collaboration) is a global network formed by ENA, GenBank and the
+DNA Data Bank of Japan (DDBJ). This collaboration enables the sharing and standardisation of genetic data so that researchers can access data
+from different archives without restrictions. If data is stored in one of these archives, it is usually available in the others. When a researcher saves
+a genetic sequence into ENA, the archive can be synchronised with GenBank and DDBJ, ensuring global access to the data. This synchronisation
+takes place on a regular basis, and the transfer of data between archives is automatic, without the need for any manual intervention. Because ENA
+and GenBank share data, researchers can use the same search tools and services with both archives, making it easier to find and analyse data.
+
+pure and ecologically sustainable paclitaxel       didates from large datasets. These resources        fication of new species (via DNA barcoding
+can be produced. Paclitaxel is one of the          and databases allow natural compounds to            and metagenomics) and the study of rela-
+most commonly used medicines for breast            be analysed more quickly and accurately,            tionships between species (through phylo-
+and ovarian cancers.                               supporting their development into safe and          genetic analyses).
+                                                   effective pharmaceuticals.                              The genetic databases included in ENA
+ELIXIR Core Data Resources:                                                                            enable large-scale meta-analyses and compa-
+Critical Databases and Services                                                                        risons of genetic information across different
+for Bioscience                                                                                         populations or species. This supports pro-
+The ELIXIR Core Data Resources (CDRs)                                                                  gress in a wide range of research areas such
+have been selected based on their quali-                                                               as evolutionary biology, disease research,
+ty, wide usage, and long-term significance.                         ENA:                               and medicine. ENA is openly accessible to
+They are essential to many fields of research,      Genetic Data from Various Organisms                researchers worldwide.
+including genomics, proteomics, and drug           ENA (European Nucleotide Archive) is a da-
+development. ELIXIR Core Data Resources            tabase maintained by the European Bioin-
+provide researchers with open and reliable         formatics Institute (EMBL-EBI) that stores
+access to biological datasets, promoting new       and shares sequencing data from various
+discoveries and accelerating, for example,         organisms, including microbes, plants, ani-
+the development of new drugs, the unders-          mals, and humans.
+tanding of diseases, and the identification            Since ENA contains genomic and sequen-
+of biomarkers.                                     cing data from all forms of life, it is a key          ChEBI: Small-Molecule Compounds
+    The data analysis services and machine         resource for biodiversity researchers ana-          ChEBI (Chemical Entities of Biological In-
+learning models provided by the ELIXIR inf-        lysing species’ genetic diversity, population       terest) is a curated biochemical database
+rastructure can help identify new drug can-        genetics, and evolution. It aids in the identi-     that contains information about biologically
+                                                                                                    relevant small-molecule compounds. It pro-
+                                                                                                    vides accurate chemical and biological data
+                                                                                                    on compounds such as drugs, metabolites,
+                                                                                                    and natural products.
+                                                                                                        ChEBI includes precise information
+                                                                                                    on chemical structure, molecular formula,
+                                                                                                    mass, and isomeric details, which helps re-
+                                                                                                    searchers analyze the chemical properties
+                                                                                                    of pharmaceutical compounds.
+                                                                                                        Search example: The database can be
+                                                                                                    used to look up the biological effects of
+                                                                                                    paclitaxel and its target molecules.
+
+
+
+
+                                                                                                                   Ensembl:
+                                                                                                          Genomic Data from Organisms
+                                                                                                    Ensembl is a genomics and bioinformatics
+                                                                                                    database that provides analysed genomic
+                                                                                                    data from a range of organisms, including
+                                                                                                    humans, animals, plants, and microbes.
+                                                                                                        Search example: The main molecular
+                                                                                                    target of paclitaxel is the tubulin protein.
+                                                                                                    Ensembl provides genetic and protein struc-
+                                                                                                    ture data on tubulin and related genes, ai-
+                                                                                                    ding research into drug resistance and the
+                                                                                                    effects of mutations.
+                                                                                                        Ensembl includes information on gene-
+                                                                                                    tic variations that may affect the efficacy
+                                                                                                    and side effects of Taxol. For instance, the
+The Happy Tree, Camptotheca acuminata, is native to southern China. Photo from the EXPO             enzymes CYP3A4 and CYP2C8, which me-
+garden in Kumning. The derivatives topotecan and irinotecan, developed from the plant’s             tabolize Taxol, can carry mutations that
+camptothecin compound, are important in the treatment of lung cancer and colorectal cancer,         impact the drug’s effectiveness.
+among others.                                                                                                         107.4.2025 | Ari Turunen
+
+
+                                                             MORE INFORMATION
+
+ELIXIR Core Data Resources                  CSC – IT Center for Science                         ELIXIR
+https://elixir-europe.org/platforms/data/   is a non-profit, state-owned company administe-     builds infrastructure in support of the biological sector.
+core-data-resources                         red by the Ministry of Education and Culture. CSC   It brings together the leading organisations of 21 Eu-
+                                            maintains and develops the state-owned, centra-     ropean countries and the EMBL European Molecular
+                                            lised IT infrastructure.                            Biology Laboratory to form a common infrastructure
+                                            http://www.csc.fi                                   for biological information. CSC – IT Center for Science
+                                            https://research.csc.fi/cloud-computing             is the Finnish centre within this infrastructure.
+                                                                                                http://www.elixir-finland.org
+                                                                                                http://www.elixir-europe.org
+
+
+
+
+ELIXIR FINLAND                                                       ELIXIR HEAD OFFICE
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi                   EMBL-European Bioinformatics Institute
+www.elixir-europe.org/about-us/who-we-are/nodes/finland              www.elixir-europe.org
+
+
+www.elixir-finland.org
+

@@ -1,0 +1,651 @@
+[
+  {
+    "id": "25056365",
+    "title": "Spider Silk That Never Stands Still: How Supercomputing and Open Data Are Unravelling the Mystery of Intrinsically Disordered Proteins",
+    "date": "2026-12-10",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "The AlphaFold artificial intelligence system revolutionised protein research, but some proteins remain beyond its reach: instead of adopting a single structure, they are constantly in motion. VTT’s Samuli Ollila is developing what AlphaFold already had at its disposal: methods, computing resources and high-quality data.",
+    "keywords": [
+      "molecular dynamics simulations",
+      "NMR spectroscopy",
+      "AlphaFold",
+      "FAIRMD Lipids",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.25056365",
+    "url": "https://zenodo.org/records/25056365",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/25056365/files/Ollila_FI.pdf/content",
+      "https://zenodo.org/api/records/25056365/files/Ollila_EN.pdf/content"
+    ],
+    "text_file": "records_new/25056365.txt"
+  },
+  {
+    "id": "24523556",
+    "title": "Blood donors' genes help identify compatible  tissue types and rare blood groups",
+    "date": "2026-11-24",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "The Finnish Red Cross Blood Service Biobank holds genomic data from approximately 60,000 blood donors. Researchers use these data to identify donors with rare blood groups and compatible tissue types for patients and, for the first time, have informed donors about their risk of a hereditary iron overload disorder. The success of organ transplants is studied using separate datasets by comparing the genomes of patients and donors. Sensitive data are processed in CSC’s secure environments.",
+    "keywords": [
+      "biobank",
+      "sensitive data",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.24523556",
+    "url": "https://zenodo.org/records/24523556",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/24523556/files/Veripalvelut_EN.pdf/content",
+      "https://zenodo.org/api/records/24523556/files/Veripalvelut_FI.pdf/content"
+    ],
+    "text_file": "records_new/24523556.txt"
+  },
+  {
+    "id": "23732587",
+    "title": "Franziska Niemeyer Learned to Profile Cells in Their Spatial Context – Now She's Teaching Others",
+    "date": "2026-10-28",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "Spatial transcriptomics is such a new technique that it doesn’t even have established standards for analysis yet. University of Helsinki researcher Franziska Niemeyer learned the method on an international top-level course – and this spring brought it within reach of Finnish researchers too.",
+    "keywords": [
+      "spatial transcriptomics",
+      "bioinformatics",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.23732587",
+    "url": "https://zenodo.org/records/23732587",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/23732587/files/Niemeyer_EN.pdf/content"
+    ],
+    "text_file": "records_new/23732587.txt"
+  },
+  {
+    "id": "23081411",
+    "title": "How a Tooth Reveals a Vanished Life: Ancient DNA Tells Stories from the Past That Would Otherwise Stay Hidden",
+    "date": "2026-10-01",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "A 400-year-old shaman’s grave found in Kuusamo held a surprise: the chemistry of the teeth led all the way to Iceland. Professor Päivi Onkamo of the University of Turku and her research group read the past from ancient DNA and other ancient molecules – work that would be impossible without vast computing power and databases.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.23081411",
+    "url": "https://zenodo.org/records/23081411",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/23081411/files/Onkamo-FI.pdf/content",
+      "https://zenodo.org/api/records/23081411/files/Onkamo-EN.pdf/content"
+    ],
+    "text_file": "records_new/23081411.txt"
+  },
+  {
+    "id": "22207242",
+    "title": "Data access management system for relational accountability orchestration (pre-print)",
+    "date": "2026-09-01",
+    "type": "Preprint",
+    "authors": [
+      "Hakala, Meeri",
+      "Leinonen, Jaakko",
+      "Husgafvel, Miska",
+      "Kallberg, Miikka",
+      "Laitinen, Jarno",
+      "Lappalainen, Ilkka",
+      "Lauros, Janne",
+      "Lehväslaiho, Heikki",
+      "Linden, Mikael",
+      "Matthiesen, Martin",
+      "Spalding, Dylan",
+      "Törnroos, Juha",
+      "Jalkanen, Tommi",
+      "Rontu, Markku",
+      "Sauramo, Minttu",
+      "Wahlfors, Tiina",
+      "Konopko, Melissa",
+      "Kuba, Martin",
+      "Pacheco, Bruno",
+      "Hofmann, Oliver",
+      "Leonard, Conrad",
+      "Patterson, Andrew",
+      "Pope, Bernard",
+      "Godfery, Tracey",
+      "Pestle, Matt",
+      "Rye, Claire E.",
+      "Nyrönen, Tommi H."
+    ],
+    "description": "As we enter the next decade of FAIR with advanced artificial intelligence to analyse and interpret valuable data, we must have interoperable authorisation processes to ensure proper data management practice. In this article, we describe the Resource Entitlement Management System (REMS) software. REMS provides a generic workflow engine that translates ethical, legal, and cultural requirements into actionable permissions. REMS manages the relational accountability for data protection between data applicants, authorisation bodies, and data holders. REMS introduces configurable levels of automation while keeping human oversight intact. Once a Data Access Committee (DAC) approves a request, REMS issues a permission in a standard format (e.g. GA4GH Visa) and logs the entire process for auditing. REMS operates across diverse regulatory and federated landscapes, utilizing global standards and metadata (e.g., OIDC, GA4GH, W3.org) to programmatically enforce controlled access. It facilitates sensitive data management aligned with FAIR principles, supporting initiatives including the European Genomic Data Infrastructure (GDI), Genome of Europe, CADRE, the ZERO childhood cancer portal, and various national biobanks and language repositories. Crucially, streamlining access must respect cultural safety and data sovereignty. The Rakeiora platform (Aotearoa New Zealand) exemplifies how technical standards can uphold indigenous governance; by integrating Māori values, the project demonstrates that community-led oversight is essential for building trust in digital infrastructure.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.22207242",
+    "url": "https://zenodo.org/records/22207242",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/22207242/files/REMS-2026-manuscript-pre-print-for-Zenodo.pdf/content"
+    ],
+    "text_file": "records_new/22207242.txt"
+  },
+  {
+    "id": "21903703",
+    "title": "The Same Genetic Variant, Different Diseases – Mitochondrial Research Seeks Answers",
+    "date": "2026-08-12",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "The same genetic variant may manifest as epilepsy in one person and Parkinson’s disease in another. Together with her research group, Academy Professor Anu Wartiovaara is investigating why mitochondrial dysfunction appears so differently in different individuals – and how it might be influenced.",
+    "keywords": [
+      "metabolic fingerprinting",
+      "FAIR data",
+      "high-performance computing",
+      "multi-omics",
+      "protein structure modelling",
+      "ELIXIR",
+      "FAIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.21903703",
+    "url": "https://zenodo.org/records/21903703",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/21903703/files/Wartiovaara_EN.pdf/content",
+      "https://zenodo.org/api/records/21903703/files/Wartiovaara_FI.pdf/content"
+    ],
+    "text_file": "records_new/21903703.txt"
+  },
+  {
+    "id": "21701368",
+    "title": "Resource Entitlement Management System (REMS)",
+    "date": "2018-05-29",
+    "type": "Software",
+    "authors": [
+      "CSC, IT Center for Science Ltd."
+    ],
+    "description": "Resource Entitlement Management System (REMS) is a tool for managing access rights to resources, such as research datasets. Applicants can use their federated identities to log in to REMS, submit data access requests, and agree to a dataset's terms of use. REMS routes the requests to the resource owner or a designated Data Access Committee (DAC) for review and approval. The system also provides reporting on submitted requests and granted data access rights. REMS is a Single Page Application implemented in Clojure and ClojureScript. This record contains the source code for REMS version 2.39.1.",
+    "keywords": [
+      "REMS",
+      "AAI",
+      "authorisation",
+      "access management",
+      "ELIXIR",
+      "authentication"
+    ],
+    "license": "mit-license",
+    "doi": "10.5281/zenodo.21701368",
+    "url": "https://zenodo.org/records/21701368",
+    "pdfs": [],
+    "pdf_urls": [],
+    "text_file": ""
+  },
+  {
+    "id": "20716126",
+    "title": "Fungal viruses and a 100-million-piece jigsaw puzzle",
+    "date": "2026-06-17",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "Eeva Vainio, Research Professor at the Natural Resources Institute Finland, investigates viruses that infect wood-decay fungi, with the goal of harnessing these pathogens as biological control agents against root rot and other fungal diseases that cause tens of millions of euros in annual losses to Finnish forestry. Using RNA sequencing, CSC's high-performance computing infrastructure, and the Chipster bioinformatics platform, her research group detects and characterises fungal viruses, including dozens of previously unknown species, and studies how they spread and affect fungal behaviour. The long-term aim is to identify viruses capable of limiting disease spread in commercial forests as a natural complement to existing management practices.",
+    "keywords": [
+      "Forest pathology",
+      "Root rot",
+      "RNA sequencing",
+      "high-performance computing",
+      "ELIXIR",
+      "Heterobasidion"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.20716126",
+    "url": "https://zenodo.org/records/20716126",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/20716126/files/Vainio_EN.pdf/content",
+      "https://zenodo.org/api/records/20716126/files/Vainio_FI.pdf/content"
+    ],
+    "text_file": "records_new/20716126.txt"
+  },
+  {
+    "id": "20307413",
+    "title": "A cell researcher's new tools",
+    "date": "2026-05-20",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "Cell movement and adhesion play a central role in processes such as cancer metastasis, yet many of the underlying mechanisms remain poorly understood. Guillaume Jacquemet’s Cell Migration research group at Åbo Akademi studies how cancer cells sense their environment, move, and attach to tissues, with a particular focus on pancreatic cancer. Combining bioimaging, microscopy, artificial intelligence, and open-source software development, the group also creates computational tools for analysing large-scale cell imaging data.",
+    "keywords": [
+      "ELIXIR",
+      "Bioimaging",
+      "cell migration",
+      "cancer metastasis",
+      "microscopy analysis",
+      "open-source software",
+      "filopodia"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.20307413",
+    "url": "https://zenodo.org/records/20307413",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/20307413/files/Jacquemet_FI.pdf/content",
+      "https://zenodo.org/api/records/20307413/files/Jacquemet_EN.pdf/content"
+    ],
+    "text_file": "records_new/20307413.txt"
+  },
+  {
+    "id": "19492300",
+    "title": "The Mystery of Brain Development",
+    "date": "2026-04-10",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "Brain development is shaped by a complex interplay of genetic and environmental factors, some of which may extend across generations. Neuroscientist Jetro J. Tuulari at the University of Turku investigates these questions using large-scale neuroimaging data from the FinnBrain Birth Cohort and international datasets. His work follows brain development from infancy to adolescence and examines how brain structure and function relate to later health outcomes.",
+    "keywords": [
+      "ELIXIR",
+      "brain development",
+      "FinnBrain",
+      "epigenetics",
+      "brain network dynamics"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.19492300",
+    "url": "https://zenodo.org/records/19492300",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/19492300/files/Tuulari-EN.pdf/content",
+      "https://zenodo.org/api/records/19492300/files/Tuulari-FI.pdf/content"
+    ],
+    "text_file": "records_new/19492300.txt"
+  },
+  {
+    "id": "18802188",
+    "title": "Modelling helps to identify a rare childhood neurological disorder caused by missense mutations of SynGAP1 protein",
+    "date": "2026-02-27",
+    "type": "Journal article",
+    "authors": [
+      "Merimaa, Juha",
+      "Nyrönen, Tommi",
+      "Järvinen, Tuuli"
+    ],
+    "description": "A research project led by Pekka Postila models the effects of missense mutations on the structure and function of the SynGAP1 protein. Malfunction of this protein causes a variety of symptoms such as severe intellectual disability, epilepsy, and autism. The research work demands a meticulous approach, a great deal of patience and enormous computational power.",
+    "keywords": [
+      "ELIXIR",
+      "protein modelling",
+      "hig-performance computing",
+      "neurological disorder",
+      "SynGAP1"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.18802188",
+    "url": "https://zenodo.org/records/18802188",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/18802188/files/Postila-FI.pdf/content",
+      "https://zenodo.org/api/records/18802188/files/Postila-EN.pdf/content"
+    ],
+    "text_file": "records_new/18802188.txt"
+  },
+  {
+    "id": "18402461",
+    "title": "RESOURCE ENTITLEMENT MANAGEMENT SYSTEM (REMS)",
+    "date": "2026-01-20",
+    "type": "Publication",
+    "authors": [
+      "Linden, Mikael",
+      "Nyrönen, Tommi",
+      "Lappalainen, Ilkka"
+    ],
+    "description": "Reproduction of Terena Network Conference Full paper from 2013 The Resource Entitlement Management System (REMS) is an electronic tool that manages access rights to research resources, such as research datasets. A researcher user his/her federated identity to log in to REMS, fills in and submits a data access application and commits to the resource’s licence terms. The system circulates the application to the resource owner or his/her representative(s), and provides reporting functionalities on the applications and access rights. This paper introduces different aspects to manage access to research data and the requirements for the REMS system. The REMS has been piloted with the European Genome-phenome Archive (EGA), a service of the European Bioinformatics Institute (EBI) and with a complex data access committee of the Nordic Control Database (NCDB). Although originally developed for the life sciences in the ELIXIR project, the REMS system aims at being a discipline independent tool for access rights management.",
+    "keywords": [
+      "infrastructure",
+      "AAI",
+      "Authorisation",
+      "ELIXIR",
+      "Bioinformatics",
+      "Research data"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.18402461",
+    "url": "https://zenodo.org/records/18402461",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/18402461/files/REMS-Final_tnc2013_fullpaper.pdf/content"
+    ],
+    "text_file": "records_new/18402461.txt"
+  },
+  {
+    "id": "15721768",
+    "title": "Too clean is unhealthy",
+    "date": "2025-06-23",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Immune-mediated diseases, such as allergies, asthma and autoimmune diseases, have increased with urbanisation. Researchers suggest that the reason for this is the excessive cleanliness of our environment, as a result of which we have lost touch with nature and its microbes. Adjunct Professor Olli Laitinen studies the health effects of microbial exposure at Tampere University. He also serves as Chief Science Officer at Uute Scientific Ltd. The company produces an extract containing inactivated microbes, which can be used as a raw material in cosmetics, for example.",
+    "keywords": [
+      "ELIXIR",
+      "Microbiota",
+      "Immunology",
+      "Bioinformatics"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.15721768",
+    "url": "https://zenodo.org/records/15721768",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/15721768/files/LAITINEN-SU.pdf/content",
+      "https://zenodo.org/api/records/15721768/files/LAITINEN-EN.pdf/content"
+    ],
+    "text_file": "records_new/15721768.txt"
+  },
+  {
+    "id": "15696511",
+    "title": "SPE and TRE terminology for sensitive data processing",
+    "date": "2025-06-10",
+    "type": "Journal article",
+    "authors": [
+      "Lehväslaiho, Heikki"
+    ],
+    "description": "This white paper summarises the finding of the first version of the EOSC-ENTRUST Architecture Blueprint about terminology used to describe computing environments for sensitive data processing. They are commonly used interchangeably, but in professional context they can have different scope and need to be used correctly .",
+    "keywords": [
+      "SPE",
+      "TRE",
+      "ELIXIR",
+      "EOSC-ENTRUST"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.15696511",
+    "url": "https://zenodo.org/records/15696511",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/15696511/files/SPE%20and%20TRE%20terminology_EN.pdf/content"
+    ],
+    "text_file": "records_new/15696511.txt"
+  },
+  {
+    "id": "15690397",
+    "title": "Alkaloids derived from tree bark destroy cancer cells",
+    "date": "2025-05-08",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Tree bark acts as an important chemical defence mechanism against pests. When a plant comes under threat from bacteria or an insect, alkaloids secreted by the plant may, for example, inhibit cell division or the activity of DNA in the insect, preventing reproduction. This is the operating mechanism of paclitaxel and camptothecin, two compounds isolated from the bark of different trees and developed into effective anticancer drugs. Data analyses and databases have now become available to help identify bioactive compounds in trees and other plants.",
+    "keywords": [
+      "ELIXIR",
+      "Biodiversity",
+      "Natural compounds",
+      "Drug development",
+      "Ensembl",
+      "ChEBI",
+      "cancer"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.15690397",
+    "url": "https://zenodo.org/records/15690397",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/15690397/files/taxol-EN.pdf/content"
+    ],
+    "text_file": "records_new/15690397.txt"
+  },
+  {
+    "id": "15689168",
+    "title": "Vinca alkaloids: Madagascar's gift to cancer treatment",
+    "date": "2025-03-26",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "The Madagascar periwinkle ( Catharanthus roseus ) is a beautiful flower that grows on the island of Madagascar. It is one of the most important medicinal plants in the treatment of cancer and has saved thousands of children with lymphatic leukaemia. The Madagascar periwinkle is a great example of why biodiversity needs to be protected. It has grown in isolation on the island and developed genome mutations, creating secondary metabolic products that help the plant to survive in the Madagascar ecosystem. More than 200 alkaloid compounds are found in the Madagascar periwinkle, of which vincristine and vinblastine are used in medicinal treatments. Although new cancer drugs are constantly being developed, vincristine and vinblastine, or vinca alkaloids, are still important in medicine.",
+    "keywords": [
+      "ELIXIR",
+      "cancer therapeutics",
+      "natural compounds",
+      "ChEMBL",
+      "BioStudies",
+      "UniProt",
+      "Reactome"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.15689168",
+    "url": "https://zenodo.org/records/15689168",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/15689168/files/VINKA-SU.pdf/content",
+      "https://zenodo.org/api/records/15689168/files/VINKA-EN.pdf/content"
+    ],
+    "text_file": "records_new/15689168.txt"
+  },
+  {
+    "id": "14823385",
+    "title": "Genetic testing improves medication safety and effectiveness",
+    "date": "2025-02-06",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Professor Mikko Niemi, a pharmacogenetics expert at the University of Helsinki, studies the impact of genes on the effectiveness and safety of medications. In a recently published study, the medications of 1.4 million Finnish patients were analysed, revealing that a quarter of patients received medications whose efficacy or safety could have been improved by considering the patient’s genome. The study used data from registries of the Finnish Institute for Health and Welfare (THL) and biobank data.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.14823385",
+    "url": "https://zenodo.org/records/14823385",
+    "pdfs": [],
+    "pdf_urls": [],
+    "text_file": ""
+  },
+  {
+    "id": "14823370",
+    "title": "The ComPatAI consortium uses large datasets to create an AI learning model for pathology",
+    "date": "2024-12-26",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Pekka Ruusuvuori, Associate Professor of the Institute of Biomedicine at the University of Turku, leads the ComPatAI consortium, which is developing new ways to model histopathological tissue samples with generative and predictive AI. In medicine, histological samples are used to assess a patient’s need for treatment. The consortium’s goal is to use big data to create AI models that would produce more accurate diagnostic information in pathology.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.14823370",
+    "url": "https://zenodo.org/records/14823370",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/14823370/files/Ruusuvuori-EN.pdf/content",
+      "https://zenodo.org/api/records/14823370/files/Ruusuvuori-SU.pdf/content"
+    ],
+    "text_file": "records_new/14823370.txt"
+  },
+  {
+    "id": "14823362",
+    "title": "Microbiota affects the immune system",
+    "date": "2024-11-14",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Mikael Niku’s team studies foetuses and how the body’s microbiota develops after birth. Niku is especially interested in how the mother’s microbiota affects the foetal development and immune system in different mammals.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.14823362",
+    "url": "https://zenodo.org/records/14823362",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/14823362/files/NIKU-EN.pdf/content",
+      "https://zenodo.org/api/records/14823362/files/NIKU-SU.pdf/content"
+    ],
+    "text_file": "records_new/14823362.txt"
+  },
+  {
+    "id": "14823352",
+    "title": "The skin's wide range of microbiota improves the immune system",
+    "date": "2024-10-21",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Just as those in the gut, the microorganisms in the skin play an important role in improving the body’s immune system. Mira Grönroos, community ecologist at the University of Helsinki, is studying the connections between the environment, microbiota and human health. She is interested in how spending time in the forest and connecting with nature affect the skin microbiota. Her aim is to find ways to improve the human immune system. This topic has not been studied much before.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.14823352",
+    "url": "https://zenodo.org/records/14823352",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/14823352/files/Gronroos-SU.pdf/content",
+      "https://zenodo.org/api/records/14823352/files/Gronroos-EN.pdf/content"
+    ],
+    "text_file": "records_new/14823352.txt"
+  },
+  {
+    "id": "14810576",
+    "title": "New drug targets from RNA-binding proteins",
+    "date": "2024-09-30",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Piia Bartos, a senior pharmaceutical researcher at the University of Eastern Finland’s School of Pharmacy, is interested in RNA, the proteins that bind RNA, and how this system can be influenced to prevent cancer growth. She studies RNA and the function of the argonaute protein that binds to it using massive simulations.",
+    "keywords": [
+      "RNA",
+      "RNA interference",
+      "RNA sequence data",
+      "ELIXIR Finland"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.14810576",
+    "url": "https://zenodo.org/records/14810576",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/14810576/files/BARTOS-SU.pdf/content"
+    ],
+    "text_file": "records_new/14810576.txt"
+  },
+  {
+    "id": "14810551",
+    "title": "New machine learning method speeds up drug screening hundred-fold",
+    "date": "2024-08-31",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "The University of Eastern Finland performed a virtual search of 1.56 billion molecules to test two drug candidates . This was the world’s most extensive screening of its kind. Most drugs available today have been designed so that the target molecules are the body’s own proteins. Once the structure of one member of a protein family has been determined, the structure of other proteins in the same family can be predicted through modelling. A successful drug can be developed, for example, by screening a large library to find a molecule with a three-dimensional structure enabling interaction with the target protein. Professor Antti Poso ’s research team were looking for molecules that would react with SurA chaperone and cyclin-G-associated kinase (GAK), two candidates with medicinal effect. The project tested the HASTEN algorithm developed for the screening, and created a new machine learning model.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.14810551",
+    "url": "https://zenodo.org/records/14810551",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/14810551/files/POSO-EN.pdf/content"
+    ],
+    "text_file": "records_new/14810551.txt"
+  },
+  {
+    "id": "14810518",
+    "title": "Mapping the coffee genome to improve disease resistance",
+    "date": "2024-07-22",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Sequencing of the Arabica coffee genome was published in April 2024. It was one of the latest major crop plants for which genome sequencing had not yet been published. According to Jarkko Salojärvi, who led the research, genes can now be found that will improve coffee’s yield and resistance to disease.",
+    "keywords": [
+      "Coffee genome",
+      "disease resistance",
+      "ELIXIR Finland",
+      "life science research"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.14810518",
+    "url": "https://zenodo.org/records/14810518",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/14810518/files/SALOJARVI-EN.pdf/content",
+      "https://zenodo.org/api/records/14810518/files/SALOJARVI-SU.pdf/content"
+    ],
+    "text_file": "records_new/14810518.txt"
+  },
+  {
+    "id": "14810467",
+    "title": "Why do some get the severe form of COVID-19?",
+    "date": "2024-06-25",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "The pandemic may be over, but the COVID-19 virus, or coronavirus, has certainly not disappeared, and could mutate into a dangerous form again. Research professor Markus Perola of the Finnish Institute for Health and Welfare (THL) and his team are using registry and genomic data to determine which factors contribute to the risk of some people developing severe coronavirus requiring hospitalisation. The research requires a large amount of computing and processing of sensitive data.",
+    "keywords": [
+      "COVID-19",
+      "Coronavirus",
+      "ELIXIR Finland"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.14810467",
+    "url": "https://zenodo.org/records/14810467",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/14810467/files/PEROLA-2-SU.pdf/content",
+      "https://zenodo.org/api/records/14810467/files/PEROLA-2-EN.pdf/content"
+    ],
+    "text_file": "records_new/14810467.txt"
+  },
+  {
+    "id": "13692099",
+    "title": "REMS – Resource Entitlement Management System",
+    "date": "2024-09-05",
+    "type": "Poster",
+    "authors": [
+      "Leinonen, Jaakko",
+      "Hakala, Meeri",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Manage access to sensitive data: REMS software facilitates the reuse of sensitive data published under controlled access.",
+    "keywords": [
+      "REMS",
+      "ECCB"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13692099",
+    "url": "https://zenodo.org/records/13692099",
+    "pdfs": [],
+    "pdf_urls": [],
+    "text_file": ""
+  }
+]

@@ -1,0 +1,140 @@
+Franziska Niemeyer learned how to profile cells in
+their spatial context – now she’s teaching others
+Spatial transcriptomics is such a new technique that it doesn’t even have established standards for analysis
+yet. University of Helsinki researcher Franziska Niemeyer learned the method on an international top-
+level course – and this spring brought it within reach of Finnish researchers too.
+
+
+
+
+Visium HD dataset of a human ovarian cancer sample. The capture area measures 6.5 × 6.5 mm, containing approximately 11.2 million
+continuous capture spots. Dataset is publicly available from 10x Genomics; image edited by Franziska Niemeyer.
+
+What is a cell up to? There are many ways           A more sophisticated alternative is so-          Bielefeld University in Germany. Already at
+to approach that question, but one of the         called single-cell analysis. To continue the       the start of her studies, she was interested
+most effective is to sequence the cell’s          Lego analogy: the model is taken apart fur-        in computer vision and image analysis –
+RNA. RNA shows which genes are active in          ther, but this time the pieces are sorted by       computers could analyse visual data more
+the cell. From this, you can further deduce       type into some kind of order. This lets you        precisely and reliably than the human eye.
+whether a cell belongs to, say, a tumour, or      focus on examining an individual piece. This         In 2022, during her master’s studies in Hel-
+is healthy tissue.                                kind of analysis, however, loses the bigger        sinki, Niemeyer was looking for a research
+  The traditional way of doing sequencing         picture: even though a piece is red and has        group where she could pursue a PhD. She
+has been to take a tissue sample and analyse      six studs, we no longer know where in the          found Andrew Erickson’s newly established
+it as one lump. A single sample, however, can     structure it was located.                          research group, which focused on prostate
+contain millions of cells, and the final analy-     When looking at cells, this is a problem,        cancer and used a new and interesting tech-
+sis ends up telling you more about what the       because the cells in the body don’t operate        nique: spatial transcriptomics. Niemeyer was
+sample’s cells did on average than about the      in a vacuum but interact with other cells. So,     eager to join the group.
+activity of individual cells.                     focusing on just one cell, without its relation-     It really was a brand-new technique. The
+  This kind of analysis could be compared to      ship to neighbouring cells, never gives the full   key scientific breakthroughs behind spatial
+studying a Lego model by taking it apart and      picture of what a cell is doing. Better tech-      transcriptomics had only been made in 2016,
+calculating averages of the pieces’ shapes,       niques were needed.                                and the first commercial applications came in
+sizes and colours. This level of precision                                                           2019 – that is, after Niemeyer had already
+may be enough if, say, you just want to see       An Interest That Started Early in                  started her studies.
+whether a lump under the skin is a tumour         Her Studies                                          ”The new technique seemed interesting
+– but sometimes more precise methods are          In 2018, Franziska Niemeyer began study-           right away. I wanted to learn more about it”,
+needed.                                           ing bioinformatics and genome research at          Niemeyer says.
+                                                 ple capture area can hold as many as hun-         separately for each experiment, in order to
+                                                 dreds of thousands of cells. With hundreds of     filter out what’s essential from the huge vol-
+                                                 thousands of RNA molecules in each of them,       ume of data.
+                                                 each typically 1,000–2,000 bases long, the          ”The course was very inspiring and well or-
+                                                 amount of data contained in a single sample       ganised. It was interesting to chat with some
+                                                 climbs to levels that are too much for ordi-      of the biggest names in the field over lunch”,
+                                                 nary computers. There is also no established      Niemeyer recalls.
+                                                 analysis workflow for processing this type of       Still, the biggest surprise in the end was
+                                                                                                   how unstructured the field still is.
+                                                                                                     ”When you asked about standards in the
+                                                                                                   field – for quality control, sample normal-
+                                                                                                   isation, or cell segmentation, for instance
+                                                                                                   – you’d often get the answer that even the
+                                                                                                   experts didn’t really know yet which method
+                                                                                                   is the best.”
+Franziska Niemeyer is a doctoral researcher
+at the Faculty of Medicine of the University                                                       The Knowledge Made Its Way
+of Helsinki.                                                                                       Back to Finland
+                                                                                                   After the course, Niemeyer returned to
+From a Piece of Tissue to a Map                                                                    Finland and began putting what she had
+The original sequence-based spatial tran-                                                          learned to use in her doctoral research. It
+scriptomics is an analysis technique in which    A 6.5 × 6.5 mm Visium HD sample of                deals with the evolution of prostate cancer
+                                                 prostate cancer tissue: on the left, the tissue
+a tissue sample is placed on a special kind of                                                     tumours and the development of non-inva-
+                                                 morphology as seen under the microscope;
+microscopy slide with probes attached to it      on the right, the same region shown as            sive diagnostic tools.
+that can capture RNA molecules. It can be        gene expression clusters from spatial               ”Lately my research has also turned to-
+imagined as a piece of blotting paper onto       transcriptomics (cancerous glands in dark         ward developing open-source, automated
+                                                 purple, immune compartments in yellowish,
+which the tissue sample is placed and where      healthy glands in orange). Source: Public         workflows for spatial assays”, Niemeyer says.
+RNA molecules released from the tissue are       training dataset from 10x Genomics. Image           She also decided to pass on what she had
+captured. At the same time, a high-resolu-       edited by Franziska Niemeyer.                     learned. In 2026, Niemeyer co-organised a
+tion image of the tissue is taken. The out-                                                        spatial transcriptomics course at the Uni-
+put is essentially a map: for each position      data yet.                                         versity of Helsinki. Overall responsibility for
+on the microscopy image of the tissue, you         ”Getting to grips with analysing spatial        the course lay with Associate Professor Anna
+know which genes are active. The resolu-         transcriptomics data basically means learn-       Vähärautio, but Niemeyer handled the prac-
+tion of the technique varies, ranging from       ing to code your analysis”, Niemeyer explains.    tical organisation and led part of the hands-
+approximately 20 cells per capture location        The challenge didn’t scare Niemeyer off.        on exercises.
+to subcellular resolution.                       In 2025, together with 30 other research-           The two-week course drew partly on ma-
+  The technique has two challenges, howev-       ers, she attended a four-day spatial tran-        terials from Lausanne.
+er. First, it is new and therefore expensive:    scriptomics course organised by the ELIXIR          ”All the Lausanne lectures were record-
+a single experiment with four 6.5 × 6.5-mil-     Single-Cell Omics Community in Lausanne,          ed, so we could make them available for our
+limetre capture areas costs almost 15,000        Switzerland.                                      course participants as well.”
+euros.                                             The course had lectures and analysis ex-          Invaluable help also came from Noppe, the
+  Second, the technique produces enormous        ercises. In these sessions, students used dif-    teaching platform run by CSC – IT Center for
+amounts of data. Even though a piece of pa-      ferent types of analysis codes. Because the       Science, where course participants could
+per a few millimetres across doesn’t sound       technology is still so new and every experi-      simulate the kind of computing normally
+like much, a single 6.5 × 6.5-millimetre sam-    ment is different, the code must be tailored      done on a supercomputer.
+      ”Noppe worked excellently. At first, we                   ”Training is essential for turning this ex-
+   also considered booking time on an actual                  pensive data into valuable knowledge.”
+   supercomputer, but for purely teaching pur-                  As a new research method, spatial tran-
+   poses that wouldn’t have made sense. In the                scriptomics is also developing rapidly, with
+   end, though, we gave instructions for using                commercial players bringing new technolo-
+   Puhti and later Roihu to those who wanted                  gies to market.
+   to make use of the technique in their own                    “The development of both laboratory tech-
+   research.”                                                 nologies and analysis methods is so rapid
+      The Helsinki course also took in 30 par-                that international collaboration is needed
+   ticipants, but unlike in Lausanne – where                  to identify the best approaches. By working
+   students were deliberately selected from                   together, we can also offer advanced courses
+   across Europe – the majority of the Helsin-                for researchers.”
+   ki participants came from the University of                  Niemeyer says she would be happy to help
+   Helsinki itself.                                           other universities organise similar courses in
+                                                              Finland.
+   European collaboration helps                                 Interest in spatial transcriptomics is
+   to keep up with the fast-moving                            strong across Finland and Europe. The lat-
+   field                                                      est international spatial transcriptomics
+   The course organised by the University                     course organised by the ELIXIR Single-Cell
+   of Helsinki represents the strength of the                 Omics Community took place in Uppsala on
+   ELIXIR network, says Eija Korpelainen,                     6 October 2026. Eight Finnish researchers
+   Training Coordinator for ELIXIR Finland.                   from different universities were selected to
+   She was one of the founders of the ELIX-                   participate.
+   IR Single-Cell Omics Community and has                       A project by the ELIXIR Single-Cell Omics
+   been involved in its work from the start,                  Community has been selected for ELIXIR
+   since 2022.                                                BioHackathon Europe 2026. In this project,
+      She was also involved in selecting the par-             researchers will develop methods for inte-
+   ticipants for the Lausanne course. The idea                grating single-cell datasets from different re-
+   was to spread knowledge and expertise as                   positories and species to enable comparisons
+   widely as possible, so participants were re-               of corresponding cell types across species.
+                                                                                                                                                     Text: Juha Merimaa
+   cruited from all over Europe.                                                                                            Photos: Juha Merimaa, Franziska Niemeyer
+                                                                                                                           & Public training dataset from 10x Genomics
+                                                                                                                                                       27 October 2026
+
+                                                                         MORE INFORMATION
+
+   ELIXIR Single-Cell Omics Community                         CSC – IT Center for Science Ltd                       ELIXIR
+   brings together European researchers and infrastruc-       is a non-profit limited company owned by the state    is a distributed European infrastructure serving life
+   tures working on single-cell and spatial omics. It deve-   and administered by the Ministry of Education and     science research. It offers, in a combined way, data
+   lops shared standards, best practices and training to      Culture. CSC maintains and develops the state-owned   resources, software tools, training, cloud services
+   help the field’s fast-growing volumes of data become       centralised information technology infrastructure.    and high-performance computing resources from
+   usable knowledge.                                                                                                23 countries and the European Molecular Biology
+                                                              csc.fi                                                Laboratory EMBL. Its Finnish node is CSC – IT Center
+   elixir-europe.org/communities/single-cell-omics            research.csc.fi/cloud-computing                       for Science Ltd.
+
+                                                                                                                    elixir-finland.org
+                                                                                                                    elixir-europe.org
+
+
+
+
+ELIXIR FINLAND                                                                      ELIXIR HEAD OFFICE
+Tel. +358 9 457 28 21 | email: servicedesk@csc.fi                                   EMBL-European Bioinformatics Institute
+www.elixir-europe.org/about-us/who-we-are/nodes/finland                             www.elixir-europe.org
+
+www.elixir-finland.org
+

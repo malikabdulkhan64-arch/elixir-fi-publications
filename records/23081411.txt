@@ -1,0 +1,271 @@
+Miten hammas paljastaa kadonneen elämän: muinais-
+DNA kertoo menneestä, joka jäisi muuten piiloon
+Kuusamosta löytynyt 400 vuotta vanha šamaanihauta piti sisällään yllätyksen: hampaiden kemia vei
+jäljille Islantiin asti. Turun yliopiston professori Päivi Onkamo ja hänen tutkimusryhmänsä lukevat
+menneisyyttä muinaisesta DNA:sta ja muista muinaismolekyyleistä – työ, joka ei onnistuisi ilman
+valtavaa laskentatehoa ja tietokantoja.
+
+
+
+
+Kartta A näyttää, kuinka paljon perimää eri alueiden nykyasukkaat jakavat šamaanin kanssa. Kartta B näyttää saman yksilötasolla: piste
+kuvaa nykyihmistä ja väri pisimmän yhteisen DNA-pätkän pituutta. Kirkkaan keltainen väri osoittaa, että geneettinen sukulaisuus painottuu
+Lappiin ja Pohjois-Suomeen.
+
+Joskus 1500- ja 1600-lukujen taitteessa          paisiin jääneitä jälkiä siitä, mitä šamaani oli   ovat viimeisen kymmenen vuoden aikana
+vainaja laskettiin lepoon Kuusamon Kitka-        eläessään syönyt ja juonut.                       työskennelleet paljon nimenomaan mui-
+järvellä.                                          ”Genetiikan kohdalla analyysi oli lopulta       naisen DNA:n kanssa. Hän on selvittänyt
+  Kyse ei ollut mistä tahansa vainajasta: hä-    aika selkeä”, Onkamo kertoo.                      DNA:n avulla esihistoriallisen ajan väes-
+nen mukanaan oli haudattu hopeinen solki           ”Perimältään vainaja on selvästi läheisem-
+ja lintukuvariipus. Vuonna 1970 löydetyn         pää sukua Lapin saamelaisväestölle kuin
+haudan pääteltiinkin kuuluvan šamaanille,        Kuusamon nykyisille asukkaille.”
+jonka hengen uskottiin voivan ottaa linnun         Kiinnostavin tulos tuli kuitenkin hammas-
+muodon ja liikkuvan lintuna.                     luusta. Sen perusteella šamaani näytti käy-
+  Muuten vainajasta ei kuitenkaan tiedetty       neen elämänsä aikana Islannissa ja juoneensa
+paljoa: oli esimerkiksi epäselvää, oliko hän     sikäläistä mineraalipitoista vettä.
+kenties saamelainen vai sukua Kuusamon             ”Kun teimme jatkotutkimuksia, kävi ilmi,
+nykyisille asukkaille. Ei myöskään tiedetty,     että tuohon aikaan Pohjois-Suomella ja Is-
+oliko hän kenties tullut Kuusamoon jostakin      lannilla oli kiinteät kauppayhteydet. Niinpä
+muualta vai elänyt paikoillaan.                  matkustaminen niiden välillä ei ollut miten-
+  Vuonna 2019 vainajaa alkoi tutkia Turun        kään tavatonta.”
+yliopiston evolutiivisen genomiikan profes-
+sori Päivi Onkamo tutkimusryhmineen. He          Genomiikka tuli arkeologiaan
+saivat näytteitä vainajan hampaista, joista he   Kuusamon šamaani on vain yksi esimerkki           Evolutiivisen genomiikan professori Päivi
+tutkivat paitsi vainajan perimää myös ham-       Onkamon tutkimuksista. Hän ja ryhmänsä            Onkamo työskentelee Turun yliopistolla.
+                                                                                                      Tietokannat pakollisia
+töä, esimerkiksi Suomen ja läntisen Venä-           Valitettavasti asiat eivät ole ihan noin yk-
+jän alueelle haudattujen ihmisten alkuperää,      sinkertaisia, Onkamo kertoo.                        Näytteen analysointi on kuitenkin vain osa
+sairauksia, muuttoliikkeitä ja ruokavaliota.        Jo näytteen saaminen on yleensä pitkälli-         kokonaisuutta. Markkereista ei ole hyötyä,
+  Lähempänä kotikenttää on muun muas-             sen työn tulosta.                                   jos näytettä ei voi verrata tietokantoihin.
+sa tutkimus siitä, missä määrin 1100-luvun          ”Suurin osa analysoimistamme muinais-               ”Yhteen analyysiin tarvitaan monia eri
+pirkanmaalaiset ovat sukua maakunnan ny-          näytteistä on museoiden kokoelmista. Vaikka         datalähteitä”, Onkamo kuvaa. Monet hei-
+kyisille asukkaille. Aika selkeästi, tutkimus     emme tarvitse isoa näytettä, jokainen mui-          dän käyttämistään tietokannoista ovat
+paljasti.                                         naisesta hampaasta tai luusta otettu pala           kansainvälisiä, kuten muinais-DNA-data-
+  Historian arvoitukset kiehtovat Onka-           pienentää näytettä ja tuhoutuu analyysissa.”        pankit, mutta myös nykyihmisen DNA- ja
+moa, mutta oikeastaan hän ajautui niiden            Niinpä on ihan ymmärrettävää, että lupia          genomitutkimuksen dataresurssit, kuten
+pariin mutkan kautta. Kouluaikoina historia       näytteiden ottamiseen myönnetään vasta              European Nucleotide Archive (ENA), HUGO
+ei kiinnostanut.                                  tarkan harkinnan jälkeen.                           Gene Nomenclature Committee (HGNC) ja
+  ”Tuntui, että historian kirjoissa käsiteltiin     Analyysin tekeminen ei ole ihan helppoa           Genome-Wide Association Studies (GWAS)
+vain sotia ja mahtimiehiä.”                       sekään. Näytteet ovat usein monin tavoin            Catalog. Kaikki kolme kuuluvat ELIXIRin kes-
+  Tavallaan tämä on ollut ymmärrettävää:          kontaminoituneita, eli niissä on DNA:ta             keisiin dataresursseihin (Core Data Resour-
+historialliselta ajalta on tietoa nimenomaan      useista eri lähteistä: niistä voi löytyä mikrobi-   ces). Modernia vertailuaineistoa ryhmä saa
+valtaapitävistä, joiden elämästä on jäänyt kir-   en perimää maasta, jossa näyte on maannut           muun muassa biopankeista ja THL:ltä.
+jallisia todisteita.                              hautautuneena, näytettä käsitelleiden tut-            ”Ilman näitä tietokantoja tämän työn te-
+  Onkamo päätyi lukemaan biologiaa. Vuon-         kijoiden DNA:ta ja jopa vainajan elimistössä        keminen olisi mahdotonta”.
+na 2002 hän väitteli lapsuusiän diabetekselle     olleiden mikrobien ja virusten perimää.               Analyysien kehittyminen ei siis ole kiinni
+altistavien geenien kartoituksesta.                 ”Tästä niin sanotusta metagenomiikasta            vain tekniikoiden kehittymisestä vaan myös
+  Samaan aikaan esihistorian tutkimus alkoi       pyrimme sitten tunnistamaan näytteen omat           saatavilla olevan vertailuaineiston kasvusta.
+liikkua yhä lähemmäs luonnontieteitä. On-         DNA-jaksot”, Onkamo selittää.                         Analysointi ei tosin aina ole helppoa.
+kamo päätyi mukaan muutokseen vuonna                Asiaa ei helpota se, että muinainen DNA             ”Esimerkiksi THL:n hallinnoimaa dataa
+2006, kun eräs arkeologian jatko-opiskelija       on usein katkeillutta ja epätäydellistä.            on kerätty monessa vaiheessa ja useita eri
+kertoi kuulleensa muinais-DNA:sta uutena            Analyysi muistuttaa palapeliä, jossa jou-         tarkoituksia varten. Jo aineistojen yhteis-
+tutkimusalueena ja halusi yhdistää genetiik-      kossa on paloja monista peleistä, mutta mis-        mitallistaminen ja yhdistäminen analyyseja
+kaa arkeologiaan. Onkamosta tuli väitöskir-       tään ei kaikkia.                                    varten oli valtava tehtävä, joka vei kahdelta
+jan ohjaaja.                                        Käytännössä työssä tarvitaankin suurte-           bioinformaatikolta miltei vuoden.”
+  Tuon ajan menetelmät eivät kuitenkaan           holaskentaa, jonka avulla oikeat palat erote-         Käytännössä muinaisnäytteen analyysissa
+vielä mahdollistaneet nykyisen kaltaisia          taan joukosta. Tähän Onkamon ryhmä käyt-            voi mennä näytteen saamisesta valmiiseen
+DNA-sekvensointeja. Niiden sijasta tehtiin        tää Tieteen tietotekniikan keskus CSC:n             tulokseen useamman vuoden – eikä tässä
+populaatiogeneettisiä simulaatioita ja radio-     supertietokoneita, kuten Mahtia ja Puhtia.          huomioida näytteen hankkimiseen tai tulos-
+hiiliajoitusten analysointia.                       Lähes koskaan ei kuitenkaan saada koko-           ten julkaisuun kuluvaa aikaa.
+  ”Nykyisen kaltainen muinais-DNA:n ana-          naista DNA:ta. Tämä ei onneksi ole tarpeen.           Joskus tulos voi olla hieman lannistava.
+lyysi on ollut mahdollista vasta noin 15 vuot-      ”Ihmisen DNA:sta on määritelty noin 1,2             ”Ajoittain joudumme toteamaan, ettei ana-
+ta”, Onkamo kertoo.                               miljoonaa kohtaa, joita tarkastelemalla voi-        lyysin kohde ole ollenkaan sitä mitä odotet-
+                                                  daan melko hyvin selvittää, mistä populaa-          tiin. Eli luultavasti jäännökset ovat menneet
+Seulomista ja yhdistelyä                          tiosta yksilö on ja kenelle hän on mahdolli-        jossain vaiheessa varastointia sekaisin ja esi-
+Muinaisen DNA-näytteen analysoiminen              sesti sukua”, Onkamo kertoo.                        merkiksi pronssikautiseksi luullut jäänteet
+kuulostaa maallikon korviin melko mut-              ”Jos saamme näistä analysoitua edes noin          ovatkin keskiajalta ja ihan toiselta puolelta
+kattomalta. Sitä vain otetaan kudosnäyte          300 000–400 000 kohtaa, on meillä jo aika           Eurooppaa.”
+ja analysoidaan siinä missä mikä tahansa          hyvä käsitys siitä, millaista geneettistä vari-
+muukin.                                           aatiota vainaja kantoi.”                            Mitä metagenomiikka kertoo?
+                                                                                                      Muinaisen DNA:n analysoiminen on siis
+    kaikkea muuta kuin helppoa. Samalla se                     sen olosuhteita? Maaperä voi olla mielenkiin-
+    kuitenkin antaa menneisyydestä tietoa, joka                toista myös aivan sellaisenaan.
+    jäisi muuten pimentoon.                                       Tällainen tutkimus vaatisi kuitenkin vielä
+      Monella tapaa genetiikan voi sanoa mullis-               enemmän laskentatehoa ja entistä laajempia
+    taneen arkeologian 2000-luvulla.                           tietokantoja.
+      ”Olemme saaneet ihan uudenlaista tietoa                     ”Sanoisin, että olemme vasta alussa siinä,
+    siitä, miten ihmiset ovat liikkuneet. Voidaan              mitä kaikkea voimme DNA-analyysilla paljas-
+    esimerkiksi todeta, että tiettynä aikana ja                taa menneestä. Mutta totta on, että resurs-
+    alueella miehet olivat usein tulleet muual-                seja se vaatisi.”
+    ta mutta naiset olivat sukua alueen aiem-
+    mille asukkaille. Tämä kertoo väestöjen
+    sekoittumisesta.”
+      Myös näytteessä oleva ihmiselle kuuluma-
+    ton DNA voi olla kiinnostavaa.
+      ”Voimme löytää esimerkiksi jäänteitä pa-
+    togeeneistä, jotka voivat kertoa sairastiko
+    vainaja kuollessaan jotain tai saattoiko hän
+    mahdollisesti kuolla tautiin.”
+      Tulevaisuudessa Onkamo toivookin laa-
+    jentavansa tutkimusta yhä laajemmalle
+    DNA:han.
+      ”Tällä hetkellä keskitymme vain vainajan
+    omaan DNA:han ja mahdollisiin patogee-
+    neihin, mutta samalla jopa yli 90 prosenttia
+    näytteissä olevasta DNA:sta jää tunnista-
+    matta. Sitä tarkastelemalla voisimme kui-
+    tenkin selvittää, millaisia maan mikrobeja
+    ruumiin ympärillä haudassa on. Voisiko niistä
+    sitten edelleen päätellä esimerkiksi hautauk-
+
+                                                                                                                                                 Teksti: Juha Merimaa
+                                                                                                                                Kuvat: Juha Merimaa ja Päivi Onkamon
+                                                                                                                                                       tutkimusryhmä
+                                                                                                                                                  29. syyskuuta 2026
+
+                                                                                   LISÄTIETOJA
+
+    CSC – Tieteen tietotekniikan keskus Oy                                               ELIXIR
+    on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa            on hajautettu eurooppalainen bioalan tutkimusta palveleva infrastruktuuri.
+    tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää keskitettyä                    Se yhdistää 23 maan ja Euroopan molekyylibiologian laboratorion
+    tietotekniikkainfrastruktuuria.                                                      EMBL:n dataresursseja, ohjelmistotyökaluja, koulutusta, pilvipalveluita ja
+                                                                                         suurteholaskentaresursseja. Sen Suomen keskus on CSC – Tieteen tietotekniikan
+    csc.fi                                                                               keskus Oy.
+    research.csc.fi/cloud-computing
+                                                                                         elixir-finland.org
+                                                                                         elixir-europe.org
+
+
+
+
+SUOMEN ELIXIR                                                                        ELIXIR PÄÄMAJA
+Puh. +358 9 457 28 21 | email: servicedesk@csc.fi                                    EMBL-European Bioinformatics Institute
+www.elixir-europe.org/about-us/who-we-are/nodes/finland                              www.elixir-europe.org
+
+www.elixir-finland.org
+
+
+How a Tooth Reveals a Vanished Life:
+Ancient DNA Tells Stories from the Past That Would
+Otherwise Stay Hidden
+A 400-year-old shaman’s grave found in Kuusamo held a surprise: the chemistry of the teeth led all
+the way to Iceland. Professor Päivi Onkamo of the University of Turku and her research group read
+the past from ancient DNA and other ancient molecules – work that would be impossible without
+vast computing power and databases.
+
+
+
+
+Map A shows how much ancestry present-day residents of different regions share with the shaman. Map B shows the same at the individual
+level: each dot represents a present-day person, and its colour indicates the length of the longest DNA segment shared with the shaman. Bright
+yellow indicates that genetic relatedness is concentrated in Lapland and northern Finland.
+
+
+At some point around the turn of the 16th        studying the remains. They obtained samples         “When we did follow-up research, it
+and 17th centuries, a person was laid to rest    from the deceased’s teeth, from which they        turned out that at that time, northern Fin-
+at Lake Kitka in Kuusamo.                        examined not only the individual’s genetic
+  This was no ordinary burial: buried with       makeup but also traces left in teeth of what
+the deceased were a silver brooch and a bird-    the shaman had eaten and drunk during their
+shaped pendant. The grave, found in 1970,        life.
+was concluded to belong to a shaman – some-         “On the genetics side, the analysis turned
+one whose spirit was believed to be able to      out to be fairly clear,” Onkamo says.
+take the form of a bird and travel as one.          “Genetically, the deceased is clearly more
+  Little else was known about the deceased,      closely related to the Sámi population of Lap-
+however. It was unclear, for instance, wheth-    land than to the present-day inhabitants of
+er they had been Sámi or related to the pres-    Kuusamo.”
+ent-day inhabitants of Kuusamo. Nor was it          The most interesting result, however,
+known whether they had come to Kuusamo           came from the dentin. It suggested that the
+from elsewhere or had lived there all along.     shaman had spent time in Iceland during
+  In 2019, Professor Päivi Onkamo of the         their life and had drunk the local mineral-rich
+University of Turku, an expert in evolution-     water there.                                      Professor of Evolutionary Genomics Päivi
+ary genomics, and her research group began                                                         Onkamo works at the University of Turku.
+land and Iceland had established trade con-       “Analysis of ancient DNA of the kind we           A complete genome is almost never ob-
+nections. So travelling between them was not    do today has only been possible for about         tained, however. Fortunately, this is not
+unusual at all.”                                15 years,” Onkamo says.                           necessary.
+                                                                                                    “About 1.2 million marker sites have been
+Genomics Comes to                               Sifting and Piecing Together                      defined in human DNA, and by examining
+Archaeology                                     Analysing an ancient DNA sample may               these you can get a fairly good idea of which
+The Kuusamo shaman is just one example of       sound fairly straightforward to a layperson:      population an individual came from and who
+Onkamo’s research. She and her group have       you simply take a tissue sample and analyse       they might be related to,” Onkamo says.
+spent much of the past decade working spe-      it like any other.                                  “If we manage to analyse even around
+cifically with ancient DNA. Using DNA, she        Unfortunately, things are not quite that        300,000–400,000 of these, we already have
+has studied prehistoric populations – for       simple, Onkamo says.                              a fairly good picture of what genetic varia-
+example, the origins, illnesses, migrations       Even obtaining a sample is usually the re-      tion the deceased carried.”
+and diets of people buried in what is now       sult of a lengthy process.
+Finland and western Russia.                       “Most of the ancient samples we analyse         Databases Are Essential
+  Closer to home, one study looked at the       come from museum collections. Even though         Analysing the sample, however, is only
+extent to which 11th–century Pirkanmaa          we don’t need a large sample, every piece         part of the whole picture. The markers are
+residents are related to the region’s pres-     taken from an ancient tooth or bone makes         useless if the sample cannot be compared
+ent-day population. The research revealed       the sample smaller, and it is destroyed in the    against databases.
+a fairly clear connection.                      analysis.”                                          “A single analysis requires many different
+  Historical mysteries fascinate Onka-            It is therefore quite understandable that       data sources,” Onkamo describes.
+mo, though she actually came to them by a       permits to take samples are only granted af-        Many of the databases they use are inter-
+roundabout route. History did not interest      ter careful consideration.                        national, such as ancient DNA databases, but
+her at school.                                    Carrying out the analysis is not easy either.   also modern-day DNA data resources, such
+  “It felt like history books only dealt with   Samples are often contaminated in many            as the European Nucleotide Archive (ENA),
+wars and men in power.”                         ways, meaning they contain DNA from sev-          the HUGO Gene Nomenclature Committee
+  In a way, this is understandable: informa-    eral different sources: they may contain the      (HGNC), and the Genome-Wide Association
+tion from historical periods comes precisely    genetic material of microbes from the soil in     Studies (GWAS) Catalog. All three are ELIXIR
+from those in power, whose lives left written   which the sample lay buried, DNA from the         Core Data Resources. Modern comparison
+records behind.                                 researchers who handled it, and even the ge-      data is obtained by the group from, among
+  Onkamo went on to study biology. In 2002,     netic material of microbes and viruses that       others, biobanks and THL, the Finnish Insti-
+she earned her doctorate on mapping genes       lived in the deceased’s body.                     tute for Health and Welfare.
+predisposing to childhood diabetes.               “From this so-called metagenomic mix-             “Without these databases, doing this work
+  Around the same time, prehistoric re-         ture, we then try to identify the sample’s own    would be impossible.”
+search began moving closer to the natural       DNA sequences,” Onkamo explains.                    The development of these analyses is
+sciences. Onkamo became part of that shift        It doesn’t help that ancient DNA is often       therefore not just a matter of advancing
+in 2006, when a doctoral student in archae-     fragmented and incomplete.                        techniques, but also of the growing availa-
+ology told her he had heard about ancient         The analysis resembles a jigsaw puzzle          bility of reference data.
+DNA as a new field of research and wanted       where the pieces come from many different           Analysis is not always easy, though.
+to combine genetics with archaeology. Onka-     puzzles, but none of them is complete.              “For example, the data managed by THL
+mo became his doctoral supervisor.                In practice, the work requires high-per-        has been collected in many stages and for
+  The methods of the time, however, did not     formance computing to sort out the right          several different purposes. Simply harmonis-
+yet allow for DNA sequencing of the kind        pieces from among the rest. For this, Onka-       ing and combining the samples for analysis
+done today. Instead, the work consisted of      mo’s group uses supercomputers at CSC – IT        was a huge task that took two bioinformati-
+population genetic simulations and analysis     Center for Science, such as Mahti and Puhti.      cians almost a year.”
+of radiocarbon dating.
+      In practice, an ancient sample analysis can               Non-human DNA found in the sample can
+    take several years from obtaining the sample             also be interesting.
+    to a finished result – and that doesn’t include             “We can find, for example, traces of patho-
+    the time spent acquiring the sample or pub-              gens, which can tell us whether the deceased
+    lishing the results.                                     was ill with something when they died, or
+      Sometimes the result can be a little                   whether they may have died of a disease.”
+    disappointing.                                              In the future, Onkamo hopes to broaden
+      “Occasionally we have to conclude that the             the research to cover ever more of the DNA
+    subject of the analysis is nothing like what             present.
+    was expected. The remains were probably                     “Right now we focus only on the de-
+    mixed up at some point during storage, and               ceased’s own DNA and possible pathogens,
+    remains thought to be from the Bronze Age                but at the same time, as much as over 90 per-
+    turn out to be medieval and from a complete-             cent of the DNA present in samples goes un-
+    ly different part of Europe.”                            identified. By examining that, we could find
+                                                             out what kinds of soil microbes surrounded
+    What Do Metagenomics Reveal?                             the body in the grave. Could that then tell us
+    Analysing ancient DNA is, in other words,                something about the burial conditions? The
+    anything but easy. At the same time, it pro-             soil itself can be interesting too.”
+    vides information about the past that would                 This kind of research, however, would re-
+    otherwise remain hidden.                                 quire even more computing power and even
+      In many ways, genetics can be said to                  larger databases.
+    have revolutionised archaeology in the 21st                 “I’d say we are only at the beginning of
+    century.                                                 what we can reveal about the past through
+      “We have gained completely new informa-                DNA analysis. But it’s true that it will take
+    tion about how people have moved. For ex-                resources.”
+    ample, we can show that, in a certain period
+    and area, men often came from elsewhere
+    while women were related to the area’s ear-
+    lier inhabitants. This tells us about the mixing
+    of populations.”
+                                                                                                                                                    Text: Juha Merimaa
+                                                                                                                               Photos: Juha Merimaa and Päivi Onkamo’s
+                                                                                                                                                         research group
+                                                                                                                                                   29 September 2026
+
+                                                                         MORE INFORMATION
+
+    CSC – IT Center for Science Ltd                                                    ELIXIR
+    is a non-profit limited company owned by the state and administered by the         is a distributed European infrastructure serving life science research. It offers, in
+    Ministry of Education and Culture. CSC maintains and develops the state-           a combined way, data resources, software tools, training, cloud services and high-
+    owned centralised information technology infrastructure.                           performance computing resources from 23 countries and the European Molecular
+                                                                                       Biology Laboratory EMBL. Its Finnish node is CSC – IT Center for Science Ltd.
+    csc.fi
+    research.csc.fi/cloud-computing                                                    elixir-finland.org
+                                                                                       elixir-europe.org
+
+
+
+
+ELIXIR FINLAND                                                                   ELIXIR HEAD OFFICE
+Tel. +358 9 457 28 21 | email: servicedesk@csc.fi                                EMBL-European Bioinformatics Institute
+www.elixir-europe.org/about-us/who-we-are/nodes/finland                          www.elixir-europe.org
+
+www.elixir-finland.org
+
