@@ -1,0 +1,43 @@
+name: Sync Zenodo community
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"        # every Monday 04:17 UTC
+  workflow_dispatch:             # "Run workflow" button
+    inputs:
+      count:
+        description: "How many newest records to keep"
+        default: "30"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download newest records from Zenodo
+        env:
+          COMMUNITY: elixir-fi
+          COUNT: ${{ github.event.inputs.count || '30' }}
+        run: |
+          pip install -q requests pypdf
+          rm -rf records_new
+          python scripts/fetch_zenodo.py --community "$COMMUNITY" --count "$COUNT" --out records_new
+          rm -rf records && mv records_new records
+          date -u +"%Y-%m-%dT%H:%MZ" > records/LAST_SYNC
+      - name: Commit changes
+        run: |
+          git config user.name "zenodo-sync-bot"
+          git config user.email "zenodo-sync-bot@users.noreply.github.com"
+          git add -A records
+          if git diff --cached --quiet -- records ':!records/LAST_SYNC'; then
+            echo "No new or changed records."
+          else
+            git commit -m "Sync Zenodo elixir-fi ($(cat records/LAST_SYNC))"
+            git push
+          fi
