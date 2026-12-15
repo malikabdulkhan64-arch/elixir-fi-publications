@@ -1,0 +1,349 @@
+Digital pathology speeds up diagnosis
+Digitalisation is revolutionising pathology. Scanners can be used to convert microscope samples into
+digital format. The scanner captures the sample one view at a time and a computer combines them into
+a virtual microscopy image.
+
+At Turku University Hospital, pathology samples are digitalised and examined on computer screens. This enables various measurements and AI applications. AI applications
+developed in cooperation with the Auria
+Biobank reduce routine work by pathologists
+and expedite sample analysis.
+Markku Kallajoki, Managing Director of
+Pathology at Turku University Hospital, has
+done basic cancer-related research based on
+the study of cell models and cell cultures. He
+has been a specialist in pathology and Professor of Cellular and Molecular Pathology.
+One of Kallajoki’s special interests is prostate cancer.
+Pathologists view a tissue sample under
+a microscope to evaluate the aggressiveness
+of prostate cancer. A malignant tumour is
+given a so-called Gleason score on a scale of
+6 to 10. The higher the score, the more aggressive the cancer. A Gleason score of 7 is
+considered the threshold between good and
+bad prognoses. High Gleason scores (8–10)
+
+refer to an aggressive tumour and low scores
+(less than 7 points) to non-aggressive cancer.
+”The higher the score, the more aggressive the cancer. Artificial intelligence can
+identify cancerous areas in tissue samples
+before examination by a pathologist. It may
+also suggest a Gleason score. This enables
+pathologists to focus on providing a second
+opinion on the sample areas identified by
+AI. In any case, artificial intelligence facilitates and speeds up the work of pathologists,” says Kallajoki.
+Researchers from the University of Tampere and the Karolinska Institute in Stockholm have developed an AI-based method
+of microscopic diagnosis and classification
+of prostate cancer. 6,600 prostate biopsies
+were used as a material for teaching artificial
+intelligence to distinguish between benign
+and malignant biopsies. A model was created from the samples capable of identifying
+and quantifying cancer in tissue samples,
+and classifying its malignancy.
+
+Speeds up analysis by 15%
+Studies suggest that 15% of a pathologist’s
+working time is spent on non-diagnostic
+work. It takes time to find, process, receive
+and acknowledge samples and referrals. In
+addition, analysis of samples often requires
+consultations with other pathologists. Digitalisation reduces the time needed for such
+consultations, by enabling pathologists to
+send images online, rather than microscope
+slides. They can discuss online images on
+computers in different hospitals, for example.
+”Digital pathology eases our work and
+enhances its quality. It speeds up work and
+saves money,” says Kallajoki.
+Digitalisation alone allows a pathologist
+to analyse around 15% more samples than
+now. When AI is added, this work could become up to 30% faster.
+
+From sample to digital image
+Prostate cancer is the most common malignant cancer in men. It occurs when prostate
+
+cells become malignant. Based on biopsies
+taken from the prostate gland, a pathologist
+can estimate the cancer’s malignancy based
+on differentiation of the tumour. The more
+poorly differentiated the tumour is, the more
+aggressive the cancer will be.
+”A microscope sample is taken if the preliminary clinical examination and findings,
+laboratory examinations and radiological
+imaging point to cancer,” states Kallajoki.
+”Cancer is not cancer until it is confirmed
+by a pathologist from a cell or tissue sample. If prostate cancer is suspected, a needle
+is used to take a sample from the prostate
+gland via the rectum. In most cases, a total of
+six biopsy samples, one to two centimetres
+in length and around a millimetre thick, are
+taken from both sides of the prostate gland.
+These cylindrical fragments of tissue are sent
+to a pathology laboratory for the preparation
+of histological samples.”
+The need for treatment is assessed based
+on these histological (microscopic anatomy)
+samples. The samples are fixed in formalin,
+increasing the tissue’s mechanical strength
+and preserving it against the destructive
+effect of the cells’ enzymes. Infiltrated with
+paraffin, the samples are then embedded
+in paraffin blocks, from which thin slices of
+three to four micrometres are cut. These are
+stained with histological dyes and placed
+between two glass plates. The samples can
+now be viewed under a microscope and, if
+necessary, scanned and digitalised.
+High-resolution, digitalised tissue
+samples reveal the same details as when
+viewed under a microscope. A digitalised
+image allows the measurement and auto-
+
+matic calculation of different cell types.
+In addition, it is easy to return to the samples, as the images can easily be retrieved
+from an archive for review, for example
+at meetings where patients’ treatment is
+being discussed.
+Pathologists also learn much from other
+data. Kallajoki explains that biobanks such as
+Auria are important. Data is now available
+from multiple sources, which facilitates the
+practical work of pathologists. Medical records are a source of patient data, describing
+the examinations performed and laboratory
+test results. Imaging data from radiology is
+also available.
+Kallajoki believes new treatments will
+be developed through the use of data and
+new methods.
+”We are living in exceptional times: cancer treatments are under intense development and new targeted treatments based on
+molecular changes are forthcoming.”
+
+Data storage remains a challenge
+”Digital images are huge. The image size is
+2–3 gigabytes. An enormous amount of data is created when 12 images are taken of
+one patient in a single examination. Around
+200,000 sample slides are made each year
+at Turku University Hospital. Because this is
+medical information, two or three backups
+are required. Multiply the saving of 200,000
+microscopic samples by three, and you get a
+huge data storage requirement.”
+Markku Kallajoki explains that the key
+challenge lies in the fact that the purchase
+of digital pathology hardware, software and
+storage systems is planned in different loca-
+
+A prostate tumour is given a so-called
+Gleason score on a scale of 6 to 10. The
+higher the score, the more aggressive
+the cancer. Scoring (1–5) is done on
+the basis of the two most commonly
+occurring cell images in the samples. A
+5 is given for the most aggressive form.
+If 1 is given, the glands are well formed
+and small. A score of 5 means that the
+cell shape and size varies. A Gleason
+score is obtained by adding together
+the scores for the most predominant
+and the most aggressive pattern in the
+biopsy samples.
+
+tions, but such systems need to be compatible with each other.
+”The optimal system would be a compatible, Finnish-wide one. In digital pathology, the largest single cost item is storage
+capacity.”
+Ari Turunen
+
+LISÄTIETOJA:
+Turku University Hospital
+http://www.vsshp.fi/
+Auria Bio Bank
+https://www.auria.fi
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered
+by the Ministry of Education and Culture. CSC maintains and develops the state-owned, centralised IT
+infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular Biology Laboratory to form a common infrastructure for
+biological information. CSC – IT Center for Science is
+the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Digitaalinen patologia nopeuttaa diagnosointia
+Digitalisaatio on mullistamassa patologiaa. Mikroskooppinäyte voidaan muuttaa digitaaliseen muotoon
+skannereiden avulla. Skanneri kuvaa näytteen näkymä kerrallaan ja tietokone yhdistää näkyvät virtuaalimikroskopiakuvaksi.
+
+Turun yliopistollisessa keskussairaalassa
+patologian näytteet digitoidaan ja näytteiden tutkiminen siirtyy tietokoneen ruudulle. Tämä antaa mahdollisuuksia erilaisiin
+mittauksiin ja tekoälysovelluksiin. Yhteistyössä Auria biopankin kanssa kehitetyillä
+tekoälysovelluksilla vähennetään patologin rutiinityötä ja nopeutetaan näytteiden
+analyysia.
+Turun yliopistollisen keskussairaalan patologian vastuualuejohtaja Markku Kallajoki
+on tehnyt syöpään liittyvää perustutkimusta
+ja tutkinut solumalleja ja soluviljelmiä. Hän
+on toiminut patologian erikoislääkärinä sekä
+solu- ja molekyylipatologian professorina.
+Yksi Kallajoen kiinnostuksen kohteista on
+eturauhassyöpä.
+Perinteisesti patologit arvioivat eturauhassyövän ärhäkkyyttä kudosnäytteestä
+mikroskoopilla. Syöpäkasvaimesta annetaan
+ns. Gleasonin luokitus asteikolla 6–10. Tauti
+on sitä ärhäkämpi, mitä korkeammat pisteet
+ovat. Gleasonin luokituksen arvoa 7 pidetään
+rajana hyvän ja huonon ennusteen välillä.
+
+Korkeat Gleason-pisteet (8–10) tarkoittavat
+ärhäkästi käyttäytyvää kasvainta ja matalat
+(alle 7 pistettä) rauhallista tautia.
+”Mitä suurempi pistesumma, sen aggressiivisempi syöpä. Tekoäly voi tehdä erottelua ja löytää kudosnäytteestä syöpäalueet
+ennen kuin patologi alkaa tutkia näytettä.
+Se voi myös ehdottaa Gleason-luokitusta.
+Patologi voi kohdentaa huomionsa tekoälyn näytteestä löytämiin kohtiin ja olla sen
+kanssa samaa tai eri mieltä. Joka tapauksessa tekoäly helpottaa ja nopeuttaa patologin
+työtä”, sanoo Kallajoki.
+Tampereen yliopiston ja Tukholman Karoliinisen instituutin tutkijat ovat kehittäneet
+tekoälyyn perustuvaa menetelmää eturauhassyövän mikroskooppidiagnostiikkaan ja
+luokitteluun. 6600 eturauhasen koepalaa
+käytettiin materiaalina, jolla opetettiin tekoälyä erottamaan hyvänlaatuiset ja pahanlaatuiset koepalat. Näytteistä pystyttiin luomaan malli, joka osaa katsoa kudosnäytteistä
+onko siinä syöpää, kuinka paljon ja kuinka
+pahanlaatuinen se on.
+
+Nopeuttaa analyyseja 15%
+Tutkimusten mukaan patologien työajasta
+menee 15 % muuhun kuin itse diagnostiseen
+työhön. Aikaa kuluu näytteiden ja lähetteiden etsimiseen, käsittelyyn ja vastaanottamiseen sekä niiden kuittaamiseen. Näytteiden
+analysointi vaatii usein myös keskusteluja
+muiden patologien kanssa. Digitalisaation
+myötä näihin konsultaatioihin kuluva aika
+vähenee, koska näytelasien lähettämisen sijaan patologit voivat siirtää verkossa kuvia ja
+keskustella katsomalla vaikka eri sairaaloissa
+samaa näytettä tietokoneiltaan.
+”Digipatologia helpottaa meidän työtämme
+ja tekee siitä laadultaan parempaa. Se nopeuttaa työtä ja säästää rahaa”, sanoo Kallajoki.
+Patologi pystyy analysoimaan pelkästään
+digitoinnin myötä n. 15% enemmän näytteitä nykyiseen verrattuna. Kun mukaan tulee
+tekoälymalli, työ voisi nopeutua jopa 30%.
+
+Näytteestä digikuvaksi
+Eturauhassyöpä on miesten yleisin pahanlaatuinen syöpä, joka syntyy eturauhasen solujen
+
+muuttuessa pahanlaatuisiksi. Eturauhasesta
+otettujen kudospalojen perusteella patologi
+pystyy arvioimaan, kuinka pahanlaatuinen
+syöpä on kasvaimen erilaistumisen perusteella. Mitä huonommin kasvain on erilaistunut,
+sitä aggressiivisemmin se käyttäytyy.
+”Mikroskooppinäyte otetaan, jos kliinisten esitietojen ja löydösten, laboratoriotutkimusten ja radiologisten kuvantamistutkimusten perusteella herää vahva epäily
+syövästä”, Kallajoki sanoo.
+”Syöpähän ei ole syöpä, ennen kuin patologi on vahvistanut sen solu- tai kudosnäytteestä. Eturauhassyöpää epäiltäessä
+näyte otetaan neulalla peräsuolen kautta
+eturauhasesta. Senttimetrin - kahden pituisia ja n. millimetrin paksuisia kudospaloja
+otetaan yleensä kuusi kappaletta eturauhasen molemmilta puolilta. Kudoslieriöt
+lähetetään patologian laboratorioon, jossa
+niistä valmistetaan histologiset näytteet.”
+Histologisen eli kudosopillisen näytteen
+perusteella arvioidaan tarvitseeko potilas
+hoitoa. Näytteet fiksoidaan eli kiinnitetään
+formaliinissa, jolloin kudos kiinteytetään ja
+säilötään solujen omien entsyymien hajottavaa vaikutusta vastaan. Sitten parafiinillä
+imeytetyt näytteet valetaan parafiiniblokkeihin, josta leikataan ohuita kolmen - neljän
+mikrometrin siivuja. Näytteet värjätään histologisin väreillä ja laitetaan kahden lasilevyn väliin. Nyt näytteitä voidaan tarkastella
+mikroskoopilla ja tarvittaessa skannata ja
+digitoida.
+Suuriresoluutioisista digitoiduista kudosnäytteistä on löydettävissä samat yksityiskohdat kuin mikroskooppinäkymää tarkasteltaessa. Digitoitu kuva antaa mahdol-
+
+lisuuden mittauksiin ja erilaisten solutyyppien automaattiseen laskentaan. Näytteisiin
+on myös helppo palata, koska kuvat voidaan
+kuva-arkistosta helposti hakea uudelleen
+tarkasteltaviksi esimerkiksi kokouksissa ,
+joissa päätetään potilaiden hoidosta.
+Patologi saa huomattavan määrän apua
+myös muusta datasta. Kallajoen mukaan
+Aurian tapaisen biopankkien merkitys on
+suuri. Dataa saadaan nyt monesta lähteestä,
+mikä helpottaa patologien käytännön työtä.
+Sairaskertomuksista saadaan potilastiedot,
+mitä on tutkittu sekä laboratoriotestien
+tulokset. Lisäksi käytössä on radiologian
+tuottama kuvantamisdata.
+Datan hyödyntämisen ja uusien menetelmien myötä kehitetään Kallajoen mukaan
+uusia hoitomuotoja.
+”Elämme poikkeuksellisia aikoja, sillä
+syöpähoidot ovat kovan kehityksen alla ja
+tulossa on lisää molekyylimuutoksiin perustuvia täsmähoitoja.”
+
+Datan tallennus on kuitenkin
+edelleen haasteellista
+”Digikuvat ovat valtavan suuria. Kuvan koko
+on 2–3 gigatavua. Kun yhdestä potilaasta
+otetaan 12 kuvaa yhdellä tutkimuskerralla, saadaan aikamoinen datamäärä. Turun
+yliopistollisessa keskussairaalassa tehdään
+vuodessa 200 000 näytelasia. Koska kyseessä on lääketieteellinen informaatio, siitä pitää
+ottaa kahdet tai kolmet varmuuskopiot. Kun
+200 000 mikroskooppinäytteen tallennusmäärä kerrotaan kolmella, saadaan tallennukselle kovat vaatimukset.”
+Markku Kallajoen mukaan suuri haaste
+on se, että eri paikoissa suunnitellaan digi-
+
+Eturauhasen syöpäkasvaimesta annetaan ns. Gleasonin luokitus asteikolla
+6–10. Tauti on sitä ärhäkämpi, mitä
+korkeammat pisteet ovat. Pisteytys (15) annetaan kahden näytteissä yleisimmin esiintyvän solukuvan perusteella.
+5 on aggressiivisin. Ykkösessä rauhaset
+ovat hyvin muodostuneita ja pieniä.
+Viitosessa niiden muoto ja koko vaihtelevat. Kun kahden näytepaloissa yleisimmän ja aggressiivisimman alueen
+solukuvan pisteet lasketaan yhteen,
+saadaan Gleason-luokitus.
+patologiaan tarvittavien laitteistojen, ohjelmistojen ja tallennussysteemien hankintaa,
+mutta järjestelmien pitäisi olla keskenään
+yhteensopivia.
+”Optimaalinen olisi Suomen laajuinen,
+yhteensopiva järjestelmä. Digipatologiassa
+suurin yksittäinen kustannuserä on tallennuskapasiteetti.”
+Ari Turunen
+
+LISÄTIETOJA:
+Turun yliopistollinen
+keskussairaala
+http://www.vsshp.fi/
+Auria Biopankki
+https://www.auria.fi
+bolomics-center
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se
+yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen
+Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

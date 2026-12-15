@@ -1,0 +1,405 @@
+”Älyhenkivakuutuksia” tarjolla: ihmisen biologinen
+data hyödyttää vain oikein tulkittuna
+Kun dataa kerätään entistä enemmän ihmisen perimästä ja elintavoista, on pidettävä huoli omasta
+tietosuojasta. Ketkä ovat tarpeeksi päteviä tulkitsemaan ja käyttämään tätä dataa?
+
+Biologisen informaation räjähdysmäinen
+lisääntyminen vaikuttaa sekä yksilöihin
+että yhteisöihin. Ihmisen koko elinkaaren
+ennustaminen tietyillä geneettisillä lähtökohdilla ja elintavoilla tulee mahdolliseksi.
+Samaan aikaan kun tieto lisääntyy, lisääntyvät myös mahdollisuudet käyttää dataa
+muihin tarkoituksiin kuin alunperin on tarkoitettu. Uskaltaako tulevaisuudessa enää
+nauttia epäterveellisiä ruokia, jos siitä kerätään tietoa, joka voi vaikuttaa esimerkiksi vakuutusehtoihin?
+Taloudelliset ja yhteiskunnalliset vaikutukset seuraavat viiden–kymmenen
+vuoden aikana, kun bioinformatiikkaa aletaan soveltaa ennaltaehkäisevässä terveydenhuollossa. Esimerkiksi, jos henkilöllä
+
+on tunnettu geneettinen alttius sairastua
+maksasairauksiin, jonka voi hoitaa elintapoja suunnittelemalla, asian kertominen
+varhaisessa vaiheessa luultavasti vaikuttaa elintapojen valintaan. Terveydenhuollon ammattilaiset voivat perustella suosituksiaan esittämällä esimerkkeinä tunnettuja koko elämän kattavia hoitohistorioita
+sairaanhoitojärjestelmästä tai biopankista.
+Avoimia kysymyksiä yhä riittää: miten
+ja missä laajuudessa modernia biologista
+informaatiota tulkitaan ja käytetään julkisessa terveydenhuollossa? Miten lainsäädäntö kehittyy? Tilaus parempaan ikääntyvien terveydenhuoltoon kasvaa ja siksi asiaan olisi saatava nopeasti selvyyttä.
+Monet vakuutusyhtiöt ja datan käsittelyn
+
+jätit, kuten Google, ovat kiinnostuneita
+avautuvista mahdollisuuksista.
+
+Biolääketieteellinen data
+on arvokasta
+Yhdysvaltalainen 23 & me tarjoaa kenelle vain testejä, joilla saa tiedon sadoista
+lääketieteellisistä riskeistä, jotka liittyvät
+oman perimän piirteisiin. Sairauksia, joiden synty voidaan analysoida molekyylitasolle saakka on jo paljon. On mahdollista diagnosoida sairauksia, esimerkiksi syöpiä, entistä tarkemmin. Se muun muassa
+vähentää rankoista hoidoista johtuvia sivuvaikutuksia. Uusilla tekniikoilla voidaan
+myös ennustaa yksilön terveydentilan
+muutoksia.
+
+Ketkä pystyvät, saavat tai osaavat osallistua terveyden jatkuvaan tarkkailuun,
+jolla voidaan esimerkiksi ennustaa tulevia
+muutoksia? Kuka tulkitsee, onko henkilö
+ajautumassa vakavaan sairauteen ja voiko diagnoosiin luottaa? Kenen harvinainen
+sairaus saadaan parannettua ja tehdäänkö
+se julkisin varoin? Millä eettisillä reunaehdoilla pääsy viimeisimpiin hoitoihin koordinoidaan?
+Teknologia tarjoaa koko ajan enemmän mahdollisuuksia tarkkailla reaaliaikaisesti terveyttä ja elintapoja yksilötasolla.
+Erilaiset teknologiset apuvälineet terveydentilan monitorointiin tulevat koko ajan
+halvemmiksi ja sulautuvat kaikkien jo nyt
+mukana oleviin laitteisiin, kuten kännykkään, vaatteisiin tai rannekelloon. Esimerkiksi vakuutusyhtiö Lähitapiolalla on Suomessa meneillään uusi kokeilu, jossa yhtiö
+tarjoaa ”älyhenkivakuutusta.” Vakuutusyhtiö tekee yhteistyötä biomonitoreita tekevän Polarin kanssa ja kerää mm. syke- ja
+elintapatietoja sovellukseen, joka auttaa
+lääkäreitä tekemään ennusteita henkilön
+terveydentilasta. Asiakkaan on mahdollista alentaa vakuutusmaksuja, jos tietyt
+terveelliset elämäntavan ehdot toteutuvat vakuutusyhtiölle luovutetussa datassa.
+Yksilöt siis hyötyvät alentuneista vakuutusmaksuista, jotka kannustavat terveem-
+
+piin elintapoihin. Vastapalveluksena vakuutusyhtiö hyväksyy ”maksuvälineeksi”
+dataa, jota se hyödyntää.
+Tämä data on arvokasta. Luotettavat
+ja hyvin järjestetyt datalähteet, joita käytetään yksilöiden terveyden tulkinnassa,
+ovat valuuttaa kansainvälisessä kaupankäynnissä. Britanniassa National Health
+Service NHS on päättänyt avata yli miljoonan lontoolaisen hoitohistorian Googlelle.
+Toiveena on, että Google asiantuntijoiden
+pääsy dataan auttaa ehkäisemään suuria
+kustannuksia julkisessa terveydenhuollossa aiheuttaviin munuaissairauksiin. Arvioidaan, että jopa neljännes sairaustapauksista voitaisiin estää, jos riskitilanteet havaittaisiin aikaisemmin ja henkilöt muuttaisivat elintapojaan. Tämä toisi merkittäviä
+säästöjä julkiselle sektorille ja parantaisi
+kansanterveyttä.
+
+Kuka omistaa datan ja
+sen tulkinnat?
+Ihmisten itse itsestään kerryttämä elämäntapaan liittyvä data esimerkiksi lenkeistä, syödystä ruuasta ja nautitusta alkoholista päätyy tällä hetkellä internetiin hyvin erilaisiin palveluihin, tai häviää muutaman vuoden sisällä keruusta. Dataa keräävien palveluiden tarkoitus on useimmiten
+voiton tavoittelu esimerkiksi sitouttamalla
+
+ihmiset teknologisten laitteiden ekosysteemiinsä. Siksi kerrytetyn datan liittäminen kolmansien osapuolten tietolähteisiin
+ei useinkaan onnistu. Datan käyttö luotettavan diagnosoinnin tukena vaatii pääsyä
+laajoihin ja tutkimuksiin, joiden valossa
+esimerkiksi yksittäinen näytteestä saatu
+data voidaan tulkita oikein. Tällainen datan
+integraatio on vielä alkutekijöissä.
+Kehitysvauhti on kuitenkin valtava.
+Esimerkiksi koirista kerätyn datan tarkastelua rajoitetaan lainsäädännöllisesti vähemmän kuin ikuin ihmisistä, ja niille on jo
+saatavissa monenlaisia genetiikkaa ja elintapoja yhdistäviä terveyttä edistäviä palveluita (MyDogDNA). Ihmisen parhaan ystävän seuraava suuri palvelus voikin olla
+auttaa osoittamaan, millä tavalla geneettistä biologista informaatiota kannattaa
+käyttää terveydenhoidossa.
+Terveydenhuollon organisaatiot keräävät dataa ja näytteitä ihmisistä hoitojen ohella tutkimustarkoituksiin. Datan ja
+näytteiden luottamuksellisesta keruusta
+on aina vastuussa lääketieteen ammattilainen. Kerääjän lupa kysytään, jos näitä käytetään uusiin tarkoituksiin.
+Vallitseva käytäntö helpottaa ratkaisevasti terveyttä parantavien tutkimusten
+tekemistä. Pohjoismaissa on ollut vuosikymmeniä toiminnassa keskitetty tervey-
+
+denhuolto, joka on kyennyt myös organisoimaan ja tarjoamaan laadukasta dataa
+tutkimustyötä varten. Esimerkiksi norjalaisista yli 30 prosentin osalta on näyte
+biopankissa. Suomessa on koottu yli 150
+miljoonaa sairaskertomusta 4,3 miljoonasta kansalaisesta arkistoon.
+Suomessa on yhteensä noin 5,4 miljoonaa asukasta ja vuonna 2016 lähes kaikkien lääkereseptit päätyvät samaan arkistoon. Biopankkilaki Suomessa takaa myös
+sen, että datan vastuullinen tutkimuskäyttö voi tapahtua informoimatta jokaista
+kansalaista erikseen asiasta. Kokonaisuus
+antaa erinomaiset lähtökohdat tulkita geneettisten lähtökohtien ja elämän aikana
+tapahtuvien asioiden yhteyksiä, jos voidaan luoda pääsy dataan turvallisesti ja
+riittävän avoimesti suurelle kansainväliselle joukolle taitavia analyytikoita.
+Mutta mitä datasta voi lukea nyt ja ennen kaikkea mitä tulevaisuudessa? Britanniassa Googlelle on annettu pääsy kaikkeen potilasdataan, koska ennalta ei voi
+tietää, mitkä tekijät ovat ennustavia ja selittäviä munuaissairauden kehittymiseen.
+Mutta entä jos tätä ennustettaessa käy
+ilmi, että henkilöllä on akuutti riski saada sydänkohtaus? Pitäisikö asiasta kertoa
+henkilölle? Pohjoismaiset biopankit ovat
+tutkineet, että noin 60 prosenttia ihmisistä haluaa tietää satunnaisista löydöistä.
+Loput 40 prosenttia ei halua tietää. Kuka
+omistaa ihmisestä kerätyn datan ja näytteet ja kenellä on oikeus hallinnoida niitä
+esimerkiksi tutkimustarkoituksiin?
+
+Ratkaisuna avoin datapalvelu
+Lainsäädännön on luotava linjauksia, jotka eivät jarruta kehitystä biologisen informaation ymmärryksestä. Lakien pitäisi
+suojella riittävästi datan luovuttajia ja lähteitä väärinkäytöksiltä ja ylläpitää datan
+infrastruktuuria ja sen palveluita, joiden
+varaan voidaan rakentaa uusia palveluita.
+Terveydenhoidon päätöksenteon tukijärjestelmät nojautuvat rakennettuihin ja ylläpidettyihin tietolähteisiin.
+
+Kansainvälisessä yhteistyössä pystytään rakentamaan ihmisen geneettisten
+lähtökohtien ja elintapojen ja hoitohistorian valossa luotettavampia tietolähteitä
+kuin yksikään maa pystyy yksin rakentamaan. Tämän vuoksi olisi pyrittävä kohti
+globaalisti saatavilla olevia datan lähteitä
+myös ihmiseen liittyvän biologisen informaation käsittelyssä ja tulkinnassa.
+Kansainvälinen pääsy dataan lisää demokratiaa, koska ihmisistä kerätyn tutkimusdatan käytön tulkintoihin tarvittavat
+kustannukset voidaan jakaa. Samalla voidaan tukea maita, jotka eivät yksinään kykenisi luomaan tietopalveluita. Ihmisistä
+saadaan tehtyä nykyään mittauksia kaikkialla, mihin internet yltää – haaste on, että mittaustulosten tulkinta voidaan suorittaa luotettavasti. Tähän kansainvälisesti avoimet ja tietoturvalliset tietopalvelut
+olisivat yksi ratkaisu.
+Esimerkiksi ihmisen perimässä on noin
+20 000 sellaista geeniä, jotka ohjeistavat
+elimistön kaikkia toimintoja. Joskus geneettinen informaatio kuitenkin korruptoituu, mikä voi johtaa esimerkiksi rintasyövän syntyyn. Kansainvälinen tutkimusryhmä on osoittanut, että perimässä
+on täsmälleen 93 geeniä, jotka mutatoituessaan muuttavat terveen solun rintasyöpäsoluksi. Tämänkaltainen informaatio
+on erittäin tärkeää suunniteltaessa uusia
+lääkkeitä, koska mutatoituneesta geenistä
+syntyvät proteiinit ovat kohteita lääkemolekyylien suunnittelulle. Sairastunut henkilö voidaan myös entistä tarkemmin diagnosoida tiedon avulla.
+Tämän tyyppisen biodatan sulkeminen rajoitetun joukon saataville olisi väärin. Siksi tarvitaan avoimia palveluita biologiselle informaatiolle, jotta tutkimustulokset ovat yliopistojen, tutkimuslaitosten
+ja lääketeollisuuden saatavilla silloin, kun
+niitä tarvitaan. Yksi tällainen tietopalvelu on European Genome-Phenome Archive EGA, joka on osa eurooppalaista ELIXIR-tutkimusinfrastruktuuria. EGA suojelee biologista informaatiota vanhalla man-
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+tereella. EGA varastoi suuria ihmisperäisiä
+biolääketieteellisiä data-aineistoja ja jakaa
+dataa luvanvaraisesti. Tähän eurooppalaiseen globaaliin palveluun voivat laittaa dataa niin yliopistot, tutkimuslaitokset, yritykset kuin julkishallintokin. Palvelua on
+käytetty esimerkiksi pohjoismaisessa julkisessa terveydenhuollossa pitkien aikasarjojen ja koko populaation (geenipoolin)
+kattavien tutkimusten datan julkaisuun.
+Seuraavien vuosikymmenien aikana
+ihmisistä kerätyn data hyödyntäminen on
+osa yhteiskuntaa. Valistuneet kansalaiset
+osaavat vaatia uudenlaisia terveyspalveluita. Alan yksityisten palveluiden sektori voi kasvaa nopeasti. Tarvitaan kuitenkin kansainvälisesti luotuja tietolähteitä ja
+standardeja, joiden varaan pieni- ja keskisuuri sektori voi rakentaa ja jotka tuovat
+takuita mittausdatan tulkinnan laadulle.
+Geneettisen, molekyylibiologisen ja elintapoja keräävien tietolähteiden korrelointi
+on vasta aloitettu.
+Tommi Nyrönen
+
+LISÄTIETOJA:
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja
+kehittää valtion omistamaa keskitettyä
+tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen
+keskus on CSC – Tieteen tietotekniikan
+keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+”Smart Life Insurances” Offered: Human Biological
+Data Is Only Useful When Interpreted Correctly
+
+As more and more data is collected about the human genome and lifestyle, it is important that you
+look after your personal information and are aware of the overall security of your data. Is it reasonable to put this burden on an individual? Should it be transferred to a trusted broker? How does one
+ensure that this trust is kept, but at the same time, enable others relevant parties to have access to
+your data? This brings up the question of who collects, interprets and uses this data and do these
+entities have the competence to do so?
+The exponential growth in biological information has an impact on both individuals
+and communities. It will become possible
+to predict a person’s entire lifespan with
+certain genetic premises and lifestyle factors. As this information is increasing, also
+the possibilities to use this data for purposes other than what it was originally intended for will increase. Do we dare consume
+unhealthy foods anymore in the future if
+information is collected about it that may
+impact our insurance terms, for instance.
+Economic and societal impacts will be
+felt after the next five to ten years when
+
+bioinformatics will be applied in preventive health care. For example, if a person has
+a genetic disposition to fall ill as a result of
+liver disease, which can be treated by lifestyle changes, revealing the issue to them at
+an early stage will probably influence the
+person’s lifestyle choices. Health care professionals can justify their recommendations by presenting well-known examples
+of life-long treatment histories from the
+health care system or biobank.
+Open questions still remain: How and
+to what extent is modern biological information interpreted and used in public
+
+health care? How will/should the legislation evolve? As the need for better health
+care for the aging increases, so does the
+cost, and therefore such issues must be
+clarified quickly. The legislative aspects is
+particularly important as many insurance
+companies and giants of data processing,
+such as Google, are interested in the opportunities that are opening up.
+
+Biomedical data is valuable
+The American 23 & me provides genetic
+tests for anyone, which then provides information about hundreds of medical risks re-
+
+lated to one’s own genome. There are already many illnesses that can be analysed at
+the molecular level so it is therefore possible to diagnose, for example, one’s propensity for cancer, which in turn can radicalise
+and tailor treatments to reduce side effects
+related to generic “heavy” treatments. It is
+envisaged that such new technologies will
+also be able to predict changes in the state
+of health of an individual.
+Who can, who is allowed to, and who
+is able to participate in the continuous observation of one’s own health? Who interprets whether a person is drifting towards
+a serious illness, and can this diagnosis be
+trusted? Whose rare disease can be cured
+and should it be done using public resources? Which ethical boundary conditions
+are used to coordinate access to the latest
+treatments?
+Technology provides increasing opportunities for observing health and lifestyle on an individual level in real time. Different kinds of technological devices for
+monitoring our own health are becoming
+cheaper and integrated into devices that
+we already carry with us – mobile phones,
+clothes or watches. The Finnish insurance company Lähitapiola is conducting a
+new experiment where the company provides “Intellectual Life Insurance”. The insurance company cooperates with Polar,
+who produces biomonitors and collects,
+for instance, heart rate and lifestyle data
+
+for the application that help doctors make predictions about the person’s state of
+health. It is possible for the client to lower their insurance fees if certain healthy lifestyle options are met in the data
+given to the insurance company. Individuals would therefore benefit from lower insurance payments that encourage
+a healthier lifestyle. To return the favor,
+the insurance company accepts data as a
+“currency” that it utilises.
+This type of data is valuable. Reliable
+and well organised data sources that are
+used in interpreting an individual’s health
+are currency in international commerce. In
+the UK, the National Health Service NHS
+has decided to open up the health care history of more than one million Londoners to
+Google. They are hoping that access to the
+data would enable Google’s experts to help
+prevent kidney diseases that are the source of great costs in public health care. It is
+estimated that as many as every fourth of
+these cases could be prevented if the risks
+were detected earlier and the people would
+change their lifestyle. This would bring
+about considerable savings in the public sector and improve public health.
+
+Who owns the data and its
+interpretations?
+The data that people accumulate about
+themselves regarding their lifestyle, e.g.
+engagement in sports, food and alcohol
+
+consumption, currently ends up online in
+very different services, or is deleted within one year . The aim of the services collecting this data is usually to gain profit by,
+”encouraging people to be engaged with
+their technological ecosystem”. Connecting this type of accumulated data with
+third-party data sources is usually not possible. Further, using this type of data to
+support reliable diagnosis requires access
+to vast studies, so that an individual’s data retrieved from the sample can be interpreted correctly. This kind of data integration is still in its early phases.
+However, the development pace is fast.
+Examining data collected from dogs, for
+example, is legally less restrictive than data from humans, and there are many services combining genetics and lifestyle for
+advancing dogs’ health already available
+(MyDogDNA). The next great favour by
+man’s best friend may be showing how
+genetic biological information should be
+used in health care.
+Health care organisations collect data
+and samples from people in connection with
+treatments for research purposes. A medical professional is always responsible for the
+confidential collection of data and samples.
+Permission from the collector is requested if
+these are used for new purposes.
+The prevailing practice significantly
+facilitates conducting studies to improve
+health. In the Nordic countries, centralised
+
+health care has been in use for decades,
+which has also been able to organise and
+provide high-quality data for research purposes. For example, 30 percent of Norwegian citizens have a sample in the biobank.
+In Finland, more than 150 million medical
+histories have been collected for archives
+from 4.3 million citizens.
+There are 5.4 million people in Finland,
+and in 2016 nearly all medicine prescriptions go to the same archive. The Biobank
+Act that came into force in Finland a few
+years ago also ensures that responsible research use of the data is allowed without
+informing every citizen about the issue separately. The collection provides an excellent starting point for interpreting the connections between genetic premises and
+factors that happen during a person’s life,
+if safe and sufficiently open access to the
+data can be created for a large group of international, skilled analysts.
+But what can we read in the data now
+and, above all, in the future? In the UK, Google has been given access to all patient data
+because it is not possible to know in advance which factors predict and explain the development of a kidney disease. But what if,
+when trying to predict this, it turns out that
+the person has an acute risk to have a heart
+attack? Should the person be informed
+about this? Nordic biobanks have studied
+that approximately 60 percent of people
+want to know about random discoveries.
+The rest 40 percent do not want to know.
+Who owns the data and samples collected
+from people, and who has the right to control it for example for research purposes?
+
+An open data service as a solution
+Support systems for decision-making related to health care are based on constructed
+and maintained data sources. In international cooperation, it is possible to build more
+reliable data sources in light of people’s genetic premises and lifestyle and health care
+history than any country on its own. For this
+reason, we should strive for globally acces-
+
+sible data sources also in terms of processing and interpreting biological information related to humans. International access
+to data increases democracy, because the
+costs related to the use of the interpretations of the research data collected about
+people can be shared. At the same time, it
+is possible to support countries that would
+not be able to create such data services on
+their own. It is possible to collect measurement data about people everywhere where the internet is available – the challenge is performing the interpretation of the
+measurements in a reliable manner. Internationally open and secure data services
+would be one solution for this.
+For example, the human genome has
+approximately 20,000 genes that guide all
+functions of the body. Sometimes genetic information becomes corrupted, which
+can lead to, for example, breast cancer. An
+international research group has shown in
+the latest studies that there are exactly 93
+genes in the human genome that can change a healthy cell into a breast cancer cell
+when they mutate. This kind of information is crucial when designing new medication, because the proteins generated by the
+mutated gene are the targets of the design
+of the medicine molecules. The person suffering from the illness can also be diagnosed in more detail with this information.
+Restricting this type of biodata only to
+a certain group would be wrong. Therefore there is need for open services for biological information, so that the research
+results are available to universities, research institutes and the pharmaceutical industry when they are needed. One
+of these data services is the European
+Genome-Phenome Archive EGA, which
+is a part of the European ELIXIR research
+infrastructure. EGA protects biological information on the old continent. EGA stores vast amounts of biomedical data material about humans and distributes the data
+based on licensing. Universities, research
+institutes as well as companies and public
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+administration can save data into this global European service. The service has been
+much used, for example, in Nordic public
+health care for publishing long time series
+and research data regarding the whole population (gene pool).
+During the following decades, utilising
+data collected from humans will be a part
+of society. Enlightened citizens will know
+how to demand for new kinds of health
+services. The private services sector in the
+field may grow quickly. However, we need
+international data sources and standards
+on which the small and medium sectors
+can build on and that guarantee the quality
+of the interpretations of the measurement
+data. The correlations between data sources collecting information about genetic,
+molecular biological and lifestyle data has
+only just begun.
+Tommi Nyrönen
+Tommi Nyrönen is a biochemist and the Director
+of the Finnish unit of the European infrastructure
+for biological information ELIXIR. He works at the
+IT Center for Science CSC.
+
+FURTHER INFORMATION:
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the biological sector. It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common
+infrastructure for biological information.
+CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

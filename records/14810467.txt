@@ -1,194 +1,369 @@
 Miksi jotkut sairastuvat vaikeaan koronavirustautiin?
-Koronavirus ei ole kadonnut maailmasta ja voi muuntautua jälleen vaaralliseksi. THL:n tutkimus-
-professori Markus Perola selvittää ryhmänsä kanssa rekisteri- ja genomitietojen perusteella, mitkä
+Koronavirus ei ole kadonnut maailmasta ja voi muuntautua jälleen vaaralliseksi. THL:n tutkimusprofessori Markus Perola selvittää ryhmänsä kanssa rekisteri- ja genomitietojen perusteella, mitkä
 tekijät vaikuttavat siihen, että osa väestöstä sairastuu vaikeaan koronaan ja joutuu sairaalahoitoon.
 Tutkimus vaatii paljon laskentaa ja sensitiivisen datan käsittelyä.
 
+Loppuvuonna 2019 ilmaantunut COVID
+19-virus aiheutti pandemian, joka järkytti
+koko maailmaa. Tauti oli hengenvaarallinen
+iäkkäille. Maaliskuussa 2021 mennessä tautiin oli kuollut 2,5 miljoonaa ihmistä noin
+15 kuukauden aikana. Maailmanlaajuinen
+kriisi vaikutti niin talouteen kuin terveydenhuoltoon.
+”Pandemioita tulee, koska väkiluku kasvaa ja asumme tiiviimmin ja lähempänä tuotantoeläimiä. Samalla luonnon monimuotoisuus vähenee ja syömme yksipuolisemmin.
+Maapallo on oikeastaan petrimalja, jossa
+kasvatetaan pandemioita,” sanoo Markus
+Perola.
 
+Koska uusia muotoja viruksesta voi ilmetä, on tärkeää ymmärtää viruksen toimintaa
+ja miten sitä vastaan voidaan taistella. Esimerkiksi COVID-19 Host Genetics Initiativeprojektissa tutkijat ympäri maailmaa yhdistivät voimansa kerätäkseen tietoa koronavirustartunnan piirteistä.
+Tarkoituksena on tunnistaa yksilöt, joilla on suuri riski saada vakava tauti. Projektin tuloksena löytyi yli 50 perimän aluetta,
+joissa voi olla COVID-19 -taudille altistavia
+geenejä. Osa näistä altistaa myös erityisen
+vaikealle tautimuodolle.
+”Näitä tietoja hyödynnetään THL:n omassa tutkimuksessa, jossa selvitetään, miksi
 
+jotkut koronaan sairastuneista joutuvat sairaalaan. Yksi syy voi löytyä geeneistä,” sanoo
+Markus Perola.
+Perolan johtamassa tutkimuksessa kerätään dataa yli 3 000 henkilöstä, jotka ovat
+joutuneet sairaalahoitoon tai lievemmissä
+taudin muodoissa hakeutuneet koronavirustestiin. Tutkimuksessa käytetään rekisteritietoja. Näytteiden keräys tehdään yhteistyössä
+biopankkien kanssa. Verinäytteistä tutkitaan
+muita samanaikaisia tartuntatauteja, tulehduksen vakavuusastetta sekä muita elimistön
+tasapainosta kertovia arvoja.
+”Kun aina puhutaan eri riskiryhmistä, unohdetaan se, että iso osa koronaan sairastuneista
 
-Loppuvuonna 2019 ilmaantunut COVID                 Koska uusia muotoja viruksesta voi ilme-    jotkut koronaan sairastuneista joutuvat sai-
-19-virus aiheutti pandemian, joka järkytti    tä, on tärkeää ymmärtää viruksen toimintaa       raalaan. Yksi syy voi löytyä geeneistä,” sanoo
-koko maailmaa. Tauti oli hengenvaarallinen    ja miten sitä vastaan voidaan taistella. Esi-    Markus Perola.
-iäkkäille. Maaliskuussa 2021 mennessä tau-    merkiksi COVID-19 Host Genetics Initiative-          Perolan johtamassa tutkimuksessa ke-
-tiin oli kuollut 2,5 miljoonaa ihmistä noin   projektissa tutkijat ympäri maailmaa yhdis-      rätään dataa yli 3 000 henkilöstä, jotka ovat
-15 kuukauden aikana. Maailmanlaajuinen        tivät voimansa kerätäkseen tietoa korona-        joutuneet sairaalahoitoon tai lievemmissä
-kriisi vaikutti niin talouteen kuin tervey-   virustartunnan piirteistä.                       taudin muodoissa hakeutuneet koronavirus-
-denhuoltoon.                                       Tarkoituksena on tunnistaa yksilöt, joil-   testiin. Tutkimuksessa käytetään rekisteritie-
-    ”Pandemioita tulee, koska väkiluku kas-   la on suuri riski saada vakava tauti. Projek-    toja. Näytteiden keräys tehdään yhteistyössä
-vaa ja asumme tiiviimmin ja lähempänä tuo-    tin tuloksena löytyi yli 50 perimän aluetta,     biopankkien kanssa. Verinäytteistä tutkitaan
-tantoeläimiä. Samalla luonnon monimuotoi-     joissa voi olla COVID-19 -taudille altistavia    muita samanaikaisia tartuntatauteja, tuleh-
-suus vähenee ja syömme yksipuolisemmin.       geenejä. Osa näistä altistaa myös erityisen      duksen vakavuusastetta sekä muita elimistön
-Maapallo on oikeastaan petrimalja, jossa      vaikealle tautimuodolle.                         tasapainosta kertovia arvoja.
-kasvatetaan pandemioita,” sanoo Markus             ”Näitä tietoja hyödynnetään THL:n omas-         ”Kun aina puhutaan eri riskiryhmistä, unoh-
-Perola.                                       sa tutkimuksessa, jossa selvitetään, miksi       detaan se, että iso osa koronaan sairastuneista
-riskiryhmäläisistä ei joudu teho-osastolle tai        Miksi kansallisten terveysvariaatioiden      populaatioista saada. Ne voivat avata ihan uu-
-kuole siihen. Esimerkiksi kuolleisuus koro-      ymmärtäminen on tärkeää kansakunnan               sia syitä ja teitä tautien ymmärtämiselle. Oli-
-naan yli 80-vuotiaissa on kymmenen pro-          terveydenhuollolle?                               siko tähän lääke vai pitääkö kehittää lääke?”
-sentin luokkaa, mutta kymmenet prosentit              ”Jos emme tunne suomalaisia erityispiir-
-eivät myöskään kuole. Eli mikä on näiden         teitä, ei kukaan muukaan niitä tutki. Hyvänä      Suomi on mallimaa rekisteridatan
-ryhmien ero? Entä miksi jotkut hyvin ylipai-     esimerkkinä on suomalaisen tautiperimän           hyödyntämisessä
-noiset ihmiset joutuvat teho-osastolle, mutta    taudit, joita on nelisenkymmentä tänne kon-       Suomi on rekisteridatassa Perolan mukaan
-toiset eivät? Toiveeni on, että löydettäisiin    sentroitunutta harvinaista sairautta. Geeni-      maa, josta katsotaan mallia. Näin tapahtui
-riskiryhmät, joita voitaisiin parhaiten suo-     tutkimuksessa tehdään vankkaa kansainvä-          esimerkiksi Euroopan terveysdata-avaruu-
-jata rokotuksin.”                                listä yhteistyötä geenien tunnistamisessa ja      den EHDS:n luomisessa. Rekisteridataa on
-                                                 geenien toiminnan selvittämisessä. Mutta          kerätty vuosikymmeniä. Esimerkiksi syöpä-
-Geeni-ja rekisteridatan                          sen tuomisen kliiniseen todellisuuteen te-        rekisteri pystytettiin jo 1950-luvulla.
-yhdistäminen                                     kevät suomalaiset.”                                   ”Meillä on laajasti dataa rekistereissä,
-Perolan mukaan genetiikan ja rekisteridatan           Suomi on geneettinen isolaatti, koska se     esimerkiksi Kanta. Siinä ovat omat terveys-
-yhdistäminen antaa lisävalaistusta asiaan.       on historiallisesti kasvanut vähän erillään       tiedot ja reseptit tallennettu. Vastaavanlaista
-Isojen datamäärien analysoinnista Perolal-       muista Euroopan maista. Meillä on oma pe-         ei ole monessa maassa. Esimerkiksi niin että
-la on poikkeuksellisen kiinnostavia tutki-       rimän muotomme, jota on tutkimuksellisesti        kaikki laboratoriotiedot olisivat saatavissa
-mustuloksia. Tero Hiekkalinnan ja Joseph         helppo lähestyä eri tavalla. Täältä löytyy sel-   niin kuin meillä nykyään on. Meillä on mah-
-Terwilligerin kanssa hän teki simulaation,       laista biologiaa, mitä ei muusta väestöstä        dollisuus saada tutkijoiden käyttöön koko
-jossa testattiin miljoonan ihmisen genomin       löydy. Täältä on löytynyt toistasataa suoma-      populaation data eri tietojärjestelmistä tai
-data-aineiston hyödyntämistä. Aineistossa        laista tauteihin vaikuttavaa varianttia, joita    hallintorakenteista huolimatta.”
-oli myös kliinistä fenotyyppidataa. CSC:n su-    ei muissa väestöissä näy.                             Perola ottaa esimerkiksi yhden tutki-
-pertietokoneella analysoitiin anonymisoitua           Perolan mukaan suomalainen väestö on         muksensa. Siinä selvitettiin rekisteridatan
-dataa, jossa oli genomidatan lisäksi tieto-      tavallaan maailman suurin isolaatti.              perusteella, mikä erotti Suomessa niitä ih-
-ja terveydestä, sukulaisuussuhteista, iästä,          ”Meillä on tilastollista voimaa enemmän      misiä, jotka ottivat ensimmäisen koronaro-
-sukupuolesta. Tämä testi tuotti arvokasta        löytää näitä variantteja verrattuna muihin        kotteen niistä, jotka kieltäytyivät.
-uutta tietoa, miten suuria datamääriä voi-       eristyksissä oleviin populaatioihin, kuten Is-        ”Haluttiin löytää niitä ilmiöitä, jotka
-taisiin tulevaisuudessa hyödyntää julkisessa     lantiin. Harvinaiset geenivariantit tuovat uut-   kuvaavat niitä vajaata 20% suomalaista,
-terveydenhoidossa.                               ta tietoa tautien biologioista mitä ei muista     jotka eivät ottaneet ensimmäistä rokotetta.
-Tarkastelimme perhesuhteita ja sosioeko-              ”Rekisteridatan perusteella seurattiin                 Markus Perola käyttää tutkimuksissaan
-nomisia muuttujia: onko palkkatyössä vai          niitä perheitä, joiden lapsi oli RS-viruksen          geeni-ja rekisteridataa.
-ei, asuinpaikan sijainti ja äidinkieli. Datasta   saatuaan joutunut sairaalaan. Tutkimuk-                    ”Infrastruktuurin merkitys on tärkeä.
-pystyi tieteellisesti perustelemaan, että vies-   sessa löydettiin sosioekonomiseen statuk-             Tutkimus tarvitsee sellaisia organisaatioi-
-ti rokotteista ei tavoittanut maahanmuut-         seen, vanhempien päihteiden käyttöön ja               ta, kuten CSC, joka mahdollistaa analyysien
-tajia ajoissa ja että oli sellaisia henkilöitä,   lapsen synnynnäisiin ominaisuuksiin liit-             teon. On ihan sama onko tutkija astronomi
-joilla ei ollut resursseja hankkia itse tietoa    tyvää dataa.”                                         tai geenitieteilijä: molemmat käyttävät sa-
-rokotuksesta.”                                        Perolan mukaan tämä oli arvokasta tie-            maa infraa. Infrastruktuurille on aina vaikea
-     Toinen asia, mitä tutkittiin oli RS-viruk-   toa, joka saatiin tekoälyä käyttämällä. Ko-           saada rahaa kun säätiöt eivät niitä rahoita
-sen aiheuttamaa infektiota alle 1-vuotiailla.     neelle syötettiin rekisteridata ja opetet-            vaan olettavat, että valtio maksaa. Valtio
-RS-virus (respiratory syncytial virus, RSV) on    tiin tunnistamaan tietyt piirteet datajou-            taas sanoo, että hankkikaa rahoitus ulko-
-RNA-virus, joka aiheuttaa maailmanlaajui-         kosta.                                                puolelta. Infran tukeminen on välttämä-
-sesti miljoonia hengitystieinfektioita vuo-           ”Tätä ei voitu tehdä muilla kuin CSC:n            töntä, jotta voidaan tehdä huipputiedettä
-sittain. Se on erityisen merkittävä pienten       sensitiivisen datan palveluilla ja superlas-          Suomessa.”
-lasten infektioiden aiheuttaja.                   kentaympäristössä.”                                                         13.4.2023 | Ari Turunen
+riskiryhmäläisistä ei joudu teho-osastolle tai
+kuole siihen. Esimerkiksi kuolleisuus koronaan yli 80-vuotiaissa on kymmenen prosentin luokkaa, mutta kymmenet prosentit
+eivät myöskään kuole. Eli mikä on näiden
+ryhmien ero? Entä miksi jotkut hyvin ylipainoiset ihmiset joutuvat teho-osastolle, mutta
+toiset eivät? Toiveeni on, että löydettäisiin
+riskiryhmät, joita voitaisiin parhaiten suojata rokotuksin.”
 
+Geeni-ja rekisteridatan
+yhdistäminen
+Perolan mukaan genetiikan ja rekisteridatan
+yhdistäminen antaa lisävalaistusta asiaan.
+Isojen datamäärien analysoinnista Perolalla on poikkeuksellisen kiinnostavia tutkimustuloksia. Tero Hiekkalinnan ja Joseph
+Terwilligerin kanssa hän teki simulaation,
+jossa testattiin miljoonan ihmisen genomin
+data-aineiston hyödyntämistä. Aineistossa
+oli myös kliinistä fenotyyppidataa. CSC:n supertietokoneella analysoitiin anonymisoitua
+dataa, jossa oli genomidatan lisäksi tietoja terveydestä, sukulaisuussuhteista, iästä,
+sukupuolesta. Tämä testi tuotti arvokasta
+uutta tietoa, miten suuria datamääriä voitaisiin tulevaisuudessa hyödyntää julkisessa
+terveydenhoidossa.
 
+Miksi kansallisten terveysvariaatioiden
+ymmärtäminen on tärkeää kansakunnan
+terveydenhuollolle?
+”Jos emme tunne suomalaisia erityispiirteitä, ei kukaan muukaan niitä tutki. Hyvänä
+esimerkkinä on suomalaisen tautiperimän
+taudit, joita on nelisenkymmentä tänne konsentroitunutta harvinaista sairautta. Geenitutkimuksessa tehdään vankkaa kansainvälistä yhteistyötä geenien tunnistamisessa ja
+geenien toiminnan selvittämisessä. Mutta
+sen tuomisen kliiniseen todellisuuteen tekevät suomalaiset.”
+Suomi on geneettinen isolaatti, koska se
+on historiallisesti kasvanut vähän erillään
+muista Euroopan maista. Meillä on oma perimän muotomme, jota on tutkimuksellisesti
+helppo lähestyä eri tavalla. Täältä löytyy sellaista biologiaa, mitä ei muusta väestöstä
+löydy. Täältä on löytynyt toistasataa suomalaista tauteihin vaikuttavaa varianttia, joita
+ei muissa väestöissä näy.
+Perolan mukaan suomalainen väestö on
+tavallaan maailman suurin isolaatti.
+”Meillä on tilastollista voimaa enemmän
+löytää näitä variantteja verrattuna muihin
+eristyksissä oleviin populaatioihin, kuten Islantiin. Harvinaiset geenivariantit tuovat uutta tietoa tautien biologioista mitä ei muista
 
-                                                                   LISÄTIETOJA:
+populaatioista saada. Ne voivat avata ihan uusia syitä ja teitä tautien ymmärtämiselle. Olisiko tähän lääke vai pitääkö kehittää lääke?”
 
-CSC SD-connect                                        CSC – Tieteen tietotekniikan keskus Oy             ELIXIR
-https://docs.csc.fi/data/sensitive-data/sd_connect/   on valtion omistama, opetus- ja kulttuuriminis-    rakentaa infrastruktuurin bioalan tutkimuksen
-                                                      teriön hallinnoima, voittoa tavoittelematon        tueksi. Se yhdistää 21 Euroopan maan ja Euroo-
-Terveyden ja hyvinvoinnin laitos THL                  osakeyhtiö. CSC ylläpitää ja kehittää valtion      pan molekyylibiologian laboratorion EMBL:n
-https://thl.fi/fi/                                    omistamaa keskitettyä tietotekniikkainfrastruk-    johtavat organisaatiot yhteiseksi biologisen in-
-                                                      tuuria.                                            formaation infrastruktuuriksi. Sen Suomen kes-
-                                                      http://www.csc.fi                                  kus on CSC – Tieteen tietotekniikan keskus Oy.
-                                                      https://research.csc.fi/cloud-computing            http://www.elixir-finland.org
-                                                                                                         http://www.elixir-europe.org
+Suomi on mallimaa rekisteridatan
+hyödyntämisessä
+Suomi on rekisteridatassa Perolan mukaan
+maa, josta katsotaan mallia. Näin tapahtui
+esimerkiksi Euroopan terveysdata-avaruuden EHDS:n luomisessa. Rekisteridataa on
+kerätty vuosikymmeniä. Esimerkiksi syöpärekisteri pystytettiin jo 1950-luvulla.
+”Meillä on laajasti dataa rekistereissä,
+esimerkiksi Kanta. Siinä ovat omat terveystiedot ja reseptit tallennettu. Vastaavanlaista
+ei ole monessa maassa. Esimerkiksi niin että
+kaikki laboratoriotiedot olisivat saatavissa
+niin kuin meillä nykyään on. Meillä on mahdollisuus saada tutkijoiden käyttöön koko
+populaation data eri tietojärjestelmistä tai
+hallintorakenteista huolimatta.”
+Perola ottaa esimerkiksi yhden tutkimuksensa. Siinä selvitettiin rekisteridatan
+perusteella, mikä erotti Suomessa niitä ihmisiä, jotka ottivat ensimmäisen koronarokotteen niistä, jotka kieltäytyivät.
+”Haluttiin löytää niitä ilmiöitä, jotka
+kuvaavat niitä vajaata 20% suomalaista,
+jotka eivät ottaneet ensimmäistä rokotetta.
 
+Tarkastelimme perhesuhteita ja sosioekonomisia muuttujia: onko palkkatyössä vai
+ei, asuinpaikan sijainti ja äidinkieli. Datasta
+pystyi tieteellisesti perustelemaan, että viesti rokotteista ei tavoittanut maahanmuuttajia ajoissa ja että oli sellaisia henkilöitä,
+joilla ei ollut resursseja hankkia itse tietoa
+rokotuksesta.”
+Toinen asia, mitä tutkittiin oli RS-viruksen aiheuttamaa infektiota alle 1-vuotiailla.
+RS-virus (respiratory syncytial virus, RSV) on
+RNA-virus, joka aiheuttaa maailmanlaajuisesti miljoonia hengitystieinfektioita vuosittain. Se on erityisen merkittävä pienten
+lasten infektioiden aiheuttaja.
 
+”Rekisteridatan perusteella seurattiin
+niitä perheitä, joiden lapsi oli RS-viruksen
+saatuaan joutunut sairaalaan. Tutkimuksessa löydettiin sosioekonomiseen statukseen, vanhempien päihteiden käyttöön ja
+lapsen synnynnäisiin ominaisuuksiin liittyvää dataa.”
+Perolan mukaan tämä oli arvokasta tietoa, joka saatiin tekoälyä käyttämällä. Koneelle syötettiin rekisteridata ja opetettiin tunnistamaan tietyt piirteet datajoukosta.
+”Tätä ei voitu tehdä muilla kuin CSC:n
+sensitiivisen datan palveluilla ja superlaskentaympäristössä.”
 
+Markus Perola käyttää tutkimuksissaan
+geeni-ja rekisteridataa.
+”Infrastruktuurin merkitys on tärkeä.
+Tutkimus tarvitsee sellaisia organisaatioita, kuten CSC, joka mahdollistaa analyysien
+teon. On ihan sama onko tutkija astronomi
+tai geenitieteilijä: molemmat käyttävät samaa infraa. Infrastruktuurille on aina vaikea
+saada rahaa kun säätiöt eivät niitä rahoita
+vaan olettavat, että valtio maksaa. Valtio
+taas sanoo, että hankkikaa rahoitus ulkopuolelta. Infran tukeminen on välttämätöntä, jotta voidaan tehdä huipputiedettä
+Suomessa.”
+13.4.2023 | Ari Turunen
 
-SUOMEN ELIXIR                                                         ELIXIR PÄÄMAJA
-Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi                       EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland               www.elixir-europe.org
+LISÄTIETOJA:
+CSC SD-connect
+https://docs.csc.fi/data/sensitive-data/sd_connect/
+Terveyden ja hyvinvoinnin laitos THL
+https://thl.fi/fi/
 
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon
+osakeyhtiö. CSC ylläpitää ja kehittää valtion
+omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 
 
 Why do some get the severe form of COVID-19?
 The pandemic may be over, but the COVID-19 virus, or coronavirus, has certainly not disappeared,
 and could mutate into a dangerous form again. Research professor Markus Perola of the Finnish
-Institute for Health and Welfare (THL) and his team are using registry and genomic data to deter-
-mine which factors contribute to the risk of some people developing severe coronavirus requiring
+Institute for Health and Welfare (THL) and his team are using registry and genomic data to determine which factors contribute to the risk of some people developing severe coronavirus requiring
 hospitalisation. The research requires a large amount of computing and processing of sensitive data.
 
+The emergence of the COVID-19 virus in late
+2019 caused a pandemic that shocked the
+world. The disease was life-threatening for
+elderly people. By March 2021 – in a period of about 15 months – around 2.5 million
+people worldwide had died from the disease.
+The global crisis affected both the global
+economy and the health sector.
+“Pandemics come about because of population growth and because we are living
+closer to farm animals. At the same time, biodiversity is declining and we have a narrower diet. The globe is essentially a petri dish
+in which pandemics are bred,” Perola says.
+Because new forms of the COVID-19
+virus can emerge, it’s crucial to understand
 
+how the virus works and how to fight it. The
+COVID-19 Host Genetics Initiative project,
+among others, brought together researchers from around the world to gather information on the characteristics of coronavirus
+infection.
+The aim is to identify individuals with a
+high risk of developing the serious form of
+the disease. As a result of the project, more
+than 50 genomic regions were identified
+that may contain genes that predispose a
+person to COVID-19. Some of these also
+predispose a person to a particularly severe
+form of the disease.
+“This information will be used in THL’s
+own study to find out why some people who
 
+contract coronavirus end up in hospital. One
+reason may be found in genes.”
+The study led by Perola involves collecting data on more than 3,000 people who
+were hospitalised with the virus, or, in milder
+cases, sought coronavirus testing. The survey uses registry data. Sample collection is
+carried out in collaboration with biobanks.
+Blood samples are tested for other co-infectious diseases, the severity of the inflammation, and other values that indicate the
+biological balance of the body.
+“There is always talk of different risk
+groups, but we forget that a large proportion
+of people at risk of the coronavirus either do
+not end up in intensive care or do not die of
 
-The emergence of the COVID-19 virus in late      how the virus works and how to fight it. The    contract coronavirus end up in hospital. One
-2019 caused a pandemic that shocked the          COVID-19 Host Genetics Initiative project,      reason may be found in genes.”
-world. The disease was life-threatening for      among others, brought together research-            The study led by Perola involves collect-
-elderly people. By March 2021 – in a peri-       ers from around the world to gather infor-      ing data on more than 3,000 people who
-od of about 15 months – around 2.5 million       mation on the characteristics of coronavirus    were hospitalised with the virus, or, in milder
-people worldwide had died from the disease.      infection.                                      cases, sought coronavirus testing. The sur-
-The global crisis affected both the global           The aim is to identify individuals with a   vey uses registry data. Sample collection is
-economy and the health sector.                   high risk of developing the serious form of     carried out in collaboration with biobanks.
-    “Pandemics come about because of pop-        the disease. As a result of the project, more   Blood samples are tested for other co-in-
-ulation growth and because we are living         than 50 genomic regions were identified         fectious diseases, the severity of the inflam-
-closer to farm animals. At the same time, bi-    that may contain genes that predispose a        mation, and other values that indicate the
-odiversity is declining and we have a narrow-    person to COVID-19. Some of these also          biological balance of the body.
-er diet. The globe is essentially a petri dish   predispose a person to a particularly severe        “There is always talk of different risk
-in which pandemics are bred,” Perola says.       form of the disease.                            groups, but we forget that a large proportion
-    Because new forms of the COVID-19                “This information will be used in THL’s     of people at risk of the coronavirus either do
-virus can emerge, it’s crucial to understand     own study to find out why some people who       not end up in intensive care or do not die of
-the disease. For example, the mortality rate           “If we don’t know what’s specific to Finns,   tion of Iceland. Rare gene variants offer new
-for people over the age of 80 is around 10        no one else will research this. A good ex-         insights into disease biology that are not
-per cent, but several times that number do        ample is the diseases of the Finnish disease       available from other populations. They can
-not die. So what is the difference between        heritage, of which there are about forty rare      open up whole new ways of understanding
-these groups? And why do some very over-          diseases that are concentrated in Finland.         diseases. Is there already a cure for a given
-weight people end up in intensive care with       There is intensive international collabora-        disease, or do we need to develop one?”
-the coronavirus, but not others? Our aim          tion in gene research to identify these genes
-is to find the groups at risk to benefit from     and understand how they work. But it is re-        A model country for registry
-vaccination the most.”                            searchers in Finland who are making it a           data use
-                                                  clinical reality.”                                 According to Perola, Finland is the country
-Combining genetic and                                  Finland is a genetic isolate – a popula-      that others look to when it comes to the
-registry data                                     tion with minimal genetic mixing due to ge-        use of registry data. This was the case, for
-According to Perola, combining genetics and       ographical isolation or similar mechanisms         instance, with the creation of the European
-registry data will shed further light on these    – because it has historically developed in a       Health Data Space (EHDS). Registry data
-questions. Perola’s team has amassed some         somewhat isolated way from other Euro-             has been collected in Finland for decades.
-exceptionally interesting research results from   pean countries. The Finnish population has         For example, a cancer registry was set up
-analysing large amounts of data. Working          its own form of inheritance, which – from a        as early as the 1950s.
-with Tero Hiekkalinna and Joseph Terwilliger,     research point of view – is easy to approach            “We have extensive data in registries, for
-Perola ran a simulation to test the use of da-    differently from others. Some of the biolog-       example the Kanta Services, which stores
-ta from a million human genomes. The data         ical characteristics found in Finland are not      people’s health data and prescriptions. Not
-also included clinical phenotype data. The        found anywhere else in the world. Several          many countries have a similar situation – for
-anonymised data was analysed by a super-          hundred disease variants that are not seen         example, there are not many countries where
-computer at the Finnish ELIXIR Node, CSC          in other populations have been found here          all laboratory data is available as it is in Fin-
-– IT Center for Science, including not only       – in other words, they are uniquely Finnish        land today. We have access to data from the
-genomic data but also information on health,      disease variants.                                  entire population, regardless of the differ-
-family relationships, age and gender. This test        According to Perola, the Finnish popu-        ent data systems or governance structures.”
-yielded valuable new insights into how big data   lation is, in a way, the largest genetic isolate        Perola gives the example of one of his
-could be used in public health in the future.     in the world.                                      previous studies, which involved using regis-
-    Why is understanding national health               “We have the statistical power to find        try data to find out what distinguished peo-
-variations important for the country’s            more of these variants compared to other           ple in Finland who took the first coronavirus
-healthcare?                                       isolated populations, such as the popula-          vaccine from those who refused it.
-    “We wanted to determine the factors            virus that causes millions of respiratory in-           Perola uses genetic and registry data in
-that describe the proportion of the Finn-          fections worldwide every year. It is a major       his research.
-ish population – almost 20 per cent – who          cause of infections in young children.                  “Research infrastructure is important.
-did not take the first vaccine. We looked              “The registry data was used to follow          Research needs organisations such as the
-at family relationships and socioeconomic          families whose child had been hospitalised         CSC to enable analysis. It doesn’t matter
-variables: whether the person was in paid          after contracting RSV. The study used da-          whether the scientist is an astronomer or
-employment, their area of residence and            ta related to socioeconomic status, use of         a geneticist – they both use the same infra-
-native language. The data allowed us to            intoxicants by the child’s parents, and the        structure. It’s always difficult to get money
-scientifically justify that the message about      child’s birth characteristics.”                    for infrastructure when foundations don’t
-vaccines did not reach migrants in time, and           According to Perola, this was highly val-      fund it but instead just assume that the state
-that there were people who did not have            uable information that was obtained using          will pay. But the state says, ‘Get outside find-
-the resources to find out about vaccination        artificial intelligence. The computer was fed      ing,’ so we’re in a catch-22 situation. Sup-
-themselves.”                                       registry data and taught to identify certain       porting research infrastructure is essential
-    Another thing that was studied was res-        features in the dataset.                           to ensuring research excellence in science
-piratory syncytial virus (RSV) infection in            “This could not be done with anything          in Finland.”
-children under the age of 1. Respiratory syn-      other than CSC’s sensitive data services and                             13.4.2023 | Ari Turunen
-cytial virus (RSV) is a ribonucleic acid (RNA)     supercomputing environment.”
+the disease. For example, the mortality rate
+for people over the age of 80 is around 10
+per cent, but several times that number do
+not die. So what is the difference between
+these groups? And why do some very overweight people end up in intensive care with
+the coronavirus, but not others? Our aim
+is to find the groups at risk to benefit from
+vaccination the most.”
 
+Combining genetic and
+registry data
+According to Perola, combining genetics and
+registry data will shed further light on these
+questions. Perola’s team has amassed some
+exceptionally interesting research results from
+analysing large amounts of data. Working
+with Tero Hiekkalinna and Joseph Terwilliger,
+Perola ran a simulation to test the use of data from a million human genomes. The data
+also included clinical phenotype data. The
+anonymised data was analysed by a supercomputer at the Finnish ELIXIR Node, CSC
+– IT Center for Science, including not only
+genomic data but also information on health,
+family relationships, age and gender. This test
+yielded valuable new insights into how big data
+could be used in public health in the future.
+Why is understanding national health
+variations important for the country’s
+healthcare?
 
-                                                             MORE INFORMATION:
-CSC SD-connect                             CSC – IT Center for Science                           ELIXIR
-https://docs.csc.fi/data/sensitive-data/   is a non-profit, state-owned company administered     builds infrastructure in support of the biological sector.
-sd_connect/                                by the Ministry of Education and Culture. CSC main-   It brings together the leading organisations of 21 Euro-
-                                           tains and develops the state-owned, centralised IT    pean countries and the EMBL European Molecular
-                                           infrastructure.                                       Biology Laboratory to form a common infrastructure
+“If we don’t know what’s specific to Finns,
+no one else will research this. A good example is the diseases of the Finnish disease
+heritage, of which there are about forty rare
+diseases that are concentrated in Finland.
+There is intensive international collaboration in gene research to identify these genes
+and understand how they work. But it is researchers in Finland who are making it a
+clinical reality.”
+Finland is a genetic isolate – a population with minimal genetic mixing due to geographical isolation or similar mechanisms
+– because it has historically developed in a
+somewhat isolated way from other European countries. The Finnish population has
+its own form of inheritance, which – from a
+research point of view – is easy to approach
+differently from others. Some of the biological characteristics found in Finland are not
+found anywhere else in the world. Several
+hundred disease variants that are not seen
+in other populations have been found here
+– in other words, they are uniquely Finnish
+disease variants.
+According to Perola, the Finnish population is, in a way, the largest genetic isolate
+in the world.
+“We have the statistical power to find
+more of these variants compared to other
+isolated populations, such as the popula-
+
+tion of Iceland. Rare gene variants offer new
+insights into disease biology that are not
+available from other populations. They can
+open up whole new ways of understanding
+diseases. Is there already a cure for a given
+disease, or do we need to develop one?”
+
+A model country for registry
+data use
+According to Perola, Finland is the country
+that others look to when it comes to the
+use of registry data. This was the case, for
+instance, with the creation of the European
+Health Data Space (EHDS). Registry data
+has been collected in Finland for decades.
+For example, a cancer registry was set up
+as early as the 1950s.
+“We have extensive data in registries, for
+example the Kanta Services, which stores
+people’s health data and prescriptions. Not
+many countries have a similar situation – for
+example, there are not many countries where
+all laboratory data is available as it is in Finland today. We have access to data from the
+entire population, regardless of the different data systems or governance structures.”
+Perola gives the example of one of his
+previous studies, which involved using registry data to find out what distinguished people in Finland who took the first coronavirus
+vaccine from those who refused it.
+
+“We wanted to determine the factors
+that describe the proportion of the Finnish population – almost 20 per cent – who
+did not take the first vaccine. We looked
+at family relationships and socioeconomic
+variables: whether the person was in paid
+employment, their area of residence and
+native language. The data allowed us to
+scientifically justify that the message about
+vaccines did not reach migrants in time, and
+that there were people who did not have
+the resources to find out about vaccination
+themselves.”
+Another thing that was studied was respiratory syncytial virus (RSV) infection in
+children under the age of 1. Respiratory syncytial virus (RSV) is a ribonucleic acid (RNA)
+
+virus that causes millions of respiratory infections worldwide every year. It is a major
+cause of infections in young children.
+“The registry data was used to follow
+families whose child had been hospitalised
+after contracting RSV. The study used data related to socioeconomic status, use of
+intoxicants by the child’s parents, and the
+child’s birth characteristics.”
+According to Perola, this was highly valuable information that was obtained using
+artificial intelligence. The computer was fed
+registry data and taught to identify certain
+features in the dataset.
+“This could not be done with anything
+other than CSC’s sensitive data services and
+supercomputing environment.”
+
+Perola uses genetic and registry data in
+his research.
+“Research infrastructure is important.
+Research needs organisations such as the
+CSC to enable analysis. It doesn’t matter
+whether the scientist is an astronomer or
+a geneticist – they both use the same infrastructure. It’s always difficult to get money
+for infrastructure when foundations don’t
+fund it but instead just assume that the state
+will pay. But the state says, ‘Get outside finding,’ so we’re in a catch-22 situation. Supporting research infrastructure is essential
+to ensuring research excellence in science
+in Finland.”
+13.4.2023 | Ari Turunen
+
+MORE INFORMATION:
+CSC SD-connect
+https://docs.csc.fi/data/sensitive-data/
+sd_connect/
 Finnish Institute for Health and
-                                           http://www.csc.fi                                     for biological information. CSC – IT Center for Science
 Welfare THL
-                                           https://research.csc.fi/cloud-computing               is the Finnish centre within this infrastructure.
 https:/thl.fi/web/thlfi-en
-                                                                                                 http://www.elixir-finland.org
-                                                                                                 http://www.elixir-europe.org
 
+CSC – IT Center for Science
+is a non-profit, state-owned company administered
+by the Ministry of Education and Culture. CSC maintains and develops the state-owned, centralised IT
+infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
 
-
-
-ELIXIR FINLAND                                                        ELIXIR HEAD OFFICE
-Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi                    EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland               www.elixir-europe.org
-
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 

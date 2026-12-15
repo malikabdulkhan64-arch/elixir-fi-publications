@@ -1,0 +1,475 @@
+Tekoäly etsii sopivan lääkeaineen geenidatasta ja
+syöpäsolunäytteistä
+iCAN-PEDI on yksi laajan iCAN-tutkimushankkeen osa, jossa tutkitaan syöpään sairastuneiden lasten
+lääkehoitoja ja lääkevasteita. Tutkimuksessa yhdistetään potilaiden syövän geneettinen ja proteiinitason
+tieto heistä saatujen syöpäsolujen lääkeainevasteisiin. iCAN-hankkeissa on mahdollista hyödyntää datan
+tarkastelussa myös tekoälymalleja. Tavoitteena on myös toimittaa mahdollisesti hoitoon vaikuttavia löydöksiä takaisin lääkäreille. Näin voidaan tehostaa yksilöllistä syövän hoitoa.
+
+Solu- ja molekyylibiologian dosentti FT Vilja
+Pietiäinen Suomen molekyylilääketieteen
+instituutista (FIMM) johtaa iCAN-PEDI-projektia yhdessä HUS:n Uuden lastensairaalan
+dosentti Minna Koskenvuon kanssa. Projektiin osallistuu Uuden lastensairaalan ja
+Turun yliopistollisen sairaalan lääkäreitä
+(HUS) sekä Helsingin yliopiston tutkijoita.
+Pietiäinen haluaa kehittää entistä yksilöllisempiä lääkehoitoja.
+”Lasten syöpähoito on jo lääketieteellisesti yksilön huomioivaa, mutta lasten kasvainten tutkiminen molekyylitasolla voi auttaa tehokkaampien lääkkeiden löytämistä
+juuri tietynlaiseen syöpään. Lasten kiinteät
+kasvaimet ovat heterogeenisiä, osaksi harvinaisia ja vaikeasti diagnosoitavia patologian
+perusteella. Lastensyövissä on vähemmän
+geneettisiä muutoksia, ja siksi ne vaativat
+enemmän erilaista molekyylitason dataa
+
+diagnoosiin. Diagnoosi puolestaan vaikuttaa siihen, minkälainen hoitolinja valitaan.”
+Pietiäisen mukaan keräämällä runsaasti
+dataa yksittäisistä potilaista ymmärretään
+paljon paremmin tautien diagnostiikkaa ja
+löydetään uusia tapoja luokitella syöpäsairauksia. Aletaan myös hahmottaa, kuinka
+paljon vaihtelua on jopa hyvin tunnettujen
+syöpäsairauksien sisällä.
+”Me haluamme paremmin ymmärtää,
+minkä takia tietyn potilaan syöpä reagoi
+tietyllä tavalla lääkkeisiin. Näin voidaan
+kehittää parempia ja yksilöllisempiä tapoja
+valita hoito tietyille potilaille.”
+Hän yhdistää yhdessä ryhmänsä kanssa potilaan syövän molekyylitason dataa
+kunkin potilaan henkilökohtaisiin syöpäsolumalleihin. Eksomisekvensoinnilla tutkitaan yhdellä kertaa n. 20 000 geenin sisältämä tieto. Transkriptomiikassa tuhan-
+
+net RNA-molekyylit analysoidaan samanaikaisesti. Tämä kertoo siitä, miten geenit
+ilmenevät. Kudoskuvantamisella tutkitaan
+syöpäkudosten ilmentämiä biomarkkereita.
+Datamassa tallennetaan iCAN -hankkeen
+tietoturvalliseen käyttöympäristöön (HUS
+Acamedic).
+Pietiäisen mukaan geeneistä saatu data
+ei kuitenkaan usein yksinään riitä selvittämän yksittäisen potilaan syövän lääkeainevastetta.
+”Tarvitaan potilaiden omia syöpäsolunäytteitä, jolloin voidaan mikroskooppikuvantamisen avulla katsoa yksittäisten solujen reagointia lääkeaineille. Syöpähän on
+hirveän heterogeeninen: kaikki solut eivät
+välttämättä reagoi samoihin lääkeaineisiin,
+ja meitä kiinnostavat myös ne solut, jotka
+eivät reagoi. Voidaan tarvita yhdistelmä
+eri lääkeaineita, jos halutaan tuhota kaikki
+
+Lääkeaiheherkkyystestaus tehdään 384-kuoppalevyillä robotiikkaa käyttäen. Levyillä on paljon eri lääkeaineita. Mikroskooppikuvantamisella voidaan katsoa miten lääkeaineet vaikuttavat
+potilaan syöpäsoluihin, joita kuopissa on. Kuva: FIMM.
+syöpäsolut.”
+
+Koneoppimismalli
+kuvantamisdatasta
+Potilaan syöpäkudosnäyte tulee leikkaussalista patologille, ja sieltä heti tutkimukseen.
+Lääkeaineherkkyystestaus tehdään monikuoppaisella soluviljelylevyllä robotiikkaa käyttäen.
+Pieneen kuoppaan tarvitaan vain vähän arvokasta syöpäsolunäytettä, ja yhdellä levyllä voidaan kerralla testata kymmeniä lääkeaineita.
+Levyn kuoppiin annostellaan syöpäsolunäytettä sekä eri lääkeaineita eri pitoisuuksissa. Mikroskooppikuvantamisella voidaan
+katsoa miten lääkeaineet vaikuttavat potilaan syöpäsoluihin, joita Kuopissa on. Syöpäsolujen kuva-analyysissä hyödynnetään koneoppimismalleja. Tekoälyn opettamiseen on
+käytetty Suomen ELIXIR-keskuksen CSC:n
+laskentaklustereita.
+”Kutsumme tätä fenotyyppiseksi kuvantamiseksi. Pystymme mikroskooppikuvantamisella määrittelemään soluista
+satoja erilaisia piirteitä. Tämä on tärkeää
+tietoa koneoppimisessa. Jos me selkeästi
+näemme tiettyjä fenotyyppejä, niin voimme
+
+opettaa tämän saman koneelle: tässä tämän
+näköinen solupopulaatio, joka on reagoinut
+lääkkeeseen näin. Tämän jälkeen voidaan
+antaa uusi data-aineisto koneelle, joka osaa
+sitten luokitella solut sen mukaan, miltä
+ne ovat näyttäneet. Toisaalta, tekoäly voi
+etsiä myös sellaisia piirteitä tai fenotyyppejä, joita emme pysty itse havaitsemaan
+tai luokittelemaan.”
+Kun sadat analysoidut piirteet annetaan
+tekoälyn käyttöön, se pystyy erottelemaan
+erilaisia lääkeainevasteita. Tekoälyä voidaan
+käyttää myös luokittelemaan potilaita näiden
+lääkevasteiden perusteella.
+Etsittäessä parasta lääkeainevastetta
+tarvitaan monia eri datalähteitä. Pietiäinen
+viittaa laajaan eurooppalaiseen tutkimukseen (ERA PerMed), jossa he olivat mukana.
+”Tiedetään, että jopa 90%:lle syövän
+geenimuutoksista ei ole kohdennettua
+lääkehoitoa. Lääkeaineiden toimivuutta
+ja lääkeainekohteita ei siis voitu selvittää
+tutkimuksessamme kuin osittain geenien
+perusteella. Kuitenkin lääkeainetestauksessa havaittiin, että näiden potilaiden solut
+reagoivat tietyille lääkeaineille.”
+
+Pietiäisen mukaan on tärkeää, että syöpäsolujen lääkeainetestausdataa voidaan
+verrata esimerkiksi terveisiin soluihin.
+”Näin nähdään onko esimerkiksi tietyn
+potilaan solujen vaste tietyille lääkeaineille
+erityisen hyvä. Tätä tietoa voidaan verrata eri
+potilaiden mutaatiodataan ja geenien ilmenemiseen. Voidaan esimerkiksi huomata, että
+tällä potilaalla on tietty altistava mutaatio,
+mihin lääkeaine voi kohdentua ja sen takia
+tämä potilas vastaa tälle lääkeaineelle. Toisaalta muu kuin mutaatiotieto, esimerkiksi
+geenin ilmeneminen, signaalireittien aktivaatio tai epigeneettiset muutokset, voivat
+auttaa ymmärtämään solujen lääkeainevastetta. Potilaita voidaan alkaa ryhmitellä yhdistämällä näitä eri datoja.”
+Potilaan verinäytteestä tai vaikkapa aivoselkäydinnesteestä voidaan tehdä nestebiopsioita ja katsoa miten kasvaimen DNA
+ilmentyy, koska sitä voidaan käyttää mittarina siihen, miten lääkeaine on tehonnut tai
+onko tauti ylipäätään uusiutunut.
+
+Työkalu datan yhdistämiseen
+iCAN on useammat syövät kattava valtava Suomen Akatemian rahoittama tutkimushanke, johon osallistuu useita eri syöpiä tutkivia ja näiden tutkimusmenetelmiä
+samalla kehittäviä tutkimusryhmiä Helsingin yliopistosta. Syövän ominaisuuksia
+verrataan potilaan muihin terveystietoihin
+
+Potilaista saatuja syöpäsoluja kuvannettuna.
+Nyt kehitetään menetelmää 3D-solujen lääkeainetestaukseen. ERA PerMed-projektissa
+analysoitiin lasten syöpien kuvantamiskuvien perusteella lääkeainevasteita. Mukana
+hankkeessa oli Suomen molekyylilääketieteen
+instituutin lisäksi tutkimuslaitoksia Saksasta,
+Ranskasta, Alankomaista ja Unkarista. Projektia johti The Hopp Children’s Cancer Center Heidelberg (KiTZ). Kuva: L.Paavolainen,
+FIMM.
+
+POTILASNÄYTE
+
+LÄÄKEAINETESTAUS JA
+MOLEKYYLITASON PROFILOINTI
+
+LAPSET,
+JOILLA ON
+SYÖPÄ
+
+KLIINISEN
+DATAN
+SIIRTÄMINEN
+
+DATAN
+YHDISTÄMINEN
+JA TULKINTA
+
+Yksilöllistetty diagnoosi ja hoito lapsille, joilla on syöpä.
+tietoturvallisessa käyttöympäristössä HUSin Acamedics palvelussa.
+”Kaikki data, joka sinne kertyy, on meidän
+kaikkien iCAN-hankkeeseen osallistuvien
+tutkijoiden saatavilla. Meillä on iso materiaali
+mihin löydöksiä voidaan verrata. Löydetään
+potilasryhmä- ja potilasspesifisiä markkereita geneettisestä datasta.
+Kaikki data (esimerkiksi lääkeainetestausdata, geneettinen data ja transkriptomiikka-data) yhdistetään tehokkaan työkalun
+(Integrated Molecular Tumor Board iMT
+System) avulla. Lasten syöpien tutkimuksessa
+Pietiläinen kollegoineen pilotoi yhdessä HUS
+
+Lastensairaalaan kanssa tutkimustulosten
+nopeaa hyödynnettävyyttä.
+”Tavoitteena on raportoida kliinisesti
+relevantteja löydöksiä lääkäreille ja toivottavasti parantaa potilaiden hoidon valintaa
+silloin, kun suositushoitoja ei enää ole.”
+Syöpäkudoksen profilointidata siirtyy
+Suomen ELIXIR-keskuksen CSC:n kautta.
+iCAN käyttää Suomen ELIXIR-keskuksen CSC:n palvelua (SD Connect) sekvensointidatan siirtämiseen tietoturvalliseen
+Academics-käyttöympäristöön.
+Tiedot salataan Crypt4GH:lla, joka on
+Global Alliance for Genomics & Health -jär-
+
+jestön kehittämä suojattu standardimenetelmä ihmisen geneettisten tietojen jakamiseen.
+”Tällä tavoin tiedot ovat yhteentoimivia
+koko CSC:n SD-palveluperheen sisällä ja
+mahdollisesti myös muiden palveluntarjoajien kanssa, joilla on samankaltaisia tietoja.
+iCAN-hankkeen koosta kertoo se, että
+datamäärän arvioidaan saavuttavan kolmen
+petatavua vuonna 2026.
+”Kaikki tämä data on tarpeen syövän
+molekyyliperustan ja potilaan vasteen ymmärtämiseksi.”
+12.9.2023 | Ari Turunen
+
+LISÄTIETOJA:
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+FIMM on osa Helsingin yliopiston HiLIFE
+Helsinki Institute of Life Science -tutkimuskeskusta.
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+https://www.helsinki.fi/en/hilife-helsinki-institute-life-science/units/fimm
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+Suomen molekyylilääketieteen instituutti
+(FIMM)
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Artificial intelligence helps researchers find suitable drugs
+based on patient’s genetic data and cancer cell samples
+The iCAN-PEDI study, investigating drug treatments and drug responses in children with cancer, is a part
+of the large-scale iCAN Flagship project of Academy of Finland. The study combines genetic and epigenetic information on the patients’ cancer with data on the drug testing of patient derived cancer cells.
+Together with collaborators, the team also develops artificial intelligence (AI) -guided analysis for the
+drug testing data. The project aims to deliver findings that may affect treatment approaches back to the
+doctors. This helps the doctors to construct more individualised treatment approaches.
+
+Vilja Pietiäinen, senior scientist and adjunct
+professor (docent) in cell and molecular biology at the Finnish Institute for Molecular
+Medicine (FIMM), leads the iCAN-PEDI
+project with Minna Koskenvuo, a clinician
+(in Pediatric Hema Spital and at Turku University hospital. In addition, many clinicians
+from HUS’s New Children’s Hospital and
+researchers from the University of Helsinki
+are involved in the project. Pietiäinen says
+she wants to make cancer treatments more
+individualised.
+“From a medical perspective, the way
+we treat childhood cancers is already individualised. However, studying children’s
+
+tumours on a molecular level can help us
+find more effective drugs for specific types
+of cancers. The solid tumours in children are
+often heterogeneous and difficult to diagnose only based on pathology. In addition,
+some of these tumours are very rare. The
+types of cancer seen in children generally
+include fewer genetic changes, which means
+more molecular-level data is required for a
+diagnosis. The diagnosis, in turn, will affect
+the treatment approach.”
+According to Pietiäinen, collecting
+large amounts of data on individual patients can significantly improve the diagnostic process and help find new ways to
+
+classify different cancers. It will also allow
+researchers to understand how much variation can be found even within well-known
+types of cancer.
+“We want to better understand why a
+certain patient responds to drugs the way
+that they do. This will allow us to develop
+better and more individualised ways for
+choosing a treatment approach for a specific patient.”
+She and her team combines patient’s
+molecular-level cancer data with cell models that represent each patient’s individual cancer cells. Exome sequencing allows
+researchers to examine the information
+
+Cancer cells’ susceptibility for a certain type of drug is tested using a 384-well plate – drugs are added by using robotics. The plates allow
+researchers to test the effectivity of dozens of drugs simultaneously. Quantitative microscopic imaging makes it possible to inspect how drugs
+affect patients’ cancer cells, which are placed in the wells. (Image: FIMM)
+of roughly 20,000 genes in a single run.
+Transcriptomics, in turn, makes it possible
+to analyse thousands of RNA molecules
+simultaneously. This process provides information on how different genes are expressed. Tissue imaging serves to illustrate
+the biomarkers expressed by different types
+of cancer tissue. The resulting data is stored
+in HUS Acamedic, the secure environment
+used by the iCAN project.
+Pietiäinen says that often, genetic data
+alone is not enough to determine how an
+individual patient’s cancer will respond to
+a specific drug.
+“We need to study the drug responses
+of individual patient’s cancer cells with the
+help of microscopic imaging in the laboratory. Cancer is a very heterogeneous disease:
+not all cells will necessarily respond to the
+
+same drug(s). However, we are also interested in those cells that do not show a response, and have developed the resistance
+to the used treatments. A combination of
+different drugs may be required to eradicate
+all the cancer cells.”
+
+Imaging data used to construct a
+machine learning model
+Once the study-consented patient has been
+operated on, a cancer tissue sample is sent
+directly to a pathologist, who do the diagnosis and will forward the additional sample
+directly to the researchers involved in the
+study. Drug susceptibility is tested with a
+multi-well cell culturing plate in a process
+that utilises robotics. The wells are very
+small, which means that only a small amount
+of the valuable cell samples is required. A
+
+single plate can be used to test dozens of
+drugs at a time.
+Researchers fill the wells with different concentrations of specific drugs and
+cancer cell samples. With the help of microscopic imaging, they can inspect how
+the drugs influence the cancer cells in the
+wells of the plate. Machine learning models
+allow researchers to more effectively analyse the images of cancer cells. The artificial intelligence used by the research team
+has been trained with the Finnish ELIXIR
+node’s, CSC’s high-performance computing clusters.
+“We call this phenotypic imaging. Microscopic imaging allow us to identify hundreds of different cell characteristics from
+images of drug-treated cancer cells. This
+information is important for further train-
+
+Microscopic image of patients’ cancer cells.
+Researchers have developed a method to
+test drugs on cells grown in 3-dimensional
+way. In the ERA PerMed project, they have
+analysed drug responses based on the imaging of cancer cells from children with cancer.
+The project was a joint effort between the
+Finnish Institute of Molecular Medicine and
+several German, French, Dutch and Hungarian research institutes and a company.
+The project was managed by The Hopp Children’s Cancer Center Heidelberg (KiTZ). Image: L. Paavolainen, FIMM.
+
+ing the machine learning model. If we are
+able to clearly identify certain phenotypes,
+we can also teach the machine to do the
+same by showing it how certain cells have
+responded to a certain drug. After this, we
+can provide the machine with a new dataset, in which case it will be able to classify
+the cells by how they show up in the images.
+On the other hand, artificial intelligence,
+especially deep-learning solutions, can also help us to discover traits or phenotypes
+that we as humans are not able to either
+detect or classify.”
+Once the hundreds of analysed traits
+are fed into the artificial intelligence, it will
+be able to differentiate between different
+drug responses at single-cell level. The data
+can also be used to sort patients into groups
+based on the drug responses they exhibit.
+Identifying the optimal drug response
+requires several different data sources. As
+an example, Pietiäinen mentions a large
+European (Era PERMED) that the project
+researchers were previously involved in.
+“We know that there is currently no
+targeted drug treatment for up to 90 per
+cent of cancerous gene mutations. Therefore, we were only able to partially determine the efficacy of different drugs and
+drug targets for different drugs based on
+
+genetic information. However, drug testing
+did show that patients’ cells responded to
+certain drugs.”
+Pietiäinen considers it crucial to be able
+to compare drug testing data from cancer
+studies to the response shown by healthy
+cells, for example.
+“This way, we will be able to see such
+things as whether a particular patient’s cells
+respond particularly well to certain drugs.
+This information can then be compared to
+patients’ genetic and gene expression data. For instance, we could find out that a
+specific patient has a mutation that makes
+the cancer more susceptible for a certain
+drug, causing them to respond better to
+that drug. On the other hand, non-mutational information, such as how genes are
+expressed, how signal pathways are activated, or how epigenetic changes arise,
+may help us better understand how cells
+respond to different drugs. These different
+types of data can then be used at the individual level but also to divide patients into
+different subgroups to find more suitable
+treatment approaches.”
+The patient’s blood samples or cerebrospinal fluid samples can be used for fluid biopsies and used to inspect how the tumour’s
+DNA is expressed. This will show how well
+
+the patient is responding to the drug, or if
+the cancer has recurred.
+
+Technology for combining data
+The iCAN research project, which is funded
+by Academy of Finland, covers most currently known types of cancer. Several research groups who concentrate on different types of cancers and research groups
+working on improving the relevant research
+methods are involved in the project. Information on the cancer is compared with the
+patient’s other health data in the secure
+HUS Acamedics environment.
+“All the data we upload on Acamedics is
+available to all researchers participating in the
+iCAN project. We have a wealth of material
+that we can compare our findings against.
+This allows us to identify, for example, patient
+group and patient specific genetic markers in
+the genetic and other omics data.
+All data, which includes data types such
+as drug testing data, genetic data and transcriptomics data, are combined using a powerful tool called an Integrated Molecular
+Tumour Board system (iMTB). In their research project on children with cancer, Pietiäinen and her colleagues are also evaluating how doctors can quickly make use of
+the results of recent or ongoing research.
+
+PATIENT
+SAMPLE
+
+DRUG TESTING
+& MOLECULAR
+PROFILING
+
+CHILDREN
+WITH CANCER
+
+CLINICAL
+TRANSLATION
+
+DATA
+INTEGRATION &
+NTEPRETATION
+
+Individualised diagnosis and care for children with cancer.
+“We aim to report clinically relevant
+findings to the doctors, thereby hopefully
+helping to choose a better treatment approach if they have ran out of recommended
+approaches.”
+
+Cancer tissue profiling data
+transmitted with the help of the
+Finnish ELIXIR node CSC
+The iCAN utilises the SD Connect service
+provided by the Finnish ELIXIR node CSC
+
+for transferring sequencing data to the Academics environment.
+The data is encrypted using Crypt4GH, a
+protected standard encryption method developed by the Global Alliance for Genomics &
+Health for sharing human genetic information.
+“This ensures that the information can
+be used in all of the services included in
+CSC’s SD service suite, and may even be
+potentially shared with other service providers who possess similar information.”
+
+The sheer magnitude of the iCAN project is illustrated by the fact that the accumulated data is expected to reach three
+petabytes by 2026.
+“All of this data makes it possible for
+us to understand the molecular makeup
+of different types of cancer and patients’
+drug responses.”
+12.9.2023 | Ari Turunen
+
+MORE INFORMATION:
+Institute for Molecular Medicine Finland
+(FIMM)
+FIMM is a part of the Helsinki Institute of
+Life Science HiLIFE at the University of Helsinki.
+https://www.helsinki.fi/en/hilife-helsinki-institute-life-science/units/fimm
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture.
+CSC maintains and develops the state-owned,
+centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

@@ -1,0 +1,358 @@
+Harvinainen geeniperimä auttaa löytämään
+yleisiä tauteja ohjaavia mekanismeja
+Pohjois-suomalainen väestö on geeniperimältään ainutlaatuinen. Harvinainen geeniperimä on mahdollistanut harvinaisten tautien tutkimisen sekä uusien geenien, proteiinien ja solun reaktioreittien
+löytämisen.
+
+Oulun yliopiston lääketieteellisen solu- ja
+molekyylibiologian dosentti Reetta Hinttala yhdessä lastenneurologian professori
+Johanna Uusimaan kanssa löysivät NHLRC2-geenin mutaatioista aiheutuvan, lapsuusiällä ilmenevän vakavan monielintaudin.
+Vielä ei tiedetä mitä geenimutaation koodaama proteiini tarkalleen tekee soluissa,
+mutta se on tunnistettu elintärkeäksi alkionkehityksessä.
+”Annoimme tälle taudille nimen FINCA
+(Fibrosis, Neurodegeneration and Cerebral Angiomatosis) perustuen potilaiden kudoksista havaittuihin päälöydöksiin. Tutkimuksemme tuloksena FINCA-potilailta
+löydettiin mutaatioita ensimmäistä kertaa
+NHLRC2-geenistä” kertoo Hinttala.
+Reetta Hinttala tutkii Oulun yliopiston
+lääketieteellisen tiedekunnan PEDEGO-tut-
+
+kimusyksikössä lapsuusiän perinnöllisiä neurologisia sairauksia. Kyseisen tutkimuksen
+kohteena olleiden perheiden lapsilla havaittiin aiemmin kuvaamatonta sidekudosmuodostusta keuhkoissa, hermosolujen tuhoutumista sekä verisuonten uudismuodostusta
+
+“Kyseessä oli
+uudentyyppinen tautioireisto,
+joten epäilimme, että kyseessä
+täytyy olla uusi tauti.”
+aivoissa. Tauti ilmeni kahden kuukauden iässä
+ja se eteni nopeasti.
+”Kyseessä oli uudentyyppinen tautioireisto, joten epäilimme, että kyseessä täytyy olla
+uusi tauti,” sanoo Reetta Hinttala.
+
+Tutkituilta sekvensoitiin genomin proteiinia koodaavat alueet eli eksomi. Suurin
+osa tautia aiheuttavista muutoksista sijaitsee tämän hetkisen tiedon mukaan eksomissa joka kuitenkin kattaa vain noin 1,5 %
+perimästämme.
+”Tuloksista paljastui muutoksia NHLRC2-geenin nukleotidijärjestyksessä.
+Kyseistä geeniä tai sen muutoksia ei oltu
+aiemmin liitetty mihinkään tautiin tai ylipäätään kuvattu tieteellisissä julkaisuissa.
+Aloimme siis tutkia tämän geenin koodaavaa proteiinia ja erityisesti sitä mitä se tekee solussa.”
+
+Hiirimalli apuun
+Kun halutaan selvittää, miten tauti syntyy
+ja kehittyy ihmisessä, ainoa vaihtoehto on
+tutkia sitä elävässä organismissa. Vain siten
+
+FINCA-taudissa häiriö NHLRC2-proteiinin toiminnassa johtaa vakavaan kudosfibroosiin sekä hermosolujen tuhoutumiseen. NHLRC2geenin roolia hermostoperäisten sairauksien synnyssä voidaan tutkia esimerkiksi solumallien avulla. Kuvassa on soluviljelmämalli, jonka
+avulla tutkitaan FINCA-mutaation vaikutuksia erityisesti kehittyviin hermosoluihin. Solumallina käytetään hiiren sikiöstä eristettyjä hermosolun esiasteella olevia soluja (NPC, neural progenitor cells). Mutaation vaikutusta hermosolujen toimintaan tutkitaan vertaamalla FINCA-hiirestä eristettyjä hermosoluja villityyppihiiren eli ”terveen kontrollin” soluihin. Näitä soluja voi myös muokata esimerkiksi geeninsiirrolla. Kuvassa osa soluista ovat värjäytyneet vihreksi, koska niihin on mennyt geenisiirron avulla GFP-proteiinia (vihreä fluoresoiva proteiini).
+Kaikissa kuvassa näkyvissä soluissa ei ole siirtogeeniä. Soluviljelmässä on siirtogeenisiä ja ei-siirtogeenisiä soluja. Punainen väri puolestaan
+värjää tubuliini-proteiinia, jota on normaalistikin kaikkien hermosolujen tukirangoissa. Sininen väri sitoutuu tumassa olevaan DNA:han.
+
+voidaan seurata, mitä tautia aiheuttava proteiini tekee elimistössä. Nyt luotiin hiirimalli,
+jossa on sama mutaatioyhdistelmä kuin potilailla. Knock-out hiiri, jossa NHLRC2-geeni
+on kytketty kokonaan pois päältä, hankittiin
+Infrafrontier-infrastruktuurin EMMA–pankista. EMMA (The European Mouse Mutant
+Archive) arkistoi geenimuunneltuja hiirikantoja eri puolilta maailmaa. Tämän lisäksi
+Hinttala ryhmineen loi CRISPR-Cas9 -tekniikalla hiireen FINCA-potilailta löytyneen
+pistemutaation. Risteyttämällä pistemutaatiota kantava hiiri knock-out hiiren kanssa
+saatiin malli joka ilmentää FINCA-potilaiden
+mutaatioyhdistelmää.
+”Kartoitamme parhaillaan hiirimallimme
+avulla NHLRC2:n roolia erityisesti keskushermoston kehityksessä Suomen Akatemian rahoittamassa projektissa. Kudostasolla olemme saaneet rohkaisevia viitteitä
+FINCA-tautiin liittyvistä muutoksista myös
+
+hiirellä, mutta ilmiasun kokonaisvaltainen
+kartoittaminen vie vielä aikaa.”
+Tautigeenin toiminnan häiriöstä aiheutuvia solutason muutoksia tutkittiin potilaiden
+
+“Risteyttämällä pistemutaatiota kantava hiiri knock-out
+hiiren kanssa saatiin malli joka
+ilmentää FINCA-potilaiden
+mutaatioyhdistelmää.”
+fibroblasteista Biocenter Oulun Elektronimikroskooppi-yksikön läpäisyelektronimikroskoopilla. Fibroblasti on sidekudoksen
+perussolu, joka tuottaa ympäröivän sidekudoksen soluväliaineen.
+”Ensimmäiseksi viitteitä löydetyn muutoksen eli variantin haitallisuudesta antaa
+tieto, muuttaako variantti proteiinin ami-
+
+nohappokoodia. Tutkittavien tapauksessa
+NHLRC2-geenin mutaatiot muuttivat koodia.
+Potilaiden viljellyistä ihosoluista tarkistimme myös NHLRC2-proteiinin ilmentymisen. Terveiden ihmisten ihosoluissa NHLRC2
+-proteiinia ilmeni normaalisti kun taas tutkittavilla proteiini oli mutaatioiden johdosta
+lähestulkoon hävinnyt kokonaan. Tämä viittaa siihen, että mutaatiot muuttavat NHLRC2-proteiinin rakennetta niin paljon, että
+solu pyrkii hajottamaan haitallisen proteiinin
+kokonaan. Näin pystyimme varmistamaan,
+että kyseessä ei siis ollut neutraali variantti.”
+Tehdyssä tutkimuksessa löydettiin siis
+uusi normaalille sikiönkehitykselle välttämätön geeni. Tutkijat tulivat siihen tulokseen,
+että geeni on elintärkeä soluille jo ensimmäisten solunjakautumisten aikana hiirellä.
+FINCA -potilaiden löydökset osoittivat myös
+NHLRC2-proteiinin tärkeän roolin useiden
+elinten toimintojen ylläpidolle ihmisellä.
+
+Tutkijat ratkaisivat NHLRC2 proteiinikiteen rakenteen (Biterova et al. 2018).
+
+Solujen viestintäreitit
+antavat arvokasta tietoa
+Harvinaisten tautien tutkiminen voi johtaa
+myös yleisten tautien syiden paikantamiseen
+sellaisiin proteiineihin, joiden toimintaa ei
+ole aikaisemmin tunnettu.
+”Tutkimalla harvinaista tautia on suuri todennäköisyys selvittää reaktioreittejä, joilla
+on rooli myös yleisimpien tautien taustalla.”
+Solun toiminta perustuu biokemiallisille reaktioille. Reaktiot kytkeytyvät päälle
+
+tai pois riippuen solun toiminnasta. Solut
+muuttavat toimintaansa ympäristöstä saapuvien viestien mukaisesti. Kun esimerkiksi hormoni sitoutuu solun pinnalla olevaan
+reseptoriin, reseptori aktivoi jonkin solun
+sisällä olevan molekyylin, joka kuljettaa
+signaalia eteenpäin. Usein signaali päätyy
+tumaan säätelemään geenien toimintaa.
+Erilaisia signalointireittejä on suuri määrä.
+Esimerkiksi syöpäsolut eivät reagoi moniin
+niille tarkoitettuihin viesteihin. Sen sijaan
+
+syöpäsolut vahvistavat signalointireittejä,
+jotka aiheuttavat solun jakautumista ja siis
+kasvaimen kasvua.
+NHLRC2-proteiinilla on vaikutusta monissa solujen reaktioreiteissä ja tapahtumissa. Tutkijat pystyivät ensimmäistä kertaa osoittamaan, että NHLRC2:n toiminnan
+häiriö johtaa solujen tukirangan muutoksiin
+sekä solunsisäisten kalvorakkuloiden muodostumiseen. Tukirangalla on tärkeä rooli
+useissa solun eri toiminnoissa, sitä ilman
+solu ei ole elinkykyinen.
+Hinttalan mukaan harvinaisia tauteja tutkimalla voidaankin tehdä löytöjä, joilla on merkitystä myös perussolubiologialle. Kallisarvoista on myös tieto geenin ja proteiinin toiminnanhäiriön yhteydestä ilmiasuun ihmisellä.
+”FINCA-taudissa NHLRC2-proteiinin
+toiminnanhäiriö johtaa vakavaan kudosfibroosiin sekä hermosolujen tuhoutumiseen.
+Myös yleisemmin ilmenevissä taudeissa, kuten esim. maksakirroosissa sekä Alzheimerin
+taudissa, havaitaan samantyyppisiä kudosmanifestaatioita.”
+Hinttalan mukaan harvinaista tautia tutkimalla on suuri todennäköisyys selvittää
+niitä reaktioreittejä, jotka ovat myös yleisempien tautien taustalla.
+”Lapsuusiällä ilmenevien vakavien tautien taustalla on harvoin kyseessä ympäristötekijät joiden rooli vaikeuttaa aikuisiällä
+ilmaantuvien tautien syntysyiden ja mekanismien tutkimista. Tutkimuksemme kohteena
+olevat taudit ovat hyvin todennäköisesti perinnöllisiä ja aiheutuvat ensisijaisesti geenien
+toimintahäiriöstä.”
+Ari Turunen
+
+LISÄTIETOJA:
+Biocenter Oulu
+Biocenter Oulu kuuluu osana suomalaisten biokeskusten muodostamaan Biocenter Finlandin,
+joka kordinoi merkittävien kansallisten tutkimuksen infrastruktuurien toimintaa. Se on myös jäsenenä eurooppalaisissa tutkimusinfrastruktuureissa. Näitä ovat transgeenisten hiirten (Infrafrontier), biologisen kuvantamisen (Euro-BioImaging), ja proteiinirakennetutkimuksen (Instruct)
+infrastruktuurit. https://www.oulu.fi/biocenter/
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää
+valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus
+on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Research on rare genetic disorders can be utilised
+in understanding the mechanisms behind even
+more common diseases
+The population in the north of Finland has a unique genetic background. This has enabled the study of
+rare diseases and the discovery of new genes, proteins and reaction paths.
+
+Docent Reetta Hinttala from the University
+of Oulu and Johanna Uusimaa, Professor of
+Pediatric Neurology, have discovered mutations in the NHLRC2 gene as a cause of a severe childhood multiorgan disease. Currently,
+the function of NHLRC2 in cells is unknown
+, but it has been identified as crucial to embryonic development.
+“We named the disease FINCA (Fibrosis, Neurodegeneration and Cerebral Angiomatosis) based on the main findings in the
+patients’ tissues. This is the first time when
+mutations in the NHLRC2 gene have been
+identified as a primary cause of a human disease.” says Hinttala.
+Reetta Hinttala studies hereditary neurological childhood diseases at the University of Oulu’s Faculty of Medicine. The children suffering from FINCA disease were
+
+found to have previously uncharacterised
+connective tissue formation in their lungs,
+degeneration of neuronal cells, and increased angiogenesis in the brain. The disease manifested at the age of two months,
+and progressed quickly.
+
+“Since this was a new
+combination of symptoms,
+we suspected that it must
+indicate a new disease.”
+“Since this was a new combination of
+symptoms, we suspected that it must indicate a new disease,” says Reetta Hinttala.
+The patients’ exomes, i.e. genomic areas
+encoding proteins, were sequenced. Based
+on what we currently know, the majority
+
+of variants that cause diseases are within
+those areas that only cover around 1.5% of
+our genome.
+“Exome sequencing revealed changes, variants, in the nucleotide order of the
+NHLRC2 gene. At that time, this gene or its
+variants had not been linked to any human
+disease or even described in scientific publications. So we started studying the protein
+encoded by the gene, particularly focusing
+on its function in cells.”
+
+Help from the mouse model
+When you want to find out how a disease
+emerges and develops in humans, the only
+way of doing this is to study it in living organisms. Only then can we monitor what the
+protein that causes a disease is doing in the
+organism. In this particular case, we creat-
+
+In FINCA disease, mutations in the NHLRC2 protein cause severe tissue fibrosis and degeneration of nerve cells. Cell culture models can be
+used to study the role of the NHLRC2 gene in the emergence of nervous diseases. The image shows a cell culture model used to study the
+effects of the FINCA mutation on developing nerve cells in particular. The cell model consists of neural progenitor cells (NPC) isolated from
+fetal mouse brain. The effect of the mutation on nerve cells is studied by comparing nerve cells isolated from a FINCA mouse to those from
+a wild type mouse. These cells can also be modified by gene transfer. Some of the cells in the picture are colored green, because they express
+green fluorescent protein (GFP), that has entered them through gene transfer. The cell culture contains both transgenic and non-transgenic
+cells. The red color, on the other hand, indicates neuron-specific form of tubulin protein, which appears normally in all nerve cell cytoskeletons. DNA-binding dye has stained the nuclei of all the cells blue.
+
+ed a mouse model with the same mutation
+combination as the patients. A knock-out
+mouse, in which the NHLRC2 gene has been
+completely turned off, was obtained from
+the EMMA repository of the Infrafrontier
+infrastructure. EMMA (The European Mouse
+Mutant Archive) archives genetically modified mouse strains from around the world. In
+addition to this, Hinttala and her team used
+the CRISPR-Cas9 technology to create the
+identical point mutation that was observed
+in FINCA patients, to the mouse. By crossing
+the mouse carrying point mutation with the
+knock-out mouse, a model was created that
+has the same mutation combination as the
+FINCA patients.
+“We are using our mouse model to determine the role of NHLRC2 in the development
+of the central nervous system in particular,
+through a project funded by the Academy
+of Finland. At tissue level, we have observed
+encouraging signs that the mouse model is
+
+exhibiting features similar to the FINCA disease, but it will still take some time to build
+a comprehensive picture of the phenotype.”
+
+“By crossing the mouse
+carrying point mutation with
+the knock-out mouse, a model
+was created that has the
+same mutation combination
+as the FINCA patients.”
+Cellular changes resulting from disturbances in the gene causing the disease were
+studied in the patients’ fibroblasts, using a
+transmission electron microscope, at Biocenter Oulu’s electron microscopy core facility.
+Fibroblasts are the main cell type present in
+connective tissue and they are specialized
+in secreting extracellular matrix proteins.
+“The first indication that a mutation,
+or variant, is harmful is when the variant
+changes the protein’s amino acid code. In
+
+the patients of our study, mutations of the
+NHLRC2 gene indeed changed the code.
+Using cultured fibroblast from patients’ skin
+biopsies, we checked the expression of the
+NHLRC2 protein. Fibroblasts from healthy
+persons’ skin biopsies had a normal level of
+NHLRC2 protein whereas, owing to mutations, the protein had been almost completely eliminated in the FINCA patient derived
+cells. This would indicate that the mutations
+change the structure of the NHLRC2 protein
+so radically that the cell attempts to break
+up the harmful protein. This enabled us to
+ensure that these were not neutral variants.
+As a result, the study discovered a gene
+that was necessary to normal embryonic development. The researchers drew the conclusion that the gene is vital during the first
+cell divisions in the mouse. Findings in FINCA
+patients also showed that the NHLRC2 protein plays a key role in maintaining a normal
+function of several organs in humans.
+
+Researchers solved the crystal structure of NHLRC2 (Biterova et al. 2018).
+
+Cellular signalling paths provide
+valuable information
+The study of rare diseases may also lead to
+discovering the causes of more common diseases, specifically proteins with previously
+unknown mechanisms.
+“By studying a rare disease, there is a high
+probability that we will discover reaction paths
+that play a role also in more common diseases.”
+Cell functions are based on biochemical
+reactions. Reaction paths are either turned
+
+on or off, depending on the function of the
+cell. Cells change their behaviour on the basis of messages they receive from their environment. For example, when a hormone
+attaches to a receptor on the cell surface, the
+receptor activates a certain molecule inside
+the cell, which will carry the signal further.
+The signal often ends up in the nucleus and
+controls the reading of genes . There are
+large numbers of signalling paths. Cancer
+cells, for example, do not react to many of
+
+the messages intended for them. Instead,
+they strengthen signalling paths that cause
+the cell to divide, and therefore help the tumour to grow.
+The NHLRC2 protein has an effect on
+many cell reaction paths and events. For
+the first time, researchers were able to
+show that a dysfunction of NHLRC2 leads
+to changes in the cytoskeleton and the formation of vesicles within cells. The cytoskeleton plays a major role in multiple cell
+functions, and without it the cells would not
+be able to survive.
+According to Hinttala, the study of rare
+diseases can result in discoveries that are
+important to basic cellular biology. It is also
+valuable to learn how dysfunction of genes
+and proteins manifests in humans.
+“With FINCA, a dysfunction of the NHLRC2 protein will result in serious tissue fibrosis and degeneration of neurons. More
+common diseases, such as liver cirrhosis
+and Alzheimer’s, have similar tissue manifestations.”
+According to Hinttala, the study of rare
+diseases involves a high probability of discovering the reaction paths that also lead
+to more common diseases.”
+“Severe childhood diseases are rarely
+caused by environmental factors, but the role
+played by such factors complicates the study
+of the adult-onset disease mechanisms . The
+diseases we are studying are most probably
+hereditary and primarily caused by a dysfunction of a single gene.”
+Ari Turunen
+
+MORE INFORMATION:
+Biocenter Oulu
+ELIXIR
+CSC – IT Center for Science
+Biocenter Oulu is part of Biocenter Finland, which is a non-profit, state-owned company adminis- builds infrastructure in support of the biological
+coordinates infrastructural activities for major tered by the Ministry of Education and Culture. sector. It brings together the leading organisanational research. It is also a member of various CSC maintains and develops the state-owned, tions of 21 European countries and the EMBL
+European research infrastructures. These are centralised IT infrastructure.
+European Molecular Biology Laboratory to form
+Infrafrontier (transgenic mice), Euro-BioImag- http://www.csc.fi
+a common infrastructure for biological informaing (biological imaging) and Instruct (protein https://research.csc.fi/cloud-computing
+tion. CSC – IT Center for Science is the Finnish
+structure research).
+centre within this infrastructure.
+http://www.elixir-finland.org
+https://www.oulu.fi/biocenter/
+http://www.elixir-europe.org
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

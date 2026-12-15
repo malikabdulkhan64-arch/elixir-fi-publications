@@ -1,10 +1,7 @@
-    SPE and TRE terminology for sensitive data
-                                    processing
-
+SPE and TRE terminology for sensitive data
+processing
 Heikki Lehväslaiho, CSC, FI
 Last modified 2025-06-10
-
-
 
 Introduction
 This white paper summarises the finding of the first version of the EOSC-ENTRUST
@@ -27,26 +24,30 @@ over the past decade as a safer computing environment to protect the identity of
 genomic sequences and then expanded to cover health and social data. It is now seen as
 the preferred national approach to ensure the safety of processing of any sensitive data.
 
-
-
+https://zenodo.org/records/14362388
+European Health Data Space (EHDS) regulation
+https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/ENVI/DV/2024/1204/2022_0140COR01_EN.pdf
 1
- https://zenodo.org/records/14362388
 2
- European Health Data Space (EHDS) regulation
-https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/ENVI/DV/2024/12-
-04/2022_0140COR01_EN.pdf
+
 The TRE concept is based on the Five principles3, has a set of community-defined
 requirements and a derived high-level architecture4, but not one agreed definition. It has
 been called by many alternative names like Secure Data Environment (SDE by the England
 National Health Service) or Data Safe Heaven (Scotland), and the TRE specification allows it
 to be organised in many ways.
-
 The recent DARE UK Federated TRE Blueprint v2.25 clarifies the concept by specifying three
 functional zones that any TRE may contain in any combination:
+•
 
-      •   Research Analytics Zone (RAZ) to contain project-specific data processing by users
-      •   Secure Data Zone (SDZ) for active data management roles of data governance
-      •   Query Management Zone (QMZ) to provide secure remote data access services
+Research Analytics Zone (RAZ) to contain project-specific data processing by users
+
+•
+
+Secure Data Zone (SDZ) for active data management roles of data governance
+
+•
+
+Query Management Zone (QMZ) to provide secure remote data access services
 
 In an extreme case, a TRE can be composed only of RAZ making it impossible to draw any
 functional conclusions from the name. Any practical discussion about TRE functionalities
@@ -57,24 +58,21 @@ Both TRE-RAZ and SPE are based on securing sensitive data privacy within a secur
 computing environment for the exclusive use by data users (Figure 1). Both isolate users by
 project and demand clearly defined, limited, and secure interfaces out of them (Figure 2).
 
+Figure 1. Equivalence of SPE and TRE-RAZ.
 
+Figure 2. SPE and TRE-RAZ may contain
+multiple isolated project environments that
+have only secure and limited access to the
+outside.
 
-
-    Figure 1. Equivalence of SPE and TRE-RAZ.        Figure 2. SPE and TRE-RAZ may contain
-                                                     multiple isolated project environments that
-                                                     have only secure and limited access to the
-                                                     outside.
-
-
-3
-  See Five Safes Principles: https://www.dundee.ac.uk/stories/data-safe-havens-keeping-data-secure-
-using-five-safes-framework
+See Five Safes Principles: https://www.dundee.ac.uk/stories/data-safe-havens-keeping-data-secureusing-five-safes-framework
 4
-  Standard Architecture for Trusted Research Environments (SATRE) https://satre-
-specification.readthedocs.io/
+Standard Architecture for Trusted Research Environments (SATRE) https://satrespecification.readthedocs.io/
 5
-  DARE UK (Data and Analytics Research Environments UK). (2024). DARE UK Federated Architecture
+DARE UK (Data and Analytics Research Environments UK). (2024). DARE UK Federated Architecture
 Blueprint (2.2). Zenodo. https://doi.org/10.5281/zenodo.14192786
+3
+
 Future challenges
 There is now a need to extend the processing of sensitive data beyond a single, isolated
 environment that can offer only limited capabilities and capacities. Individual SPEs will be
@@ -84,4 +82,5 @@ locations in multiple different ways. This will create an increasingly complex c
 maintain data privacy, data security, interoperability and accountability among widely
 diverse use cases. Clear and unequivocal terminology is the first requirement for tackling
 these.
+
 

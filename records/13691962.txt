@@ -1,0 +1,557 @@
+Mapping the coffee genome to improve disease resistance
+Sequencing of the Arabica coffee genome was published in April 2024. It was one of the latest major
+crop plants for which genome sequencing had not yet been published. According to Jarkko Salojärvi,
+who led the research, genes can now be found that will improve coffee’s yield and resistance to
+disease.
+
+An international research consortium including researchers from the University of
+Helsinki and Nanyang Technological University in Singapore has compiled the genome
+of three coffee species from DNA sequences of coffee plant leaf cells. The genome of
+Arabica, or Coffea arabica, was assembled
+in Singapore and Helsinki, and those of Robusta (C. canephora) and C. eugenioides were
+assembled at Cornell University in the United States.
+“The aim is to find traits that improve
+yield and quality. Cultivated Arabica is less
+genetically diverse, and therefore more susceptible to disease,” says Salojärvi, an assistant professor at Nanyang Technological
+University.
+The economic importance of coffee is
+huge: it is grown in 70 countries and provides a livelihood for more than 100 million
+people. This makes coffee one of the world’s
+most important commercial products. Coffee
+breeding has its risks, however.
+“In general, the genetic diversity of crops
+decreases with breeding. In cultivated coffee
+
+varieties, the genes that provide disease resistance are therefore not very diverse. That
+is why Arabica is vulnerable to pathogens.”
+Altogether 60 per cent of the world’s coffee is produced from Coffea arabica. Besides
+Arabica, another species used for commercial production is Coffea canephora, or Robusta, which contains more caffeine than Arabica and is more bitter. It is used in instant
+coffee in particular. Vietnam is the world’s
+largest producer of Robusta. The rare Coffea
+eugenioides, or Eugenioides coffee, is sweet
+due to its low caffeine content. It has a lower
+yield than Arabica and Robusta.
+Salojärvi specialises in plant genomics, and has been involved in research on
+the genomes of avocado, birch, lychee and
+Darrow’s blueberry. Salojärvi holds positions both at Nanyang Technological University and the University of Helsinki. The
+very broad and international research team
+makes extensive use of computational resources and databases in both countries.
+Whole genome sequencing allows both
+common and rare mutations to be detect-
+
+ed across the genome. Due to the complex
+structure, the genome of Arabica coffee was
+not sequenced until 2024.
+Arabica is a hybrid of Coffea eugenioides
+and Robusta. Since both parental species are
+diploid – that is, they have two sets of homologous chromosomes – Arabica is a tetraploid,
+with four sets. Tetraploid plants often grow
+faster and larger than diploids. Their genome
+structure is often very complex, making assembly of the genome more difficult. The
+assembly of the Arabica genome was further
+complicated by the fact that the two subgenomes, Robusta and C. eugenioides, are very
+similar due to their close evolutionary history. Speciation – the process of biological
+species formation – occurred only about 4.5
+to 7.2 million years ago.
+In contrast, the Arabica hybrid, native
+to Ethiopia, is relatively young, around
+350, 000 years old. Arabica has undergone
+many genetic bottlenecks, whereby a significant proportion of the population is prevented from reproducing and the population is
+substantially reduced. Due to these bottle-
+
+High quality assemblies of Coffea arabica and its diploid progenitors
+Four chromosome-level assemblies:
+– C. arabica (Pacbio+HiC, Pacbio HiFi+HiC)
+– C. canephora (Pacbio+HiC)
+– C. eugenioides (Pacbio)
+Allopolyploid of coffee took place 350 000–
+610 000 years ago. Allopolyploid means that it
+is a hybrid of two different species. C. arabica is
+a hybrid of C. eugenioides and C. canephora.
+
+C. canephora (Robusta)
+
+C. eugenioides
+
+Falcon unzip
+Pilon
+Dovetail Hi-C
+
+Falcon + Pilon
+C. canephoralle
+
+C. eugenioides
+subgenome
+
+C. canephora
+subgenome
+
+C. arabica
+Hifiasm
+ALLhiC
+Falcon unzip
+Pilon
+
+necks and the recent establishment of the
+species the genetic diversity of Arabica is not
+very high. The cultivated variants have even
+less genetic variation than the wild Arabica.
+This is due to a human-made bottleneck:
+most of the Arabica grown in the world is
+
+descended from just two coffee plants that
+lived ca. 300 years ago.
+Arabica seeds were smuggled out of
+Yemen in the early 1600s, and since then
+Arabica began to be cultivated in Southeast Asia and later in the Caribbean. This
+
+variety of Arabica is called Typica, and its
+cultivation was managed by the Dutch. In
+the 1700s, the French started growing Arabica on the island of Réunion in the Indian
+Ocean. This variant is called Bourbon, in
+homage to the old name of Réunion. Roughly 95% of the current Arabica cultivars are
+descended from either Typica or Bourbon
+lineages.
+
+Climate change affects coffee
+yields
+
+Jarkko Salojärvi and Arabica coffee.
+
+Climate change is already affecting coffee
+yields. Drought has reduced yields in Brazil, Colombia and other countries. Arabica
+is grown at an altitude of over 1,500 metres
+in the tropics. As the climate warms, it will
+have to be grown at even higher altitudes,
+which will result in a reduction in the suitable area under cultivation.
+Global warming will also increase the incidence of diseases. Hemileia vastatrix, or coffee leaf rust, causes the coffee bush to shed
+
+used for coffee production because they
+would be transgenic individuals, but they
+can be used to ensure that the genes are
+the correct ones. Breeding can then focus
+on offspring with that resistance region.”
+Establishing a chromosome-level assembly required also the determination of the
+three-dimensional structure of the chromosomes. The computing resources of the CSC–
+IT Center for Science, the Finnish ELIXIR
+Node, were used for this task. In the process
+the contiguous coffee genome sequences
+assembled in earlier steps were combined
+into chromosome-length scaffolds.
+“This process means that a chromosome
+is made up of fully sequenced fragments
+and empty spaces in between. Among other things, the structural analysis will reveal
+the connection with genes and the regions
+of the genome that regulate them.”
+
+Rainforest biodiversity
+
+its leaves. The disease does not survive in
+temperatures below 10 ºC, so warmer nights
+at high altitudes contribute to its spread.
+According to Salojärvi, however, the resilience of coffee can be improved through
+genome-based breeding.
+“It’s possible to develop predictive models by sequencing the parents of a population
+and learning to predict the phenotypes of the
+offspring based on their parents’ genomes.
+This will help in identifying markers that
+can be used to select the next generation of
+individuals that are likely to produce better
+yields or be more resistant to pathogens.
+This is particularly important for coffee, for
+which the area under cultivation could be
+halved in the next 30 years or so due to climate change.”
+
+Genome breeding against coffee
+leaf rust
+Sequencing can be used to search the genomes of coffee species for genomic regions
+that are resistant to heat and disease. Robusta is known to be more resistant to hot
+weather than Arabica. It is also resistant to
+
+diseases such as coffee leaf rust. A hybrid
+between Robusta and Typica Arabica (Hibrido de Timor), found on the island of Timor in
+the 1930s, is particularly hardy.
+According to Salojärvi, the regions found
+in its genome may enable genome-based
+breeding of Arabica.
+“The genes from the Timor hybrid are
+only candidate genes, though. The next step
+is to examine whether the link is actually
+causal. It will probably take between five to
+ten years to test it, at which point that information can be used for breeding.”
+The research will focus on the function
+of these candidate genes during onset of
+the disease.
+“For example, it could be that those
+genes do get activated with the onset of
+coffee rust, but they may be such a late response that they are of no further use in
+preventing it,” Salojärvi points out.
+“The next step would be to silence those
+genes and see if the resistance goes away. Or
+they could be transferred to a variety that
+is susceptible to coffee rust and see if it can
+build up resistance. Neither version can be
+
+After studying the coffee genome, Salojärvi will next study the genomes of rainforest plants. The Bukit Timah Nature Reserve
+in Singapore, which spans 163 hectares, is
+home to over 800 flowering plant species. In
+a project underway at Nanyang Technological University his group is studying the rainforest biodiversity through sequencing the
+genomes of all the flowering plant species
+in the area. The focus now is on charting the
+gene content in a rainforest and to look for
+novel biosynthetic pathways, where plants
+use enzymes to make complex compounds
+from simple compounds.
+“It’s particularly interesting to study
+what variations to the main biosynthetic
+pathways the different plant species have.”
+Plant metabolites are important targets
+for research, for example to find new pharmaceuticals. According to Salojärvi, machine
+learning will revolutionise the study of drugs
+and metabolites.
+“For instance, Alphafold 3, Google’s new
+AI software, can predict protein structures
+and different modifications to metabolites
+from the plant genome. Once the genome
+has been sequenced, this research will move
+forward rapidly thanks to artificial intelligence.”
+17.7.2024 | Ari Turunen
+
+The Belgian ELIXIR Node: tools for plant research
+All three coffee genomes have been shared via EBI/NCBI. Additionally, these annotations have been made accessible via
+ORCAE, a database with tools to further work on the gene
+structures, and containing annotations of diverse eukaryote
+genomes. It is operated by the Belgian ELIXIR Node.
+The Belgian Node supports Plant and Biodiversity research. It provides resources for genomics and management
+of phenotyping data. Bioinformatics groups from VIB/UGent,
+who also participated in the coffee research, have developed
+tools for curation of annotations of genomes (ORCAE) and
+comparative genomics (PLAZA). ORCAE is an online genome
+curation and browsing portal for eukaryotic species, whereas PLAZA is an access point for plant comparative genomics,
+centralizing genomic data
+“Any publicly funded project has to release generated raw
+data to the scientific communities. Each system offers interfaces and procedures to help uploading the raw read data with
+their associated metadata”, says Principal Scientist Stephane
+Rombauts from VIB-UGent Center for Plant Systems Biology
+“We are developing better, newer interfaces to make the
+whole submission process easier”
+
+Belgium ELIXIR node has also been developing tools to facilitate submission to ENA. The European Nucleotide Archive
+(ENA) is a fully open repository for storing raw sequencing
+data, assemblies, and annotation data.
+The ENA Data Submission Toolbox simplifies the submission
+of sequence data by offering a single-step submission process,
+a graphical user interface, tabular-formatted metadata and
+client-side validation.
+“The interfaces only offer a way to upload the data, while
+if serving as a backup, it would be an incentive to upload data
+sooner”, says Rombauts.
+“Once uploaded the data has to be validated by experts
+before added to the system and it obtains its unique accession
+number only at the end. The process can sometimes be slow
+as sequencing gets cheaper and easier, while human experts
+still need to validate the ever increasing uploads.”
+“Also, genomic data increasingly comes as long reads, or
+as raw, more rich, data in much larger quantities than before,
+making these interfaces sometimes inappropriate for the very
+latest types of data, or for the newest applications.”
+
+MORE INFORMATION:
+The genome and population genomics of
+allopolyploid Coffea arabica reveal the
+diversification history of modern coffee
+cultivars.
+Nature Genetics, 56, 721-731 (2024).
+https://doi.org/10.1038/s41588-02401695-w
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered
+by the Ministry of Education and Culture. CSC maintains and develops the state-owned, centralised IT
+infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Kahvin perimän selvittäminen parantaa
+taudinkestävyyttä
+Arabica-kahvi oli viimeinen merkittävä viljelykasvi, jonka perimän sekvensointia ei ollut vielä julkaistu. Sen genomi julkistettiin huhtikuussa 2024. Tutkimusta johtaneen Jarkko Salojärven mukaan
+nyt voidaan löytää geenejä, jotka parantavat kahvin satoisuutta ja kestävyyttä tauteja vastaan.
+
+Kansainvälinen tutkimuskonsortio, jossa oli
+mukana muun muassa Helsingin yliopiston ja
+Singaporen Nanyangin teknillisen yliopiston
+tutkijoita, on koostanut kolmen kahvilajin
+perimän kahvipensaan lehtisolujen DNA:n
+sekvenssipätkistä. Arabican eli afrikankahvin genomi koostettiin Singaporessa ja Helsingissä, ja robustan eli kongonkahvin sekä
+C. eugenioides -lajikkeen perimä Cornellin
+yliopistossa Yhdysvalloissa.
+”Tarkoituksena on löytää satoisuutta ja
+laatua parantavia ominaisuuksia. Viljelty arabica on geneettisesti vähemmän moninainen
+ja altistuu siksi taudeille helposti”, sanoo apulaisprofessori Jarkko Salojärvi.
+Kahvin taloudellinen merkitys on valtava. Sitä viljellään 70:ssä eri maassa ja yli 100
+miljoonaa ihmistä saa siitä elantonsa. Kahvi
+onkin yksi maailman tärkeimmistä kaupallisista tuotteista. Kahvin jalostuksessa on
+kuitenkin riskinsä.
+”Yleensäkin viljelykasvien geneettinen
+moninaisuus on jalostuksen myötä vähen-
+
+tynyt. Tautien vastustuskyvystä vastaavat
+geenit eivät siis ole viljellyissä kahvilajikkeissa kovin monimuotoisia. Siksi arabica
+on patogeeneille altis.”
+60% maailman kahvista on arabicaa (Coffea arabica). Arabican lisäksi suosittu lajike
+on robusta (Coffea canephora), joka sisältää
+arabicaa enemmän kofeiinia ja on kitkerämpää. Sitä käytetään etenkin pikakahveissa. Vietnam on maailman suurin robustan
+tuottaja. Harvinainen Coffea eugenioides on
+makeaa, koska sen kofeiinipitoisuus on pieni.
+Sen satoisuus on heikompaa kuin arabican
+ja robustan.
+Salojärvi on erikoistunut kasvien genomien selvittämiseen. Hän on ollut mukana
+tutkimassa avokadon, koivun, litsin ja Darrowin mustikan perimää. Salojärvi työskentelee Nanyangin teknillisessä yliopistossa
+Singaporessa sekä Helsingin yliopistossa.
+Hyvin laaja-alainen ja kansainvälinen tutkimusryhmä käyttää paljon laskennallisia resursseja ja tietokantoja molemmissa maissa.
+
+Koko genomin sekvensointi mahdollistaa
+sekä yleisten että harvinaisten mutaatioiden
+paljastamisen koko genomissa. Arabican
+genomi sekvensointiin vasta vuonna 2024
+johtuen sen perimän monimutkaisesta rakenteesta.
+Arabica on Coffea eugenioidesin ja robustan risteymä. Koska kumpikin on diploidi,
+niin arabicassa kromosomeja on nelinkertainen määrä eli se on tetraploidi. Tällaiset
+kasvit kasvavat usein nopeammin ja suuremmiksi kuin diploidit. Niiden genomin
+rakenne on usein erittäin monimutkainen
+ja luo haasteita sen kokoamiselle. Arabican
+genomin kokoamista vaikeutti se, että kaksi
+alagenomia (robusta ja C. eugenioides) ovat
+hyvin samankaltaisia johtuen niiden läheisestä evoluutiohistoriasta, niiden lajiutuminen tapahtui vain noin 4.5–7.2 miljoonaa
+vuotta sitten.
+Arabica-risteymän villi, Etiopiasta kotoisin oleva versio on verrattain nuori, noin
+350 000 vuotta vanha. Arabica on käynyt
+
+Coffea arabican ja sen diploidisten vanhempien korkealaatuinen kokoaminen
+Neljä kromosomitason kokoamiset:
+– C. arabica (Pacbio+HiC, Pacbio HiFi+HiC)
+– C. canephora (Pacbio+HiC)
+– C. eugenioides (Pacbio)
+Kahvin allopolyploidin syntyminen tapahtui
+350 000–610 000 vuotta sitten. Allopolyploidi
+tarkoittaa, että laji on kahden eri lajia olevan
+kantalajin hybridi. Tällainen on C. arabica,
+joka on C. eugenioidesin ja
+C. canephoran hybridi.
+
+C. canephora (Robusta)
+
+C. eugenioides
+
+Falcon unzip
+Pilon
+Dovetail Hi-C
+
+Falcon + Pilon
+C. canephoralle
+
+C. eugenioides
+alagenomi
+
+C. canephora
+alagenomi
+
+C. arabica
+Hifiasm
+ALLhiC
+Falcon unzip
+Pilon
+
+läpi monia ns. geneettisiä pullonkauloja, jolloin huomattava osuus populaatiosta estyy
+lisääntymästä ja populaatio supistuu oleellisesti. Siksi arabican geneettinen moninaisuus ei ole kovin suuri. Sen viljellyssä versiossa on villeihin versioihin verrattuna vielä
+vähemmän geneettisiä variaatiota. Tämä johtuu ihmisen aikaansaamasta pullonkaulasta:
+suurin osa maailmassa viljellystä arabicasta
+periytyy oikeastaan vain kahdesta, siirtomaa-aikana salakuljetetusta kahvipensaasta.
+1600-luvun alussa arabican siemeniä
+salakuljetettiin Jemenin ulkopuolelle ja arabicaa ryhdyttiin viljelemään Kaakkois-Aasiassa ja myöhemmin Karibialla. Tätä arabican muunnosta kutsutaan nimellä typica
+ja sen viljelyä hallinnoivat alankomaalaiset.
+1700-luvulla ranskalaiset aloittivat arabican
+viljelyn Intian valtameren Reunionin saarella.
+Tätä muunnosta kutsutaan Reunionin vanhan
+nimen mukaan nimellä bourbon. Nykyiset
+viljellyt arabica-pensaat periytyvät siis joko
+typicasta tai bourbonista.
+
+Ilmastonmuutos vaikuttaa
+kahvin satoisuuteen
+Ilmastonmuutos vaikuttaa jo nyt kahvin satoisuuteen. Kuivuus on pienentänyt satoja
+esimerkiksi Brasiliassa ja Kolumbiassa. Arabicaa viljellään yli 1500 metrin korkeudessa
+
+Jarkko Salojärvi ja arabica-kahvi.
+
+tropiikissa. Kun ilmasto lämpenee, sitä on
+viljeltävä entistä korkeammalla, jolloin viljelyala pienenee.
+Ilmaston lämpeneminen lisää myös sairauksia. Kahviruoste (Hemileia vastatrix) saa
+kahvipensaan pudottamaan lehtensä. Tauti
+
+sistenssiä aikaiseksi. Kumpaakaan versiota
+ei voi käyttää kahvintuotantoon, koska ne
+olisivat siirtogeenisiä yksilöitä, mutta niillä
+saadaan varmistettua, että kyseessä ovat
+oikeat geenit. Jalostamisessa voidaan sitten
+keskittyä jälkeläisiin, joilla tuo resistenssialue
+on olemassa.”
+Kahvin perimän määrittäminen kokonaiset kromosomit kattavaksi genomiksi vaati
+kromosomien kolmiulotteisen rakenteen
+selvittämistä. Suomen ELIXIR-keskuksen
+CSC:n laskentaresursseja käytettiin tähän
+tehtävään. Menetelmässä koostetut kahvin yhtenäiset perimäjaksot yhdisteltiin
+rakennetta hyväksi käyttämällä kromosomin
+pituisiksi tikastuksiksi (scaffolding).
+”Se tarkoittaa, että kromosomi koostuu sekvensoiduista paloista sekä tyhjistä
+palikoista niiden välillä. Rakenteen selvitys
+paljastaa muun muassa yhteyden geenien ja
+niitä säätelevien perimän alueiden kanssa.”
+
+Sademetsän biodiversiteetti
+
+ei selviä alle 10 asteen lämpötiloissa, joten
+vuoriston öiden lämpeneminen edistää taudin leviämistä.
+Jarkko Salojärven mukaan kahvin kestävyyttä voidaan kuitenkin parantaa genomiin
+perustuvan jalostuksen avulla.
+”Voidaan tehdä ennustettavia malleja sekvensoimalla jonkun populaation vanheimmat
+ja katsomalla, kuinka hyvin voidaan vanhempien genomien perusteella ennustaa ilmiasua
+jälkeläisille. Sen perusteella pystytään löytämään markkereita, joiden perusteella voidaan
+valita seuraavan sukupolven yksilöitä, jotka
+todennäköisesti tuottavat parempaa satoa tai
+ovat resistenttejä patogeeneille. Tällaistahan
+tarvitaan erityisesti kahville, jonka viljelypinta-ala voi puolittua ilmastonmuutoksen takia
+jo noin 30 vuoden sisällä.”
+
+Genomijalostus kahviruostetta
+vastaan
+Sekvensoinnin avulla etsitään kahvilajien
+genomeista geenialueita, jotka ovat lämmönkestäviä ja vastustuskykyisiä taudeille.
+Tiedetään, että robusta kestää kuumaa säätä
+
+paremmin kuin arabica. Se on myös vastustuskykyinen tauteja, kuten kahviruostetta,
+vastaan. Erityisen kestävä on Timorin saarelta löydetty robustan ja typica-arabican
+hybridi (Hibrido de Timor).
+Salojärven mukaan sen genomista löydetyt alueet voivat mahdollistaa genomiin
+perustuvan arabican jalostuksen.
+”Timorin hybridistä saadut geenit ovat
+tosin vasta kandidaattigeenejä. Seuraavaksi
+pitää tutkia onko yhteys oikeasti kausaalinen.
+Sen testaamiseen menee varmaan n. 5–10
+vuotta, jolloin tuota tietoa voidaan käyttää
+jalostuksessa.”
+Tutkimus kohdistuu näiden kandidaattigeenien toimintaan taudin iskiessä.
+”Voi olla, että nuo geenit kyllä aktivoituvat kahviruosteen hyökätessä, mutta ne
+voivat olla sen verran myöhäistä vastetta,
+että niistä ei ole sen pysäyttämiselle enää
+mitään hyötyä,” Salojärvi huomauttaa.
+”Seuraavaksi pitäisi hiljentää nuo geenit ja selvittää, poistuuko resistenssi. Tai
+sitten siirtää ne kahviruosteelle alttiiseen
+lajikkeeseen ja katsoa, saadaanko sillä re-
+
+Kahvin genomin selvittämisen jälkeen Jarkko Salojärvi tutkii seuraavaksi sademetsän
+kasvien genomeja. Singaporen Bukit Timahin 163 hehtaarin luonnonsuojelualueella kasvaa yli 800 erilaista koppisiemenistä
+kasvilajia. Nanyangin teknillisen yliopiston
+hankkeessa hänen ryhmässään tutkitaan sademetsän biodiversiteettiä sekvensoimalla
+kaikki alueen kasvilajit. Painopiste on sademetsän geenien koostumuksessa. Samalla
+katsotaan ennen näkemättömiä biosynteesireittejä, joissa kasvit valmistavat yksinkertaisista yhdisteistä entsyymien avulla
+monimutkaisia yhdisteitä.
+”Erityisen kiinnostavaa on tutkia, millaisia erilaisia muunntoksia eri kasvilajeilla on
+pääasiallisiin biosynteesireitteihin.”
+Kasvien aineenvaihduntatuotteet, metaboliitit, ovat tärkeitä tutkimuskohteita esimerkiksi uusien lääkeaineiden löytämiselle.
+Salojärven mukaan koneoppiminen mullistaa lääkeaineiden ja metaboliittien tutkimisen.
+”Esimerkiksi Googlen tekoälyohjelmalla
+Alphafoldilla pystytään ennustamaan kasvin
+genomista proteiinirakenteet ja erilaisia modifikaatioita metaboliiteille. Kun genomi on
+selvitetty, niin tämä tutkimus lähtee vauhdilla tekoälyn ansiosta eteenpäin.”
+17.7.2024 | Ari Turunen
+
+Belgian ELIXIR-keskus: työkaluja kasvitutkimukseen
+Kaikki kolme kahvi genomia on jaettu EBI/NCBI-tietokantoihin.
+Näiden lisäksi annotaatiotietoihin pääsee ORCAE-tietokannan
+kautta. ORCAE tarjoaa työkaluja geenien rakenteiden tutkimiseen ja sisältää annotaatioita eri aitotumaisten genomeista. Sitä
+operoi Belgian ELIXIR-keskus.
+Belgian ELIXIR tukee kasvien ja biodiversiteetin tutkimusta. Se tarjoaa resursseja genomiikkaan ja fenotyyppidatan hallinnointiin. VIB-UGent -yliopiston bioinformatiikan ryhmät,
+jotka myös osallistuivat kahvitutkimukseen, ovat kehittäneet
+työkaluja genomien annotaatioiden kuratoimiseksi (ORCAE)
+sekä vertailevaan genomiikkaan (PLAZA). ORCAE on verkossa
+toimiva portaali aitotumaisten genomien kuvailutietojen selailuun, kun taas PLAZA on liityntäpiste vertailevan genomiikan
+ja genomisen datan keskittämiselle.
+“Kaikki julkisesti rahoitettu projektidata pitää julkaista
+generoituna raakadatana tiedeyhteisöille. Kukin tallennusjärjestelmä tarjoaa käyttöliittymät ja toimintaohjeet auttamaan
+raakadatan ja siihen liittyvät metadatan tallentamisessa”, sanoo johtava tutkija Stephane Rombauts (VIB-UGent Center
+for Plant Systems Biology).
+”Olemme kehittämässä parempia ja uudempia käyttöliittymiä
+jotta saisimme koko toimitusprosessin helpommaksi.”
+
+Belgian ELIXIR-keskus on ollut kehittämässä työkaluja myös
+helpottamaan toimittamista Euroopan nukleotidiarkistoon (European Nucleotide Archive, ENA). ENA on täysin avoin arkisto
+raa’an sekvenssi, koonti- ja annotaatiodatan tallentamiseen.
+ENA Data Submission Toolbox-työkalu yksinkertaistaa
+sekvenssidatan toimittamisen tarjoamalla yksivaiheisen toimitusprosessin, graafisen käyttöliittymän, taulukkomuotoillun
+metadatan ja asiakaspuolen todentamisen.
+”Käyttöliittymät tarjoavat vain väylän datan lataamiselle,
+mutta jos ne toimisivat myös varmuuskopiona, se olisi kannuste
+ladata dataa nopeammin,” Rombauts sanoo.
+“Asiantuntijoiden pitää validoida kertaalleen ladattu data
+ennen kuin se liitetään järjestelmään, ja vasta sitten lopuksi se
+saa ainutkertaisen käyttönumeronsa. Prosessi voi olla toisinaan
+hidas koska sekvensointi tulee halvemmaksi ja helpommaksi ja
+samaan aikaan asiantuntijoiden silti pitää validoida alati kasvavia latauksia.”
+”Lisäksi genomista dataa saadaan kasvavassa määrin
+long-read-muodossa, tai raakana, rikkaampana, aiempaa
+suurempina määrinä tehden nämä käyttöliittymät toisinaan
+sopimattomiksi viimeisille datatyypeille tai uusimmille sovelluksille.”
+
+LISÄTIETOJA:
+The genome and population genomics of allopolyploid Coffea arabica reveal the diversification
+history of modern coffee cultivars.
+Nature Genetics, 56, 721-731 (2024).
+https://doi.org/10.1038/s41588-024-01695-w
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC –
+Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

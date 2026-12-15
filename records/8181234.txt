@@ -1,0 +1,364 @@
+Single-cell RNA sequencing enabling individual
+disease treatment
+The revolutionary single-cell RNA sequencing (scRNA-seq) measures the activity of all genes separately in each cell, giving a more accurate picture of how cells differ from each other. This technology will
+produce a vast amount of information on diseases, such as cancer. There are millions of cancer cells in
+a tumour. Data analysis requires increasingly more computing capacity and efficient algorithms as the
+number of cells and samples analysed increases.
+
+RNA transports the manufacturing instructions in the cell from the DNA to the proteins. RNA contributes to gene expression,
+that is, the production of a protein that corresponds to the gene. Single-cell technology
+enables the measurement of RNA levels in
+all genes of each individual cell.
+A single tissue sample of a patient can
+with modern technology be used to profile
+thousands, sometimes even tens of thousands of cells. We can reliably profile which
+type of cells it contains.
+“Even if the cells may look identical
+under the microscope, their function may
+turn out to be quite different once we are
+
+able to view gene expression with single-cell accuracy,” says researcher Päivi
+Saavalainen.
+Saavalainen works at the Folkhälsan Research Center and she is also the CEO of
+a company called SCellex that specialises
+in single-cell technology. Saavalainen, who
+together with the Finland ELIXIR Node of
+CSC has organised single-cell analytics
+courses for researchers, considers single-cell technology one of the most revolutionary methods in biosciences over the
+last few years.
+“In cancer research, for example, it is important to obtain information about a single
+
+cell. The fact is that cancer cells change all
+the time, meaning that each cell begins to be
+different. There are also gene mutations, as
+a result of which certain genes are activated
+and others deactivated.”
+Saavalainen considers single-cell resolution important also in the study of healthy
+tissues as we can find out what kind of cell
+types are found.
+“Single-cell resolution has created a
+huge amount of new information for basic
+research alone. It was thought for a long
+time that humans have about 200 types of
+cell, but single-cell analyses have already
+identified more than 500.”
+
+we are able to find out, for example, what a
+cancer cell next to a T-cell is doing. Is it creating some gene product that silences the
+T-cell, and how is the T-cell reacting to that?”
+According to Saavalainen, the best-case
+scenario is that we understand the cancer
+cell types of each patient and find an effective drug to which the patient responds well.
+This mean we may be able to find means for
+individual treatments.
+
+Spatial sequencing giving
+cell locations
+
+The locations of the cancer cell RNA-profiles in the tissue slice are determined with a machine
+learning model.
+
+New information about
+cancer cells
+Thanks to the new technology developed by
+SCellex, it is possible to determine from the
+tissue structure what type of cancer cells the
+tumour contains and whether a mutation,
+for example, has only affected a certain part
+of the tumour.
+“Now we are able to find out accurately whether, for example, a tumour contains
+some cancer cells that are drug-resistant and
+what they are actually like,” says Saavalainen.
+According to Saavalainen, immunotherapies for cancer have also developed dra-
+
+ip
+x ch
+
+lle
+SCe
+
+matically. This works by helping the body’s
+own immune cells, T-cells, to identify and
+kill cancer cells. A T-cell is one of the two
+types of lymphocyte, along with the B-cell.
+They identify foreign structures and help
+kill cells infected by a virus and also cancer
+cells in which mutations have changed their
+own genome and consequently the proteins.
+“Cancer cells are trying to escape from
+T-cells. They keep their changed structures
+hidden and secrete cytokines that silence
+T-cells. The goal with drug treatment is to
+allow T-cells to penetrate tissue, identify
+cancer cells aggressively and kill them. Now
+
+RNA
+
+Single-cell analytics is generally performed
+by gently separating the cells from the tissue
+and transferred individually into a solution,
+followed by sequencing of the RNA contained in them. However, the problem with
+this approach is that the original location of
+the cells and their order in the tissue will be
+lost, meaning we do not know which cells
+were originally next to each other. Thanks
+to modern spatial techniques, the cells no
+longer have to be separated in individual
+solutions; you simply slice layers only one cell
+in thickness from the tissue, with RNA obtained directly from such layers. As the RNA
+is sequenced, we know which cell and which
+part of the tissue the RNA originated from.
+“This means we can sequence tissue and
+still know their location and maintain their
+original order. Spatial sequencing is one of
+the hottest things at the moment,” says Saavalainen.
+SCellex is developing a patented technology to determine the location of cells with
+machine learning models and microscopic
+colour beads. The beads are placed into a
+160,000 picowell chip array platform and
+their random combinations create visual
+coordinates for the wells that can be calcu-
+
+RNA
+
+The AI model used for analysing microscopic images was developed with the software of Finnish company Aiforia Technologies.
+
+lated from the microscopic images by means
+of an AI model. The synthetic DNA codes attached to the microbeads are combined with
+the RNA molecules released from the tissue
+slices on the chip array platform, thereby
+linked to the well coordinates.
+“We are using an AI model that can compute automatically which beads are in each
+well. In other words, AI creates a map. After
+this the actual tissue section can be connected to the chip, after which the synthetic
+DNA strands glued to the colour beads are
+attached to the RNA from the tissue. The
+RNA molecules are attached to these strands
+and identification is made.”
+
+“When RNA is sequenced in large batches, the data can be analysed to determine
+which colour bead combination the RNA
+matches, and then compare it with the original microscopic image and the AI computation. This way we can arrange the RNA data
+in their proper places.”
+The datasets are huge and the services
+of Finland ELIXIR Node of CSC can help to
+perform the computation. Saavalainen says
+that the AI models are vital.
+“If a sample contains tens of thousands
+of cells and all of them are subject to tens
+of thousands of gene measurement results,
+then not only the data on the microbeads
+
+but also the actual biological RNA data is
+immensely complex. You need AI to analyse
+it. AI can find such new information that simply would not be possible with traditional
+analysis tools. I think the computing power
+of CSC is sufficient even to solve our challenging AI models.”
+Saavalainen says that the single-cell
+method is not yet mature enough to be used
+for diagnostics or prescription of drug treatments. However, at the moment it is a good
+tool for research purposes.
+16.5.2023 | Ari Turunen
+
+MORE INFORMATION:
+Folkhälsan
+https://www.folkhalsan.fi/en/
+Scellex
+www.scellex.com
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Yksittäisen solun sekvensointitekniikka mahdollistaa
+sairauksien yksilöllisen hoidon
+Mullistava yksittäisten solujen RNA-sekvensointi (scRNA-seq) mittaa kaikkien geenien aktiivisuudet
+jokaisessa solussa erikseen, jolloin saadaan aiempaa tarkempi kuva solujen eroavaisuuksista. Tämä tekniikka tuo valtavasti uutta tietoa sairauksista, kuten syövästä. Syöpäsoluja on kasvaimessa miljoonia.
+Datan analysointi vaatii yhä enemmän laskentakapasiteettia ja tehokkaita algoritmeja, kun analysoitavien solujen ja yhdistettävien näytteiden määrät kasvavat.
+
+RNA kuljettaa solussa valmistusohjeet
+DNA:sta proteiineihin. RNA vaikuttaa geenien ilmentymiseen, siis geeniä vastaavan
+proteiinin tuottamiseen. Yksisolutekniikalla pystytään mittaamaan kaikkien geenien
+RNA-tasot jokaisesta solusta erikseen.
+Yhdestä potilaan kudosnäytteestä voidaan nykytekniikoilla profiloida tuhansia,
+jopa kymmeniä tuhansia soluja. Näytteestä
+voidaan luotettavasti profiloida, minkä tyyppisiä soluja se sisältää.
+”Vaikka solut näyttäisivät mikroskoopin
+alla samanlaisilta, niiden tehtävä voi tarkentua täysin erilaiseksi, kun päästään katso-
+
+maan geenien ilmentymistä yhden solun tarkkuudella”, sanoo tutkija Päivi Saavalainen.
+Saavalainen työskentelee Folkhälsanin
+tutkimuskeskuksessa ja hän on myös yksisolutekniikkaan erikoistuneen yrityksen
+SCellexin toimitusjohtaja. Saavalainen,
+joka on yhdessä Suomen ELIXIR-keskus
+CSC:n kanssa järjestänyt yksisoluanalytiikan kursseja tutkijoille, pitää yksisolutekniikkaa yhtenä mullistavimmista menetelmistä biotieteissä viimeisten vuosien
+aikana.
+”Esimerkiksi syöpätutkimuksessa on tärkeää saada dataa yhden solun tarkkuudella.
+
+Syöpäsolut nimittäin muuttuvat koko ajan,
+jolloin jokainen solu alkaa olla erilainen. On
+myös geenimutaatioita, joiden seurauksena
+tietyt geenit käynnistyvät ja tiettyjen toiminta lakkaa.”
+Saavalaisen mielestä yksisoluresoluutio
+on tärkeä myös terveiden kudosten tutkimisessa, koska voidaan selvittää minkälaisia
+solutyyppejä kudoksista löytyy.
+”Pelkästään perustutkimukseen yksisoluresoluutio on tuonut valtavasti uutta tietoa.
+Pitkään luultiin, että ihmisellä on noin 200
+erilaista solutyyppiä, mutta yksisoluanalyysien avulla niitä on nyt tunnistettu jo yli 500.”
+
+esimerkiksi selvittää, mitä T-solun vieressä
+oleva syöpäsolu tekee. Tuottaako se jotakin
+T-solua hiljentävää geenituotetta ja miten
+T-solu käyttäytyy?”
+Saavalaisen mukaan parhaimmassa tapauksessa ymmärretään eri potilaiden syöpäsolutyypit ja löydetään tehokas lääke, jolle
+potilas saa hyvän vasteen. Voidaan siis löytää
+keinoja yksilölliseen hoitoon.
+
+Spatiaalinen sekvensointi
+paikallistaa solujen sijainnin
+
+Syöpäsolujen RNA-profiilien paikat kudosleikkeessä selvitetään koneälymallin avulla.
+
+Uutta tietoa syöpäsoluista
+SCellexin kehittämän uuden tekniikan avulla kudosten rakenteesta voidaan määrittää,
+millaisia syöpäsoluja kasvaimessa on ja onko
+esimerkiksi mutaatio vaikuttanut vain tietyssä osassa kasvainta.
+”Nyt saadaan tarkasti selville, onko kasvaimessa esimerkiksi jollekin lääkkeelle resistenttejä syöpäsoluja ja millaisia ne ovat”,
+sanoo Saavalainen.
+Saavalaisen mukaan myös syövän immuuniterapiat ovat kehittyneet huimasti
+Niissä autetaan elimistön omia immuunisoluja, T-soluja, tunnistamaan ja tappamaan
+
+ip
+x ch
+
+lle
+SCe
+
+syöpäsolut. T-solut ovat lymfosyyttien eli
+imusolujen toinen päätyyppi B-solujen kanssa. Ne tunnistavat vieraita rakenteita ja
+auttavat tuhoamaan viruksen infektoimia
+soluja sekä syöpäsoluja, joissa mutaatiot
+ovat muuttaneet omaa perimää ja siten
+proteiineja.
+”Syöpäsolut yrittävät karata T-soluilta.
+Ne pitävät muuttuneita rakenteitansa piilossa tai erittävät sytokiineja, jotka hiljentävät T-solut. Lääkkeillä yritetään saada aikaan, että T-solut pääsisivät tunkeutumaan
+kudokseen, tunnistaisivat aggressiivisesti
+syöpäsolut ja tappaisivat ne. Nyt voidaan
+
+RNA
+
+Yksisoluanalytiikkaa tehdään yleensä niin,
+että solut hellä varoen erotellaan kudoksesta ja siirretään yksittäisinä soluina liuokseen, jonka jälkeen niiden sisältämä RNA
+sekvensoidaan kustakin erikseen. Tällöin
+kuitenkin solujen alkuperäinen sijainti ja
+järjestys kudoksessa vääjäämättä muuttuu
+eli ei tiedetä, mitkä solut olivat alun perin
+kudoksessa vierekkäin. Nyt ovat tulleet
+avuksi uudet ns. spatiaaliset tekniikat, joiden ansiosta soluja ei tarvitse enää erotella yksittäisiksi liuoksiksi vaan kudoksesta
+höylätään ohuita yhden solun paksuisia
+kerroksia ja kudosleikkeestä otetaan suoraan RNA:ta irti. Kun RNA:t sekvensoidaan,
+tiedetään, mistä solusta ja mistä kohtaa kudoksesta RNA on saatu.
+”Kudosta voidaan siis sekvensoida siten, että solujen paikka tiedetään ja niiden
+alkuperäinen järjestys säilyy. Spatiaalinen
+sekvensointi on tämän hetken kuuma juttu”,
+sanoo Saavalainen.
+SCellex kehittää patentoitua tekniikkaa,
+joissa solujen paikka selvitetään koneoppimisen malleilla ja mikroskooppisen pienillä
+värikuulilla. Kuulat ladataan analyysisirun
+160 000 pieneen kuoppaan ja niiden sattumanvaraisista yhdistelmistä saadaan kuopille visuaalinen koordinaatti, joka voidaan
+
+RNA
+
+Mikroskooppikuvien analysoimiseen käytetty koneoppimismalli on kehitetty suomalaisella Aiforia Technologies -ohjelmistolla.
+
+mikroskooppikuvista laskea koneälymallin
+avulla. Mikrokuuliin kiinnitetyt synteettiset
+DNA-koodit yhdistetään sirulle asetetuista kudosleikkeistä vapautuviin RNA-molekyyleihin, jotka siten saavat kuopan koordinaatin.
+”Meillä on käytössä koneälymalli, joka
+laskee automaattisesti kaikista sirussa olevista ”kuopista” mitä kuulia siellä on. Koneäly tuottaa siis kartan. Sen jälkeen siruun
+voidaan liittää varsinainen kudosleike, jonka jälkeen värikuuliin liimatut synteettiset
+DNA-pätkät nappaavat kudoksesta RNA:n.
+RNA-molekyylit tarttuvat näihin pätkiin ja
+saadaan tunniste.”
+
+”Kun RNA:t sekvensoidaan isona joukkona, niin datasta voidaan analysoida mihin
+värikuulayhdistelmään RNA sopii ja verrata
+sitten alkuperäiseen mikroskooppikuvaan
+ja koneälylaskelmaan. Näin saadaan järjestettyä RNA-data oikealle paikalleen”, sanoo
+Saavalainen.
+Datasetit ovat valtavan isoja ja laskentaan voi hyödyntää Suomen ELIXIR-keskuksen CSC:n palveluja. Saavalaisen mukaan koneoppimisen mallit ovat ensiarvoisen tärkeitä.
+”Jos näytteessä on kymmeniä tuhansia
+soluja ja kaikista niistä on kymmenien tuhansien geenien mittaustulokset, niin mik-
+
+rokuulien lisäksi itse biologinen RNA-data on valtavan monimutkaista. Sen analysoimiseen tarvitaan koneälyä. Koneäly voi
+löytää sellaista uutta informaatiota, mikä
+ei onnistu perinteisillä analyysityökaluilla.
+Luulen, että CSC:n laskentakapasiteetti riittää meidänkin haasteellisten koneälymallien
+ratkaisemiseen.”
+Saavalaisen mukaan yksisolumenetelmä
+ei ole vielä tarpeeksi kypsä siihen, että sitä
+voitaisiin käyttää diagnostiikkaan tai lääkehoitojen määräämiseen. Tällä hetkellä se on
+kuitenkin hyvä työkalu tutkimukseen.
+16.5.2023 | Ari Turunen
+
+LISÄTIETOJA:
+Folkhälsan
+www.folkhalsan.fi/fi/
+Scellex
+www.scellex.com
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

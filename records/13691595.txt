@@ -1,0 +1,348 @@
+Genomidatalle infrastruktuuri
+CSC oli mukana johtamassa eurooppalaista B1MG-projektia (Beyond One Million Genomes), joka
+keskittyi luomaan genomidatan käytölle turvallisen rajat ylittävään federoituun infrastruktuurin.
+Nyt hanketta seuraa genomidatan infrastruktuuri GDI, joka mahdollistaa tutkijoiden pääsyn eurooppalaiseen genomidataan ja kliiniseen dataan.
+
+Tavoitteena on parantaa diagnostiikkaa
+ja farmakogenomiikkaa eli toisin sanoen
+perintötekijöiden yksilöerojen vaikutusta
+lääkevasteeseen. Toinen tavoite on tukea
+tutkimuksessa käytettävän datan toisiokäyttöä. Arvokasta dataa kerätään potilasaineiston perusteella syövistä, harvinaisista
+ja polygeenisistä (monitekijäisistä) sairauksista. Aineistoa on saatu myös sairautta
+aiheuttavista patogeeneistä sekä infektiotaudeista, kuten esimerkiksi COVID-19
+-viruksesta.
+Tämä data voi luoda pohjan yksilöllisille
+lääkehoidoille, jossa hyödynnetään polygeenistä riskiarvioita. Geneettinen riski lasketaan henkilökohtaisen polygeenisen riskisumman (polygenic risk score, PRS) avulla,
+jossa on otettu huomioon miljoonia geneettisiä variaatioita.
+Kolmivuotinen B1MG-projekti päättyi
+lokakuussa 2023. B1MG-hankkeessa Suo-
+
+men ELIXIR-keskus CSC johti teknistä infrastruktuurityötä.
+”B1MG oli koordinaatio- ja tukihanke, jonka tehtäväksi annettiin tiekartan ja parhaiden
+käytäntöjen määrittäminen vaadittavan infrastruktuurin käyttöönottamiseksi ja 1+Million
+Genomes -aloitteen tavoitteen tukemiseksi.
+CSC yhtenä teknisen infrastruktuurin työpaketin johtajana pystyi viemään sellaiset päätökset tiekarttaan, joilla varmistettiin, että
+ne olivat linjassa CSC:n nykyisten ja tulevien
+edellytysten, kuten sensitiivisen datan palvelujen, kanssa,” sanoo vanhempi koordinaattori,
+tohtori Dylan Spalding CSC:stä.
+Spalding työskenteli B1MG-projektissa
+yhden työpaketin toisena johtajana. Työpaketti keskittyi yksilölliseen lääkehoitoon.
+”B1MG:n todellinen hyöty on siinä, että se on asetellut suunnan GDI-projektille,
+joka laittaa täytäntöön Euroopan laajuisen
+federoidun infrastruktuurin tukemaan rajat
+
+ylittävän pääsyn yli miljoonaan genomiin.
+Tässä on potentiaalia auttamaan tutkimuksen demokratisoitumista ja edistämään yksilöllistä lääkehoitoa EU:ssa.”
+CSC:llä yhtenä infrastruktuuri-pilarin vetäjistä on johtava rooli tässä työssä.
+Myös Life Science AAI (Authentication
+and Authorization Infrastructure) ja REMS
+(Resource Entitlement Management System) ovat sovelluksia, jotka ovat jo käytössä tukemassa dataan pääsemisen hallinnassa. Spaldingin mukaan tämän pitäisi
+olla hyvin linjassa jo olemassa olevan federoidun EGA-solmupisteen ja sensitiivisen
+datan palveluiden kanssa. Federoitu EGA
+(European Genome-phenome Archive)
+on hajautettu ratkaisu ihmisistä kerätyn
+omiikka-datan jakamiseen ja vaihtamiseen
+yli valtion rajojen.
+”GDI on erittäin tärkeä harvinaisten sairauksien tutkimiselle ja yksilölliselle lääke-
+
+hoidolle, mutta myös syövän, tartuntatautien
+ja yleisten ja monimutkaisten tautien tutkimiselle. Silti, infrastruktuuri ei ole erikoistunut millekään tietylle taudille vaan tukee
+kaikkien tautityyppien tutkimista, Kehitystä
+sysää eteenpäin 1+ Million Genomes -projektin käyttötapaukset kuten myös Genome
+of Europe-hanke, jonka tavoitteena on rakentaa 500 000 kansalaisen viitekohortit
+Euroopassa.
+Spaldingin mukaan B1MG näytti toteen
+konseptitodistetun version Starter Kit –palvelusta, joka liittyy harvinaisten sairauksien
+
+Data Discovery
+
+Starter Kit.
+
+ja syövän käyttötapauksiin. Starter Kit on
+kokoelma ohjelmistoja, jotka 20 GDI:n solmua ovat kehittäneet.
+
+Starter Kit
+GDI:n rakentamisen pohjaksi on luotu Starter Kit. BIMG määritteli viisi toiminnallisuutta joita tarvitsee tukea – datan vastaanottaminen, datan etsiminen, dataan pääsyn
+hallinta, tallentaminen sekä käyttöliittymät
+ja käsittely.
+Starter Kit sisältää yli 2500 synteettistä genomia ja fenotyyppistä dataa syö-
+
+Data Access
+Management
+
+Storage &
+Interfaces
+
+västä ja harvinaisista sairauksista. Se on
+ensimmäinen askel kohti tuotanto-infrastruktuuria.
+”Starter Kit mahdollistaa pääsyn sensitiivisen genomiikka-dataan ja fenotyyppisen
+dataan sekö datan etsimisen ja analyysin.
+Valikoima synteettistä dataa sisältyy siihen
+jolloin voidaan havainnollistaa näitä toiminnallisuuksia ilman riskiä siitä, että oikeaa
+genomiikka-dataa ja fenotyyppistä dataa
+vuotaisi muualle.”
+Kehittynyt versio Starter Kit-palvelusta
+integroidaan GDI:n portaaliin.
+
+Data Reception
+
+Data Processing
+
+Tekoäly mahdollistaa yksilölliset
+hoidot
+Spalding uskoo, että GDI:n valtava datamäärä mahdollistaa yksilölliset hoidot entistä
+paremmin.
+”GDI:llä on potentiaalia tukea koneoppimista ja tekoäly-menetelmiä nopeuttaen
+siirtymistä yksilölliseen lääkehoitoon.”
+Professori Arto Mannermaan ryhmässä
+Itä-Suomen yliopistossa kehitetään genomidatan ja kliinisen datan perusteella oppivia
+algoritmeja, jotka tunnistavat ja ennustavat rin-
+
+tasyövän riskitekijöitä. Genomidata ja kliininen
+data yhdistetään tekoälymalliksi, joka auttaa
+paitsi sairastumisriskin määrittämisessä, myös
+yksilöllisten hoitosuunnitelmien tekemisessä.
+Mannermaan ryhmässä luodaan tekoälymalleja kuvadatasta. Mitä muuta dataa pitäisi
+yhdistää kuvadataan, jotta parannettaisiin
+terveydenhoitoa?
+”Olemme liittäneet kuvantamisdataan
+nyt genomitietoa. Mitä enemmän data-modaliteetteja voidaan yhdistää, sitä paremmin
+pystymme tunnistamaan menestyksekkää-
+
+seen syövän hoitoon liittyvät tekijät sekä
+todennäköisesti tunnistamaan tautiriskiin
+vaikuttavat tekijät.”
+Tautiriskiin vaikuttavia tekijöitä ovat
+esimerkiksi tiedot hoitovasteesta tai muu
+hoitoon liittyvä kliininen tieto.
+”Mitä enemmän dataa saamme käyttöömme, sitä isommaksi kasvavat laskentaympäristön vaatimukset. Liitännäisdataa
+voidaan saada esimerkiksi sähköisistä potilastietojärjestelmistä biopankkien kautta.”
+21.2.2023 | Ari Turunen
+
+LISÄTIETOJA:
+Genomic Data Infrastructure
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+https://gdi.onemilliongenomes.eu
+
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+– Tieteen tietotekniikan keskus Oy.
+
+Beyond One Million Genomes
+https://b1mg-project.eu/1mg/genome-europe
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+Itä-Suomen yliopisto
+https://www.uef.fi/fi/
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+An infrastructure for genomic data
+The CSC – IT Center for Science co-led the European Beyond One Million Genomes (B1MG) project, which focused on creating a secure cross-border federated infrastructure for the use of
+genomic data. The project is now being followed by the European Genomic Data Infrastructure
+(GDI) to allow researchers to access European genomic and clinical data.
+
+The aim is to improve diagnostics and pharmacogenomics – in other words, to improve
+the impact of individual differences in hereditary factors on drug response. Another
+aim is to support the secondary use of these
+data for research. Valuable data will been
+collected from patients with cancers and
+rare and polygenic diseases. Data has also
+been collected on disease-causing pathogens as well as infectious diseases such as
+COVID-19.
+This data can provide the basis for personalised drug treatments using multi-gene
+risk assessment. The risk is calculated using
+a personal polygenic risk score (PRS), which
+covers millions of genetic variations.
+The three-year B1MG project ended in
+October 2023. The Finnish ELIXIR Node CSC
+led the technical infrastructure work in the
+project. The Genomic Data Infrastructure
+project, launched in 2022, is coordinated
+
+by ELIXIR, a cross-European life-science
+infrastructure for biological information.
+The aim of the GDI is to create the final infrastructure to provide access to genomic
+and clinical data collected from Europeans.
+GDI is a consortium of partners from 20 European countries. The B1MG project made
+recommendations to GDI regarding data and
+metadata management.
+”B1MG was a coordination and support
+action grant, that was tasked with determining the roadmap and best practices for the
+deployment of the required infrastructure
+to support the 1+ Million Genomes ambition.
+As work package co-lead for the technical
+infrastructure CSC was able to drive forward the decisions on the roadmap ensuring
+that these aligned with existing and future
+CSC requirements, such as Sensitive Data
+Services,” says senior coordinator Dr Dylan
+Spalding from CSC.
+
+“CSC has supported deploying federated sensitive data nodes. In this role CSC has
+used its experience in federated sensitive
+data services.”
+Spalding worked for B1MG-project as a
+work package co-leader, which focused on
+the personalised medicine.
+”The real benefit of B1MG is how it has
+set the direction for the GDI project, which
+will deploy a federated infrastructure across
+Europe to support cross-border access to
+over 1 million genomes. This has the potential to help democratise research, and drive
+personalised medicine across the EU. “
+CSC as co-leads of the infrastructure
+pillar has a leading role in this work. Also
+the Life Science AAI (Authentication and
+Authorization Infrastructure) & REMS (Resource Entitlement Management System)
+are applications already in use to support
+access management to data. According to
+
+Spalding this should align well with the existing Federated EGA node and Sensitive Data Services. The Federated EGA (European
+Genome-phenome Archive) is a distributed
+solution for sharing and exchange of human
+-omics data across national borders.
+”GDI is very important for rare disease
+and personalised medicine, but also cancer,
+infectious disease, and common and complex diseases. However, the infrastructure
+isn’t specialised for any particular disease,
+but should support research into all disease
+types. The development is driven by the 1+
+Million Genomes use cases, as well as Ge-
+
+Data Discovery
+
+Starter Kit.
+
+nome of Europe which is aiming to build reference cohorts of 500,000 citizens across
+Europe.”
+According to Spalding B1MG demonstrated a proof of concept version of the
+Starter Kit for both rare disease and cancer
+use cases. The Starter Kit is a set of software
+applications and components co-developed
+by the 20 GDI nodes.
+
+Starter Kit
+The Starter Kit has been created for the basis
+of GDI. There are five functionalities which
+were defined in B1MG that need to be sup-
+
+Data Access
+Management
+
+Storage &
+Interfaces
+
+ported – data reception, data discovery, data
+access management, storage and interfaces,
+and processing.
+The Starter Kit includes more than 2,500
+synthetic genomics and phenotypic data on
+cancer and rare diseases. It is a first step towards a production infrastructure.
+”Starter kit contains all necessary functionality to deploy a demonstration system
+that allows the discovery, access, and analysis of sensitive genomic and phenotypic data.
+A set of synthetic data is included that can
+demonstrate these functionalities without risk
+of leaking real genomic or phenotypic data.”
+
+Data Reception
+
+Data Processing
+
+An evolved version of Starter Kit will be
+integrated to the GDI portal.
+
+Personalised treatment through AI
+Spalding believes that the huge amount of
+data in the GDI project will enable a better-personalised treatment.
+”GDI has the potential to support new
+machine learning and AI methods, speeding
+up the transition to personalised medicine
+across Europe.”
+Professor Arto Mannermaa’s group from
+the University of Eastern Finland is develop-
+
+ing learning algorithms based on genomic
+and clinical data to identify and predict risk
+factors for breast cancer. Genomic and clinical data are combined to form an artificial
+intelligence model that not only helps to determine the risk of illness, but also in drawing
+up individual treatment plans.
+Mannermaa’s group creates AI models
+from image data. What other data should
+be combined with image data to improve
+healthcare?
+“We have now incorporated genomic
+data into our imaging data. The more data
+
+modalities we can combine, the better we
+can identify factors related to successful
+cancer treatment, and the more likely we are
+to identify factors influencing disease risk.”
+Factors influencing disease risk include
+data on treatment response or other clinically relevant information related to treatment.
+“The more data there is, the more demanding the computing environment becomes. Ancillary data can be obtained from
+various sources, such as electronic health
+record systems through biobanks.”
+21.2.2023 | Ari Turunen
+
+MORE INFORMATION:
+Genomic Data Infrastructure
+https://gdi.onemilliongenomes.eu
+Beyond One Million Genomes
+https://b1mg-project.eu/1mg/genome-europe
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture.
+CSC maintains and develops the state-owned,
+centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+University of Eastern Finland
+https://www.uef.fi/en/
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological
+sector. It brings together the leading organisations
+of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form a common
+infrastructure for biological information. CSC – IT
+Center for Science is the Finnish centre within this
+infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

@@ -1,0 +1,345 @@
+Life sciences in European cloud
+Science costs money, and the bill is paid by society. However, what happens to the data generated in
+research? Data is the capital of life sciences, and it should be invested right.
+
+The data of life science research has become a focal point of European science
+policy in the 21st century. International research uses and produces enormous
+amounts of data. The confidential storage
+and further use of the constantly expanding
+and increasingly complex life science data
+raise questions.
+How and where should the data be
+stored? How can the data, such as genetic
+databases, be stored securely? How is the
+
+data distributed? The international ELIXIR
+project is tackling these issues.
+ELIXIR provides solutions for how to
+open up research data in a way that promotes science, and who has access to the
+data. Finland has been at the core of the
+ELIXIR project since its inception in 2007.
+In small European countries, cooperation
+in data storage and distribution is a prerequisite for competitiveness in life sciences. Small countries should share their once
+
+generated materials, rather than producing
+them repeatedly at different research universities. Life science research requires reference materials, and ELIXIR is a channel
+for distributing them.
+For example, if a Finnish research group
+studies the heritability of Parkinson’s disease, it is vital that they have access to the
+genetic material produced by other European research laboratories. Discovering
+mechanisms is demanding, and research-
+
+ers need at least a reference point on how a
+healthy human genome works.
+When materials produced by Europeans are available, Finns do not have to build
+reference material in addition to research
+sample material. That would be extremely expensive and delay the research results
+for a decade.
+However, using international genetic
+materials at a Finnish university does not
+just happen instantly like that. Similarly to
+when people travel from one country to another, moving data requires infrastructures
+and agreements between countries. Foreign research universities need to be cer-
+
+tain of the identity of the party using the
+data. Life science data is often associated
+with information security provided by law.
+There must also be efficient communications links between the countries through
+which the huge masses of data can be transmitted. The open Internet broadband is not
+enough. Furthermore, the recipient must
+have access to storage space and software
+with which it can process the material.
+
+Data storage and distribution
+are prerequisites for science
+The management, storage and distribution
+of data do not always invoke the same pas-
+
+sion and enthusiasm as scientific breakthroughs. Bureaucratic language is deceiving, however. The slowly built network enables scientific breakthroughs, but is also
+in itself a project comparable to scientific
+innovation.
+The antithesis of international cooperation and data sharing is the huge waste of
+resources of competing European universities conducting the same basic research.
+The end result would benefit society significantly less; if everyone was reinventing
+the genome, research would cost more and
+produce less. Europeans would drop out of
+the international competition in life sciences and the bio-industry.
+Finland is represented in ELIXIR by
+CSC – IT Center for Science in cooperation
+with the Institute for Molecular Medicine
+Finland (FIMM) of the University of Helsinki and the National Institute for Health and
+Welfare.
+“ELIXIR is a big deal for Finnish life
+sciences, and it will become even bigger in
+the future”, says head of the Finnish ELIXIR
+node Tommi Nyrönen from CSC.
+“Through ELIXIR, Finnish biomedicine
+has access to huge data sets. In future, we
+will gain more precise information on the
+rare aberrations in the Finnish genome, for
+example, as we can compare it to international reference material. This will also allow us to prepare more accurate treatment
+plans.”
+The guiding light of ELIXIR is that research data is the capital of science. Reliable storage and distribution of materials are
+prerequisites for scientific productivity.
+Building and maintaining the infrastructure actually only costs a fraction of the
+cost of the research itself. Moreover, as for
+the scientific results that the infrastructure
+yields – according to Nyrönen – the same
+party that finances science also benefits
+from it: society.
+
+Information on the mechanisms
+of disease and health
+“When European genetic researchers are
+able to use each other’s materials back and
+forth, the result is more accurate information on the mechanisms of disease and
+health. In cooperation, the scientific results
+will also circulate to treatments faster”, says
+Tommi Nyrönen.
+
+Opening the genome of the Finnish silver birch can be beneficial, for example, in
+curbing the birch plague epidemic in England. Comparison can be used to identify,
+for example, why the defence mechanisms
+of English birches are weaker than those of
+the silver birch.
+The serious illness of a Finnish child
+acquires a more precise description from
+a combination of gene mapping and comparative data. When the defective gene
+is known, planning the treatment can begin. European countries that export wine
+can cooperate in investigating the genetics of grape diseases and, through breeding, gain competitive advantages in relation to wine producers elsewhere in the
+world.
+ELIXIR also benefits businesses. The
+project has shared, for example, the canine
+genome, based on which researchers from
+
+the University of Helsinki have developed
+a commercial application. It allows dog
+breeders to select the healthiest of their
+breeder dogs and only breed those that do
+not carry disease genes, for example, for articular diseases.
+Even though ELIXIR encourages cooperation, sharing and openness, the openness of data materials is nonetheless limited. Some of the material is public, some is
+not. In any case, we are not talking about
+the open web.
+ELIXIR balances between high information security and openness. The most sensitive data in the network is open to those
+with rights for research purposes. Separate
+practices have been created between ELIXIR countries for the identification of researchers and granting of “access passes”.
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+FURTHER INFORMATION:
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the biological sector. It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common
+infrastructure for biological information.
+CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+Elina Kuorelahti
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Biotiedettä
+eurooppalaisessa pilvessä
+Tiede maksaa, ja laskun kuittaa
+yhteiskunta. Mutta mitä tapahtuu tutkimuksessa syntyvälle
+tietoaineistolle? Data on biotieteen pääomaa, joka kannattaa sijoittaa oikein.
+Elina Kuorelahti
+
+Biotieteiden tutkimuksen data on noussut
+2000-luvulla Euroopan tiedepolitiikan keskiöön. Kansainvälinen tutkimus käyttää ja
+tuottaa valtavasti dataa. Jatkuvasti laajenevan ja monimutkaistuvan biotieteellisen
+datan luottamuksellinen säilytys ja jatkokäyttö herättävät kysymyksiä.
+
+Miten ja mihin data kannattaa tallentaa? Miten dataa, esimerkiksi geenitietokantoja säilytetään turvallisesti? Miten
+dataa jaellaan?
+Näitä kysymyksiä ratkoo kansainvälinen
+hanke Elixir.
+Elixir tarjoaa ratkaisuja siihen, miten
+tutkimuksen tietoaineistoa avataan tiedettä edistävällä tavalla ja ketkä aineistoihin
+pääsevät käsiksi. Suomi oli Elixir-hankkeen
+ydinjoukossa alusta lähtien vuodesta 2007.
+Datan säilytykseen ja jakeluun liittyvät
+yhteistyö on edellytys biotieteen kilpailukyvylle pienissä eurooppalaisissa valtioissa.
+Pienten maiden kannattaa jakaa kerran tehtyjä aineistojaan, pikemminkin kuin tuottaa
+niitä eri tutkimusyliopistoissa yhä uudelleen.
+
+Biotieteellinen tutkimus tarvitsee vertailuaineistoja, ja Elixir on kanava jakaa
+niitä.
+Jos esimerkiksi suomalainen tutkimusryhmä tutkii Parkinsonin taudin periytyvyyttä, sen on elintärkeää päästä käsiksi
+geeniaineistoihin, joita muun Euroopan tutkimuslaboratoriot tuottavat. Mekanismien
+löytäminen on vaativaa, ja tutkijat tarvitsevat vähintään vertailukohdan miten terveen
+ihmisen genomi toimii.
+Kun voidaan käyttää eurooppalaisten
+tuottamia aineistoja, suomalaisten ei tarvitse rakentaa tutkimuksen näyteaineiston
+lisäksi vertailuaineistoa. Se olisikin äärettömän kallista, ja se lykkäisi tutkimustulosten
+syntymistä vuosikymmenen päähän.
+
+Elixir Finland Node
+
+1
+
+Kansainvälisten geeniaineistojen käyttö suomalaisessa yliopistossa ei kuitenkaan
+käy aivan käden käänteessä. Samalla tavalla
+kuin ihmisten liikutteluun maiden välillä, tarvitaan datan liikutteluun infrastruktuureja ja
+maiden välisiä sopimuksia.
+Ulkomaisten tutkimusyliopistojen täytyy olla varma tietoaineistoja käyttävän
+identiteetistä. Biotieteelliseen dataan liittyy
+usein tietoturvaa, joka on säädetty laissa.
+Lisäksi maiden välillä täytyy olla tehokkaat
+tietoliikenneyhteydet, jonka kautta valtavat aineistomassat voivat siirtyä. Internetin
+avoin laajakaista ei riitä. Vastaanottajalla
+täytyy lisäksi olla käytössään tallennustilaa
+ja ohjelmistoja, jonka avulla se voi käsitellä
+aineistoa.
+
+itsessään tieteelliseen innovaation verrattavissa oleva hanke.
+Kansainvälisen yhteistyön ja tietoaineiston jakamisen vastakohta on valtava voimavarojen tuhlaus, kun keskenään kilpailevat
+eurooppalaiset yliopistot tekevät samaa
+perustutkimusta. Lopputulos hyödyttäisi
+merkittävästi heikommin yhteiskuntaa;
+jos kaikki keksisivät genomia uudelleen,
+tutkimus maksaisi enemmän ja se tuottaisi
+vähemmän. Eurooppalaiset tippuisivat ulos
+biotieteen ja -teollisuuden kansainvälisestä
+kilpailusta.
+Suomea Elixirissä edustaa CSC – Tieteen
+tietotekniikan keskus yhteistyössä Helsingin
+yliopiston molekyylilääketieteen instituutin
+(FIMM) sekä Terveyden ja hyvinvoinnin lai-
+
+”Jos esimerkiksi suomalainen tutkimusryhmä tutkii Parkinsonin
+taudin periytyvyyttä, sen on elintärkeää päästä käsiksi geeniaineistoihin, joita muun Euroopan tutkimuslaboratoriot tuottavat.”
+
+Datan säilytys ja jakelu
+tieteen perusedellytys
+Tietoaineiston hallinnointi, säilytys ja jakelu
+eivät aina herätä samaa hehkua ja innostusta, kuin tieteen läpimurrot. Byrokraattinen
+kieli kuitenkin hämää.
+Hitaasti rakentuva verkosto mahdollistaa tieteelliset läpimurrot, mutta on myös
+
+toksen kanssa. ”Elixir on jo iso juttu Suomen
+biotieteille, ja tulevaisuudessa siitä tulee vielä isompi” kertoo Suomen Elixir hankkeen
+johtaja Tommi Nyrönen CSC:sta.
+”Elixirin kautta suomalaisella biolääketieteellä on pääsy valtaviin aineistoihin.
+Saamme tulevaisuudessa tarkempaa tietoa
+esimerkiksi suomalaiseen geeniperimän harvinaisista poikkeumista kun voimme verrata
+
+sitä kansainväliseen vertailuaineistoon. Näin
+voimme myös tehdä tarkempia hoitosuunnitelmia.”
+Elixirin johtotähti on, että tutkimuksen
+tietoaineistot ovat tieteen pääomaa. Aineistojen luotettava säilytys ja jakelu ovat edellytys tieteen tuottavuudelle.
+Infrastruktuurin rakentaminen ja ylläpito
+maksavat vain murto-osan verrattuna itse
+tutkimuksen kustannuksiin. Ja sen tuomat
+tieteelliset tuotot – niistä hyötyy Nyrösen
+mukaan sama taho joka tiedettä rahoittaa;
+yhteiskunta.
+
+Tietoa sairauden ja
+terveyden mekanismeista
+”Kun eurooppalaiset geenitutkijat saavat
+käyttää ristiin toistensa aineistoja, syntyy
+tarkempaa tietoa sairauden ja terveyden
+mekanismeista. Tieteelliset tulokset kiertävät yhteistyössä myös nopeammin hoitoihin.” kertoo Tommi Nyrönen.
+Suomalaisen rauduskoivun perimän
+avaaminen voi hyödyttää esimerkiksi
+englantilaisen koivuruttoepidemian taltuttamisessa. Vertailun avulla voidaan
+tunnistaa vaikkapa miksi englantilaisten
+koivujen puolustusmekanismit toimivat
+heikommin kuin rauduskoivun vastaavat.
+Tamperelaisen lapsen vakava sairaus saa
+tarkemman luonteen geenikartoituksen ja
+vertailevan aineiston yhdistelmästä. Kun
+virhegeeni on tiedossa, voi hoitosuunnittelu alkaa. Eurooppalaiset viininviejämaat
+voivat tutkia yhteistyössä viinirypäleen
+tautien genetiikkaa ja saada jalostuksen
+kautta kilpailuetuja suhteessa muun maailman viinituottajiin.
+Elixir hyödyttää myös yrityksiä. Hanke on jakanut esimerkiksi koiran perimän,
+minkä pohjalta Helsingin yliopiston tutkijat
+ovat kehittäneet kaupallisen sovelluksen.
+Sen avulla koirankasvattajat voivat seuloa
+siitoskoiristaan kaikkein terveimmät ja jalostaa vain niitä, jotka eivät kanna esimerkiksi
+nivelsairauksien tautigeenejä.
+Vaikka Elixir liputtaa yhteistyön, jakamisen ja avoimuuden puolesta, on tietoaineistojen avoimuus kuitenkin rajattua. Osa aineistosta on julkista, osa ei. Joka tapauksessa
+mistään World Wide Webin avoimuudesta ei
+ole kyse.
+Elixir tasapainottelee korkean tietoturvan ja avoimuuden välillä. Verkoston
+arkaluonteisimmat tietoaineistot ovat auki
+niille, joilla on oikeus tutkimuskäyttöön.
+Tutkijoiden tunnistamiseen ja ’’kulkulupien’’
+myöntämiseen on luotu omat käytännöt
+Elixir-maiden välille.
+
+Elixir Finland Node
+
+2
+
+Suomalaiset tutkijat
+pääsevät Elixirin aineistoihin
+CSC:n kautta
+Suomalaiset tutkijat käyttävät Elixirin resursseja CSC:n pilvipalvelun kautta. Palvelu
+on rakennettu niin, että tutkijan on helppo
+käyttää sitä. Elixirin käyttö on ’’epäteknistä’’.
+Toimivan ja aineettoman palvelun takana on
+kuitenkin valtavasti rautaa ja valokaapelia.
+Laitetasolla tarkasteltuna Suomen Elixir tarkoittaa CSC:n Kajaanin ja Keilarannan
+tietokonekeskuksia. Ne ovat yhteydessä
+suuritehoisen ja yksityisen laajakaistan – tai
+valopolun – kautta suoraan Cambridgeen,
+Elixirin päämajaan. Valopolun voi mieltää
+Elixir palvelukeskuksien fyysiseksi napanuoraksi: se mahdollistaa massiivisten aineistojen jakamisen Elixir-maiden välillä.
+Biotieteellisten aineistojen koosta
+viitteitä antaa se, että yksityisen ja äärettömän tehokkaan valopolun sisällä aineistojen siirtäminen maasta toiseen voi kestää
+kuukausia.
+
+Mutta pelkällä raudalla ja valokaapelilla ei Elixiriä ole rakennettu. ’’Se on vaatinut
+myös teetä ja keksejä’’ huomauttaa Tommi
+Nyrönen viitaten lukemattomiin neuvotteluihin ja kokouksiin, joita 16 maata on järjestänyt yhteisten sopimusten ja käytäntöjen
+eteen. Teen ja keksin määrä lasketaan sadoissa kiloissa ja litroissa!
+
+Rakennustyö jatkuu
+Onko Elixir valmis? Vastaus on sama kuin kysyttäessä milloin tiede on valmis. Eri maat
+osallistuvat Nyrösen mukaan Elixirin rakennukseen eri panoksin
+’’Elixir on startannut myös eri puolilla
+Eurooppaa eri aikoihin. Joissain maissa on
+valmiimpaa kuin toisissa. Suomi on ollut
+ensimmäisten joukossa.” kertoo Nyrönen.
+Suomi on muiden Pohjoismaiden tavoin Elixirin pioneerimaita. Mailla on hyvä
+maine ja asema kansainvälisessä Elixirissä.
+Maat ovat toimineet Elixirin ensimmäisten
+vaiheiden testilaboratoriona, ja niiden käyt-
+
+tökokemukset antavat askelmerkkejä miten
+palvelua Euroopassa kannattaa rakentaa.
+Euroopassa Elixirin rakennustyö jatkuu.
+Suomessa seuraava askel on jatkaa Kajaania,
+Keilaniemeä ja Cambridgea yhdistävä valopolku Helsingin yliopiston Viikin kampukselle
+sekä Turun ja Oulun biokeskuksiin.
+Suomalaiset tutkijat ovat ottaneet Elixirin vastaan innostuneena. Toteutuneiden
+hankkeiden asiakastyytyväisyys on ollut
+huippuluokkaa.
+”Suomalaiset tekevät hyvää työtä sekä
+biotieteellisen tutkimuksen että infrastruktuurin puolella. Mikä tärkeintä, keskusteluyhteys näiden välillä toimii. Tarvitsemme
+lisää valokaapelia ja keksejä. Tästä on hyvä
+jatkaa” summaa Nyrönen.
+
+contact@csc.fi
+
+

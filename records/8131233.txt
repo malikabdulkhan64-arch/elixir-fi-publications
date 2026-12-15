@@ -1,0 +1,284 @@
+Syväoppimisalgoritmit auttavat
+rintasyövän seulonnassa
+Tutkija Raju Gudhe on keskittynyt yhdistämään tietojenkäsittelytieteen älykkäisiin järjestelmiin.
+Hän kehittää syväoppimisalgoritmeja rintasyövän riskien analysoimiseen käyttämällä radiologista ja
+kliinistä dataa. Näitä algoritmeja on opetettu hyödyntämään massiivisia datajoukkoja, joita on saatu
+Kuopion yliopistollisesta sairaalasta, jotta ne ennustaisivat rintojen tiheyden mammografiakuvista.
+
+”Yritämme paikallistaa kiinnostavia alueita
+mammografiakuvista ja luokitella kasvaintyypin saatujen tunnusmerkkien perusteella
+käyttämällä syväoppimisalgoritmeja, sanoo
+Gudhe, joka työskentelee data-analyytikkona
+Itä-Suomen yliopiston kliinisen lääketieteen
+yksikössä Kuopiossa.
+Mammografia eli rintojen röntgenkuvantamistekniikka, on yksi yleisimmin käytettyjä menetelmiä varhaisen asteen rinta-
+
+syövän havaitsemiseksi. Varhainen rintasyövän havaitseminen alentaa merkittäväsi
+kuolleisuuslukuja. Vuonna 1987 Suomi aloitti
+ensimmäisenä maana maailmassa maanlaajuisen syöpäseulontaohjelman. Silti mammografia ei ole täydellinen. Mammografiakuvat eivät ole erityisen tarkkoja eivätkä
+aina havaitse syöpätapauksia ja kuvat voivat
+näyttäytyä normaaleina, vaikka syöpä olisikin kyseessä.
+
+Täysin automaattinen malli
+arvioimaan rinnan tiheyttä
+Rinnoissa on vaihtelevia määriä rasvakudosta ja tiivistä kudosta. Tiiviimpi kudos näyttää mammografiakuvissa vaaleana röntgensäteiden vaimentumisen takia. Suurin
+osa rintasyövistä esiintyy tiiviissä kudoksessa, jonka vaaleus peittää alleen noin 25%
+mammografiakuvissa havaituista syöpätapauksista.
+
+No-dense
+
+Dense
+
+Sensitivity
+
+Input
+mammographic
+image
+
+Algoritmit voivat tunnistaa kasvaimen
+mammografiakuvista. Rinnan tiheys on
+yksi yleisemmistä riskitekijöistä. Mitä tiheämpi rinta, sitä suurempi riski. Syväoppimisalgoritmit voivat auttaa radiologeja
+ennustamaan tarkasti rinnan tiheyden
+prosenttimäärän. Kuvassa esitetty matemaattiset operaatiot, joilla kuvasta voidaan automaattisesti erotella piirteitä.
+Rintasyöpä sijaitsee yleensä tiheässä kudoksessa. Koska kudos näkyy vaaleana
+mammografiakuvissa, noin 25% syövistä
+ei näy mammografiassa. Kuvien vaaleus
+voi peittää syöpätapaukset.
+
+Cancel Risk
+
+contact
+conv (+BN)+Relu
+max pool
+up-conv
+conv
+
+Segmented
+region
+
+“Vaaleus voi naamioida syöpien läsnäolon: se on kuin löytäisi lumimiehen sakeassa
+lumipilvessä”, sanoo Gudhe.
+Tiiviin kudoksen kuvioiden ja jakautumisen perusteella radiologit luokittelevat rinnat
+joko “tiheisiin” tai “rasvaisiin”. Naisilla, joilla
+on erittäin tiheää rintakudosta, on suurempi
+riski saada rintasyöpä.
+Tutkijat Itä-Suomen yliopistossa ja Kuopion yliopistollisessa sairaalassa ovat kiinnostuneita kehittämään täysin automaattisen mallin arvioimaan rinnan tiheyttä.
+Rinnan tiiviys, yksi vahvimpia riskitekijöitä
+rintasyövässä, on mittaustulos tiiviin kudoksen suhteellisesta osuudesta. Tarkka tiiviin
+kudoksen segmentointi mammografiakuvissa voi vähentää väärien diagnoosien todennäköisyyttä.
+Itä-Suomen yliopistossa kehitetyt algoritmit voivat auttaa radiologeja arvioimaan
+rinnantiheyden tarkasti. Merkittävin haaste syväoppimisen malleja käytettäessä on
+massiivinen datan määrä, jota ne tarvitsevat.
+Lisäksi lääketieteessä hankittuihin kuviin
+liittyvät tarkat kuvailutiedot, annotaatiot,
+lisäävät datan kompleksisuutta.
+“Käytämme tuhansia mammografiakuvia, jotka kokeneet radiologit ovat manuaalisesti annotoineet, jotta saataisiin luotua
+tarkat opetusjoukon luokittelut (ns. ground
+truth label) syväoppimisen malleihimme.
+Olemme kehittäneet uudenlaisen arkkitehtuurin, joka perustuu U-Net -malliin,
+huippuluokan ratkaisuun lääketieteellisten
+tiiviin kudoksen kuvien segmentoimiseen,”
+sanoo Gudhe.
+
+Koska mammografiakuvat ovat korkearesoluutioisia, suurta laskentatehoa tarvitaan niihin yhdistettyjen syväoppimisen mallien opettamiseen. Suomen ELIXIR -keskuksen CSC:n palveluja käytetään sensitiivisen
+datan tehokkaaseen käsittelyyn ja mallien
+opettamiseen CSC:n grafiikkaprosessoreja.
+Raju Gudhe korostaan, että kestävän
+mallin tekemiseksi kliinisille toimenpiteille
+tutkijoiden täytyy integroida erilaisia kuvantamismuotoja ja muita kliinisiä yksityiskohtia
+algoritmeihinsa. Näitä ovat – mammografiakuvien lisäksi – ultraääni ja magneettiresonanssikuvantaminen. Seuraava askel on
+
+integroida kuvantamisdata ja genomidata
+syöpäriskin analysoimiseen.
+“Mammografiakuvia käyttämällä voimme tunnistaa rinnan tiheyden ja tiheysarvojen perusteella voimme saada aikaan seuraavan kuvantamistavan. Emme voi nojata
+yhteen kuvien kuvantamistapaan, mikä on
+syynä, että tietoa ei voi käyttää suoraan kliinisessä työssä. Jotta saisimme päästä-päähän mallin, joka pystyy tekemään hyvän
+luokittelun ja ennusteen, tarvitsemme myös
+genomidataa.”
+Ari Turunen
+
+LISÄTIETOJA:
+Lääketieteen laitos,
+Itä-Suomen yliopisto
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön
+https://www.uef.fi/fi/web/laake hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se
+yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen
+Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Deep learning algorithms help
+in breast cancer screening
+Researcher Raju Gudhe has studied computer science with a focus on intelligent systems. He is now
+developing deep learning algorithms for breast cancer risk analysis using radiology and clinical data.
+These algorithms have been trained using massive data sets from Kuopio University Hospital to predict the density of breasts on mammograms.
+
+“We try to localise regions of interest on a
+mammogram and classify the tumour type
+based on features extracted using deep
+learning algorithms,” says Gudhe, who
+works as a data analyst at the Institute of
+Clinical Medicine of the University of Eastern Finland, in Kuopio.
+Mammography, a low dose x-ray imaging
+technique, is one of the most widely used
+
+methods of detecting early-stage breast
+cancer. The early detection of breast cancer
+significantly reduces mortality rates. In 1987,
+Finland was the first country in the world
+to begin a country-wide cancer screening
+programme. However, mammography is not
+perfect. Mammograms are not particularly
+sensitive and can miss cancer cases, or can
+appear normal even when cancer is present.
+
+Fully automated model for
+estimating breast density
+Breasts consist of variable portions of adipose
+(fat) and fibroglandular (dense) tissues. Being
+denser, fibroglandular tissues appear white
+(bright) on mammograms due to the attenuation of x-rays. Most cancers occur in the fibroglandular tissues, the brightness of which
+hide around 25% of cancers in mammograms.
+
+No-dense
+
+Dense
+
+Sensitivity
+
+Input
+mammographic
+image
+
+Algorithms can identify tumour from mammograms. Breast density is one of the most
+commonly used breast cancer risk factor.
+The denser the breast, the greater the risk.
+Deep learning algorithms can assist radiologists to accurately predict the percentage
+of breast density. Mathematical operations
+performed to extract features from an image
+automatically.
+Breast cancer usually occurs in the fibroglandular tissues. Due to the brightness
+of such tissues in mammograms, about 25%
+of cancers are not detectable through mammography. The brightness can mask cancer
+cases.
+
+Cancel Risk
+
+contact
+conv (+BN)+Relu
+max pool
+up-conv
+conv
+
+Segmented
+region
+
+“This brightness can mask the presence
+of cancers; it is like finding a snowman in a
+dense snow cloud”, says Gudhe.
+Based on fibroglandular tissue patterns
+and their distribution, radiologists categorise breasts as either ‘dense’ or ‘fatty’. Women with extremely dense breast tissue have
+a higher risk of developing breast cancer.
+Researchers at the University of Eastern
+Finland and Kuopio University Hospital are
+interested in developing a fully automatic
+model for estimating breast density. Breast
+density, one of the strongest risk factors in
+breast cancer, is a measure of the relative
+amount of fibroglandular tissues. Accurate
+segmentation of fibroglandular tissues on
+a mammogram can reduce the likelihood of
+false diagnosis.
+Algorithms developed by University of
+Eastern Finland can assist radiologists in
+the accurate estimation of breast density.
+The major challenge of using deep learning
+models is the massive amount of training
+data they require. In addition, in medicine
+the acquisition of images with accurate annotations adds to the complexity of data.
+“We use thousands of mammogram
+images, which are manually annotated by
+an expert radiologist to generate accurate
+training set’s classification (e.g. ground truth
+labels)for our deep-learning models. We
+have developed a novel architecture based
+on the U-Net model, a state-of-the-art solution for the medical image segmentation of
+fibroglandular tissues”, says Gudhe
+
+Because mammogram images are
+high-resolution, high computation power
+is required to train the related deep learning
+models. In this regard, the services provided
+by the Finnish ELIXIR centre CSC are used
+to handle sensitive data efficiently, training the models on graphic prosessing units
+provided by CSC.
+Raju Gudhe emphasises that, in order
+to make a robust model for clinical implementations, researchers must integrate different imaging modalities and other clinical
+features with their algorithms. These are - in
+addition to mammograms - ultrasound, and
+
+magnetic resonance imaging. The next step
+is to integrate imaging and genomic data in
+order to analyse the cancer risk.
+“Using mammograms, we can identify
+the density of a breast and, based on the
+density value, can generate the next image modality. We cannot rely on a single
+modality for the images, which is why the
+information cannot be used directly in clinical practice. To obtain an end-to-end model
+with good classification and diagnosis, we
+also need genomic data”.
+Ari Turunen
+
+MORE INFORMATION:
+More information:
+School of Medicine,
+University of Eastern Finland
+
+https://www.uef.fi/en/web/laake
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered
+by the Ministry of Education and Culture. CSC maintains and develops the state-owned, centralised IT
+infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular Biology Laboratory to form a common infrastructure for
+biological information. CSC – IT Center for Science is
+the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

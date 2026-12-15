@@ -1,0 +1,437 @@
+VEIL.AI: potilastietoja hunnutettuina
+Potilasdata on tärkeää tutkimukselle. Henkilön tietosuojasta huolehditaan piilottamalla tai muokkaamalla tunnistetietoja, mutta samalle tutkijalle jää tutkimukselle merkittävä tilastollinen data. Uusi tekoälyä käyttävä palvelu mahdollistaa tämän.
+
+VEIL.AI anonymisoi potilasdatan perinteisiä
+menetelmiä tehokkaammin, nopeammin ja
+informaatiota paremmin säilyttäen. Tarvittaessa sovelluksen avulla voidaan tuottaa
+myös synteettistä, täysin anonyymia eli siis
+yksittäisestä henkilöstä erillään olevaa tilastollista dataa.
+Suomen molekyylilääketieteen instituutissa (FIMM) kehitetty sovellus on nyt tarjolla
+ELIXIR -infrastruktuuriin, jonka kanssa kehitetään yhteistä palvelua. Dataa hallinnoiva
+organisaatio voi suojata datansa syöttämällä
+metadatatiedot skaalautuvaan pilvipalveluun. Palvelu verhoaa yksilökohtaiset tunnisteet, jolloin tutkijat saavat käyttöönsä anonymisoitua ja tarvittaessa synteettistä dataa.
+
+Tekoäly apuna
+VEIL.AI-sovellus hyödyntää tekoälyyn perustuvaa mallintamista. Sovelluksessa luodaan
+
+huntu, joka suojelee potilaan tunnistetietoja
+mutta se osaa tunnistaa relevantin datan,
+jolloin se ei hävitä sitä.
+“Toisinaan, esimerkiksi koneoppivia malleja kehitettäessä, tarvitaan dataa laajemmin
+ja nopeammin kuin mitä tutkimuseettiset
+lautakunnat mielellään antavat. He edellyttävät jokaisen muuttujan tarkkaa perustelua, mikä taas on koneoppivissa malleissa
+vaikeaa siinä vaiheessa, kun parasta mallia
+vasta haetaan,“ sanoo kaupallistamisasiantuntija Tuomo Pentikäinen.
+Siksi varsinkin mallintamisen alkuvaiheessa onkin Pentikäisen mukaan järkevää
+käyttää synteettistä dataa, jota VEIL.AI-menetelmällä voidaan luoda.
+“Tällä tarkoitetaan taustalla olevista ihmisistä kokonaan irrallaan olevaa dataa, joka
+kuitenkin käyttäytyy haluttujen muuttujien
+suhteen samoin kuin alkuperäinen data.”
+
+VEIL.AI löytää henkilön tunnistamiselle
+herkät muuttujat ja pystyy nämä muuttujat
+anonymisoimaan automaattisesti.
+”Sovelluksessa voidaan tehdä suunnitelmallisemmin ja järkevämmin laskennallisesti raskaita ja operatiivisesti työläitä datan
+osittamiseen ja anonymisointimetriikoiden
+laskemiseen liittyviä toimenpiteitä.”
+Arkaluontoista potilasdataa pitää pystyä suojelemaan, mutta monet perinteiset
+anonymisointimallit hävittävät samalla tärkeääkin dataa. Perinteisesti potilastietoja on
+suojattu osittamalla ja karkeistamalla datassa olevia tunnistetietoja. Anonymisoinnissa
+tutkitaan sitä, miten muuttujat jakavat/osittavat tiedon erilaisiin ryhmiin. Sitten kutakin
+ryhmää tarkastellaan erikseen ja jos sieltä
+löytyy liian tunnistettavia muuttujia, niitä
+karkeistetaan. Karkeistuksessa esimerkiksi
+ikää voidaan pyöristää muutamalla vuodella
+
+Suomessa on jokaisella biopankilla käytössään oma koodirekisteri. Koodirekisterissä on henkilötunnus sekä synonyymitaulukko, jolloin luodaan tutkittavalle tunniste, joka
+on pseudonyymi eli peitetunniste.
+”Joitakin asioita on vaikea muuttaa, kuten
+pituus, silmien väri ja syntymäpaikka. Ne ovat
+tilastollisilla menetelmillä tunnistettavissa.
+Samoin terveyteen liittyvä tapahtumasarja
+eli hoitohistoria”, sanoo Miettinen.
+”Meillä on kaksi lupausta. Ensinnäkin
+lupaamme skaalautuvuutta ja enemmän
+suorityskykyä. Pystymme hyödyntämään
+jatkuvasti päivittyvää dataa monesta lähteestä. Ne voimme anonymisoida tehokkaasti
+ja tietoturvallisesti. Toinen lupauksemme
+on, että yritämme minimoida tietohävikkiä.
+Sovelluksella huomioidaan datan sisältö ja
+täytetään samalla anonymisointikriteerit”,
+sanoo Miettinen.
+
+Biopankin näytteitä. Kuva: FIMM
+
+ja ammattinimike vaihtaa sairaanhoitajasta
+”terveydenalan ammattilaiseksi”.
+”Liian tunnistettavat muuttujat karkeistetaan siis riittävän yleiselle tasolle tai jopa
+poistetaan. Terveysdatassa poistamisia joudutaan aika usein tekemään, kun jokin muuttuja on liian ainutlaatuinen ja tunnistettava”,
+sanoo Pentikäinen.
+Karkeistaminen voi siis hukata tärkeää
+potilasdataa.
+”Tyypillisesti tätä tapahtuu silloin, kun
+kiinnostava ilmiö (vaikkapa sairaus) on kohtalaisen harvinainen ja jakaantuu melko tasaisesti koko tietomassaan. Kun tietomassa
+sitten jaetaan ositteisiin anonymisointia varten, on tavallista että kiinnostuksen kohteena
+oleva ilmiö jakautuu entistäkin harvinaisempana kuhunkin uuteen ositteeseen. Tällöin
+on tavallista, että perinteiset menetelmät
+tulkitsevat kyseessä olevan kiinnostavan datan ”outlieriksi” kussakin uudessa ositteessa
+ja se siivotaan pois. Tämä on typerää, koska
+fiksummin valitulla strategialla kiinnostava
+ilmiö olisi saatu kerätyksi ositteisiin siten,
+että tärkeä informaatio voidaan säilyttää
+paremmin. ”
+Suomen molekyylilääketieteen instituutin IT-päällikkö Timo Miettinen ottaa
+esimerkiksi potilaan, jolla on harvinainen
+versio rintasyövästä. Liian raju karkeistus
+voi kokonaan hävittää tiedot harvinaisesta
+versiosta, koska tällaisia potilaita on datajoukossa vähän.
+”Rintasyöpäpotilaalla on yksi diagnoosi,
+mutta hänen geneettinen profiiliinsa kertoo,
+että hänellä on rintasyövästä harvinainen
+
+versio. Näitä potilastapauksia voi olla yhdessä sairaalassa muutamia, jolloin se voidaan
+luokitella outlieriksi ja deletoidaan. Mutta
+koko populaatiota ajatellen näin ei ole ole.
+Jos kokonaisuutta pystyttäisiin tarkastelemaan paremmin, tämä outlier, poikkeava
+havainto, ei olisi deletoitu.”
+Timo Miettinen on pitkään ollut mukana suunnittelemassa tietojärjestelmiä,
+joissa hyödynnetään ja suojataan kliinistä
+dataa. Miettinen ryhmineen on kehittänyt
+VEIL.AI-sovelluksen, jota ollaan kaupallistamassa. Tällainen mikropalvelu on luotu EU:n
+tietosuoja-asetuksen GDPR:n takia.
+
+Skaalautuva pilvipalvelu
+VEIL.AI-sovelluksessa käytetään neuroverkkoa, jopa on jopa tuhansia kertoja nopeampi
+kuin perinteiset menetelmät.
+”Menetelmämme mahdollistaa aikaisempaa turvallisemman tiedon jakamisen,
+sillä neuroverkon opettamisen jälkeen kukin
+luottamuksellisen tiedon haltija voi suorittaa anonymisoinnin ennen kuin luovuttaa luottamuksellista tietoa partnereilleen.
+Usein menetelmämme tuottaa myös parempaa dataa, sillä voimme kokeilla valtavan
+määrän erilaisia datan osittamisstrategioita
+
+Biopankkinäytteet Meilahdessa Helsingissä säilytetään -180 asteen lämpötilassa nestemäisen typen kaasufaasissa.Terveyden ja hyvinvoinnin laitos (THL) testasi ensimmäisenä ELIXIR
+AAI:n federoidun tunnistautumiseen ja käyttöluvan hallintaan perustuvaa prosessia biopankin näytteistä kerätyille sensitiivisille aineistoille. Kuva: FIMM
+
+VEIL.AI Anonymization Engine
+Sensitive Data
+
+Pseudonymized Data
+
+Anonymized Data
+
+Synthetic Data
+
+HIGH
+RISK
+
+MEDIUM
+RISK
+
+LOW
+RISK
+
+NO
+RISK
+
+Original data
+
+Personal identifiers
+masked
+
+No identifiable
+information
+
+Statistical data based
+on real data
+
+SAFE DATA
+VEIL.AI on tekoälysovellus, jolla data voidaan anonymisoida. Se voi anonymisoida esimerkiksi telemetristä, sensoridataa ja jatkuvasi päivittyvää dataa. Se tuottaa myös haluttaessa synteettisen datan halutusta datajoukosta.
+
+ja valita niistä sen, joka tuottaa pienimmän
+informaatiohävikin ja silti saavuttaa tavoitellun anonymiteettitason,” sanoo Pentikäinen.
+Tietoturvalle tärkeää on myös VEIL.AI
+-sovelluksen käytössä se, että potilasdata
+ei siirry minnekään.
+”Me emme halua hallinnoida dataa. Meidän palvelumme läpi striimataaan dataa,
+joka anonymisoidaan ja palautetaan sitten
+
+välittömästi asiakkaan hallintaan,” sanoo
+Tuomo Pentikäinen.
+”Tarjolla on skaalautuva pilvipalvelu. Käyttöliittymän kautta voidaan syöttää tarvittavat
+metadatatiedot (data dictionary) ja opettaa
+algoritmi tekemään datan anonymisointimallin jollakin esimerkkiaineistiolla. Algoritmi
+oppii käsittelemään dataa ja jos tulee lisädataa, se striimataan pilvipalvelun kautta ja
+anonymisoidaan,” Timo Miettinen korostaa.
+
+Organisaatioiden ei siis tarvitse jakaa
+sensitiivistä dataa enää kenellekään. Data
+tulee anonymisoituna pilvipalvelun kautta
+tutkimuksen käyttöön.
+Eri pseudotunnisteiden analysoimiseen
+tarvitaan paljon laskentaa, jota on saatu
+ELIXIR -infrastruktuurista.
+Ari Turunen
+
+LISÄTIETOJA:
+FIMM
+Suomen molekyylilääketieteen instituutti (FIMM)
+on kansainvälinen tutkimuslaitos, jonka toiminta
+keskittyy sairauksien molekyylitason mekanismien selvittämiseen genetiikan ja lääketieteellisen systeemibiologian menetelmin. Tavoitteena
+on tutkimustiedon siirtäminen terveydenhuollon
+käyttöön mm. henkilökohtaista lääketiedettä
+edistämällä. www.fimm.fi
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää
+valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus
+on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+VEIL.AI: patient data in a veil
+Patient data is important for research. Personal data is protected by hiding or modifying identity attributes, while maintaining the level of statistical data significant for research purposes. This is enabled
+by a new, AI-based service.
+
+VEIL.AI anonymises patient data better and
+faster than traditional methods, and retains
+information more effectively. If necessary,
+the application can also produce synthetic,
+fully anonymous statistical data, which cannot be traced back to any individual.
+Developed by the Institute for Molecular
+Medicine Finland (FIMM), the application is
+now available for the ELIXIR infrastructure,
+alongside which a joint service is now being
+developed. An organisation managing data
+can protect it by entering the related metadata into a scalable cloud service. The service
+disguises any identity attributes, providing
+researchers with anonymised and, if necessary, synthetic data.
+
+Aided by artificial intelligence
+The VEIL.AI application employs a model
+based on artificial intelligence. The applica-
+
+tion creates a veil that protects the patient’s
+identity attributes, but can identify relevant
+data, which it keeps.
+“Occasionally, for example when creating machine-learning models, more data is
+required–and more quickly–than research
+ethics committees tend to allow. They require justification for each variable, which
+is against the essence of machine-learning
+where maximum amount of variables is wanted without, a priori, assuming too much of
+their impact as far as the best mode is still
+being sought,” says commercialisation expert
+Tuomo Pentikäinen.
+This is why, according to Pentikäinen,
+it makes sense to use synthetic data in the
+early stages of modelling, as this is what the
+VEIL.AI method can produce.
+“This means data which is totally detached from the people it was derived from,
+
+but which, in terms of the desired variables,
+behaves like the original data. However, synthetic data is only one type of data we provide. Usually customers want anonymised
+data.”
+VEIL.AI can find variables regarded as
+sensitive in terms of revealing a person’s
+identity, and anonymise them automatically.
+“In a better and more organised way, the
+application can perform heavy calculations
+and operations concerning the calculation of
+data partitioning and anonymisation metrics.”
+It must be possible to protect sensitive
+patient data, but many traditional anonymisation models also lose important data in the
+process. Traditionally patient data has been
+protected by partitioning and generalising
+identity attributes within the data. Anonymisation studies how variables divide/partition
+data into different groups. Then each group
+
+Biobank samples. Picture: FIMM
+
+is examined separately, and if some variables
+are too easy to identify, they are coarsened.
+Generalisation means that a person’s age can
+be rounded off by a few years and a professional title can be changed from, say ‘nurse’
+to ‘health care professional’.
+“So any variables that are too easy to
+identify are generalised to a sufficiently general level, or perhaps even removed completely. When processing health data, deletion may have to be used quite often if a
+variable is unique or too easily identifiable,”
+says Pentikäinen.
+This means that generalisation can result
+in the loss of important patient data.
+“This tends to happen when an interesting phenomenon (such as an illness) is
+relatively rare and fairly evenly distributed
+across the data set. When such data is divided into partitions for anonymisation, it
+is common for the phenomenon of interest
+to be even rarer in each partition. In cases
+like this, traditional methods commonly
+interpret the interesting data as “outliers”
+in each partition, and therefore remove it.
+This is stupid, because with a better chosen strategy, the phenomenon of interest
+could have been included in the partitions,
+while retaining important information more
+effectively.”
+Timo Miettinen, Information Systems
+Manager at the Institute for Molecular Medicine Finland, has an example: a patient with
+a rare type of breast cancer. Creating data
+that is too coarse can lead to the disappearance of data on the rare type of disease,
+
+because there are so few such patients in
+the data set.
+“A breast cancer patient has one diagnosis, but her genetic profile indicates that she
+has a rare type of breast cancer. There may
+be a few cases like this per hospital, meaning
+that they may be classified as outliers and
+deleted. But this does not apply to the entire
+population. If a better view could have been
+gained of the big picture, this outlier would
+not have been deleted.”
+Timo Miettinen has been involved for a
+long time in designing information systems
+that make use of and protect clinical data.
+
+Miettinen and his team have developed the
+VEIL.AI application, which is about to become
+commercially available. This micro service
+was created due to GDPR.
+Each biobank in Finland has its own code
+register. The code register consists of personal identity codes and a synonym table,
+used to create an identifier–that is, a pseudonym–for each person.
+“Certain things are difficult to change,
+such as height, eye colour and place of birth.
+They are identifiable through statistical
+methods. The same applies to a person’s
+medical history,” says Miettinen.
+“We make two promises. First, we promise scalability and better performance. We
+are able to make use of continuously updated data from a number of sources. We can
+anonymise this effectively and securely. Our
+second promise is to try to minimise data loss.
+The application takes account of the data
+content, while fulfilling the anonymisation
+criteria,” says Miettinen.
+
+Scalable cloud service
+The VEIL.AI application uses a neural network that can be thousands of times faster
+than conventional methods.
+“Our system enables safer data distribution, because once the neural network
+has been taught what to do, each owner of
+confidential data can anonymise data before
+passing it onto its partners. Our method also
+produces better data, because we can test a
+
+The biobank samples are stored in Meilahti, Helsinki, in the vapor phase liquid nitrogen at
+minus 180 degrees Celsius. The National Institute for Health and Welfare was the first to
+test the process, based on ELIXIR AAI’s federated authentication and licence management,
+using sensitive material from their biobank samples. Picture: FIMM
+
+VEIL.AI Anonymization Engine
+Sensitive Data
+
+Pseudonymized Data
+
+Anonymized Data
+
+Synthetic Data
+
+HIGH
+RISK
+
+MEDIUM
+RISK
+
+LOW
+RISK
+
+NO
+RISK
+
+Original data
+
+Personal identifiers
+masked
+
+No identifiable
+information
+
+Statistical data based
+on real data
+
+SAFE DATA
+VEIL.AI is an artificial intelligence application that can anonymise various types of data: telemetric, sensor and continuously updated data,
+among others. If necessary, it will generate synthetic data from a chosen data set.
+
+huge number of different data partitioning
+strategies and pick the one that results in
+the smallest loss of information, while nevertheless achieving the desired level of anonymity,” says Pentikäinen.
+And crucially, in terms of data security,
+the VEIL.AI application does not store patient data in a new location.
+“We do not want to manage data. Instead, data is streamed through our service,
+
+during which we anonymise it and return it
+immediately to the customer,” says Tuomo
+Pentikäinen.
+“We offer a scalable cloud service.
+Through the user interface, we can enter
+the necessary data dictionary and teach the
+algorithm to create the data anonymisation
+model using example material. The algorithm
+will learn to process the data, and if more data
+is added, it is streamed through the cloud ser-
+
+vice and anonymised,” says Timo Miettinen.
+This means that organisations no longer
+have to share any of their sensitive data with
+anyone. Data arrives anonymised from the
+cloud service for research purposes.
+The analysis of various pseudo identifiers requires plenty of processing power,
+which has been obtained from the ELIXIR
+infrastructure.
+Ari Turunen
+
+MORE INFORMATION:
+Institute for Molecular Medicine Finland
+ELIXIR
+CSC – IT Center for Science
+(FIMM)
+is a non-profit, state-owned company adminis- builds infrastructure in support of the biological
+The mission of the Institute is to advance new tered by the Ministry of Education and Culture. sector. It brings together the leading organisafundamental understanding of the molecular, CSC maintains and develops the state-owned, tions of 21 European countries and the EMBL
+cellular and etiological basis of human diseases. centralised IT infrastructure.
+European Molecular Biology Laboratory to form
+This understanding will lead to improved means http://www.csc.fi
+a common infrastructure for biological informaof diagnostics and the treatment and prevention https://research.csc.fi/cloud-computing
+tion. CSC – IT Center for Science is the Finnish
+of common health problems. Finnish clinical and
+centre within this infrastructure.
+epidemiological study materials will be used in
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+the research. www.fimm.fi
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

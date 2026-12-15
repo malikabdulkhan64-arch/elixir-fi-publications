@@ -1,0 +1,470 @@
+INFRAFRONTIER: mouse models provide insights
+into the causal mechanisms of diseases
+
+Trasngeeniyksikkö, Biocenter Oulu. Kuva: Mikko Törmänen.
+
+Small differences in our genome distinguish us from each other. Although diversity is a good thing,
+many diseases are caused by genetic variants. Due to the around 80-percent similarity between the
+mouse and human genome, mice are of great assistance in the study of human diseases. Mouse strains
+can therefore be used to build models of genetic diseases that affect humans. Such models can be used
+to study the causal mechanisms of diseases and to design drugs.
+
+The European INFRAFRONTIER research
+infrastructure offers over 6,800 mutant
+mouse strains, i.e. strains that model thousands of different diseases.The infrastructure has 23 member organisations. Finland
+is represented by Biocenter Oulu at the
+University of Oulu.
+The Nobel Prize in Physiology or Medicine 2007 was jointly awarded to Mario
+R. Capecchi, Sir Martin J. Evans and Oli-
+
+ver Smithies for discoveries, which enable
+stem cells to be used to create germline
+modifications and additions into a mouse’s
+genome. Evans developed a technique for
+growing mouse-embryo stem cells. He implanted the stem cells into mouse embryos, which then developed into mice composed of cells with two distinct genotypes.
+In other words, stem cells could be used to
+include genetic material from one mouse
+
+to another. The hybrid mice develop normally at cellular level.
+Capecchi and Smithies developed a
+procedure for silencing the expression of
+a certain mouse gene by transferring foreign DNA to a precisely targeted part of the
+mouse’s genome. The foreign DNA either
+knocks out or extensively decreases the
+expression of the gene, enabling scientists
+to identify which gene affects which mouse
+
+Photo: Mikko Törmänen
+
+INFRAFRONTIER nodes, such as Biocenter Oulu, engage in the cryopreservation, archiving and distribution of mouse strains.
+
+characteristic. Stem cells from a mouse embryo were used to create a mouse model
+with targeted silencing of genes. In this way,
+a hybrid mouse was created whose offspring
+were full ‘knockout’ mice, i.e. a gene function
+had been knocked out from their genome.
+This technique has now largely been replaced by the CRISPR-Cas9 method.
+Being able to silence a single gene in a
+mouse enables studying the effect of switching off the gene in question. This has allowed
+the identification of genes that determine
+phenomena such as the development of
+mammalian bone structure and certain internal organs.
+
+Mouse models in the study
+of disease mechanisms
+Genome editing has enabled the creation of
+mouse models of several human diseases.
+Such models can be used to study the causal mechanisms, progression and, of course,
+the treatment of diseases.
+“If a new mutation or disease is found
+in a patient, we see only the clinically defined symptoms of the disease. If a disease
+has reached the late stage or has multiple
+
+symptoms, it is difficult to distinguish the
+primary cause from secondary effects,” says
+Adjunct Professor Reetta Hinttala from
+Biocenter Oulu.
+
+INFRAFRONTIER
+provides researchers around
+the world with access to mouse
+models for the study of
+genomes and diseases.
+Hinttala is the Coordinator of the Transgenic Core Facility at Biocenter Oulu. The
+facility is part of the European INFRAFRONTIER infrastructure. INFRAFRONTIER provides researchers around the world with
+access to mouse models for the study of
+genomes and diseases.
+Within the Faculty of Medicine’s PEDEGO Research Unit at the University of
+Oulu, Reetta Hinttala uses mouse models to
+study rare inherited diseases. Mouse models
+help to identify the genes causing illnesses.
+“Mouse models are a key element in
+gene research. They enable scientists to
+study disease genes and mechanisms at
+
+organism level. A model provides basic information on how a disease progresses.
+By studying mice of various ages, we can
+discover what happens in different tissues
+during each stage of a disease.”
+Hinttala explains that it would be difficult to perform similar tissue-level analyses
+on samples from human patients, particularly for diseases of the central nervous system.
+”An animal model provides valuable information on events at tissue level during
+the earliest stages of a disease. They may be
+of a kind that would go unnoticed in humans.
+Targeting research at early changes of this
+kind enables the discovery of early-stage
+treatments, which can be used in future
+pharmaceutical development.”
+Hinttala points out that mouse models are particularly important when studying poorly characterized proteins and disease mechanisms. They enable the study
+of pathological changes at the tissue level
+during a disease’s progression in their proper environment. The similarity between the
+mouse and human genome allows observation of the same fundamental disease-causing mechanisms in mice and humans.
+
+Photo: Mikko Törmänen
+
+In vitro fertilisation in mice on the dish. Stereomicroscope shown in the picture.
+
+Tissue imaging requires
+memory space
+Tissue is composed of multiple cell types
+and their surrounding extracellular matrix. Researchers in Oulu are investigating
+histopathological structures of tissues and
+how they are organised to form organs. A
+microscope capable of imaging structural
+features of the tissue in detail is a key tool
+in the collection of data. New information
+is gathered on tissue samples by using various staining techniques to visualise chosen
+structures or molecules.
+Digital images of tissue samples are
+tagged with metadata and archived. However, the storage and sharing of the imaging
+data is challenging. An image file of a tissue
+section scanned using a Slide Scanner can
+be several dozen gigabytes in size. Ensuring
+the future management of files of this size
+is challenging.
+While researchers have an increasing
+need to store image material, they also need
+to be able to describe the data, to enable its
+distribution to the scientific community.
+”Both INFRAFONTIER and the ELIXIR
+infrastructures are working to promote access to open research data. To make data
+derived from mice maximally available, it
+must be processed and analysed to become
+
+“Both INFRAFONTIER and
+the ELIXIR infrastructures are
+working to promote access to
+open research data.”
+suitable for research purposes. I also think
+that describing imaging data in line with international standards – which enables the
+further use of images for purposes such as
+combining data with supplementary data
+sources – is an important line of work,” says
+Tommi Nyrönen of CSC, Head of Node of
+the Finnish ELIXIR centre.
+
+EMMA is an extensive
+mouse model archive
+Europe’s scientifically important mouse
+strains are kept in INFRAFRONTIER’s
+EMMA repository, one of the world’s leading mouse strain repositories. EMMA (The
+European Mutant Mouse Archive) archives
+genetically modified mouse strains from all
+over the world, free of charge. EMMA currently holds 6,800 mutated mouse strains,
+i.e. mouse models, many of which have been
+connected to diseases. The operations of
+Infrafrontier’s various nodes are organised via a centre in Munich. Located in 12
+different countries, the nodes engage in the
+cryopreservation, archiving and distribution
+
+of mouse strains. Some of the nodes also
+phenotype mouse strains.
+”Researchers can preserve their own
+mouse strains, or mouse models, in the repository, if the strain is sufficiently well
+characterised and a certain mutation has
+been reliably verified. When a new mouse
+strain is accepted for the EMMA repository,
+the researcher sends the mice to a selected
+node. INFRAFRONTIER’s website includes
+a search tool for exploring which mouse
+strains are currently archived. A cryopreserved strain can later be rederivated, resulting in a live mouse.”
+A total of 226 mouse strains are cryopreserved at Finland’s EMMA unit in Oulu.
+They include a mouse model of the rare FINCA disease (discovered by Reetta Hinttala
+and Johanna Uusimaa, Professor of Paediatric Neurology). The NHLRC2 gene has been
+silenced in this model. The NHLRC2 protein
+was discovered to be vital to normal foetal
+development and several organ functions.
+
+Phenotyping describes
+a mouse model
+Phenotype classification is done on the basis
+of the mouse’s symptoms and other characteristics. Systematic analyses are used to determine the effects of a genetic modification
+
+Photo: Mikko Törmänen
+
+Samples frozen in liquid nitrogen.
+
+on a mouse. Such analyses thereby describe
+the mouse model in question.
+”Analyses of this kind are performed in
+mouse clinics, in which advanced analysis
+and diagnostics techniques are used to study
+genotype-phenotype interactions,” explains
+Hinttala.
+Through Infrafrontier, researchers have
+the opportunity to use the services of the
+German Mouse Clinic and the worldwide International Mouse Phenotyping Consortium
+
+(IMPC). The IMPC generates phenotyping
+data from mice, in which one of the 20,000
+or so genes has been knocked out, to aid
+studies on disease mechanisms.
+Phenotyping is also needed at national
+level. Reetta Hinttala is the chair of the FinGMice platform, which is part of Biocenter
+Finland. Together, Biocenter Finland’s four
+locations in Helsinki, Turku, Kuopio and Oulu
+provide a comprehensive and diverse mouse
+phenotyping network.
+
+”The aim is to guarantee researchers
+access to services, equipment and analysis support in both primary and secondary
+phenotyping. For this reason, it is very important to be able to transfer for example
+large image files of tissue sections between
+universities, so that we can consult experts
+all over Finland when needed.”
+Ari Turunen
+
+LISÄTIETOJA:
+https://www.infrafrontier.eu
+http://www.mousephenotype.org
+http://www.fingmice.org
+https://www.oulu.fi/biocenter/core-facilities
+
+ELIXIR
+CSC – IT Center for Science
+is a non-profit, state-owned company adminis- builds infrastructure in support of the biological
+tered by the Ministry of Education and Culture. sector. It brings together the leading organisaCSC maintains and develops the state-owned, tions of 21 European countries and the EMBL
+European Molecular Biology Laboratory to form
+centralised IT infrastructure.
+a common infrastructure for biological informahttp://www.csc.fi
+tion. CSC – IT Center for Science is the Finnish
+https://research.csc.fi/cloud-computing
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+INFRAFRONTIER: hiirimalleista apua ihmisten
+tautien syntymekanismien selvittämiseen
+
+Trasngeeniyksikkö, Biocenter Oulu. Kuva: Mikko Törmänen.
+
+Pienet erot perimässämme tekevät meistä erilaisia. Monimuotoisuus on hyvä asia, mutta toisinaan
+geenimuutokset aiheuttavat sairauksia. Hiiret ovat ihmisen sairauksien tutkimiselle hyvä apu, sillä
+hiiren ja ihmisen genomi on noin 80 prosenttisesti samankaltainen. Hiirikannoista voidaan siksi luoda
+ihmisen geneettisten tautien malleja, ja näitä malleja voidaan käyttää tautien syntymekanismien tutkimuksessa ja lääkeainesuunnittelussa.
+
+Eurooppalainen INFRAFRONTIER-tutkimusinfrastruktuuri tarjoaa yli 6 800 erilaista hiirikannan mutaatiota eli käytännössä
+tuhansien eri sairauksien hiirikantoja. Infrastruktuurissa on 23 jäsenorganisaatiota.
+Suomea edustaa Oulun yliopistossa toimiva
+Biocenter Oulu.
+Vuonna 2007 lääketieteen ja fysiologian Nobelin palkinnot myönnettiin Mario
+Capecchille, Olivier Smithiesille ja Martin
+
+Evansille tutkimuksesta, jonka ansiosta kantasolujen avulla voidaan luoda muutoksia
+ja lisäyksiä hiiren omaan, nk. ituradan eli
+perimän kautta tulevaan genomiin. Evans
+kehitti menetelmän kasvattaa hiiren alkion
+kantasoluja. Hän lisäsi kantasoluja hiiren
+alkioon ja kehittyi hiiriä, joiden soluista osa
+oli viljeltyjä kantasoluja. Toisin sanoen hiiren perimään saatiin liitettyä kantasolujen
+avulla toisen hiiren geneettistä materiaa-
+
+lia. Solutasolla hybridit hiiret kehittyivät
+normaalisti.
+Capecchi ja Smithies kehittivät puolestaan menetelmän häiritä tai kokonaan
+sammuttaa hiiren tietyn geenin ilmentyminen siirtämällä vierasta DNA:ta hiiren
+kromosomistoon tarkasti määriteltyihin
+kohtiin. Vieras DNA lopettaa tai merkittäviltä osin sammuttaa geenin toiminnan,
+jolloin voidaan tutkia mikä geeni vaikuttaa
+
+Photo: Mikko Törmänen
+
+INFRAFRONTIERin yksiköiden, kuten Biocenter Oulun, tehtävänä on hiirikantojen pakastaminen, säilytys ja jakelu.
+
+mihinkin hiiren ominaisuuteen. Kohdennettua geenin toiminnan estämistä käytettiin
+hiiren alkion kantasoluihin. Niiden avulla
+voitiin kasvattaa hiiri, jonka jälkeläiset olivat kokonaan ns. poistogeenisiä eli niiden
+perimästä oli poistettu toiminnasta jokin
+geeni. Tämän tekniikan on nykyään korvannut suurelta osin CRISPR-Cas9 -menetelmä.
+Koska hiiren yksittäisen geenin toiminta
+voidaan sammuttaa, pystytään nyt tutkimaan, minkä vaikutuksen kyseisen geenin
+poiskytkeminen aiheuttaa. Näin on voitu
+esimerkiksi määrittää geenejä , jotka ohjaavat nisäkkäiden luuston ja tiettyjen sisäelinten kehitystä.
+
+Hiirimallit tautien
+mekanismien tutkimisessa
+Geenien toiminnan säätelymenetelmien
+ansiosta on voitu tehdä hiirimalleja useista ihmisten sairauksista. Näitä hiirimalleja
+voidaan käyttää tutkittaessa tautien syntymekanismeja, niiden etenemistä ja luonnollisesti myös hoitoa.
+”Jos potilaalta löydetään uusi mutaatio
+ja tauti, me näemme vain taudin lääketieteellisesti luokitellun ilmentymän. On vai-
+
+kea erottaa, mikä on ensisijainen syy taudin
+syntyyn tai mikä on toissijainen seuraus, jos
+kyseessä on pitkälle edennyt tai monielinoireinen tauti,” sanoo dosentti Reetta Hinttala
+Biocenter Oulusta.
+
+INFAFRONTIER tarjoaa
+tutkijoille maailmanlaajuisesti
+pääsyn hiirimalleihin, jotka
+liittyvät geeniperimän ja
+sairauksiin tutkimiseen.
+Hinttala on Biocenter Oulun Transgeeniyksikön koordinaattori. Yksikkö on osa eurooppalaista INFRAFRONTIER-infrastruktuuria. INFAFRONTIER tarjoaa tutkijoille
+maailmanlaajuisesti pääsyn hiirimalleihin,
+jotka liittyvät geeniperimän ja sairauksiin
+tutkimiseen.
+Reetta Hinttala tutkii Oulun yliopiston
+lääketieteellisen tiedekunnan PEDEGOtutkimusyksikössä hiirimallien avulla mm.
+harvinaisia perinnöllisiä sairauksia. Hiirimallit auttavat tunnistamaan tautia aiheuttavat geenit.
+
+”Hiirimallit ovat olennainen osa geenitutkimusta. Niiden avulla pystytään selvittämään organismin tasolla tautigeeniä ja
+tautimekanismeja. Malli tuo perustietoa
+siitä, miten tauti etenee. Tutkimalla eri ikäisiä hiiriä saadaan tietoa, mitä eri kudoksissa
+tapahtuu taudin eri vaiheissa.”
+Hinttalan mukaan vastaavanlaista kudostason analyysiä olisi vaikea toteuttaa
+potilasaineistosta, varsinkin jos kyseessä
+ovat keskushermostoon vaikuttavat taudit.
+”Eläinmalli tuo arvokasta tietoa tapahtumista kudostasolla aivan taudin alkuvaiheessa. Ne voivat olla sellaisia tapahtumia,
+joita ei välttämättä ihmisellä ole huomattukaan. Kohdentamalla tutkimukset juuri
+niihin alkuvaiheen muutoksiin on mahdollista löytää taudin varhaiseen vaiheeseen
+kohdentuvia hoitokeinoja, joita voidaan
+hyödyntää jatkossa lääkeainekehittelyssä.”
+Hiirimallin merkitys tautigenetiikan tutkimukselle on Hinttalan mielestä erityisen
+arvokasta silloin, kun tutkitaan tuntematonta proteiinia ja taudin mekanismia. Sen
+avulla päästään tutkimaan oikeassa ympäristössä, mitä kudoksissa taudin edetessä
+tapahtuu. Koska hiiren ja ihmisen perimä
+
+Photo: Mikko Törmänen
+
+IVF-koeputkihedelmöitys. Hiirten hedelmöittyneitä munasoluja kasvatetaan maljoilla. Kuvassa oleva laite on stereomikroskooppi.
+
+on hyvin samankaltainen, voidaan samoja
+fundamentaalisia tautia aiheuttavia mekanismeja havaita sekä hiiressä että ihmisessä.
+
+Kudosten kuvantaminen
+vaatii tallennustilaa
+Kudokset rakentuvat soluista ja niitä ympäröivästä soluväliaineesta. Oulussa tutkitaan
+kudosten rakennetta sekä sitä, miten kudokset järjestyvät muodostaakseen elimiä. Keskeinen apuväline kudosdatan keräämisessä
+on mikroskooppi, jolla voidaan kuvantaa
+kudosten rakennetta. Kudosnäytteistä saadaan lisäinformaatiota käyttämällä erilaisia
+värjäystekniikoita haluttujen rakenteiden
+osoittamiseksi. Värjäyksissä voidaan käyttää
+väriaineita, jotka sitoutuvat vain tiettyihin
+rakenteisiin ja molekyyleihin.
+Kuvannetut digitaaliset kudosnäytteet
+varustetaan metadatalla ja arkistoidaan.
+Haasteena on kuitenkin kuvannetun datan
+säilyttäminen ja jakaminen. Slide Scannerlaitteen skannaaman kudosleikkeen kuvatiedoston koko voi jopa nousta kymmeniin
+gigatavuihin. Haasteena on, miten näitä
+tiedostoja hallinnoidaan tulevaisuudessa.
+Tutkijoilla on suuri tarve säilyttää kuvamateriaali. Data pitää kuitenkin osata kuvailla, jotta se voidaan jakaa tiedeyhteisölle.
+”Sekä INFRAFONTIER että ELIXIRinfrastruktuurit tekevät töitä avoimen
+
+“Sekä INFRAFONTIER että
+ELIXIR-infrastruktuurit tekevät
+töitä avoimen tutkimustiedon
+saatavuuden eteen.”
+tutkimustiedon saatavuuden eteen. Jotta esimerkiksi hiiristä tuotettu data olisi maksimaalisesti hyödynnettävissä, se
+pitää saada käsiteltyä ja analysoitua tutkimusta hyödyntävällä tavalla. Tärkeänä
+työsarkana pidän myös kuvailua kansainvälisiä standardeja käyttäen, mikä tekee
+jatkokäytön mahdolliseksi, esimerkkinä tiedon yhdistely täydentäviin tietolähteisiin,”
+sanoo Tommi Nyrönen, Suomen ELIXIRkeskukseen johtaja CSC:stä.
+
+EMMA on hiirimallien
+laaja arkisto
+Tieteellisesti merkittävät hiirikannat ovat
+Euroopassa INFRAFRONTIERin EMMAarkistossa, joka on yksi maailman johtavista
+hiirikantojen arkistoista. EMMA (The European Mutant Mouse Archive) arkistoi geenimuunneltuja hiirikantoja eri puolilta maailmaa ilmaiseksi. EMMA:ssa on tällä hetkellä
+6 800 mutatoitua hiirikantaa eli hiirimallia ja
+moni näistä hiirimalleista on voitu yhdistää
+sairauksiin. Münchenissa olevan keskuksen
+kautta organisoidaan INFRAFRONTIERin
+
+eri yksiköiden toimintaa. 12 eri maassa olevien yksiköiden tehtävänä on hiirikantojen
+pakastaminen, säilytys ja jakelu. Osa tekee
+myös fenotyypitystä.
+”Tutkija voi halutessaan säilöä oman
+hiirikantansa, hiirimallinsa arkistoon, jos
+hiirikanta on tarpeeksi hyvin karakterisoitu
+ja tietty mutaatio hiiressä on luotettavasti
+todennettu. Kun uusi hiirikanta otetaan
+EMMA-arkistoon, tutkija lähettää hiiret
+valittuun yksikköön. INFRAFRONTIERin
+www-sivuilla on hakupalvelu, josta selviää,
+mitä hiirikantoja on tällä hetkellä säilytettynä. Pakastettu kanta voidaan myöhemmin
+elvyttää eläviksi hiiriksi.”
+Suomen EMMA-yksikössä Oulussa on
+arkistoituna 226 eri hiirikantaa. Yksi näistä
+on Reetta Hinttalan ja lastenneurologian
+professori Johanna Uusimaan löytämän
+harvinaisen FINCA-taudin hiirimalli. Siinä
+tautia aiheuttava NHLRC2-geenin toiminta
+on sammutettu. Aiemmin toiminnaltaan tuntemattoman NHLRC2-proteiinin on havaittu
+olevan elintärkeä normaalille sikiönkehitykselle sekä useiden elinten toiminnoille.
+
+Fenotyypitys kuvaa hiirimallin
+Hiiren oireiden ja muiden ominaisuuksien
+perusteella tehdään hiiren ilmiasun eli fenotyypin luokitus. Geenimuuntelun vaikutukset hiiren ilmiasuun selvitetään systemaat-
+
+Photo: Mikko Törmänen
+
+Nestetypessä pakastettuja näytteitä.
+
+tisten analyysien avulla. Näin ne kuvaavat
+kyseisen hiirimallin.
+”Näitä analyysejä tehdään ns. hiiriklinikoissa, joissa genotyypin ja fenotyypin
+välisiä vuorovaikutuksia selvitetään käyttämällä kehittyneitä analyysi- ja diagnostiikkatekniikoita,” Hinttala kertoo.
+Tutkijoilla on INFRAFRONTIERin kautta
+pääsy niin Saksan hiiriklinikkaan (German
+Mouse Clinic) kuin myös mahdollisuus hyödyntää maailmanlaajuisen hiiren fenotyypi-
+
+tystä tekevän konsortiumin IMPC:n palveluja. IMPC (International Mouse Phenotyping
+Consortium) selvittää tautimekanismia malleissa, joissa yksi hiiren noin 20 000 geenistä
+on poistettu.
+Fenotyypitys tarvitsee myös kansallisen tason toimintaa. Reetta Hinttala on
+Biokeskus Suomen FinGMice-verkoston
+puheenjohtaja. Biokeskus Suomen neljä
+paikkakuntaa (Helsinki, Turku, Kuopio ja
+Oulu) rakentavat yhdessä kattavaa ja mo-
+
+nipuolista hiiren fenotyypitysverkostoa.
+”Tavoitteena on taata tutkijoille palvelua, laitteistoa sekä analysointiapua perustason sekä myös erityistason osaamista
+vaativiin fenotyypityksiin. Erityisen tärkeää
+on myös siirtää esimerkiksi isoja kuvatiedostoja kudosleikkeistä eri yliopistojen
+välillä, jolloin saamme tarvittaessa konsultointiapua eri puolilla Suomea olevilta
+asiantuntijoilta.”
+Ari Turunen
+
+LISÄTIETOJA:
+https://www.infrafrontier.eu
+http://www.mousephenotype.org
+http://www.fingmice.org
+https://www.oulu.fi/biocenter/core-facilities
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää
+valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus
+on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

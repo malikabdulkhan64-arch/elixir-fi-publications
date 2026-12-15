@@ -1,0 +1,610 @@
+Biocenter Oulu:
+technology services for biomedical research
+
+Picture: Veli-Pekka Ronkainen and Mika Kaakinen
+
+Biocenter Oulu offers services for the study of proteins, cells and genes, and the generation creation
+of transgenic animals. One of its strengths is the light and electron microscope imaging of tissues
+and cells.
+
+According to Professor Lauri Eklund, Coordinator in Light Microscopy at Biocenter Oulu,
+genetically modified model animals and mice
+in particular have helped researchers to understand more about phenomena related to
+the normal development and tissue operation
+of mammals than of any other organism. In
+addition to better understanding of developmental processes, these can be used as
+model organisms to study human diseases.
+“Many imaging projects in Oulu concern the study of genetically modified mice.
+Mouse embryos and organs are imaged in
+Oulu either in whole, or by means of tissue
+specimens and light microscopy down to the
+accuracy level of individual cells, or even in
+higher resolution using electron microscope.
+We have also introduced methods to obtain
+images of cells and macromolecular structures in aestheticized mice, enabling us to
+see living tissues at high resolution. For this
+purpose, an intravital imaging laboratory
+has been set up, which enables cell examination in animals under anaesthesia. Small
+
+surgical procedures can also be performed
+in the laboratory.
+“In addition, we use image data to create
+3D models by means of optical sectioning. In
+addition to imaging of relatively large volumes, motorised microscopes can also be
+used to create tissue images of a large surface areausing tile scanning.”
+The core facility service of Biocenter Oulu’s light microscopy specialises in what is
+known as mesoscopic imaging. Mesoscopic imaging helps to understand interaction
+between cells in a complex tissue environment, or even in entire organisms. Samples
+of mesoscopic scale are larger in volume and
+area than normal microscopy-ranging from
+a few millimetres to a couple of centimetres.
+These include mouse embryos, organoids
+resembling three-dimensional organs, and
+entire small model organisms, such as flies
+and fish emryos.
+“In technical terms, mesoscopic imaging
+often requires a tissue culture environment
+suitable for microscopic imaging, specially
+
+designed 3D imaging equipment, tissue clarification methods, and advanced image analysis and processing capacity,” says Eklund.
+
+Locating cellular and tissue
+structures and events
+Biocenter Oulu has a range of microscopes
+that enable various imaging methods and
+can pinpoint the location of various events
+in cells and tissues. A time dimension (4D
+imaging) can be added to three-dimensional
+images in living samples. Image sequences
+can be created, for example to show how
+cells differentiate and grow into, say, embryos or organoids.
+“Thanks to the work done by Professor
+Seppo Vainio’s research group, we can grow
+an organoid within a few days, using various types of renal progenitor cells. This is
+something that has attracted international
+interest. Many researchers have come to
+Oulu to learn about the technique.”
+Confocal and light sheet fluorescence
+microscopes are suitable for the imaging
+
+Picture: Veli-Pekka Ronkainen
+
+Mouse embyonic kidney (14.5 days old) imaged with a light sheet fluorescence microscope.
+
+of three-dimensional and living samples.
+Especailly light sheet fluorescence microscope can scan the samples quickly without
+phototocix effect. Electron microscopY, on
+the other hand, can be used to find changes
+in the structures of cells and extracellular
+spaces, which are beyond the resolution
+of optical microscopy. However, this technology requires that the samples are fixed
+into place.
+Although light waves cannot create magnifications in the same way as electron microscopes, innovative use of excitation laser
+light, fluorescently labelled molecules and
+image data processing, can achieve a level
+of resolution in optical microscopy which allows the examination of individual cells, cell
+organelles and macromolecular structures.
+In most cases such objects must be made
+fluorescent in order to become visible in 3D
+microscopy. In the living cells or organism a
+fluorescent protein can beattached genetically, to the molecule to be studied. The fluorescent compounds (fluorophores) absorb
+energy from the excitation light and release
+part of this energy in the form of longer light
+wavelengths. This quantum mechanics phenomenon, which is visible to the human eye
+in certain range, is known as fluorescence.
+It is also possible to search for specific
+proteins in cells and tissues by using antibodies to which a fluorescent marker has
+been attached. The antibody will identify
+its epitope in a certain protein and attach
+to it. Once it has attached, the marker can
+be detected with a microscope. The marker
+
+is chosen based on the kind of microscope
+that will be used to study the sample.
+“We have microscopes equipped with
+spectral detectors and continuous laser
+light that enable us to study more than one
+fluorescent label simultaneously. This enables the study of complex interactions and
+multiple proteins.”
+In fluorescence microscopy, fluorescent molecules are used as markers, while
+electron microscopy uses electron dense
+material, such as gold, for example.
+”Oulu also has what is known as a label
+free imaging method that does not require
+additional markers or contrast agents, but
+can image endogenous molecules These
+include connective tissue collagen made
+visible with multiphoton technology, or
+other body’s own molecules, such as haemoglobin, which can berevealed through
+photoacoustic imaging. In the case of the
+latter technology, by combining excitation
+lasers, structural and functional information
+can be obtained from tissues, such as the
+structure of blood vessels and the blood’s
+oxygenation level.
+“These technologies are very useful
+when imaging living tissues into which it is
+difficult to introduce markers.”
+In terms of electron microscopy, Oulu specialises in the ultrastructural pathology in model organisms and immunoelectron microscopy
+of tissues and cultured cells,. These techniques
+provide information on the minutest details
+and the exact position of the proteins being
+studied in cell and tissue structures.
+
+In immunoelectron microscopy, a metal
+labelled antibody or other reagent is related to the protein being studied, which
+means that the protein’s location can be
+determined very accurately, in a nanometer scale. This can provide new information
+on, for example, cell structures and protein
+interactions or orientation.
+“The use of electron microscope methods to examine ultrastructures has been
+particularly fruitful in terms of the study
+of macromolecular structures of the extracellular matrix, which cannot be seen
+using optical microscopy. A fairly new area of study involves extracellular vesicles,
+“exomes”, which can be imaged by means of
+electron microscopy.
+
+Data analysis challenges
+The problems with traditional imaging have
+been low resolution, low imaging depth, and
+lack of effective and quantitative analytics
+for the image data. In addition, special experience is required in order to extract biological data from the images.
+Computer learning and machine vision
+methodsfor image interpretation has been
+developed in Oulu. In the approaches Biocenter Oulu has been collaborating with Professor Janne Heikkilä from the University
+of Oulu’s Center for Machine Vision and
+Signal Analysis.
+“Data storage, transfer and analyses
+are challenging with respect to the 3D and
+4D imaging of large samples. When data is
+transferred from microscope to user, one
+
+Confocal microscopy: 3D
+In standard bright-field and fluorescence
+microscopy, light goes through the entire sample, and in doing so the light wave
+becomes dimmer and is diffracted in the
+tissues, causing the imaged object to become blurred, and resulting in poor imaging depth and resolutionin thick samples.
+To overcome these shortcomings, a
+confocal microscope uses a narrow laser
+beam to scan a small part of an sample one
+depth layer at a time. Pinhole filters out
+emitted light that is not on the focal plane,
+thereby achieving greater resolution in
+samples that are too thick for traditional
+
+Image of mouse brain blood vessels and related cells obtained with multiphoton microscopy.
+
+wide-field fluorescence microscopy.
+A confocal microscope creates the
+final image from small aligned areas.
+Three-dimensional images are created
+by reconstructing two-dimensional optical sections from various depths of the
+sample. Three-dimensional modelling combines several optical layers to create visual structures that cannot be viewed with
+traditional optical microscopy.
+“The multi-disciplinary approach of the
+University of Oulu has been used in the
+adoption of new technologies. In terms of
+light sheet fluorescence microscopy and
+photoacoustic microscopy, for example,
+Picture: Veli-Pekka Ronkainen
+
+Ari Turunen
+
+Picture: Veli-Pekka Ronkainen and Mika Kaakinen
+
+should be able to analyse it. Depending on
+the data, analyses may require a high amount
+of computing power. If the original data is
+stored somewhere distant, image processing may be slowed down due to insufficient
+data transfer speeds.”
+Lauri Eklund regards the infrastructure
+provided by ELIXIR Finland’s CSC as the best
+solution, in national terms, for raw data storage and the reuse of open data.
+Although metadata is linked to image
+data, there still can be many problems with
+data management.
+“In order for image data to be reusable,
+it should conform to certain standards and
+be curated and annotated. Ideally, research
+infrastructures should provide image data “librarians” and “image information specialists”.
+
+we cooperated with Docents Matti Kinnunen and Teemu Myllyllä of the University of Oulu and the Optoelectronics
+and Measurement Techniques Laboratory
+before such technologies were commercially available. This gives researchers a
+competitive edge,” says Dr Eklund.
+
+Light sheet fluorescence microscopy and time series for the
+imaging of living samples
+Light sheet fluorescence microscopy can
+be used to obtain microscopic images of
+light-sensitive samples or rapid biological
+processes within large living specimen.
+The sample is illuminated with excitation
+light one layer at a time, and the signal
+created by the sample is collected with
+another objective. The microscope has
+continuous optical sequencing: when the
+sample is moved on the light sheet, individual optical levels can be saved as 3D
+images. Large 3D samples can be scanned
+more quickly but with somewhat lower
+resolution than with a confocal microscope.
+“Biocenter Oulu was the first laboratory in Finland to adopt this technology.
+The light sheet fluorescence microscope
+can take images of mesoscopic samples
+with clarified tissues, as well as living
+three-dimensional samples, whereby a
+time dimension is given for the images.
+This means that we can follow, for exam-
+
+Picture: Veli-Pekka Ronkainen
+
+ple, the genetically labelled cells during
+the growth of embryo or organoid within
+a specific time frame,” says Eklund.
+Thanks to a new light sheet fluorescence microscope developed in Heidelberg, in 2015 researchers in EMBL were
+the first to observe how a fertilised egg
+developed into mouse embryo in a few
+days.
+In 2018, the Howard Hughes Medical
+Institute in the United States introduced
+a microscope that utilises multiple angles of vision, enabling the imaging of
+an embryo’s growth at the level of individual cells. The researchers followed
+the embryos to see which genes were
+
+activated and which cells connected to
+each other.
+Two light sheets illuminated the embryo, while two cameras recorded the
+early development of organs. The embryo’s location and size were tracked by
+algorithms. Algorithms observed how
+the light sheet was moving in the sample,
+deciding how to obtain the best images
+while ensuring that the embryo remained
+in focus. Because an embryo changes constantly, the microscope must continuously
+adapt andvery fast select from hundreds
+of images and time windows.
+”The advanced mesoscopic methods
+of the future may be able to use non-dif-
+
+fractive excitation light (Bessel Beam and
+Airy Beam). Unlike ordinary light, this
+type of excitation light retains a uniform
+intensity in thick tissue samples. Moreover, the excitation light’s asymmetric
+form and ability to re-shape improve the
+imaging resolution in non-homogenous
+tissue samples with a high level of light
+diffraction.
+By reshaping we mean that, unlike
+ordinary light, the excitation light can return to normal despite partially hidered
+by an obstacle.
+According to Lauri Eklund, the rapid
+development of techniques for 3D imaging of living samples has led to an enormous increase in the amount of stored
+image data. Demand for quantitative analysis software for image data is also high.
+“We can get the best out of these new
+imaging technologies if we also master
+image processing and analysis. In the case
+of mesoscopic imaging in particular, the
+large size of the samples requires effective image analytics and processing tools
+that can, for example, remove image noise
+and enable accurate 3D modelling. Smart
+computer software can also analyse cell
+behaviour and identify cell properties. In
+some applications you can, for instance,
+distinguish between cell types, determine
+cell division activity and analyse cells’
+movement and viability.”
+
+FOR MORE INFORMATION:
+Biocenter Oulu
+Biocenter Oulu is part of Biocenter Finland, which
+coordinates infrastructural activities for major national research. It is also a member of various European research infrastructures. These are Infrafrontier
+(transgenic mice), Euro-BioImaging (biological imaging) and Instruct (protein structure research).
+https://www.oulu.fi/biocenter/
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and
+Culture. CSC maintains and develops the
+state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the
+biological sector. It brings together the
+leading organisations of 21 European
+countries and the EMBL European Molecular Biology Laboratory to form a common infrastructure for biological information. CSC – IT Center for Science is the
+Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Biocenter Oulu: teknologiapalveluja
+biolääketieteelliseen tutkimukseen
+
+Kuva: Veli-Pekka Ronkainen ja Mika Kaakinen
+
+Biocenter Oulu tarjoaa palveluja proteiinien, solujen ja geenien tutkimisessa sekä transgeenisten
+eläinten luomisessa. Yksi vahvuusalueista on valo- ja elektronimikroskooppinen kudosten ja solujen
+kuvantaminen.
+
+Biocenter Oulun infrastruktuuri-yksikön
+johtajan, professori Lauri Eklundin mukaan
+geneettisesti muokatut mallieläimet ja erityisesti muuntogeeniset hiiret ovat auttaneet
+tutkijoita ymmärtämään nisäkkäiden normaaliin kehitykseen ja kudosten toimintaan
+liittyviä ilmiöitä enemmän kuin mikään muu
+eliö. Ne sopivat myös ihmisellä esiintyvien
+tautien malliorganismeiksi.
+”Useat kuvantamisprojektit Oulussa liittyvät geneettisesti muokattujen hiirten tutkimukseen. Oulussa kuvannetaan hiiren alkioita ja elimiä kokonaisina tai kudosleikkeistä
+yksittäisten solujen tarkkuudella. Olemme
+ottaneet käyttöön myös menetelmiä, joilla kuvataan soluja ja makromolekulaarisia
+rakenteita elävissä hiirissä, joissa kudoksia
+voidaan kuvata tarkalla resoluutiolla mikroskopiaikkunoiden kautta.”
+Tätä tarkoitusta varten on rakennettu
+intravitaalikuvantamislaboratorio, joka mah-
+
+dollistaa solujen tutkimisen nukutetussa eläimessä. Laboratoriossa voidaan tehdä myös
+pieniä kirurgisia toimenpiteitä.
+”Täällä myös tehdään tuotetusta kuvadatasta 3D-mallinnusta optisten leikkeiden
+avulla. Motorisoitujen mikroskooppien avulla voidaan myös muodostaa pinta-alaltaan
+suuria kudosleikekuvia, jotka ovat mosaiikkimaisia kuvakoosteita kudoksista.”
+Biocenter Oulun valomikroskopian ydinpalvelussa on erikoistuttu ns. mesoskooppiseen kuvantamiseen. Mesoskooppinen
+kuvantaminen auttaa ymmärtämään solujen
+välisiä vuorovaikutuksia monimutkaisessa
+kudosympäristössä tai jopa kokonaisissa
+eliöissä. Mesoskoppisen mittakaavan näytteet ovat tilavuudeltaan ja pinta-alaltaan
+tavallista suurempia: kokoluokka on muutamasta millimetristä pariin senttimetriin.
+Sellaisia ovat esimerkiksi hiirten alkiot, kolmiulotteiset elimiä muistuttavat organoidit
+
+ja kokonaiset pienet malliorganismit, kuten
+kärpäset ja kalat.
+”Teknisesti mesoskooppinen kuvantaminen edellyttää mikroskopiaan sopivaa
+kudosviljely-ympäristöä, tarkoitukseen kehitettyä 3D-kuvantamislaitteistoa, kudosten kirkastusmenetelmiä sekä edistynyttä
+kuva-analyysi- ja prosessointikapasiteettia,
+sanoo Eklund.
+
+Solujen ja kudosrakenteiden
+tapahtumien paikantaminen
+Biocenter Oulussa on käytössä erilaisia
+mikroskooppeja, joiden ansiosta saadaan
+monipuolisesti kuvannettua ja paikannettuja useita erilaisia tapahtumia soluissa ja
+kudoksissa. Kolmiulotteisiin malleihin saadaan myös liitettyä ajallinen ulottuvuus (4D
+kuvantaminen) elävissä näytteissä. Voidaan
+laatia kuvasarjoja, joista voidaan seurata,
+miten solut erikoistuvat ja kasvavat esi-
+
+Kuva: Veli-Pekka Ronkainen
+
+Valolevymikroskoopilla kuvattu, alkiovaiheessa oleva hiiren munuainen (14.5 päivää).
+
+merkiksi alkioiksi tai elimiä muistuttaviksi
+organoideiksi.
+”Professori Seppo Vainion tutkimusryhmän työn ansiosta voimme esimerkiksi
+kasvattaa elintä muistuttavan organoidin
+muutaman päivän aikana munuaisen eri solutyypeistä. Tämä osaaminen on kiinnostanut
+myös kansainvälisesti. Moni tutkija on tullut
+hakemaan oppia Oulusta.”
+Konfokaali- ja valolevyfluoresenssimikroskoopit soveltuvat kolmiulotteisten ja
+elävien näytteiden kuvantamiseen. Ne skannaavat näytteet nopeasti niitä vahingoittamatta. Elektronimikroskoopeilla voidaan
+puolestaan löytää muutoksia solun ja soluvälitilan rakenteista, jotka ovat valomikroskopian resoluution ulottumattomissa. Tämä
+teknologia vaati kuitenkin näytteiden paikalleen kiinnittämistä (fiksaamista).
+Vaikka valoaaltojen avulla ei saada sellaisia suurennoksia kuin elektronimikroskoopilla, laserherätevalon ja fluoresoivien
+leimamolekyylien kekseliäällä käytöllä ja
+kuvadatan käsittelyllä päästään valomikroskopiassa sellaiseen tarkkuuteen, jolla voidaan tutkia yksittäisiä soluja, soluelimiä ja
+makromolekyylirakenteita.
+Jotta muutoin näkymättömät kohteet
+saataisiin 3D-mikroskopiassa näkyviksi ne
+usein värjätään fluoresoivaksi. Fluoresoiva
+proteiini kiinnitetään tutkittavaan molekyyliin elävissä solussa tavallisesti geneettisesti. Fluoresoivat yhdisteet (fluoroforit)
+absorboivat eli ottavat vastaan herätevalon
+energiaa ja vapauttavat osan tästä energiasta pidempinä valon aallonpituuksina. Tätä
+kvanttimekaanista ihmisenkin silmällä ha-
+
+vaittavaa ilmiötä kutsutaan fluoresenssiksi.
+Haluttuja proteiineja voidaan myös etsiä
+soluista ja kudoksista käyttämällä vasta-aineita, joihin on liitetty fluoresoiva merkkiaine. Vasta-aine tunnistaa tietyn proteiinin
+ja kiinnittyy siihen. Kiinnittymisen jälkeen
+merkkiaine havaitaan mikroskoopilla. Käytettävä merkkiaine valitaan sen mukaan millaisella mikroskoopilla näytettä aiotaan tutkia.
+”Käytössämme on mm. spektraarisilla
+detektoreilla ja jatkuvalla laservalolla varustettuja mikroskooppeja, jotka mahdollistavat usean fluoresoivan leiman tutkimisen
+samanaikaisesti. Näin voidaan tutkia monimutkaisia vuorovaikutuksia.”
+Fluoresenssimikroskopiassa merkkiaineena käytetään fluoresoivia molekyylejä ja
+elektronimikroskopiassa esimerkiksi kultaa.
+”Oulussa on myös käytössä ns. label free–
+kuvantamismenetelmiä, jotka eivät edellytä
+erityisiä leimoja tai varjoaineita. Tällaisia
+ovat mm. multifotoni- teknologialla näkyvä
+sidekudoksen kollageeni tai fotoakustisen
+mikroskopian avulla kuvattavat elimistön
+omat molekyylit, kuten hemoglobiini. Jälkimmäisessä teknologiassa yhdistämällä
+erilaisia herätelasereita voidaan kudoksista
+saada rakenteellista ja toiminnallista tietoa,
+esimerkiksi verisuonten rakenteesta ja veren hapetusasteesta. Nämä teknologiat ovat
+suureksi avuksi kuvattaessa eläviä kudoksia,
+jonne merkkiaineita on vaikea saada.”
+Elektronimikroskopiassa Oulussa on
+erikoistuttu kudosten ultrastruktuuripatologiaan ja immunoelektronimikroskopiaan,
+joilla tutkitaan esimerkiksi geenimuokattujen hiirikudosten rakenteita tai viljeltyjä so-
+
+luja. Näillä tekniikoilla saadaan tietoa hyvin
+pienistä yksityiskohdista sekä tutkittavien
+proteiinien täsmällisestä sijoittumista soluja kudosrakenteisiin.
+Immunoelektronimikroskopiassa metallileimattu vasta-aine liittyy tutkittavaan proteiiniin, jolloin voidaan määrittää proteiinin
+paikka erittäin tarkasti. Näin voidaan saada
+uutta tietoa esimerkiksi solujen rakenteista
+ja proteiinien välisistä yhteyksistä.
+”Hienorakenteen tutkiminen elektronimikroskooppisten menetelmien avulla on
+ollut erityisen hedelmällistä soluväliaineen
+molekyylien tutkimuksessa, joita ei valomikroskoppisessa tutkimuksessa voida nähdä.
+Uutena tutkimuskohteena ovat myös solunulkoiset vesikkelit, ”eksomit”, joita voidaan
+kuvantaa elektronimikroskopian avulla.”
+
+Data-analyysin haasteet
+Perinteisen kuvantamisen ongelmia ovat
+olleet huono erotuskyky, pieni kuvantamissyvyys ja kuvadatan tehokkaan analytiikan
+puute. Elektronimikroskopiassa näytteiden
+valmistaminen vaatii erikoisosaamista ja biologisen tiedon esiin saaminen kuvista vaatii
+tutkijoilta harjaantumista.
+Oulussa on kehitetty kuvia automaattisesti tulkitsevaa ja oppivaa konenäköä.
+Tässä Biocenter Oulu on tehnyt yhteistyötä
+professori Janne Heikkilän, Oulun yliopiston
+konenäön ja signaalianalyysin tutkimuskeskuksesta. kanssa.
+”Suurten näytteiden kolmi- ja neliulotteisessa kuvantamisessa datan tallennus,
+siirto ja analyysit ovat haasteellisia. Kun data
+siirtyy mikroskoopista käyttäjälle, sitä pitäi-
+
+Konfokaalimikroskopia: 3D
+Tavanomaisessa valo- ja fluoresenssimikroskoopissa valo valaisee koko näytteen
+läpi, valoaalto himmenee ja diffraktion
+vuoksi valo siroaa kudoksissa ja aiheuttaa
+kuvannettavan kohteen sumentumisen,
+ja huonon syvyysterävyyden paksuissa
+näytteissä
+Konfokaalimikroskooppi puolestaan
+skannaa kapean lasersäteen avulla yhtä
+pientä osaa optista näytekerrosta kerrallaan, poistaa ei-fokustasossa olevaa valoa,
+ja saavuttaa paremman tarkkuuden näytteistä jotka ovat liian paksuja perinteiselle
+fluoresenssimikroskopialle.
+
+Kuva: Veli-Pekka Ronkainen ja Mika Kaakinen
+
+Multifonimikroskopialla kuvannettuja hiiren aivojen verisuonia ja verisuoniin liittyvä soluja.
+
+Konfokaalimikroskoopissa lopullinen
+kuva muodostetaan pienistä kohdistetuista alueista. Kolmiulotteisia kuvia saadaan
+rekonstruoimalla kaksiulotteiset kuvat
+näytteen eri syvyyksistä. Kolmiulotteisella mallinnuksella yhdistämällä useita
+optisia leiketasoja voidaan visualisoida
+rakenteita, joita ei voi nähdä perinteisellä
+valomikroskopialla.
+”Uusien teknologioiden käyttöönotossa on hyödynnetty Oulun yliopiston monitieteisyyttä. Esimerkiksi valolevymikroskopiassa ja fotoakustisessa mikroskopiassa kehitystyötä on tehty Oulun yliopiston
+optoelektroniikan ja mittaustekniikan laKuva: Veli-Pekka Ronkainen
+
+si pystyä analysoida. Analyysit voivat vaatia
+paljon laskentatehoa. Jos alkuperäinen data
+säilytetään kaukana, ongelmana sujuvalle
+kuva-aineistojen käsittelylle voi olla tiedonsiirtonopeudet.”
+Lauri Eklundin mielestä Suomen ELIXIRkeskus CSC:n tarjoama infrastruktuuri on
+kansallisesti toimivin ratkaisu raakadatan
+varastointipaikaksi ja avoimen datan uudelleenkäytölle.
+Vaikka metadataa liitetään kuvadataan,
+datanhallintaa liittyy vielä paljon ongelmia.
+”Jotta kuvadata olisi uudelleen käytettävissä, sen pitäisi olla tiettyjen standardien
+mukaista, kuratoitua ja annotoitua. Tutkimuksen infrastruktuurit tarvitsevat kuvadatalle ”kirjastonhoitajia” ja kuvainformaatikkoja.”
+Ari Turunen
+
+boratorion dosenttien Matti Kinnusen ja
+Teemu Myllylän kanssa, ennen kuin teknologiat ovat olleet kaupallisesti saatavilla.
+Tämä tuo tutkijoille kilpailuetua”, sanoo
+Lauri Eklund.
+
+Valolevyfluoresenssimikroskopia ja aikasarjat
+elävien näytteiden kuvaamiseksi
+Valolevyfluoresenssimikroskopian (light
+sheet) avulla voidaan kuvantaa valolle
+herkkiä näytteitä tai nopeita biologisia
+prosesseja mikroskooppisesti suuressa
+elävässä organismissa. Näyte valaistaan
+herätevalolla vain yhdessä tasossa kerrallaan ja näytteestä syntyvä signaali kerätään toisella objektiivilla. Mikroskoopissa
+on jatkuva optinen jaksotus: kun näytettä
+siirretään valotasolla, yksittäiset optiset
+tasot voidaan taltioida 3D-kuviksi. Isoja
+3D-näytteitä voidaan skannata nopeammin mutta hieman huonommalla resoluutiolla kuin konfokaalimikroskoopilla.
+”Biocenter Oulu oli Suomessa ensimmäinen laboratorio, joka otti käyttöön
+tämän teknologian. Oulussa valolevymikroskopialla voidaan kuvata mesoskooppisia kudoskirkastettuja, mutta myös eläviä
+kolmiulotteisia näytteitä, jolloin kuviin saadaan aikaulottuvuus. Näin voidaan kuvata
+esimerkiksi geneettisesti leimattujen yksittäisten solujen kasvaminen kokonaisiksi
+alkioiksi tai organoideiksi tietyssä ajassa”,
+sanoo Eklund.
+
+Kuva: Veli-Pekka Ronkainen
+
+Heidelbergissä kehitetyn uuden valolevyfluoresenssimikroskoopin ansiosta,
+vuonna 2015 EMBL:n laboratoriossa Heidelbergissa tutkijat ensimmäistä kertaa
+pystyivät tarkkailemaan hiiren alkion kehittymistä muutaman ensimmäisen päivän
+aikana kun se alkoi kehittyä hedelmöityneestä munasolusta alkioksi.
+Yhdysvalloissa (Howard Hughes Medical Institute) julkistettiin vuonna 2018
+monia kuvakulmia hyödyntävä mikroskooppi, jossa voidaan tarkastella alkion
+kasvua yksittäisen solun tasolla. Tutkijat
+seurasivat solualkioita ja tarkastelivat,
+mitkä geenit kytkeytyivät päälle ja mitkä
+solut liittyivät toisiinsa.
+
+Kaksi valotasoa valaisivat alkiota ja
+kaksi kameraa tallensivat varhaista elinten kehittymistä. Algoritmit jäljittivät alkion paikan ja koon. Algoritmit kartoittivat
+kuin valolevy liikkuu näytteessä ja sitten
+ratkaisee, miten saada parhaimmat kuvat,
+mutta samalla huolehtii kuitenkin siitä,
+että alkio on kiintopisteessä. Koska alkio
+muuttuu koko ajan, mikroskoopin pitää
+alituisesti mukautua ja tehdä ratkaisuja
+hyvin nopeasti, mitä sadoista kuvista ja
+aikaikkunoista otetaan huomioon.
+”Tulevaisuuden kehittyneet mesoskooppiset menetelmät voivat hyödyntää
+ei-diffraktoituvaa herätevaloa (Bessel
+Beam ja Airy Beam). Poiketen tavallisesta
+
+valosta, näissä herätevaloissa intensiteetti
+pysyy vakiona paksuissa kudosnäytteissä.
+Lisäksi herätevalon asymmetrinen muoto
+ja uudelleen muotoutumisominaisuus parantavat kuvantamisresoluutiota ei-homogeenisissä ja valoa paljon sirottavissa
+kudosnäytteissä.”
+Uudelleenmuotoutumisessa tarkoitaan
+sitä, että vaikka herätevalon säde osuu
+osittain esteeseen se palautuu ennalleen,
+toisin kuin tavallinen valo.
+Lauri Eklundin mukaan elävien näytteiden nopean kolmiuloitteisen kuvantamistekniikoiden kehittymisen myötä
+tallennetun kuvatiedon määrä on kasvanut valtavasti. Samoin tarve kuvadatan
+kvantitatiivisille analyysiohjelmistoille
+on suuri.
+”Uusista tekniikoista saadaan kaikki hyöty irti, jos osataan myös kuvankäsittely. Erityisesti mesoskooppisessa
+kuvantamisessa näytteiden suuri koko
+edellyttää tehokkaita kuva-analytiikan
+ja prosessoinnin työkaluja jotka esimerkiksi voivat poistaa kuvista taustahälyä
+ja mahdollistavat tarkkojen 3D-mallennusten tekemisen. Älykkäillä tietokoneohjelmistoilla voidaan lisäksi analysoida
+solujen käyttäytymistä ja tunnistaa solujen ominaisuuksia. Voidaan esimerkiksi
+erottaa solytyyppejä, määrittää solujen
+jakautumisen aktiivisuutta ja analysoida
+solujen liikkumis- tai elinkykyä.”
+
+LISÄTIETOJA:
+Biocenter Oulu
+Biocenter Oulu kuuluu osana suomalaisten biokeskusten muodostamaan Biocenter Finlandin, joka kordinoi merkittävien kansallisten tutkimuksen infrastruktuurien toimintaa. Se on myös jäsenenä eurooppalaisissa tutkimusinfrastruktuureissa. Näitä ovat
+transgeenisten hiirten (Infrafrontier), biologisen kuvantamisen (Euro-BioImaging), ja proteiinirakennetutkimuksen (Instruct) infrastruktuurit.
+https://www.oulu.fi/biocenter/
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon
+osakeyhtiö. CSC ylläpitää ja kehittää valtion
+omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21 Euroopan
+maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot
+yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus on CSC
+– Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

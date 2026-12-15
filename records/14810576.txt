@@ -4,95 +4,352 @@ on RNA, RNA:ta sitovat proteiinit ja miten tähän järjestelmään vaikuttamall
 kasvua. RNA:ta ja siihen sitoutuvan argonautti- proteiinin toimintaa hän on tutkinut massiivisilla
 simulaatioilla.
 
+Molekyylidynamiikan simulaatiot ovat antaneet tietoa, miten biomolekyylit vuorovaikuttavat toisiinsa atomien tasolla. Koska
+atomit ovat jatkuvassa liikkeessä, niiden väliset voimat lasketaan ja tämän perusteella
+selvitetään esimerkiksi proteiinin atomien
+uudet sijainnit, nopeudet ja energiat. Näin
+saadaan uutta tietoa lääkeainesuunnitteluun.
+Bartos on tutkinut RNA:han sitoutuvia
+proteiineja (RBP-proteiinit), joilla voi olla
+merkitystä syövän hoitamisessa. Niillä on
+havaittu olevan merkitystä syöpäsoluille
+etenkin lääkevasteissa ja lääkeresistenssin
+muodostumisessa. Yli 1500 RBP-proteiinia
+on löydetty. Muutoksen näiden proteiinien
+toiminnassa voivat vaikuttaa syöpägeenien
+ilmentymisen tasoon.
+RNA-häirintä (RNA-interferenssi eli RNAi)
+on biokemiallinen mekanismi, jossa RNA aiheuttaa lähetti-RNA:n pilkkoutumisen solussa, jolloin geenin ilmentyminen häiriintyy. RNAi:n löytäneet tutkijat Andrew Fire ja
+Craig Mello saivat työstään lääketieteen Nobelin palkinnon vuonna 2006. RNAi:n avulla
+voidaan sammuttaa syövän kasvua edistävien
+proteiinien ilmentyminen.
 
+”Erityisenä kiinnostuksen kohteenamme
+ovat argonauttiproteiinit, joilla on tärkeä rooli RNA-välitteisessä geenien hiljentämisessä
+eli RNA-häirinnässä. Näistä tärkeimpänä on
+Ago2,” sanoo Bartos.
+Kun RNA on sitoutunut Ago2-proteiiniin, tätä yhdistelmää kutsutaan RNA-Ago2
+-kompleksiksi. Argonautti 2-proteiini sitoo
+mikro-RNA-molekyylejä soluissa.
+”Koska argonautti-2 on solun toiminnalle elintärkeä proteiini, se todennäköisesti
+vaikuttaa kaikkiin syöpätyyppeihin. Jos se
+poistetaan soluista, solut eivät pysy elossa.
+Jos sen toiminta pystyttäisiin poistamaan
+syöpäsoluissa, syöpäsolutkaan eivät pysyisi
+elossa. Näin voitaisiin estää syöpäsolujen
+kasvaminen ja leviäminen.”
 
+Proteiinin rakenteen simulaation
+avulla etsitään täsmälääkkeitä
+Haasteena on, että RNA-Ago2-kompleksissa
+voi olla sitoutuneena kahdenlaisia RNA-molekyylejä. Ensimmäinen estää, mutta toinen
+lisää proteiinin tuotantoa. Jälkimmäisessä
+tapauksessa syöpäsolujen tuotanto voikin
+lisääntyä.
 
-Molekyylidynamiikan simulaatiot ovat an-              ”Erityisenä kiinnostuksen kohteenamme              ”Simuloin RNA:n toimintaa erikseen ja
-taneet tietoa, miten biomolekyylit vuoro-        ovat argonauttiproteiinit, joilla on tärkeä roo-   yhdessä Ago-2-proteiinin kanssa. Olen pyr-
-vaikuttavat toisiinsa atomien tasolla. Koska     li RNA-välitteisessä geenien hiljentämisessä       kinyt selittämään, miten Ago-2-kompleksit
-atomit ovat jatkuvassa liikkeessä, niiden vä-    eli RNA-häirinnässä. Näistä tärkeimpänä on         eroavat rakenteellisesta toisistaan, siis silloin
-liset voimat lasketaan ja tämän perusteella      Ago2,” sanoo Bartos.                               kun siinä on sellainen RNA, joka lisää proteii-
-selvitetään esimerkiksi proteiinin atomien            Kun RNA on sitoutunut Ago2-proteii-           nin tuotantoa ja silloin kun siinä on proteiinin
-uudet sijainnit, nopeudet ja energiat. Näin      niin, tätä yhdistelmää kutsutaan RNA-Ago2          tuotantoa vähentävä RNA. Olemme vasta
-saadaan uutta tietoa lääkeainesuunnitteluun.     -kompleksiksi. Argonautti 2-proteiini sitoo        saaneet simulaatiot ajettua ja nyt tuloksia
-     Bartos on tutkinut RNA:han sitoutuvia       mikro-RNA-molekyylejä soluissa.                    analysoidaan.”
-proteiineja (RBP-proteiinit), joilla voi olla         ”Koska argonautti-2 on solun toiminnal-            Molekyylidynamiikkasimulaation avulla
-merkitystä syövän hoitamisessa. Niillä on        le elintärkeä proteiini, se todennäköisesti        voidaan tehdä eräänlaisia videoita Ago2-RNA-
-havaittu olevan merkitystä syöpäsoluille         vaikuttaa kaikkiin syöpätyyppeihin. Jos se         kompleksien liikkeistä ja vertailla aktivoivien
-etenkin lääkevasteissa ja lääkeresistenssin      poistetaan soluista, solut eivät pysy elossa.      ja hiljentävien kompleksien eroja.
-muodostumisessa. Yli 1500 RBP-proteiinia         Jos sen toiminta pystyttäisiin poistamaan               Simulaatiossa käytetty RNA-sekvenssi-
-on löydetty. Muutoksen näiden proteiinien        syöpäsoluissa, syöpäsolutkaan eivät pysyisi        data saatiin A.I Virtanen-instituutista. Simu-
-toiminnassa voivat vaikuttaa syöpägeenien        elossa. Näin voitaisiin estää syöpäsolujen         laatioissa oli kuusi RNA-molekyyliä, joista
-ilmentymisen tasoon.                             kasvaminen ja leviäminen.”                         kolme lisäsi ja kolme vähensi proteiinien tuo-
-     RNA-häirintä (RNA-interferenssi eli RNAi)                                                      tantoa. Näille kaikille tehtiin molekyylidyna-
-on biokemiallinen mekanismi, jossa RNA ai-       Proteiinin rakenteen simulaation                   miikan simulaatioita noin 50 mikrosekuntia
-heuttaa lähetti-RNA:n pilkkoutumisen so-         avulla etsitään täsmälääkkeitä                     eli sekunnin miljoonasosa systeemiä koh-
-lussa, jolloin geenin ilmentyminen häiriin-      Haasteena on, että RNA-Ago2-kompleksissa           den. Simulaatioissa tarvittiin paljon Suomen
-tyy. RNAi:n löytäneet tutkijat Andrew Fire ja    voi olla sitoutuneena kahdenlaisia RNA-mo-         ELIXIR-keskuksen CSC laskentaresursseja.
-Craig Mello saivat työstään lääketieteen No-     lekyylejä. Ensimmäinen estää, mutta toinen              ”Se on aika iso proteiini. Yhdessä RNA:n
-belin palkinnon vuonna 2006. RNAi:n avulla       lisää proteiinin tuotantoa. Jälkimmäisessä         ja ympäröivän veden kanssa siinä on noin
-voidaan sammuttaa syövän kasvua edistävien       tapauksessa syöpäsolujen tuotanto voikin           300 000 atomia, ja niille kaikille piti laskea
-proteiinien ilmentyminen.                        lisääntyä.                                         nopeus ja paikka neljän femtosekunnin välein.”
-     Femtosekunti on miljoonasosa sekun-                  Kompleksi, jossa RNA on esitetty palloina ja
-nin miljardisosasta. Bartos haluaa selvittää,             Ago2:n (argonautti 2) eri osat (domeenit) eri
-muuttuuko kompleksin muoto ja liikkuuko                   väreillä. Nämä kompleksit voivat hyödyntää
-joku proteiinin osa eri tavalla, kun siinä on             muita proteiineja lääkevaikutusten aikaansaa-
-lisäävä tai vähentävä RNA sitoutuneena.                   miseksi. Hyvä lääkeaine ei
-     ”Kompleksin muodon muuttuminen voi                   synny, ellei tiedetä, mihin
-todennäköisesti indikoida sitä, että komplek-             proteiineihin se elimis-
-si sitoutuu eri proteiineihin.”                           tössämme vaikuttaa.
-     Kompleksien rakenteissa tai liikkeissä
+”Simuloin RNA:n toimintaa erikseen ja
+yhdessä Ago-2-proteiinin kanssa. Olen pyrkinyt selittämään, miten Ago-2-kompleksit
+eroavat rakenteellisesta toisistaan, siis silloin
+kun siinä on sellainen RNA, joka lisää proteiinin tuotantoa ja silloin kun siinä on proteiinin
+tuotantoa vähentävä RNA. Olemme vasta
+saaneet simulaatiot ajettua ja nyt tuloksia
+analysoidaan.”
+Molekyylidynamiikkasimulaation avulla
+voidaan tehdä eräänlaisia videoita Ago2-RNAkompleksien liikkeistä ja vertailla aktivoivien
+ja hiljentävien kompleksien eroja.
+Simulaatiossa käytetty RNA-sekvenssidata saatiin A.I Virtanen-instituutista. Simulaatioissa oli kuusi RNA-molekyyliä, joista
+kolme lisäsi ja kolme vähensi proteiinien tuotantoa. Näille kaikille tehtiin molekyylidynamiikan simulaatioita noin 50 mikrosekuntia
+eli sekunnin miljoonasosa systeemiä kohden. Simulaatioissa tarvittiin paljon Suomen
+ELIXIR-keskuksen CSC laskentaresursseja.
+”Se on aika iso proteiini. Yhdessä RNA:n
+ja ympäröivän veden kanssa siinä on noin
+300 000 atomia, ja niille kaikille piti laskea
+nopeus ja paikka neljän femtosekunnin välein.”
+
+Femtosekunti on miljoonasosa sekunnin miljardisosasta. Bartos haluaa selvittää,
+muuttuuko kompleksin muoto ja liikkuuko
+joku proteiinin osa eri tavalla, kun siinä on
+lisäävä tai vähentävä RNA sitoutuneena.
+”Kompleksin muodon muuttuminen voi
+todennäköisesti indikoida sitä, että kompleksi sitoutuu eri proteiineihin.”
+Kompleksien rakenteissa tai liikkeissä
 täytyy siis olla jokin ero, joka saa aikaan
-erilaiset geenien ilmentymistä lisäävät ja                    ”Se johtuu siitä,
-vähentävät vaikutukset.                                   että se RNA on ke-
-     Ymmärtämällä geenien ilmentymistä                    miallisesti ja fysikaa-
-vähentävien ja lisäävien RNA-proteiini-                   lisesti aika erilainen
-kompleksien rakenteelliset erot, pystytään                kuin proteiinit.”
-suunnittelemaan ja etsimään lääkeaineita,                     Ongelma on esime-
-jotka sitoutuvat vain haluttuun komplek-                  riksi fosfaatti, joka muo-
-siin. Bartosin mukaan tällaiset lääkeaineet               dostaa RNA:n rangan yh-
-olisivat lääketieteellinen läpimurto ja tar-              dessä deoksiriboosin kanssa.
-joaisivat uuden mahdollisuuden hoitaa syö-                    ”RNA:n fosfaatti on sähköisesti va-
-päsairauksia, joissa proteiinien tuotanto on              rautunut ja sitä nämä nykyiset voima-
-häiriintynyt.                                             kenttäyhtälöt eivät kovin hyvin pysty mal-
-     ”RNA-häirintään perustuvat lääkkeet                  lintamaan. Eli tässä on selkeästi työsarkaa               ”Mutaatio voi esimerkiksi estää syö-
-ovat hyvä vaihtoehto. Nämä lääkkeet ver-                  työkalujen kehittämisessä.”                         pälääkkeen sitoutumisen kohdeproteiiniin
-rattuna tavalliseen pienimolekyyliseen syö-                   Lääkeainesuunnittelu etenee suurin              lääkevaikutuskohteeseen, jolloin kyseisestä
-pälääkkeeseen voisivat olla spesifisempiä                 harppauksin monella tasolla. DeepMindin             lääkityksestä harvoin on potilaalle hyötyä.”
-ja tarkemmin syöpäsoluun kohdentuvia.                     tekoäly Alphafold osaa jo ratkaista, miten              Laskentakapasiteetin kasvaessa voidaan
-RNA-häirinnällä pystyisimme tarvittaes-                   sekvenssi muuttuu proteiinirakenteeksi.             tulevaisuudessa myös simuloida isompia
-sa estää minkä tahansa haluamamme pro-                    Se käyttää tunnettuja proteiinirakenteita           kokonaisuuksia.
-teiinin ilmentymisen syövässä. Eli siitä saisi            ja ennustaa rakenteen kaikille tunnetuille              ”Olisi hienoa simuloida yksittäistä pro-
-täsmälääkkeitä.”                                          proteiineille.                                      teiinia isompaa yksikköä, esimerkiksi solu-
-     Bartosin mukaan RNA:n toiminnan mal-                     Sekvensoinnin avulla voidaan puoles-            tasolla. Voitaisiin simuloida, miten proteiini
-lintaminen on kuitenkin vielä haasteellista.              taan selvittää syövässä esiintyvät mutaati-         vaikuttaa muiden proteiinien, solukalvojen
-Simulaatioissa voimakenttämallit toimivat                 ot ja mallien avulla tutkia, miten mutaatiot        ja soluelinten kanssa.”
-hyvin proteiineille, mutta eivät RNA:lle.                 vaikuttavat syöpälääkkeiden toimintaan.                                  25.9.2024 | Ari Turunen
+erilaiset geenien ilmentymistä lisäävät ja
+vähentävät vaikutukset.
+Ymmärtämällä geenien ilmentymistä
+vähentävien ja lisäävien RNA-proteiinikompleksien rakenteelliset erot, pystytään
+suunnittelemaan ja etsimään lääkeaineita,
+jotka sitoutuvat vain haluttuun kompleksiin. Bartosin mukaan tällaiset lääkeaineet
+olisivat lääketieteellinen läpimurto ja tarjoaisivat uuden mahdollisuuden hoitaa syöpäsairauksia, joissa proteiinien tuotanto on
+häiriintynyt.
+”RNA-häirintään perustuvat lääkkeet
+ovat hyvä vaihtoehto. Nämä lääkkeet verrattuna tavalliseen pienimolekyyliseen syöpälääkkeeseen voisivat olla spesifisempiä
+ja tarkemmin syöpäsoluun kohdentuvia.
+RNA-häirinnällä pystyisimme tarvittaessa estää minkä tahansa haluamamme proteiinin ilmentymisen syövässä. Eli siitä saisi
+täsmälääkkeitä.”
+Bartosin mukaan RNA:n toiminnan mallintaminen on kuitenkin vielä haasteellista.
+Simulaatioissa voimakenttämallit toimivat
+hyvin proteiineille, mutta eivät RNA:lle.
 
-                                                                          LISÄTIETOJA:
-Hanna Baltrukevich & Piia Bartos: RNA-protein             CSC – Tieteen tietotekniikan keskus Oy              ELIXIR
-complexes and force field polarizability. Front. Chem.,                                                       rakentaa infrastruktuurin bioalan tutkimuksen
-22 June 2023. Sec. Theoretical and Computational          on valtion omistama, opetus- ja kulttuuriminis-
-Chemistry. Volume 11 - 2023 |                             teriön hallinnoima, voittoa tavoittelematon osa-    tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
-https://doi.org/10.3389/fchem.2023.1217506                keyhtiö. CSC ylläpitää ja kehittää valtion omis-    molekyylibiologian laboratorion EMBL:n johtavat
-                                                          tamaa keskitettyä tietotekniikkainfrastruktuuria.   organisaatiot yhteiseksi biologisen informaation
+Kompleksi, jossa RNA on esitetty palloina ja
+Ago2:n (argonautti 2) eri osat (domeenit) eri
+väreillä. Nämä kompleksit voivat hyödyntää
+muita proteiineja lääkevaikutusten aikaansaamiseksi. Hyvä lääkeaine ei
+synny, ellei tiedetä, mihin
+proteiineihin se elimistössämme vaikuttaa.
+
+”Se johtuu siitä,
+että se RNA on kemiallisesti ja fysikaalisesti aika erilainen
+kuin proteiinit.”
+Ongelma on esimeriksi fosfaatti, joka muodostaa RNA:n rangan yhdessä deoksiriboosin kanssa.
+”RNA:n fosfaatti on sähköisesti varautunut ja sitä nämä nykyiset voimakenttäyhtälöt eivät kovin hyvin pysty mallintamaan. Eli tässä on selkeästi työsarkaa
+työkalujen kehittämisessä.”
+Lääkeainesuunnittelu etenee suurin
+harppauksin monella tasolla. DeepMindin
+tekoäly Alphafold osaa jo ratkaista, miten
+sekvenssi muuttuu proteiinirakenteeksi.
+Se käyttää tunnettuja proteiinirakenteita
+ja ennustaa rakenteen kaikille tunnetuille
+proteiineille.
+Sekvensoinnin avulla voidaan puolestaan selvittää syövässä esiintyvät mutaatiot ja mallien avulla tutkia, miten mutaatiot
+vaikuttavat syöpälääkkeiden toimintaan.
+
+”Mutaatio voi esimerkiksi estää syöpälääkkeen sitoutumisen kohdeproteiiniin
+lääkevaikutuskohteeseen, jolloin kyseisestä
+lääkityksestä harvoin on potilaalle hyötyä.”
+Laskentakapasiteetin kasvaessa voidaan
+tulevaisuudessa myös simuloida isompia
+kokonaisuuksia.
+”Olisi hienoa simuloida yksittäistä proteiinia isompaa yksikköä, esimerkiksi solutasolla. Voitaisiin simuloida, miten proteiini
+vaikuttaa muiden proteiinien, solukalvojen
+ja soluelinten kanssa.”
+25.9.2024 | Ari Turunen
+
+LISÄTIETOJA:
+Hanna Baltrukevich & Piia Bartos: RNA-protein
+complexes and force field polarizability. Front. Chem.,
+22 June 2023. Sec. Theoretical and Computational
+Chemistry. Volume 11 - 2023 |
+https://doi.org/10.3389/fchem.2023.1217506
 Milla Kurki et all: Structure of POPC Lipid Bilayers in
-OPLS3e Force Field. Journal of Chemical Information                                                           infrastruktuuriksi. Sen Suomen keskus on CSC –
-                                                          http://www.csc.fi
-and Modeling. Vol 62/Issue 24                                                                                 Tieteen tietotekniikan keskus Oy.
-                                                          https://research.csc.fi/cloud-computing
-https://pubs.acs.org/doi/full/10.1021/acs.                                                                    http://www.elixir-finland.org
+OPLS3e Force Field. Journal of Chemical Information
+and Modeling. Vol 62/Issue 24
+https://pubs.acs.org/doi/full/10.1021/acs.
 jcim.2c00395
-                                                                                                              http://www.elixir-europe.org
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
 Itä-Suomen yliopisto https://www.uef.fi
 
-
-
-
-SUOMEN ELIXIR                                                                ELIXIR PÄÄMAJA
-Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi                              EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland                      www.elixir-europe.org
-
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC –
+Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+New drug targets from RNA-binding proteins
+Piia Bartos, a senior pharmaceutical researcher at the University of Eastern Finland’s School of
+Pharmacy, is interested in RNA, the proteins that bind RNA, and how this system can be influenced
+to prevent cancer growth. She studies RNA and the function of the argonaute protein that binds to
+it using massive simulations.
+
+Molecular dynamics simulations provide insights into how biomolecules interact with
+each other at the atomic level. Because atoms
+are in constant motion, the forces between
+them are calculated and used to determine
+factors such as the new positions, velocities
+and energies of the protein atoms. This will
+provide new information for drug design.
+Bartos has been studying RNA-binding
+proteins (RBPs), which may play a role in
+cancer treatment. RBPs have been found
+to play a role in cancer cells, particularly in
+drug responses and the development of drug
+resistance. More than 1,500 RBPs have been
+discovered so far. Changes in the function of
+these proteins can affect the level of cancer
+gene expression.
+RNA interference (RNAi) is a biochemical
+mechanism whereby RNA causes the cleavage of messenger RNA in the cell, disrupting
+gene expression. The researchers who discovered RNAi, Andrew Fire and Craig Mello,
+were awarded the Nobel Prize for medicine
+in 2006. RNAi can be used to switch off the
+expression of proteins that promote cancer growth.
+
+“We’re particularly interested in argonaute proteins which play an important role
+in RNA-mediated gene silencing. The most
+important of these is Ago2,” says Bartos.
+When RNA is bound to Ago2 protein, this
+combination is called the RNA-Ago2 complex. Argonaute 2 protein binds microRNA
+molecules in cells.
+“As argonaute-2 is a protein that’s vital
+for cell function, it’s likely to affect all types
+of cancer. If it is removed from the cells, the
+cells will not survive. If its activity could be
+eliminated in cancer cells, those cells would
+not survive. This would prevent the growth
+and spread of cancer cells.”
+
+Simulating protein structure to
+find highly selective drugs
+The challenge is that two types of RNA molecules can be bound in the RNA-Ago2 complex. The first inhibits protein production,
+whereas the second increases it. In the latter
+case, the production of proteins in cancer
+cells increases.
+“I simulated the function of RNA separately, and also with the Ago-2 protein.
+
+I have tried to clarify how Ago-2 complexes
+differ structurally – that is, when they contain RNA that increases protein production,
+and when they contain RNA that decreases
+protein production. We’ve just finished running the simulations and we’re now analysing
+the results.”
+Simulations of molecular dynamics can
+be used to make a kind of video of the movements of Ago2-RNA complexes and to compare the differences between activating and
+silencing complexes.
+The RNA sequence data used in the simulation was obtained from the A.I. Virtanen Institute for Molecular Sciences. Six RNA molecules were used in the simulations, three
+of which increased protein production and
+three of which decreased it. For all of these,
+molecular dynamics simulations were run for
+about 50 microseconds, or a millionth of a
+second per system. The simulations placed
+high demands on the computing resources
+of the Finnish ELIXIR Node, CSC – IT Center
+for Science.
+“It’s a fairly big protein. Along with the
+RNA and the surrounding water, there are
+
+about 300,000 atoms, and we had to calculate the speed and position of all of them
+every four femtoseconds.”
+A femtosecond is a millionth of a billionth of a second. Bartos is aiming to find
+out whether the shape of the complex
+changes, and whether a part of the protein
+moves differently when it has an increasing
+or decreasing RNA bound to it.
+“It’s likely that the change in the shape of
+the complex can indicate that the complex
+binds to different proteins.”
+There must therefore be a difference in
+the structure or movement of the complexes that causes different effects that either
+increase or decrease gene expression.
+By understanding the structural differences between RNA-protein complexes that
+reduce and increase gene expression, it is
+possible to design and screen drugs that
+bind only to the desired complex. According to Bartos, such drugs would be a medical
+breakthrough, and would offer a new way
+to treat cancers where protein production
+is impaired.
+“RNA interference-based drugs are a
+good alternative. These drugs could be more
+specific and better targeted to the cancer
+cell than a standard small-molecule cancer
+drug. With RNA interference, we could, if
+necessary, block the expression of any protein in a cancer that we wanted to block.
+So this would give highly selective drugs.”
+According to Bartos, however, modelling
+the function of RNA is still a challenge. In
+simulations, force-field models work well for
+
+RNA-Ago2 complex with RNA shown as spheres
+and the different parts (domains) of Ago2 (argonaute 2) in different colours. These complexes
+can bind other proteins to produce the opposite effects on gene expression.
+An effective drug cannot
+be created unless it is
+known which proteins
+it affects in the body.
+proteins, but not
+for RNA.
+“The reason
+for this is that
+RNA is chemically
+and physically quite
+different from proteins.”
+An example of a problem is the phosphate that
+forms the backbone of the RNA
+strand with deoxyribose.
+“The phosphate in RNA is electrically charged and is not very well modelled
+by these current force-field equations. So
+there’s clearly a lot of work to be done in
+developing the tools.”
+Drug design has been making great
+strides on many levels. DeepMind’s artificial intelligence AlphaFold can already solve
+how a sequence becomes a protein structure. It uses known protein structures, and
+predicts the structure for all known proteins.
+Sequencing can be used to identify mutations in cancer, and models can be used
+to study how mutations affect the action
+of anticancer drugs.
+
+“For example, the mutation may prevent
+the cancer drug from binding to the target
+protein at the drug target, in which case the
+patient will rarely benefit from the drug.”
+As computing capacity increases, it will
+also become possible to simulate larger entities.
+“It would be great to simulate a single
+protein as a part of a larger unit, for instance
+at the cellular level. We could simulate how
+the protein interacts with other proteins, cell
+membranes and cell organelles.”
+25.9.2024 | Ari Turunen
+
+MORE INFORMATION:
+Hanna Baltrukevich & Piia Bartos: RNA-protein
+complexes and force field polarizability. Front. Chem.,
+22 June 2023. Sec. Theoretical and Computational
+Chemistry. Volume 11 - 2023 |
+https://doi.org/10.3389/fchem.2023.1217506
+Milla Kurki et all: Structure of POPC Lipid Bilayers in
+OPLS3e Force Field. Journal of Chemical Information
+and Modeling. Vol 62/Issue 24
+https://pubs.acs.org/doi/full/10.1021/acs.
+jcim.2c00395
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture.
+CSC maintains and develops the state-owned,
+centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+University of Eastern Finland uef.fi/en
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological
+sector. It brings together the leading organisations
+of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form a common
+infrastructure for biological information. CSC – IT
+Center for Science is the Finnish centre within this
+infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 

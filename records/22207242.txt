@@ -2,83 +2,239 @@ Title
 
 Data access management system for relational accountability
 orchestration
-
 Authors
+Author
 
-Author               Org    ORCID                 Email for the journal
+Org
 
-Meeri Hakala #       1      0009-0004-5990-8512   meeri.hakala@csc.fi
+ORCID
 
-Jaakko Leinonen #    1      0000-0002-3634-3756   jaakko.leinonen@csc.fi
+Email for the journal
 
-Miska Husgafvel      1      0009-0009-4258-7392   miska.husgafvel@csc.fi
+Meeri Hakala #
 
-Miikka Kallberg      1      0000-0002-1457-3999   miikka.kallberg@csc.fi
+1
 
-Jarno Laitinen       1      0000-0002-7952-9024   jarno.laitinen@csc.fi
+0009-0004-5990-8512
 
-Ilkka Lappalainen    1      0000-0001-5762-893X   ilkka.lappalainen@csc.fi
+meeri.hakala@csc.fi
 
-Janne Lauros         1                            janne.lauros@csc.fi
+Jaakko Leinonen #
 
-Heikki Lehväslaiho   1      0000-0002-6263-1356   heikki.lehvaslaiho@csc.fi
+1
 
-Mikael Linden        2, 1   0000-0002-3634-3756   mikael.linden@iki.fi
+0000-0002-3634-3756
 
-Martin Matthiesen    1      0000-0002-5610-2095   martin.matthiesen@csc.fi
+jaakko.leinonen@csc.fi
 
-Dylan Spalding       1      0000-0002-4285-2493   dylan.spalding@csc.fi
+Miska Husgafvel
 
-Juha Törnroos        1                            juha.tornroos@csc.fi
+1
 
-Tommi Jalkanen       3                            tommi.jalkanen@bruvo.ai
+0009-0009-4258-7392
 
-Markku Rontu         4                            markku.rontu@nitor.com
+miska.husgafvel@csc.fi
 
-Minttu Sauramo       5                            minttu.sauramo@hus.fi
+Miikka Kallberg
 
-Tiina Wahlfors       6      0000-0002-3910-796X   tiina.wahlfors@thl.fi
+1
 
-Melissa Konopko      9      0000-0001-9515-398X   melissa.konopko@gmail.com
+0000-0002-1457-3999
 
-Martin Kuba          8      0000-0002-0305-7446   makub@muni.cz
+miikka.kallberg@csc.fi
 
-Bruno Pacheco        7      0009-0007-9791-2506   bruno.pacheco@lnds.lu
+Jarno Laitinen
 
-Oliver Hofmann       10     0000-0002-7738-1513   oliver.hofmann@unimelb.ed
-                                                  u.au
+1
 
-Conrad Leonard       10     0000-0002-4131-2065   conrad@biocommons.org.au
+0000-0002-7952-9024
 
-Andrew Patterson     10     0000-0002-1163-8558   andrew.patterson@unimelb.
-                                                  edu.au
+jarno.laitinen@csc.fi
 
-                                                                              1
- Bernard Pope            10         0000-0002-4840-1095        bernie@biocommons.org.au
+Ilkka Lappalainen
 
- Tracey Godfery          11, 12     0000-0002-0955-3563        tracey.godfery@otago.ac.nz
+1
 
- Matt Pestle             13         0009-0003-9215-7063        matt.pestle@auckland.ac.nz
+0000-0001-5762-893X
 
- Claire E. Rye           13         0000-0003-4630-7836        claire.rye@auckland.ac.nz
+ilkka.lappalainen@csc.fi
 
- Tommi H. Nyrönen*       1, 9       0000-0002-5569-5183        nyronen@csc.fi
+Janne Lauros
+
+1
+
+Heikki Lehväslaiho
+
+1
+
+0000-0002-6263-1356
+
+heikki.lehvaslaiho@csc.fi
+
+Mikael Linden
+
+2, 1
+
+0000-0002-3634-3756
+
+mikael.linden@iki.fi
+
+Martin Matthiesen
+
+1
+
+0000-0002-5610-2095
+
+martin.matthiesen@csc.fi
+
+Dylan Spalding
+
+1
+
+0000-0002-4285-2493
+
+dylan.spalding@csc.fi
+
+Juha Törnroos
+
+1
+
+juha.tornroos@csc.fi
+
+Tommi Jalkanen
+
+3
+
+tommi.jalkanen@bruvo.ai
+
+Markku Rontu
+
+4
+
+markku.rontu@nitor.com
+
+Minttu Sauramo
+
+5
+
+minttu.sauramo@hus.fi
+
+Tiina Wahlfors
+
+6
+
+0000-0002-3910-796X
+
+tiina.wahlfors@thl.fi
+
+Melissa Konopko
+
+9
+
+0000-0001-9515-398X
+
+melissa.konopko@gmail.com
+
+Martin Kuba
+
+8
+
+0000-0002-0305-7446
+
+makub@muni.cz
+
+Bruno Pacheco
+
+7
+
+0009-0007-9791-2506
+
+bruno.pacheco@lnds.lu
+
+Oliver Hofmann
+
+10
+
+0000-0002-7738-1513
+
+oliver.hofmann@unimelb.ed
+u.au
+
+Conrad Leonard
+
+10
+
+0000-0002-4131-2065
+
+conrad@biocommons.org.au
+
+Andrew Patterson
+
+10
+
+0000-0002-1163-8558
+
+andrew.patterson@unimelb.
+edu.au
+
+janne.lauros@csc.fi
+
+1
+
+Bernard Pope
+
+10
+
+0000-0002-4840-1095
+
+bernie@biocommons.org.au
+
+Tracey Godfery
+
+11, 12
+
+0000-0002-0955-3563
+
+tracey.godfery@otago.ac.nz
+
+Matt Pestle
+
+13
+
+0009-0003-9215-7063
+
+matt.pestle@auckland.ac.nz
+
+Claire E. Rye
+
+13
+
+0000-0003-4630-7836
+
+claire.rye@auckland.ac.nz
+
+Tommi H. Nyrönen*
+
+1, 9
+
+0000-0002-5569-5183
+
+nyronen@csc.fi
 
 Affiliations
-     1.​ CSC - IT Center for Science, Finland
-     2.​ Gofore Finland Oy
-     3.​ Bruvo AI, Finland
-     4.​ Nitor Group Oy, Finland
-     5.​ Helsinki Biobank, Finland
-     6.​ Finnish Institute for Health and Welfare, THL Biobank, Finland
-     7.​ Luxembourg National Data Service, Luxembourg
-     8.​ Masaryk University, Czechia
-     9.​ ELIXIR Europe
-     10.​University of Melbourne, Australia
-     11.​University of Otago, New Zealand
-     12.​Genomics Aotearoa, New Zealand
-     13.​University of Auckland, New Zealand
-
+1.​ CSC - IT Center for Science, Finland
+2.​ Gofore Finland Oy
+3.​ Bruvo AI, Finland
+4.​ Nitor Group Oy, Finland
+5.​ Helsinki Biobank, Finland
+6.​ Finnish Institute for Health and Welfare, THL Biobank, Finland
+7.​ Luxembourg National Data Service, Luxembourg
+8.​ Masaryk University, Czechia
+9.​ ELIXIR Europe
+10.​University of Melbourne, Australia
+11.​University of Otago, New Zealand
+12.​Genomics Aotearoa, New Zealand
+13.​University of Auckland, New Zealand
 # equal contribution
 * corresponding author: Tommi Nyrönen (nyronen@csc.fi)
 
@@ -100,19 +256,18 @@ settings in Europe, Australia, and New Zealand demonstrate versatility of the so
 deploy trustworthy access control on sensitive data.
 
 Introduction
-
 In the decade since the formalisation of the FAIR (Findable, Accessible, Interoperable, and
 Reusable) principles [1], the scientific community has made significant strides in making
 high-value research data findable and interoperable. However, sensitivity of data like human
 genomic sequences, clinical health records and longitudinal linguistics the “A” or Accessible in
 FAIR imposes data protection requirements, and it is a significant bottleneck [2]. Access to
-                                                                                              2
+2
+
 high-quality data constrains the development of artificial intelligence models based on these
 regulated data, which is particularly important in developing predictive systems for improving
 human health [3]. While data may be findable via metadata catalogues, the actual process of
 gaining access is often via manual, non-standardised administrative workflows that fail to
 scale [2, 3] with the increasing volume of global data and the growing demand for its use.
-
 Privacy laws worldwide, especially the General Data Protection Regulation (GDPR) [4] within
 the European Research Area and beyond, have been the central enforcement towards these
 principles. Specifically, the principle of data privacy by design (GDPR Article 25) mandates
@@ -123,7 +278,6 @@ auditable, and transparent workflows. For research infrastructures, the goal is 
 from a reliance on manual oversight to a system of trusted tokens, where the researcher's
 identity and the scope of their permission are machine-readable and verifiable across
 borders and legislative domains.
-
 A complementary set of core principles CARE (Collective benefit, Authority to Control,
 Responsibility, and Ethics) Principles for indigenous data governance [6] emerged and gained
 traction since they were first published in 2020. Developed out of the Research Data
@@ -135,14 +289,12 @@ self-determination through control, sovereignty, and the building of relationshi
 Taken together, the FAIR and CARE principles enable the responsible advancement of
 data-intensive research in a culturally respectful context with significant effort dedicated to
 operationalising their alignment in practice.
-
 Building societal and ethical trust in managing sensitive data requires connection between
 digital solutions and legal framework, as well as established relationships. Trust is built
 between researchers and participants, infrastructure providers and community leadership.
 Examples of this kind of collaboration are managing genomic data of indigenous peoples such
 as Māori in Aotearoa, New Zealand, as part of studies such as Rakeiora [7, 8] and minority
 populations in the European 1+ million genomes initiative [9].
-
 Due to these legal, technical and societal factors, the process of sensitive data access
 governance is complex and interconnected. The data access applicant, the data access
 authorisation body, and the data holder exist in a state of interconnected mutual
@@ -159,15 +311,14 @@ issues the formal access decision, often accompanied by specific usage restricti
 obligations that the other actors must satisfy. Finally, the data holder (or digital service
 provider who makes the data computationally accessible) serves as the technical
 enforcement point. Rather than simply providing the datasets for download, data access
+3
 
-                                                                                              3
 typically needs to happen within an infrastructure service the user has access to. The data
 holder is responsible for the enforcement of data access according to the agreed purpose,
 and for the maintenance of usage logs, including sensitive data movement in and out of the
 environment, as per the agreed purpose. If a discrepancy is found the access decision should
 be withdrawn, and a new application made and authorised by the data access authorisation
 body.
-
 The Resource Entitlement Management System (REMS) has emerged as a critical piece of
 open-source cyberinfrastructure that coordinates between these dependencies and their
 practical, production-level implementation [10]. REMS stabilises interactions by giving the
@@ -190,7 +341,6 @@ access. REMS provides configurable levels of automation while keeping human over
 for a DAC) intact. It uses DUO codes to automate matching of an applicant's intended
 research against dataset consent restrictions. Once a DAC approves a request, REMS issues a
 GA4GH Visa and logs the entire process for auditing.
-
 By serving as a centralised orchestrator, REMS serves as the common framework to provide
 standardised access authorisation metadata necessary to prevent administrative gridlocks.
 Originally developed to manage access to valuable biomedical and soon after linguistic
@@ -199,7 +349,6 @@ legal and cultural requirements into actionable permissions. The benefit of a st
 approach supporting different data types, legal compliance, user trust and sustainability is
 demonstrated by the implementations of REMS reported in this article. REMS is part of the
 ELIXIR Finland development programme at the CSC - IT Center for Science in Finland [10, 17].
-
 A key goal of FAIR is the reduction of administrative friction. Several of the controlled-access
 repositories already have software for managing the access process [18]. These are usually
 fully integrated and proprietary, such as the case with EGA and dbGaP [19, 20]. While other
@@ -209,12 +358,11 @@ repositories and institutions to deploy, host and flexibly control their own ins
 independently on their chosen technical platform [10, 17, 18]. As the standards-based REMS
 software scales within and across systems, it supports greater ecosystem interoperability by
 providing RESTful interfaces and a unified user experience.
-
 In this article, we detail the technical architecture of REMS as implemented in 2026. REMS
 provides implementing organisations a tool for metadata-driven data access orchestration.
 To demonstrate the versatility of this technology across diverse regulatory and cultural
+4
 
-                                                                                              4
 landscapes, we present implementation in four distinct use cases: the European 1+ million
 genomes Genomic Data Infrastructure (GDI) project [21], the Aotearoa Genomic Data
 Repository in Aotearoa [23], Finnish biobank biological data at The Finnish Institute for
@@ -224,7 +372,6 @@ as standardised and interoperable as “Findable”, as well as supporting autho
 access, embed responsibilities and maintain ethics.
 
 Methods
-
 The Resource Entitlement Management System is an open-source product with permissive
 MIT licensing that provides a metadata-driven architecture to technically enable
 implementation of relational accountability for data access management. By functioning as a
@@ -237,7 +384,6 @@ tool for authorisation bodies like data access committees (DACs) to grant or wit
 permissions. The system's adaptability is demonstrated across diverse regulatory landscapes
 and resources, proving its capability to enforce access programmatically, reduce
 administrative overhead, and support both global science and local data sovereignty.
-
 System Architecture Overview. REMS is implemented as a web-based application to couple
 digital identities of data applicants to digital resource identifiers. It is designed to securely
 manage, automate, and provide an indisputable audit trail of access rights management to
@@ -255,7 +401,6 @@ grounded in functional programming paradigms, utilising the Clojure ecosystem fo
 server-side and client-side operations. An extensive application programming interface (API)
 provides means to further extend or integrate REMS into existing infrastructure, and
 extensions can be implemented with any programming language.
-
 Server Side Core Backend Infrastructure and Data Persistence. The REMS backend acts as
 the authoritative component for business logic to encode the access rights of an applicant as
 machine-readable resource access permissions called entitlements. These entitlements are
@@ -267,8 +412,8 @@ Machine. State persistence is governed by a PostgreSQL relational database (Tabl
 than relying solely on traditional Create, Read, Update, Delete operations, the system's core
 design heavily incorporates event sourcing principles. Every state change within an
 application, for example a Data Access Applicant submitting a form, a Data Access Reviewer
+5
 
-                                                                                               5
 requesting modifications, or a DAC member granting approval, is recorded as an immutable
 event in the REMS database. Each event depends on the previous event. This append-only
 event log guarantees an exhaustive and reliable audit trail, which is mandatory for
@@ -278,7 +423,6 @@ The primary output of the backend is the generation of machine-readable entitlem
 identity of the applicant to the requested resource. These entitlements are structured to be
 queried by external enforcement points via APIs. Examples of endpoints provided by REMS
 implementations are presented in Table 2.
-
 User Interfaces. The client-side interface is deployed as an asynchronous Single Page
 Application. It is written in ClojureScript, compiled to optimised JavaScript using
 Shadow-CLJS. The user interface is built upon the React.js framework via the Reagent
@@ -294,7 +438,6 @@ interface and stamped onto generated PDF summaries, ensuring both researchers an
 reviewers clearly understand the machine-readable constraints applied to the data. This
 client-side interface is optional, and implementations of REMS are free to create and use
 their own client-side interfaces, if they choose to do so.
-
 User Identity and Authentication Management. Given its role as a gatekeeper for sensitive
 scientific data, REMS delegates data access applicant, data access reviewer and data access
 committee user authentication to external identity providers, ensuring that the software
@@ -307,7 +450,6 @@ attributes provided by the external identity providers (e.g., unique identifiers
 affiliations, and verified “bona fide researcher” statuses [22]). Furthermore, REMS can
 display the quality of user authentication (level of assurance of identity vetting), if the
 attribute is supported and provided by the external identity provider.
-
 Systems Integration, Interoperability, and Security. To function seamlessly within a broader
 scientific ecosystem, REMS provides a comprehensive suite of interoperability tools
 leveraging GA4GH DUO, GA4GH Passport/Visas and OIDC standards. All operations available
@@ -321,8 +463,8 @@ uploaded during the application process. Utilising an external malware scanning 
 configured during deployment, the software asynchronously scans applicant attachments,
 piping output logs to the application logger to prevent the propagation of malicious payloads
 to reviewers or data archives.
+6
 
-                                                                                              6
 Metadata-Driven Orchestration of Data Access. REMS can transform metadata standards
 into dynamic workflows by using GA4GH DUO [12] as the foundational logic for its
 application engine. When a dataset is registered, it can be tagged with specific DUO codes
@@ -333,14 +475,12 @@ functions as a GA4GH Visa Issuer [13], generating a digitally signed JSON Web To
 carrying the granted data access right. This tamper-evident token contains digitally signed
 metadata identifying the applicant, dataset, access type, and expiration date. Downstream
 systems can verify the signature using the public key provided by the REMS OIDC endpoint.
-
 API-First Architecture for Portable Workflows. REMS provides a comprehensive set of
 Application Programming Interfaces (APIs) to support modern portable workflows. By
 exposing permissions via APIs, automated analysis platforms can verify a researcher's
 Passport/Visa in real-time without manual intervention. This decoupling of the policy
 decision point from the policy enforcement point is essential for the scalability of large-scale
 genomic projects.
-
 Data Formats. REMS leverages data-oriented formats rather than heavy object-oriented
 classes. Table 1. gives a high-level representation of the core data model. The primary file
 types defining the data model and configuration include: EDN (.edn): Extensible Data
@@ -353,7 +493,6 @@ using schema libraries. On the frontend, data flows through a single state using
 ClojureScript re-frame framework. JSON (.json) is used exclusively at the interfaces of the
 system. JSON is the format for REST API requests/responses, OpenAPI/Swagger
 documentation generation, and OIDC user identity payloads.
-
 Development and Deployment. To ensure consistent deployment across localised
 on-premise environments and cloud infrastructure, the software relies on modern
 continuous integration and containerisation practices. The REMS application, including its
@@ -366,7 +505,6 @@ codebase for synthetic load testing, allowing deployers to model concurrent user
 ensure high-throughput stability before production deployment.
 
 Results
-
 REMS is currently deployed in operation across a wide spectrum of research environments
 internationally, demonstrating its capacity to adapt to diverse regulatory, cultural, and
 technical requirements. Table 2 illustrates public instances of REMS known to authors, and
@@ -375,8 +513,8 @@ critical access metadata across a wide spectrum of international research enviro
 metadata and entitlement records processed by the system are distributed across multiple
 public instances, varying by data type and organisational scope. For example, the European
 Genomic Data Infrastructure (GDI) project uses REMS as the access gateway for national
+7
 
-                                                                                              7
 nodes across 20 European countries. REMS orchestrates the application process, ensuring
 member state legal sovereignty while using the GA4GH Passport standard to eliminate
 redundant authentication for multi-country genomic analysis. Aotearoa Genomic Data
@@ -392,13 +530,11 @@ thousands of requests and demonstrating that data privacy by design approach is 
 at a national scale.
 
 Technical Validation
-
 Four production-level data sharing ecosystems are highlighted in this article in order to
 technically validate REMS: European Genomic Data Infrastructure (GDI), Aotearoa Genomic
 Data Repository in New Zealand, the Finnish Institute for Health and Welfare Biobank in
 Finland, and FIN-CLARIN’s Language Bank of Finland which provides language data for
 world-wide use.
-
 Secure Cross-Border data infrastructure for human genomic datasets — the European
 Genomic Data Infrastructure (GDI) The GDI project is the technical backbone of the 1+
 Million Genomes (1+MG) initiative [9, 21, 24] aiming to establish a federated network of
@@ -413,7 +549,6 @@ their specific national laws. By using the GA4GH Passport standard [13], REMS al
 researcher to obtain a “Visa” from a national authority that is then technically recognised by
 a central European GDI clearing house. This process eliminates the need for redundant
 authentication, enabling secure, multi-country genomic analysis at scale.
-
 The 1+ million genomes initiative builds societal trust with public digital infrastructure to
 make international data sharing a success. This is particularly important in preparing for the
 implementation of large-scale health data regulations such as European Health Data Space
@@ -422,29 +557,26 @@ strictly within the bounds of consent and legal framework. Open-source tools lik
 on open GA4GH standards, provide the transparency required for this trust. By making the
 code and the logic of access visible and auditable, we move towards a transparent,
 decentralised digital infrastructure that supports both global science and local sovereignty.
-
 Indigenous Data Sovereignty — Aotearoa Genomic Data Repository (Aotearoa, New
 Zealand) The AGDR is a secure within-nation repository for the storage, management, and
 sharing of non-human genomic data generated from biological and environmental samples
 originating in Aotearoa New Zealand. It was developed in alignment with the principles of
 Māori Data Sovereignty, the partnership ethos underpinning Te Tiriti o Waitangi (the Treaty
 agreement considered as New Zealand’s founding document), and the cultural practice of
+8
 
-                                                                                            8
 kaitiakitanga (guardianship). The AGDR supports data management practices that enable iwi,
 hapū and whānau (tribes, subtribes and extended family) to effectively exercise their
 responsibilities as kaitiaki (guardians) over biological entities they regard as taonga
 (treasured) [23, 26]. The repository has a metadata standard which supports FAIR data
 standards, with additional fields to also support researchers in fulfilling their responsibility to
 the CARE principles.
-
 AGDR was built in response to the strong push from largely Western science systems making
 scientific data fully open. Requirements of funders and journals are well known, including the
 joint data archiving policy of 2011 [23, 27] requiring data supporting publications be made
 publicly available. This is inconsistent with the views, values, beliefs, and practices of many
 Indigenous peoples, including Māori of Aotearoa New Zealand, especially in relation to
 genomic data originating from species or places of cultural significance [8, 26].
-
 The challenge in Aotearoa was enabling both Māori data sovereignty, and appropriate
 research by approved researchers using genomic data from New Zealand species and
 environments. The implementation of REMS offers a transparent mechanism to allow
@@ -456,14 +588,12 @@ use through facilitating transparent communication, and relationship building be
 researchers and kaitiaki, alongside the ability to develop bespoke licences for the agreed
 terms for use. This could include contribution to the Cali Fund for the Fair and Equitable
 Sharing of Benefits from the Use of Digital Sequence Information on Genetic Resources [28].
-
 First used in the Rakeiora Genomics Platform [7, 29], a pathfinder in precision health research
 with Māori — this work drew on local experience in implementing and using the REMS
 platform for enabling Indigenous Data Sovereignty. REMS has been integrated into the AGDR
 production system using the same authentication and authorisation as the rest of AGDR, it is
 used both to approve data submissions and data access requests and has mediated 24
 requests over the last 5 months.
-
 Longevity and maturity — The Finnish Institute for Health and Welfare Biobank The Finnish
 Institute for Health and Welfare (THL) Biobank [30, 31] represents one of the
 longest-standing and most high-volume deployments of REMS, managing access to samples
@@ -479,36 +609,31 @@ authority processes. THL implementation verifies that maintaining a stable, lega
 support based on REMS over a decade is feasible. With REMS integration THL is also prepared
 to scale to meet the needs of thousands of researchers and multiple national registries, if
 interest in the biobank data collections increases [32].
-
 We estimate that shifting from physical sample requests to REMS-powered digital data access
 could increase request volumes to THL by one to two orders of magnitude [2, 32]. Unlike
 physical samples, digital information is not depleted by use, allowing for infinite reuse. If the
+9
 
-                                                                                                 9
 present access is streamlined via automation, the Finnish biobank infrastructure could
 transition from handling hundreds of complex manual requests annually to thousands of
 automated, high-velocity data “Visas”. This digitalisation shift makes machine-actionable
 orchestration not just a convenience, but a prerequisite for the survival of national health
 infrastructures to manage their dataset assets successfully.
-
 Providing restricted language data world-wide — The Language Bank of Finland In 2014 the
 Language Bank of Finland [16], also hosted at CSC, needed to replace their own ageing access
 right management system. REMS could be directly applied to manage data sharing at the
 Language Bank. Since 2015 the system operated at CSC has processed thousands of
 applications for access to restricted linguistic and social science datasets.
-
 The Language Bank has a three-way licensing model for language data. Data can be public
 (“PUB”), for “academic use” (“ACA”) and restricted (“RES”)]. “RES”-labelled data requires a
 personal application managed by REMS. Furthermore, depending on the type of data,
 assurances of GDPR-compliance or, in case of undergraduates, additional approval from their
 supervisors is needed. Data owners can process the applications themselves or delegate
 approval to Language Bank staff.
-
 For certain datasets a usage permissions span a collection of datasets, like variants and even
 newer versions. This streamlines administrative burden: If a user is granted permission to
 download the dataset, access through a web browsing interface can be granted
 simultaneously, and REMS provides an entitlement to authorise the data use in both services.
-
 REMS also offers a solution for handling grey areas of “ACA” licensed data. Users from
 academic institutions world-wide that provide their active organisational affiliation status to
 the eduGAIN federation can access “ACA” licensed data. If this information is not transmitted,
@@ -516,15 +641,12 @@ users have the option to apply for “academic access” via REMS, effectively g
 same role-based access rights. The Language Bank also uses REMS to provide data against a
 fee [34]. In this case the application is not granted on academic merits but on proof of
 payment by the payment processor at the University of Helsinki.
-
 The use of REMS in a long-term production environment and supporting the choice of the
 standards-based approach to access management has been a success story. It enables
 researchers to share datasets which would be otherwise difficult to share and also can
 handle role-based and commercial use cases.
 
-
 Discussion
-
 Integration of REMS into production environments of European GDI, Aotearoa Genomic Data
 Repository, THL Biobank, and the Language Bank of Finland and other implementations in
 Table 2. technically validates the usefulness of REMS. The evolution of the FAIR ecosystem
@@ -536,8 +658,8 @@ high-performance orchestration engine. REMS enables the transition from paper-ba
 permissions to digitally signed tokens that travel with the researcher.
 As we enter the next decade of FAIR with availability of advanced artificial intelligence to
 analyse and interpret valuable data, the focus must remain on interoperable authorisation to
+10
 
-                                                                                            10
 ensure proper data management practice. This is one of the key aspects of development and
 use of AI for high-value and sensitive data [3], also recognised by the European Union
 regulations in the Digital Omnibus package [33]. By leveraging e.g. OIDC, GA4GH standards,
@@ -580,7 +702,6 @@ Innovative Medicines Initiative 2 (IMI2) grant number 945358, the Nordic e-Infra
 Collaboration (NeIC) and CSC - IT Center for Science.
 
 Author contributions
-
 All authors read and approved the manuscript. M. Hak. is the REMS software product lead,
 writing; J. Lei. development manager, writing; M. Hus. review, writing; M.K. implementation;
 J. Lau developer; J. Lai. implementation; I. L. original author, review; H. L. implementation,
@@ -588,205 +709,336 @@ writing, visualisation; M. L. original author, writing; M. M. implementation, wr
 implementation, writing; J. T. implementation; T. J. developer; M. R. developer; M. S.
 implementation; T. W. implementation; B. P. implementation; M. Kub. implementation; M.
 Kon. implementation, writing, visualisation; O. H. implementation; C. L. implementation; A.
-P.    implementation; B. P. implementation, writing; T. G. implementation; M. P.
+P.
+implementation; B. P. implementation, writing; T. G. implementation; M. P.
+11
 
-                                                                                            11
 implementation; C. E. R. implementation, writing; T. H. N. original author, correspondent,
 writing.
 
 Competing interests
-
 The authors declare no competing interests.
 
+12
 
-
-
-                                                                                       12
 Figures
-
 Figure 1.
 
+13
 
-
-
-            13
 Figure 2.
 
+14
 
-
-
-            14
 Figure 3.
 
+15
 
-
-
-            15
 Figure 4.
 
+16
 
-
-
-            16
 Figure Legends
-
 Figure 1. Administrative three-body problem. Interactions between data applicants,
 authorisation bodies, and data holders depend on how each of them understand the data
 access request (purpose, cohort, methods), their view of risk and compliance constraints, and
 technical expectations (secure processing environment, formats, etc.). Each actor can update
 their state (bidirectional arrows) independently or in response to the other two, forming a
 triadic feedback system.
-
 Figure 2. REMS application process. REMS orchestrates the process between data applicants,
 data access authorities and data holders by providing functionalities that streamline data
 access application management.
-
 Figure 3. REMS orchestration. REMS collects the user information required for a resource
 access application in accordance with the process defined by the access authorisation body.
 It securely offers this information to service providers to implement access using the GA4GH
 Visa/Passport standard either through OpenID Connect protocol, or using REST API calls.
 REMS only needs applicant and dataset IDs, but additional required fields can be added by
 those creating application forms.
-
 Figure 4. REMS service architecture. Software functions and roles using the Archimate
 notation.
 
+17
 
+Tables
+Table 1: REMS data record types.
+Data Record
 
+Role in REMS
 
-                                                                                          17
-   Tables
+Storage Mechanism
 
-   Table 1: REMS data record types.
+Events
 
-Data Record       Role in REMS                               Storage Mechanism
+Immutable log of state changes for an Appended sequentially in PostgreSQL event
+application (e.g. submitted, approved). tables with tampering prevention.
 
-                  Immutable log of state changes for an Appended sequentially in PostgreSQL event
-Events            application (e.g. submitted, approved). tables with tampering prevention.
-                  The data access request itself. State is
-                  reconstructed by replaying the event       In-memory cache (Clojure state), rebuilt
-Applications      log.                                       from PostgreSQL events.
-                  The underlying datasets or assets the
-Resources         user requests access to.                   Standard relational PostgreSQL tables.
-                  The UI-facing representation of a
-                  resource that users browse and apply       Relational PostgreSQL tables, linked to
-Catalogue Items   for.                                       Workflows and Forms.
-                  The review process definitions,
-                  including handlers
-Workflows         (reviewers/approvers).                     Relational PostgreSQL tables.
+Applications
 
-                  The dynamic questionnaires applicants Relational PostgreSQL tables defining form
-Forms & Fields    must complete to request access.      structure and rules.
+The data access request itself. State is
+reconstructed by replaying the event
+log.
 
-                  Terms of use attached to a resource
-Licences          that an applicant must accept.             Relational PostgreSQL tables.
+In-memory cache (Clojure state), rebuilt
+from PostgreSQL events.
 
-                  Granted access rights given to a user      Relational PostgreSQL tables (often synced
-Entitlements      once an application is approved.           to external registries).
+Resources
 
-                  Identities of applicants and handlers,     Relational PostgreSQL tables, augmented
-Users & Orgs      usually federated via OIDC.                by OIDC ID tokens.
+The underlying datasets or assets the
+user requests access to.
 
+Standard relational PostgreSQL tables.
 
+Catalogue Items
 
-   Table 2: Projects, repositories and commons that utilise REMS along with the data types and
-   links to the public instances for technical validation.
+The UI-facing representation of a
+resource that users browse and apply
+for.
 
+Relational PostgreSQL tables, linked to
+Workflows and Forms.
 
+Workflows
 
+The review process definitions,
+including handlers
+(reviewers/approvers).
 
-                                                                                                18
-Project / Repository /                          REMS Instance
-                            Data Types                                   Technical Validation Focus
-Commons                                         Endpoint
+Relational PostgreSQL tables.
 
-                            Human Health,                                National Scale: Handling
-                                                https://thl-biobank.
-THL Biobank (Finland)       Clinical and                                 thousands of requests for clinical
-                                                elixir-finland.org
-                            phenotype                                    and biobank samples.
+Forms & Fields
 
-                            Human
-The European Genomic                                                     Interoperability: Federated access
-                            Genomic and         https://portal.gdi.lu
-Data Infrastructure (GDI)                                                management across Europe.
-                            phenotype
-                                                                         Federated Access: European
-CSC Sensitive Data          Health and          https://sd-apply.csc.f
-                                                                         Genome-phenome Archive in
-Services                    generic sensitive   i/
-                                                                         Finland
-                            Language                                     Production Longevity: Managing
-FIN-CLARIN Language                             https://www.kielipa
-                            resources,                                   restricted linguistic data since
-Bank of Finland                                 nkki.fi/access
-                            corpora                                      2015.
-                                                https://apply.rakeior
-Rakeiora Genomics           Human                                        Indigenous Data Sovereignty:
-                                                a.ac.nz/ and
-Platform (Aotearoa, New     Genomic and                                  Implementing Māori Kaitiaki
-                                                https://browse.rakei
-Zealand)                    Clinical                                     governance workflows.
-                                                ora.ac.nz
+The dynamic questionnaires applicants Relational PostgreSQL tables defining form
+must complete to request access.
+structure and rules.
 
-Aotearoa Genomic Data       Non-human           https://apply.agdr.or    Protected biological and
-Repository (AGDR)           Genomic             g.nz/                    environmental genomic samples.
+Licences
 
-Language Data                                   https://rems.ldaca.e     High-value collection: Linguistically
-                            Language
-Commons of Australia                            du.au/                   diverse regions across Australia.
+Terms of use attached to a resource
+that an applicant must accept.
 
-Coordinated Access for      Social Sciences
-                                                https://cadre.ada.ed     Five Safes Framework: Distributed
-Data, Researchers and       and related
-                                                u.au/                    access management platform.
-Environments (CADRE)        fields
-                                                https://insightsdev.z
-Childhood Cancer                                                         Data selection and minimisation:
-                            Cancer              erochildhoodcancer.
-Insights portal (ZERO)                                                   Restful API integration
-                                                cloud/
-Garvan Institute of         Human OMICS         https://rems.public.     Sensitive human datasets: patient
-Medical Research            and Clinical        garvan.org.au/           cohorts.
-Australian                                                               Service for data producers:
-                            Human OMICS         https://acdc.rems.bi
-Cardiovascular Disease                                                   Diabetes and heart diseases
-                            and Clinical        ocommons.org.au/
-Data Commons (ACDC)                                                      dataset cases.
-                            Digital             https://bp-rems.sd.c     Public-private data sharing: large
+Relational PostgreSQL tables.
+
+Entitlements
+
+Granted access rights given to a user
+once an application is approved.
+
+Relational PostgreSQL tables (often synced
+to external registries).
+
+Users & Orgs
+
+Identities of applicants and handlers,
+usually federated via OIDC.
+
+Relational PostgreSQL tables, augmented
+by OIDC ID tokens.
+
+Table 2: Projects, repositories and commons that utilise REMS along with the data types and
+links to the public instances for technical validation.
+
+18
+
+Project / Repository /
+Commons
+
+Data Types
+
+REMS Instance
+Endpoint
+
+Technical Validation Focus
+
+THL Biobank (Finland)
+
+Human Health,
+Clinical and
+phenotype
+
+https://thl-biobank.
+elixir-finland.org
+
+National Scale: Handling
+thousands of requests for clinical
+and biobank samples.
+
+The European Genomic
+Data Infrastructure (GDI)
+
+Human
+Genomic and
+phenotype
+
+https://portal.gdi.lu
+
+Interoperability: Federated access
+management across Europe.
+
+CSC Sensitive Data
+Services
+
+Health and
+generic sensitive
+
+https://sd-apply.csc.f
+i/
+
+Federated Access: European
+Genome-phenome Archive in
+Finland
+
+FIN-CLARIN Language
+Bank of Finland
+
+Language
+resources,
+corpora
+
+https://www.kielipa
+nkki.fi/access
+
+Production Longevity: Managing
+restricted linguistic data since
+2015.
+
+Rakeiora Genomics
+Platform (Aotearoa, New
+Zealand)
+
+Human
+Genomic and
+Clinical
+
+https://apply.rakeior
+a.ac.nz/ and
+https://browse.rakei
+ora.ac.nz
+
+Indigenous Data Sovereignty:
+Implementing Māori Kaitiaki
+governance workflows.
+
+Aotearoa Genomic Data
+Repository (AGDR)
+
+Non-human
+Genomic
+
+https://apply.agdr.or
+g.nz/
+
+Protected biological and
+environmental genomic samples.
+
+Language Data
+Commons of Australia
+
+Language
+
+https://rems.ldaca.e
+du.au/
+
+High-value collection: Linguistically
+diverse regions across Australia.
+
+Coordinated Access for
+Data, Researchers and
+Environments (CADRE)
+
+Social Sciences
+and related
+fields
+
+https://cadre.ada.ed
+u.au/
+
+Five Safes Framework: Distributed
+access management platform.
+
+Childhood Cancer
+Insights portal (ZERO)
+
+Cancer
+
+https://insightsdev.z
+erochildhoodcancer.
+cloud/
+
+Data selection and minimisation:
+Restful API integration
+
+Garvan Institute of
+Medical Research
+
+Human OMICS
+and Clinical
+
+https://rems.public.
+garvan.org.au/
+
+Sensitive human datasets: patient
+cohorts.
+
+Australian
+Cardiovascular Disease
+Data Commons (ACDC)
+
+Human OMICS
+and Clinical
+
+https://acdc.rems.bi
+ocommons.org.au/
+
+Service for data producers:
+Diabetes and heart diseases
+dataset cases.
+
 Bigpicture
-                            pathology           sc.fi/                   image archive
 
-Statistics Finland’s        Statistics,                                  Government institute process
-                                                https://lupa.stat.fi/
-Licensing Service           register data                                integration: Research data permits
+Digital
+pathology
 
-                                                                                            19
+https://bp-rems.sd.c
+sc.fi/
+
+Public-private data sharing: large
+image archive
+
+Statistics Finland’s
+Licensing Service
+
+Statistics,
+register data
+
+https://lupa.stat.fi/
+
+Government institute process
+integration: Research data permits
+19
+
 Table 3. REMS software information card.
+Software Name
 
+Resource Entitlement Management System (REMS)
 
- Software Name             Resource Entitlement Management System (REMS)
+Source Code
 
+https://github.com/CSCfi/rems
 
+Licence
 
- Source Code               https://github.com/CSCfi/rems
+MIT Licence
 
+Primary Language
 
+Clojure / ClojureScript
 
- Licence                   MIT Licence
+Standards Support
 
+GA4GH DUO, GA4GH Passport/Visas, OIDC
 
+20
 
- Primary Language          Clojure / ClojureScript
-
-
-
- Standards Support         GA4GH DUO, GA4GH Passport/Visas, OIDC
-
-
-
-
-                                                                           20
 References
 1. Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and
 stewardship. Sci. Data 3, 160018 (2016).
@@ -810,7 +1062,8 @@ approach. Science 385, eadr2493 (2024).
 9. Saunders, G. et al. Leveraging European infrastructures to access 1 million human genomes
 by 2022. Nat. Rev. Genet. 20, 693–701 (2019).
 10. Linden, M., Nyrönen, T. & Lappalainen, I. Resource entitlement management system. In
-Selected      Papers of the TNC2013 Conference (TERENA, 2013); Zenodo
+Selected
+Papers of the TNC2013 Conference (TERENA, 2013); Zenodo
 https://doi.org/10.5281/zenodo.18402461 (2026).
 11. Rehm, H. L. et al. GA4GH: international policies and standards for data sharing across
 genomic research and healthcare. Cell Genom. 1, 100029 (2021).
@@ -823,23 +1076,43 @@ GA4GH standards. Cell Genom. 1, 100032 (2021).
 15. Rahimzadeh, V., Lawson, J., Rushton, G. & Dove, E. S. Leveraging algorithms to improve
 decision-making workflows for genomic data access and management. Biopreserv. Biobank.
 20, 429–435 (2022).
-16.      FIN-CLARIN.         The      Language         Bank       of    Finland.     re3data.org
+16.
+FIN-CLARIN.
+The
+Language
+Bank
+of
+Finland.
+re3data.org
 https://doi.org/10.17616/R3ND16 (2026).
 17. Linden, M. et al. Common ELIXIR service for researcher authentication and authorisation.
 F1000Res. 7, 1199 (2018).
 18. Carnuccio, P. et al. Human Genomes Platform Project: Data Access Committee
-Management           Systems     Candidate       Solutions     Evaluation    Report.     Zenodo.
+Management
+Systems
+Candidate
+Solutions
+Evaluation
+Report.
+Zenodo.
 https://doi.org/10.5281/zenodo.10720100 (2024)
 19. Lappalainen, I. et al. The European Genome-phenome Archive of human data consented
 for biomedical research. Nat. Genet. 47, 692–695 (2015).
 20. Mailman, M. D. et al. The NCBI dbGaP database of genotypes and phenotypes. Nat.
 Genet. 39, 1181–1186 (2007).
-21.     European        Commission.      European       ‘1+    Million    Genomes’     initiative.
+21.
+European
+Commission.
+European
+‘1+
+Million
+Genomes’
+initiative.
 https://digital-strategy.ec.europa.eu/en/policies/1-million-genomes (2026).
 22. Dyke, S. O. M. et al. Registered access: authorizing data access. Eur. J. Hum. Genet. 26,
 1721–1731 (2018).
+21
 
-                                                                                               21
 23. Te Aika, B. et al. Aotearoa genomic data repository: an āhuru mōwai for taonga species
 sequencing data. Mol. Ecol. Resour. 25, e13866 (2025).
 24. Pacheco, B., Alipour Sarvari, P., Lebioda, J. & van der Werf, H.-C. GDI D4.3 – User Portal
@@ -858,9 +1131,24 @@ Cali, Colombia, 21 October–1 November 2024, https://www.cbd.int/dsi-gr (2024)
 29. Robertson, S.P. et al. A primary care pharmacogenetic precision medicine pilot based on
 specific Māori tribal ethical frameworks and principles. J Community Genet 17, 79 (2026).
 https://doi.org/10.1007/s12687-026-00914-7
-30.       Parliament          of     Finland.      Biobank      Act     (688/2012).       Finlex
+30.
+Parliament
+of
+Finland.
+Biobank
+Act
+(688/2012).
+Finlex
 http://data.finlex.fi/eli/sd/2012/688/ajantasa/2023-04-14/fin (2012).
-31.      Finnish        Institute     for     Health     and     Welfare.    THL      Biobank.
+31.
+Finnish
+Institute
+for
+Health
+and
+Welfare.
+THL
+Biobank.
 https://thl.fi/en/our-services/thl-biobank1 (2026).
 32. Tupasela, A. et al. Estimating the use of biological samples in Finnish biobanks and
 hospital collections. Eur. J. Hum. Genet. 33, 1493–1498 (2025).
@@ -871,8 +1159,6 @@ Omnibus on AI). Off. J. Eur. Union L, 2026/1744 (2026).
 34. FIN-CLARIN. Accessing the Language Bank of Finland. https://www.kielipankki.fi/access/
 (2026)
 
+22
 
-
-
-                                                                                             22
 

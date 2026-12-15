@@ -1,0 +1,398 @@
+Antibiotic-resistant bacteria are a global problem
+Antibiotic-resistant bacteria carry resistance genes and often become dominant in microbial populations. Bacteria can also mutate and receive genes from other microbes that make them resistant to antibiotics. Katariina Pärnänen, post-doctoral researcher at the Academy of Finland, searches for and identifies these genes that have been collected from different environments around the world and stored in
+databases.
+
+Antibiotics, or drugs produced by microbes
+that kill other microbes, especially bacteria,
+have been used to fight infections since the
+1930s.Use of antibiotics, particularly overuse or inappropriate use, results in bacteria
+becoming resistant to antibiotics. This is a
+growing problem, and because of it people die
+from infections that cannot be treated with
+antibiotics. Katariina Pärnänen studies antibiotic resistance at the University of Turku.
+“When a person has been infected with
+an antibiotic-resistant bacteria, they will
+not respond to treatment with antibiotics.
+These days antibiotic-resistant bacteria
+are typically resistant not just to one but
+as many as 15 different antibiotics.”
+
+A problem for human and
+environmental health
+Antimicrobial resistance genes are a growing problem globally. They are found not just
+in the human gut but also in soil, wastewa-
+
+ter, fish farms and animal farms. Resistance
+genes found in our environment may ultimately end up in the human gut.
+“Everything about microbes is of interest to me. From research perspective, it is
+quite useful that I have some understanding
+of what happens in pig farms, fish farms or
+in a river flowing through a big city in Indonesia. At the University of Helsinki, I studied
+the infant gut microbiome and the connection between formula or breastfeeding and
+the number of resistance genes. In a way,
+my research represents the ‘One Health’
+approach,” Pärnänen says.
+Discovery of new viral diseases and
+threats of such diseases in the early 2000s
+led to the emergence of the One Health and
+Global Health research concepts: a broad
+understanding of the need to protect human
+and animal health and the ecosystem.The
+movement initiated by physicians and veterinarians represents an interdisciplinary
+
+approach that covers the local, regional,
+national and international levels.
+“I want to address antibiotic resistance
+as a problem that affects human health,
+animal and food production, and environmental health. Previously I studied the ways
+in which resistance genes were passed on
+from mothers to children, and how the duration of breastfeeding affected the number of these genes. Now my focus is on the
+various factors linked to antibiotic resistance of the gut microbiota.These include
+overuse of antibiotics, living environment
+and health history. These may provide an
+indication of whether the person is likely to
+carry antibiotic-resistant bacteria.”
+
+New sequencing techniques
+a breakthrough in the study
+of microbes
+The study of environmental bacteria and
+their genes took a giant leap forward with
+
+the introduction of next generation sequencing methods. NGS is based on massively parallel sequencing, where millions
+of short DNA fragments are cloned simultaneously.The analysis method is referred
+to as metagenomics, as it allows the genome analysis applied to an individual species to be used for a group of genes that
+were recovered from the environment
+and sequenced.The first metagenomics
+based study of antibiotic resistance was
+published in 2014.
+“Antibiotic resistance has been studied
+for a long time, but with NGS we can now
+analyse all resistant genes from a single
+sample instead of just individual genes,”
+Pärnänen explains.
+Metagenomics related studies have
+shown that antibiotic resistance genes are
+commonly found in our environment. The
+risk of these genes transferring to bacteria
+that cause infections in humans is significant.
+Pärnänen uses metagenome sequence
+data that is stored in extensive open databases. She uses supercomputers at CSC – IT
+Center for Science to analyse the data,allowing her to identify different species of
+bacteria and their resistance genes.
+
+“In some species of bacteria, it is possible to identify genes that appear in its genome only once. By comparing these with
+genes in the databases of other species, we
+can identify the species in question. We look
+for matches with resistance genes stored in
+databases. Then we can say that the person
+
+Biofilm refers to an organized structure formed by microbes and attached either to an
+organic or a nonliving surface. Antibiotic resistant bacteria. Rod-shaped and spherical
+bacteria: Escherichia coli, Pseudomonas aeruginosa, Mycobacterium tuberculosis, Klebsiella, and Staphylococcus aureus.
+
+has ten resistance genes in their stool sample, or that they carry a certain amount of
+coliform bacteria.”
+
+Resistance genes are everywhere
+Pärnänen was one of the researchers in a
+study where resistance genes from human
+feces were analysed.The study involved a
+comparative analysis of bacteria found
+in wastewater treatment plants in seven
+countries.Half of the world’s population
+carry the CrAssphage virus – a bacterial parasite – in their intestines.The gene
+sequence of this phage was used in the
+study as a marker to indicate feces-based
+infection.
+“The same resistance genes can be
+found all over the world. Antibiotic resistance is often called an invisible pandemic, because the same resistance genes are
+spreading beyond country borders. However, certain genes are more common in some
+parts of the world than others.”
+These genes may be found in larger numbers in India than, for example, in
+Northern Europe. There are also significant differences between Southern and
+Northern Europe.
+
+Intestinal bacteria helps control intestinal digestion and the immune system. Probiotics are
+beneficial bacteria used to help the growth of
+healthy gut flora, such as lactid acid bacteria.
+
+“The E. coli strains that cause urinary
+tract infections in southern Europe can be
+very resistant.”
+Bacteria do not cause a serious disease
+in a healthy person, but sometimes an intestinal infection may be caused by a resistant
+bacterium.
+“An infection caused by resistant bacteria is difficult to treat. Usually the most
+difficult resistant infections found in Finland are diagnosed in persons who had travelled abroad.”
+In 2002, stool samples were collected from Finnish adults as part of the FINRISK study by Finnish Institute of Health
+and Welfare (THL), and the sequence data
+of the microbes found in the samples was
+analysed.
+“Together with THL researchers we analysed samples from the Finnish population
+to see what the potential impacts of resist-
+
+ance could be and how a large number of
+resistant bacteria would affect a person’s
+health. Are high levels of antibiotic resistance genes associated with risk of death
+during the follow-up period?
+It has been predicted that in 2050 more
+people will die from antibiotic-resistant
+infections than from cancer. Infectious diseases would be the most common cause of
+death.Antibiotics are currently being used
+more on farm animals than on humans, and
+at the same time our consumption of animal
+protein is growing. According to Pärnänen,
+the best way to fight the resistance crisis is
+to use antibiotics only to treat bacterial infections and only when there is evidence to
+prove that antibiotics will help. Similarly, an
+appropriate diet or lifestyle may reduce resistance genes in the intestinal microbiota.
+“In studies conducted recently in the
+United States, fibre intake was linked to a
+
+low rate of resistance genes while animal
+protein in the diet was linked to a high rate
+of genes.You could say your gut microbiota
+is what you eat.”
+Katariina Pärnänen works in the research team of assistant professor Leo Lahti.
+The team develops machine learning models that screen microbial groups from large
+data collections.
+“Antibiotic resistance is one example of
+a research area where we use new measurement methods and computing capacity
+in a way that has not been done before.This
+research naturally combines different measurement environments from the human
+body to the environmental microbiome.This
+type of research generates ideas for method
+development that benefits researchers in
+various fields,” Leo Lahti comments.
+Katariina Pärnänen would like to extend
+her research to the world’s entire human
+population and study the gut microbe samples that have been metagenome sequenced
+and are openly available in databases.
+“It would be interesting to discuss the
+technical feasibility of such a project with
+CSC experts.It would also promote open
+science, because the identified resistance
+genes and species found in microbiomes
+could also be stored for use by other researchers.”
+Ari Turunen
+
+MORE INFORMATION:
+University of Turku
+www.utu.fi/en
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Antibiooteille vastuskykyiset bakteerit ovat
+maailmanlaajuinen ongelma
+Antibiooteille vastustuskykyiset bakteerit kantavat resistenssigeenejä ja niistä tulee usein mikrobipopulaatioissa vallitsevia. Bakteerit voivat myös mutatoitua ja saada muilta mikrobeilta geenejä, jotka
+tekevät niistä antibiooteille vastustuskykyisiä. Suomen Akatemian tutkijatohtori Katariina Pärnänen
+etsii ja tunnistaa näitä geenejä, jotka on kerätty tietokantoihin eri ympäristöistä ympäri maailmaa.
+
+Antibiootteja eli mikrobien tuottamaa ja
+toisia mikrobeja, erityisesti bakteereja tappavia lääkeaineita on käytetty infektioiden
+torjunnassa jo 1930-luvulta lähtien. Kun
+antibiootteja käytetään, alkaa syntyä näille
+lääkkeille vastustuskykyisiä bakteereja, varsinkin jos antibiootteja käytetään väärin tai
+liikaa. Tilanne pahenee koko ajan ja ihmisiä
+kuolee infektioihin, joihin antibiootit eivät
+tehoa. Katariina Pärnänen tutkii Turun yliopistossa antibioottiresistenssiä.
+”Käytännössä tämä tarkoittaa sitä, että
+henkilöllä on joku antibiootille vastustuskykyinen bakteeri, joka aiheuttaa infektion. Kun
+tulehdusta yritetään hoitaa antibiooteilla, niin
+paranemista ei tapahdu. Nykyään on hyvin
+tavallista, että antibiootille vastustuskykyiset bakteerit eivät ole vastustuskykyisiä vain
+yhdelle vaan esimerkiksi 15 eri antibiootille.”
+
+Ihmisen ja ympäristön terveyteen
+liittyvä ongelma
+Bakteerien resistenssigeenit ovat kasvava
+maailmanlaajuinen ongelma. Niitä on maaperässä, jätevesissä, kalankasvattamoissa ja
+eläintiloilla, eikä vain ihmisen suolistossa. Lopulta ympäristönkin resistenssigeenit saatavat päätyä lopulta myös ihmisen suolistoon.
+”Minua kiinnostaa kaikki mikrobeissa.
+Tutkimuksiani edistää, että ymmärrän myös
+jonkin verran mitä sikatiloilla, kalankasvattamoilla tai Indonesian suurkaupungin läpi
+virtaavassa joessa tapahtuu. Helsingin yliopistossa tutkin vauvojen suolistomikrobistoa ja
+miten vauvojen saama äidinmaitokorvike tai
+imetys ovat yhteydessä resistenssigeenien
+määrään. Tavallaan tutkimukseni edustaa
+”yksi terveys”-suuntausta”, Pärnänen toteaa.
+
+Kun 2000-luvun alussa havaittiin uusia virustauteja ja niiden uhkia, syntyi One Health
+and Global Health -tutkimussuuntaus: kokonaisvaltainen käsitys ihmisten ja eläinten terveyden ja ekosysteemin suojelemisen tärkeydestä. Lääkärien ja eläinlääkärien aloittama
+liike edustaa poikkitieteellistä lähestymiskulmaa, jossa on mukana paikallinen, alueellinen,
+kansallinen ja globaali taso.
+”Haluan ymmärtää antibioottiresistenssiä sekä ihmisten terveyteen että eläin- ja
+ruoantuotantoon sekä ympäristöterveyteen
+liittyvänä ongelmana. Aiemmin olen tutkinut miten resistenssigeenit siirtyvät äidiltä
+lapselle ja miten imetyksen pituus vaikuttaa
+geenien määrään. Nyt olen keskittynyt siihen,
+minkälaiset tekijät ovat yhteydessä suolistomikrobiston antibioottiresistenssiin. Näitä
+ovat antibioottien liiallinen käyttö, asuinym-
+
+päristö sekä terveyshistoria, joka voi paljastaa, kantaako todennäköisesti antibiooteille
+vastustuskykyisiä bakteereja.”
+
+Uudet sekvensointitekniikat
+toivat läpimurron mikrobien
+tutkimukseen
+Ympäristössä olevien bakteereiden ja niiden
+geenien tutkimus otti suuren harppauksen
+eteenpäin, kun uuden sukupolven sekvensointimenetelmät tulivat käyttöön. NGS-sekvensointi (Next Generation Sequencing) perustuu
+massiiviseen rinnakkaissekvensointiin, jossa
+miljoonia lyhyitä DNA-fragmentteja monistetaan samanaikaisesti. Koska joukko ympäristöstä noukittuja ja sekvensoituja geenejä
+voidaan analysoida samalla tavoin kuin yksittäisen lajin perimää, tutkimussuuntausta alettiin
+kutsua metagenomiikaksi. Ensimmäinen metagenomiikkaa hyödyntävä tutkimusartikkeli
+antiresistenssistä julkaistiin vuonna 2014.
+”Antibioottiresistenssiä on tutkittu pitkään, mutta NGS mahdollisti – ei pelkästään
+yksittäisten geenien – vaan kaikkien vastustuskykyisen geenien analysoimisen yhdestä
+näytteestä”, Pärnänen huomauttaa.
+Metagenomiikkaan liittyvät tutkimukset
+ovat osoittaneet, että antibioottien resistenssigeenit ovat yleisiä elinympäristössä. On suu-
+
+ri riski, että nämä geenit siirtyvät bakteereihin, jotka aiheuttavat tulehduksia ihmisissä.
+Pärnänen hyödyntää metagenomien sekvenssidataa, jota on myös kerätty laajoihin
+avoimiin tietokantoihin. Dataa hän analysoi tieteen tietotekniikan keskuksen CSC:n
+supertietokoneiden avulla. Näin pystytään
+tunnistamaan eri bakteerilajeja ja niissä olevia resistenssigeenejä.
+
+”Jostakin bakteerilajista voidaan tunnistaa sellaisia geenejä, mitkä esiintyvät sen perimässä vain kerran ja sitten vertailemalla niitä
+muiden lajien tietokannoissa oleviin geeneihin pystytään sanomaan, mikä bakteerilaji
+on kyseessä. Resistenssigeeneistä etsitään
+osumia: sopiiko se tietokannoissa olevaan
+resistenssigeeniin? Sitten voidaan todeta,
+että jollakin ihmisellä on ulostenäytteessään
+kymmenen resistenssigeeniä tai että hänellä
+on tietty määrä kolibakteereja.”
+
+Resistenssigeenejä on kaikkialla
+
+Biofilmi on mikrobien organisoima rakenne,
+joka on kiinnittynyt orgaaniseen tai elottomaan pintaan. Antiobiooteille vastustuskykyistä bakteeristoa, sauvamaisia ja pyöreitä
+bakteereja: Escherichia coli, Pseudomonas
+aeruginosa, Mycobacterium tuberculosis,
+Klebsiella sekä Staphylococcus aureus.
+
+Yhdessä tutkimuksessa Pärnänen oli mukana analysoimassa resistenssigeenejä ihmisen ulosteista. Tutkimuksessa vertailtiin
+seitsemän maan jätevesien käsittelylaitosten bakteereja. Puolet maapallon väestöstä
+kantaa suolistossaan CrAssphage-faagia eli
+bakteerin loisena olevaa virusta. Tämän faagin geenisekvenssiä käytettiin tutkimuksessa markkerina osoittamaan ulostepohjaista
+tartuntaa.
+”Samoja resistenssigeenejä löytyy kaikkialta maailmasta. Antibioottiresistenssistä
+puhutaan, että se olisi näkymätön pandemia,
+koska samat resistenssigeenit leviävät maan
+rajojen ulkopuolelle. Tietyt geenit ovat tosin
+yleisempiä jossakin päin maailmaa kuin toiset.”
+
+Suoliston bakteeristo auttaa säätelemään
+ruoansulatusta ja immuunijärjestelmää. Probiootit ovat hyödyllisiä bakteereja ja niitä käytetään lisäämään terveellisen suolistoflooran,
+kuten maitohappobakteerien määrää.
+
+Intiassa voi olla huomattavasti enemmän
+näitä geenejä kuin esimerkiksi Pohjois-Euroopassa. Etelä-Euroopan ja Pohjois-Euroopan välillä alkaa olla myös suuria eroja.
+”Esimerkiksi virtsatieinfektioita aiheuttavat E. coli-kannat Etelä-Euroopassa voivat
+olla hyvin resistenttejä.”
+Terveelle ihmiselle bakteerit eivät aiheuta vakavaa tautia, mutta aina välillä käy,
+että suolistoinfektion aiheuttajana on resistentti bakteeri.
+”Resistentin bakteerin aiheuttamaa infektiota on vaikea hoitaa. Yleensä nämä ongelmallisimmat resistentit infektiot, joita tavataan Suomessa ovat usein tulleet sellaisille
+ihmisille, jotka asuvat Suomessa mutta jotka
+ovat matkustaneet ulkomaille.”
+Vuonna 2002 Terveyden ja hyvinvoinnin
+laitoksen THL:n FINRISKI – väestöaineistoon kerättiin ulostenäytteitä ja määritettiin näytteissä olevien mikrobien sekvenssitiedot.
+
+”Analysoimme yhdessä THL:n tutkijoiden kanssa suomalaisesta populaatiosta
+saaduista näytteistä, mihin resistenssi mahdollisesti vaikuttaa ja minkälaisia terveydellisiä seuraamuksia on, jos ihmisellä on
+paljon vastustuskykyisiä bakteereja. Ovatko korkeat antibioottiresistenssigeenien
+määrät yhteydessä riskiin kuolla seurantajakson aikana?
+On ennustettu, että 2050 vuonna antibioottiresistentit infektiot tappaisivat enemmän kuin syöpä. Tuolloin infektiotaudit olisivat yleisin kuolinsyy. Antibiootteja käytetään
+jo nyt enemmän tuotantoeläimiin kuin ihmisiin ja samalla eläinproteiinin kulutus kasvaa.
+Pärnäsen mukaan resistenssikriisiä vastaan
+voidaan taistella siten, että antibiootteja
+käytetään vain bakteeri-infektioiden hoitamiseen ja vain silloin kun antibiooteista
+on tutkitusti apua. Myös ruokavalio tai elämäntapa voivat ehkä vähentää resistenssigeenejä suolistomikrobistossa.
+
+”Esimerkiksi kuidun syönti on hiljattain
+yhdysvaltalaisissa tutkimuksissa yhdistetty
+resistenssigeenien pieneen määrään kun
+taas eläinproteiinin määrä ruokavaliossa oli
+yhteydessä geenien suureen määrään. Voidaan sanoa, että sinun suolistomikrobistosi
+on sitä mitä syöt.”
+Katariina Pärnänen työskentelee apulaisprofessori Leo Lahden tutkimusryhmässä. Ryhmä kehittää koneoppimismalleja, jotka seulovat laajoista datakokoelmista mikrobiryhmiä.
+”Antibioottiresistenssi on yksi esimerkki
+tutkimuksesta, jossa hyödynnetään uusia
+mittausmenetelmiä ja laskentakapasiteettia tavalla mitä ei ole aiemmin tehty. Tässä
+tutkimusaiheessa yhdistyvät luontevasti eri
+mittausympäristöt ihmiskehosta ympäristön
+mikrobistoon. Tällainen tutkimus mahdollistaa menetelmäkehitykseen ideoita, joista
+myös eri alojen tutkijat voivat hyötyä,” sanoo Leo Lahti.
+Katariina Pärnäsen toiveena on tutkia
+kaikkien maailman ihmispopulaatioiden suolistomikrobinäytteet, joista on tehty metagenomisekvensoinnit ja jotka ovat tietokannoissa avoimesti saatavilla.
+”Olisi kiinnostavaa keskustella CSC:n
+asiantuntijoiden kanssa, miten tämä olisi teknisesti mahdollista. Tämä myös edistäisi avointa
+tiedettä, koska tunnistetut resistenssigeenit
+ja mikrobiomeista löydetyt eliölajit voitaisiin
+tallettaa myös muiden tutkijoiden käyttöön.”
+Ari Turunen
+
+LISÄTIETOJA:
+University of Turku
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+www.utu.fi/en
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

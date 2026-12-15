@@ -1,0 +1,361 @@
+An AI model that understands health data warns
+of future diseases
+By combining genomic data with data in national health registries, an artificial intelligence model
+can be developed that can be asked questions about potential future disease treatment. Such statistical and machine learning models are able to predict the occurrence of a disease.
+
+Associate Professor Andrea Ganna from
+the Institute for Molecular Medicine Finland (FIMM) at the University of Helsinki
+is interested in combining genetic and statistical data.
+“Healthcare can benefit from machine
+learning, which is constantly learning from
+the huge amount of data available to it.
+Questions can be posed to AI about potential hospital treatments in the future. AI can
+
+tell what a person’s life expectancy is, or how
+much prescription drugs will cost next year
+with certain life choices.”
+Ganna uses large datasets to identify the
+demographic and genetic traits that underlie common and complex diseases. AI can
+make a risk calculation for each individual by
+modelling data from longitudinal tracking of
+diseases and medications along with genetic,
+family and demographic data.
+
+One of the world’s largest studies
+on secondary use of data
+In particular, Ganna uses FinRegistry data
+in his research. FinRegistry is a joint research project of the Finnish Institute for
+Health and Welfare (THL) and FIMM, led
+by Research Professor Markus Perola from
+THL. It is one of the world’s largest studies that makes secondary use of registry
+data.
+
+FinRegistry setup and 5 years of hard work
+Joint analyses server: CSC SD Connect
+THL analysis server: THL Linux cluster
+
+Data
+from
+different
+
+CD Connect
+
+data
+
+Data permits
+
+holders
+
+Pseudonymization
+Data clean-up from
+personal data
+
+Dataset
+build-up
+Data QC
+Analysis
+
+Analysis
+
+Pl of study: Markus Perola, co-Pl and head of the analysis team: Andrea Ganna
+“The dataset contains data from 7.2 million individuals, i.e. the entire population of
+Finland and many relatives who have already
+died. It contains a lot of different, wide-ranging information, including health information, information on family relationships,
+socio-economic information, and laboratory
+results and prescriptions. This is an enormous data set.”
+The database includes data from 19
+national registers, such as the Finnish Cancer Registry, the Drug Purchase Register
+and Kanta. Kanta is a register that brings
+together customer and patient data from
+healthcare and pharmacies. More than one
+billion pharmaceutical purchases alone
+have been registered in the collection so
+far. These are data points, with each individual fact being one data point. In total,
+there are more than 6.5 billion data points
+in the dataset.
+“I consider the project to be unique. The
+data is rich and varied,” Ganna says.
+
+“Combining health information with social and economic information is extremely
+important to me. These are often considered
+to be separate from each other, but combining the data is vital for health. We need
+to consider socio-economic information to
+understand how “fair” AI models are. We
+don’t want AI model to work worst in the
+most fragile sectors of our population.”
+
+Identifying persons at risk in
+order to prevent disease
+Once the data has been collected from different registers, the individual data is encrypted and stored in the sensitive data
+services of the Finnish ELIXIR node of the
+CSC – IT Center for Science. Ganna and his
+research team analyse the data in this secure environment.
+“We have worked with the CSC to make
+services more useful for researchers. We
+started with simple analyses and moved
+towards more complex models.”
+
+There is a colossal amount of sensitive
+data in Ganna’s research.
+“We are creating a data matrix for AI
+and machine learning models, but we are
+also very aware of the sensitive nature of
+the data. We cannot re-identify individuals
+and we use very advanced security measures
+to avoid unauthorized access. ”
+This information may be used for various purposes.
+“We are gaining a better understanding
+of the different clusters of disease, and are
+able to make better predictions. We can
+even create a digital clock that describes
+ageing. It uses data from the whole population to give each person in Finland a kind of
+digital age, based on an indicative trajectory
+derived from health data.”
+The plan is to integrate the registry data by Ganna and his research team into the
+genomic data in the biobanks. This is an ambitious project, aiming to identify emerging
+diseases in individuals that could be pre-
+
+vented from developing. In the future, the
+data could be used to identify at-risk individuals who could benefit from preventive
+drug treatment.
+There is already enough data to make
+this possible, according to Ganna. Ganna
+cites the FinnGen research project, which
+has already produced genome data on half
+a million people in Finland deposited in the
+biobanks. The project involves investigating
+the genetic background of various diseases
+in the Finnish population. The next step is
+to determine how genes influence the progression of diseases.
+“It would be possible to contact people at
+risk, as their information is in the biobanks.
+Of course, this assumes that the people in
+
+the biobanks have given their consent to
+be contacted.”
+In Ganna’s view, the CSC’s sensitive data services should be further developed to
+support machine learning models in particular. So far, AI models have only been tested
+in research. This is because, under current
+Finnish legislation, it is not possible to automatically use registry data to re-contact
+people at risk.
+“We can make these beautiful models,
+but we can’t warn people at risk,” Ganna
+says. However, he adds that if the models
+are simplified enough, they can be used in
+clinical care.
+One example he cites is the respiratory
+syncytial virus (RSV) that Pekka Vartiainen
+
+from FIMM and Markus Perola from THL
+studied in the FinRegistry project. RSV is the
+commonest virus causing respiratory infections in young children worldwide. The researchers created a simplified model that can
+be used in the clinical management of RSV.
+In Finland, doctors could now use registry
+data to identify who is at risk of contracting
+the virus and who could be treated in time.
+Ganna believes that in the future, healthcare will benefits from AI models that understands health data.
+“AI will support clinical decision making, by helping doctors to better summarize
+health trajectories of their patients. The future is bright.”
+15.4.2023 | Ari Turunen
+
+MORE INFORMATION:
+FIMM – Institute for Molecular Medicine
+Finland at the University of Helsinki
+https://www.helsinki.fi/en/hilife-helsinki-institute-life-science/units/fimm
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture.
+CSC maintains and develops the state-owned,
+centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological
+sector. It brings together the leading organisations
+of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form a common
+infrastructure for biological information. CSC – IT
+Center for Science is the Finnish centre within this
+infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Terveysdataa ymmärtävä tekoälymalli varoittaa
+tulevista sairauksista
+Yhdistämällä perimästä saatavaa tietoa eli genomitietoa kansallisissa terveydenhuollon rekistereissä olevaan dataan, voidaan kehittää tekoälymalli, jolle voidaan esittää kysymyksiä mahdollisista tulevaisuuden sairaalahoidoista. Tällaiset tilastolliset ja koneoppimisen mallit kykenevät
+ennustamaan sairauksien esiintymistä.
+
+Apulaisprofessori Andrea Ganna Helsingin
+yliopiston Suomen molekyylilääketieteen
+instituutista (FIMM) on kiinnostunut geneettisen ja tilastollisen datan yhdistämisestä.
+”Terveydenhuollossa voidaan hyödyntää koneoppimista, koska se oppii koko ajan
+valtavasta datamäärästä. Tekoälylle voidaan
+esittää kysymyksiä tulevaisuuden mahdollisiin sairaalahoitoihin liittyen. Tekoäly voi
+
+kertoa, mikä on elinajanennuste tai kuinka
+paljon reseptilääkkeet maksavat tietynlaisella elämäntyylillä ensi vuonna.”
+Ganna on hyödyntänyt suuria aineistoja
+tunnistaakseen demografisia ja geneettisiä
+tunnusmerkkejä, jotka ovat yleisten ja monitekijäisten tautien taustalla. Tekoäly voi
+tehdä jokaiselle henkilökohtaisen riskilaskelman, joka tehdään mallintamalla saira-
+
+uksien ja lääkitysten pitkittäisseurannasta
+saatua dataa yhdessä geeni-, perhe- ja väestödatan kanssa.
+
+Yksi maailman laajimpia datan
+toisiokäytön tutkimuksia
+Ganna käyttää tutkimuksissaan erityisesti
+FinRekisterit-aineistoa. FinRekisterit on
+Terveyden ja hyvinvoinnin laitoksen (THL)
+
+FinRekisterin pystyttäminen: 5 vuotta kovaa työtä
+Palvelin yhteisille analyyseille
+THL:n palvelin analyyseille: THL Linux Cluster
+
+Data
+eri datanhaltijoilta
+
+CD Connect
+
+Datan käyttöluvat
+Pseudonymisointi
+Datan puhdistaminen
+henkilökohtaista
+tiedoista
+Analyysi
+
+Datakokoelmien
+varustaminen
+Datan
+laatukontrolli
+(QC)
+Analyysi
+
+Tutkimusprojektin vetäjä : Markus Perola sekä analyysi-ryhmän päällikkö Andrea Ganna
+ja Suomen molekyylilääketieteen instituutin yhteinen tutkimusprojekti, jonka vastuututkijana toimii tutkimusprofessori
+Markus Perola. Se on yksi maailman laajimpia rekisteridatan toisiokäyttöön perustuvia tutkimuksia.
+”Datakokoelmassa on 7,2 miljoonaa
+yksilöä eli kaikki Suomen kansalaiset sekä
+osa jo kuolleita sukulaisia. Siinä on paljon
+erilaista ja monipuolista tietoa. Saatavilla
+on terveystietoa, tietoja perhesuhteista,
+sosio-ekonomista tietoa, laboratoriotuloksia ja lääkereseptejä. Tämä on todella laaja
+datakokoelma.”
+Suunnitteilla on, että Ganna tutkimusryhmineen integroi rekisteridataa biopankeissa olevaan genomidataan. Kunnianhimoisena tavoitteena on tunnistaa yksilöissä
+kehittyviä sairauksia, joiden puhkeaminen
+voitaisiin estää. Tulevaisuudessa datan perusteella voitaisiin löytää riskiryhmään kuuluvia yksilöitä, jotka voisivat hyötyä ennaltaehkäisevistä lääkehoidoista. Andrea Gannan
+
+mukaan dataa on jo tarpeeksi, jotta tämä
+olisi mahdollista. Yhtenä hyvänä esimerkkinä
+tutkimusaineistosta Ganna mainitsee FinnGen-tutkimushankkeen, joka on tuottanut
+genomitietoa puolesta miljoonasta suomalaisesta. Hankkeessa on selvitetty suomalaisen väestön eri sairauksien geneettistä taustaa. Seuraavaksi on alettu selvittää, miten
+geenit vaikuttavat sairauksien etenemiseen.
+”Biopankeissa oleviin, riskiryhmään kuuluviin ihmisiin voitaisiin olla yhteydessä.
+Tämä tietysti edellyttää että biopankeissa
+olevat ihmiset ovat antaneet kontaktointiin
+suostumuksensa.”
+Gannan mielestä CSC:n sensitiivisen dataan liittyviä palveluita pitäisi pystyä kehittämään siihen suuntaan, että ne tukisivat erityisesti koneoppimisen malleja. Toistaiseksi
+tekoälymalleja on kokeiltu vain tutkimuksessa koska nykyisen lainsäädännön puitteissa
+ei voida automaattisesti käyttää rekisteridataa, jotta voitaisiin ottaa uudelleen yhteyttä
+riskiryhmään kuuluviin ihmisiin.
+
+”Voimme laatia näitä kauniita malleja,
+mutta emme voi varoittaa riskiryhmäläisiä,”
+Ganna toteaa, mutta huomauttaa, että jos
+malleja yksinkertaistetaan tarpeeksi, niitä
+voidaan käyttää (myös) kliinisessä hoidossa.
+Yhtenä esimerkkinä hän mainitsee RS-viruksen, jonka riskitekijöitä THL:n Markus
+Perola yhdessä FIMM:n Pekka Vartiaisen
+kanssa tutki FinrRkisterit-hankkeessa. RS-virus (respiratory syncytial virus) on maailmanlaajuisesti yleisin pienten lasten hengitystieinfektioita aiheuttava virus. Tutkijat
+loivat yksinkertaistetun mallin, jota voitaisiin hyödyntää RSV:n kliinisessä hoidossa.
+Nyt Suomessa lääkärit voivat rekisteridatan
+perusteella tunnistaa, ketkä ovat vaarassa
+saada viruksen ja kenelle voisi antaa ajoissa hoitoa.
+Andrea Ganna uskoo, että tulevaisuudessa terveydenhuolto hyötyy tekoälymalleista, joka ymmärtää terveysdataa.
+”Tekoäly tukee päätöksentekoa auttamalla lääkäreitä paremmin tekemään
+
+yhteenvetoja heidän potilaidensa terveyden kehityskuluista. Tulevaisuus on valoisa.”
+Aineistossa on 19 eri maanlaajuista rekisteriä, kuten Syöpärekisteri, Lääkeostorekisteri ja Kanta. Kanta on rekisteri, johon
+kerätään terveydenhuollossa ja apteekeista
+saatuja asiakas- ja potilastietoja. Kokoelmassa
+yksinomaan lääkeostoja on rekisteröity kokoelmaan yli miljardi. Ne ovat datapisteitä eli
+jokainen yksittäinen fakta on datapiste. Niitä
+datakokoelmassa on yhteensä yli 6,5 miljardia.
+”Pidän hanketta ainutlaatuisena. Data
+on rikasta ja monipuolista”, sanoo Ganna.
+”Terveystiedon yhdistäminen sosiaaliseen ja ekonomiseen informaatioon on minulle erittäin olennaista. Monesti näitä pidetään erillisinä, mutta tietojen yhdistäminen on erittäin tärkeää terveydelle. Meidän
+täytyy tarkastella sosio-ekonomista tietoa
+
+ymmärtääksemme kuinka ”reiluja” tekoälymallit ovat. Emme halua tekoälymallia, joka
+tekisi työnsä huonoimmin väestömme kaikkein haavoittuvimmissa osissa.”
+
+Riskiryhmään kuuluvien
+tunnistaminen voi edistää
+sairauksien ennaltaehkäisyä
+Kun data on kerätty eri rekistereistä, yksilölliset tiedot salataan ja tallennetaan Suomen ELIXIR-keskuksen CSC:n sensitiivisen
+datan palveluihin. Ganna tutkimusryhmineen analysoi dataa tässä tietoturvallisessa
+ympäristössä.
+”Olemme yhteistyössä CSC:n kanssa kehittäneet palveluja hyödyllisemmiksi tutkijoille. Olemme aloittaneet yksinkertaisista
+analyyseista kulkien kohti monimutkaisempia malleja.”
+
+Andrea Gannan tutkimuksissa sensitiivistä dataa on valtava määrä.
+”Luomme datamatriisin tekoälyä ja koneoppimisen malleja varten. Olemme myös
+hyvin tietoisia datan sensitiivisestä luonteesta. Emme pysty tunnistamaan yksilöitä ja
+käytämme erittäin kehittyneitä turvatoimia
+estääksemme luvattoman pääsyn dataan.”
+Näitä tietoja voidaan käyttää eri tarkoituksiin.
+”Saamme paremman ymmärryksen eri
+tautiryppäistä ja parempia ennusteita. Voimme laatia jopa digitaalista ikääntymistä kuvaavan kellon. Siinä käytetään koko väestön
+dataa, jotta voisimme antaa jokaiselle Suomen kansalaiselle eräänlaisen digitaalisen
+iän, joka perustuu terveystiedoista saadulle
+suuntaa-antavalle kehityskululle.”
+15.4.2023 | Ari Turunen
+
+LISÄTIETOJA:
+Suomen molekyylilääketieteen instituutti,
+Helsingin yliopisto
+https://www.helsinki.fi/en/hilife-helsinki-institute-life-science/units/fimm
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+– Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

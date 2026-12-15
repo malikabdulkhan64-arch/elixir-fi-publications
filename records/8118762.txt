@@ -1,0 +1,529 @@
+Sairauksien ennustemallit tarkentuvat
+laskennallisten menetelmien ansiosta
+Laskennallisilla menetelmillä voidaan data-aineistosta nykyään päätellä keillä on riski sairastua
+esimerkiksi diabetekseen tai syöpään. Laura Elo tutkimusryhmineen kehittää menetelmiä, joiden
+avulla etsitään erilaisia sairauksien ennustemerkkejä. Yhdistämällä kliinistä dataa geeniperimästä
+saatuihin tietoihin saadaan myös arvokasta tietoa sopivasta lääkehoidosta.
+
+Laskennallisilla menetelmillä voidaan data-aineistosta nykyään päätellä keillä on
+riski sairastua esimerkiksi diabetekseen tai
+syöpään. Laura Elo tutkimusryhmineen kehittää menetelmiä, joiden avulla etsitään
+erilaisia sairauksien ennustemerkkejä. Yhdistämällä kliinistä dataa geeniperimästä
+saatuihin tietoihin saadaan myös arvokasta
+tietoa sopivasta lääkehoidosta.
+Ihmisen biologian tutkimus tuottaa paljon uudenlaista dataa tutkijoiden tulkittavaksi. DNA:n sekvensointi tuottaa yksilön
+geneettisen profiilin. RNA:n sekvensointi
+puolestaan antaa mittausdataa geenien aktiivisuudesta. Se kertoo, mitkä geenit milloinkin ilmenevät ja muun muassa tuottavat
+proteiineja soluissa.
+Kudosnäytteestä voidaan mitata tuhansia eri molekyylejä ja niiden välisiä vuorovaikutuksia. Voidaan esimerkiksi tutkia
+geenin erilaisia aktiivisia muotoja, transkripteja. Kun pyritään selvittämään proteii-
+
+nien toimintaa tai niiden poikkeamia tautien
+yhteydessä, puhutaan proteomiikasta. Apuna käytetään massaspektrometreja, joilla
+mitataan molekyylimassa.
+Turun biotekniikan keskuksen bioinformatiikan tutkimusjohtaja Laura Elo ja hänen
+tutkimusryhmänsä kehittävät mallinnusmenetelmiä, joiden avulla seurantatutkimuksissa kerättyä mittausdataa voidaan hyödyntää sairastumisriskin määrittämiseen
+yksilökohtaisesti.
+”Aloitin urani matemaatikkona aikana,
+jolloin bioinformatiikka oli vielä marginaalista. Sitten innostuin laskennallisesta biologiasta ja lääketieteestä”, Elo kertoo.
+Yksi tärkeä tutkijoiden aineisto on eri
+populaatioista kerätty data. Tutkimuksissa
+käytetään Turun alueen Auria-biopankkiin
+tallennettua dataa sekä muualta Suomesta ja
+muista maista saatua dataa. Lisäksi sairaaloiden sähköisissä järjestelmissä on paljon potilaiden hoidosta kerättyä dataa, jota voidaan
+
+luvanvaraisesti käyttää tutkimuksessa. Näytteistä kerätty data ei kuitenkaan yksin riitä
+selvittämään tautien syntyä ja kehittymistä.
+Tarvitaan laskennallisia menetelmiä ja malleja, jotta datamassoista voidaan saada ymmärrettäviä tulkintoja. Tarkoituksena on kehittää toimivia malleja lääkäreiden käyttöön.
+”Lähes kaikki tutkimuksemme liittyy
+lääketieteeseen ja lääkäreiden tarpeisiin.
+Tarkoituksenamme on tarjota toimivia
+työkaluja lääkäreille. Kaikesta tästä datamäärästä ei saada tarpeeksi hyötyä, jos sitä ei pystytä mallintamaan ja tulkitsemaan.
+Työmme avulla potilaille pystytään toivottavasti tulevaisuudessa tarjoamaan hoitomenetelmiä, jotka ovat yhä enemmän yksilöllisesti kohdennettuja.”
+Tehokas hoito on aina yksilöllistä, koska lääkkeet ja hoitomenetelmät tehoavat
+eri yksilöihin eri tavoin. Potilaan hoitovasteeseen vaikuttaa joukko tekijöitä, joista
+saadaan tietoa mm. laboratoriomittauksista.
+
+Laskennallisen mallinnuksen tuloksena luotu verkko, jonka solmut kuvaavat yksilöitä ja solmujen väliset kaaret yksilöiden välisiä suhteita.
+
+Kliinisten, potilaan terveydentilaan liittyvien muuttujien lisäksi on paljon esimerkiksi
+geeni- ja proteiinitason tekijöitä, jotka vaikuttavat hoitomenetelmien tehoon. Yksilöstä saadun datan analysoimisessa matematiikka tulee apuun.
+”Biologia on monimutkaista. Näennäisesti yksi sairaus voi molekyylitasolla ilmetä
+eri ihmisissä monin eri tavoin, ja eri potilaille
+tehoaa erilainen hoito. Toisille tietty lääkehoito voi aiheuttaa pahoja haittavaikutuksia, toisille lääke ei tehoa. Laskennallisilla
+menetelmillä pystymme ennustamaan lääkkeiden haittavaikutuksia ja näkemään kenelle lääke sopii. Me matemaatikot voimme
+auttaa lääketieteilijöitä tunnistamaan näitä
+tekijöitä”, Elo sanoo.
+
+Mallin sopiminen myös
+uuteen dataan olennaista
+Toimivat matemaattiset mallit edellyttävät
+raaka-aineekseen suuria datamääriä. Esimerkiksi osa malleista on kehitetty Yhdysvalloista saadusta kliinisestä potilasdatasta,
+mutta ne sopivat myös Turun yliopistollisen
+sairaalaan potilasdataan.
+”Kun saadaan riittävän iso määrä
+genomidataa ja kliinistä dataa, ne voidaan
+yhdistää ja päästään mallinnusvaiheeseen.
+Yhdistely on mahdollista vain, jos datan kuvaus, metadata, on kunnossa.”
+
+Mallien kehittämisessä pitää ottaa huomioon monia asioita. On tärkeää arvioida
+mallin ennustuskykyä etukäteen. Mallit
+yleensä ylisovittuvat (over-fitting) dataan,
+jolla ne luodaan. Tällä tarkoitetaan sitä, että malli sopii dataan liian hyvin. Ennustemalli siis toimii yhdellä datalla, mutta ennuste ei olekaan enää hyvä uudella datalla.
+Mallin todentamiseksi tarvitaan validointia.
+Se onnistuu esimerkiksi käyttämällä potilasaineistoa toisesta sairaalasta tai maasta. Mallin tarkistaminen käyttämällä muuta
+potilasdataa on tärkeää, jotta malli voidaan
+ottaa yleisesti käyttöön. Tässä apuna ovat
+eri biopankkien data.
+”Jos mallin tekee samasta datasta, sen
+voi saada toimimaan lähes täydellisesti,
+mutta uusiin yksilöihin se ei välttämättä toimi. Pyrimme siis löytämään datasta sellaisen kombinaation, päätössäännön, joka ennustaa lopputulosta mahdollisimman tarkkaan mutta kuitenkin niin, että se yleistyy
+uusiin datoihin.”
+Laura Elon ja hänen tutkimusryhmänsä
+työ mallintamisen parissa on jatkuvaa kokeilua ja muutosta.
+”Kehitämme malleja ja pyrimme näyttämään ensin tietyissä aineistoissa, että malli
+toimii. Sen jälkeen validointia jatketaan ja
+etsitään mahdollisimman monia uusia aineistoja, joissa mallin tuottamia ennustei-
+
+ta voi testata. Aina voi kehittää mallin joka
+toimii yhdessä aineistossa. Mutta vasta kun
+monessa aineistossa on todettu, että ennustemalli toimii luotettavasti, se voidaan
+antaa lääkäreiden päätöksenteon tueksi.
+Mitä laajemmin mallia pystytään testaamaan sen paremmin voimme arvioida, toimiiko se vain tietylle populaatiolle vai onko
+se yleispätevä.”
+Malleihin lisätään uusia tekijöitä ja analysoidaan, miten ne vaikuttavat ennusteisiin. Esimerkiksi lineaarisia, yksinkertaistavia malleja on helppo hahmottaa ja tulkita
+sairaaloissa. Välillä molekyylien vuorovaikutukset ovat kuitenkin niin monimutkaisia,
+että lineaariset mallit eivät toimi ja tarvitaan muita ratkaisuja.
+”Mitä enemmän uusia muuttujia lisätään
+malliin, sitä kriittisemmäksi tulee mallin validointi. Tärkeä kysymys on ymmärtää, mitkä muuttujat yksinään ovat merkittävimpiä ennustamiselle ja miten niiden kombinaatiot erilaisilla painoarvoilla ennustavat
+parhaiten. Pitää löytää tasapaino malliin:
+sen pitää olla riittävän kompleksinen pystyäkseen ennustamaan, mutta mallia ei saa
+ylisovittaa dataan.”
+
+Munuaissyövän ennustemalli
+Laura Elo on ryhmineen ollut mukana munuaissyövän ennustemalleja kehittämässä.
+
+Lääketieteellisen bioinformatiikan keskuksessa kehitetään laskennallisia data-analyysityökaluja ja matemaattisia mallinnusmenetelmiä
+biolääketieteen tutkimuksen tarpeisiin. Erityispainopiste on modernin bioteknologian tuottamien laajojen mittausdatojen analysointi ja
+tulkinta (mm. syväsekvensointi ja massaspektrometria). Tavoite on parantaa monimutkaisten sairauksien, kuten diabeteksen ja syövän,
+diagnostiikkaa, ennusteita ja hoitoa tiiviissä yhteistyössä lääkäreiden ja lääketieteen tutkijoiden kanssa.
+
+Patients
+
+Yksilöidyn lääketieteen tavoitteena on tunnistaa tekijöitä, joiden avulla voidaan löytää jokaiselle yksilölle juuri hänelle sopivin hoitostrategia.
+
+Etäispesäkkeitä levittävä ja hormonaaliselle hoidolle vastustuskykyinen eturauhassyöpä on potilaan menehtymiseen johtava pahanlaatuinen sairaus. Solunsalpaajalääke doketakseli otettiin käyttöön yli vuosikymmen sitten. Kuitenkin noin 10–20 prosenttia potilaista saa
+hoidosta sivuvaikutuksia, jotka pakottavat keskeyttämään hoidon. Kansainväliset tutkijaryhmät loivat Prostate Cancer DREAM 9.5 Challenge -kilpailua varten matemaattisia malleja, jotka ennustavat eturauhassyövän solunsalpaajahoidon sivuvaikutuksia. Tutkijat kehittivät
+kilpailua varten kaikkiaan 61 mallia, joista seitsemän osoittautui toimiviksi ja palkittiin kilpailussa. Turun yliopiston ja Turun yliopistollisen
+keskussairaalan yhteisen tutkimusryhmän kehittämä malli oli yksi kilpailun voittaneista malleista. Lisätietoja: Journal of Clinical Oncology Clinical Cancer Informatics: http://ascopubs.org/doi/abs/10.1200/CCI.17.00018
+
+Munuaissyöpä saa alkunsa munuaisen kuorikerroksen epiteelisoluista. Munuaissyövän ennuste on huono, sillä 40% potilaista
+kuolee siihen viiden vuoden kuluessa.
+Uuden laskennallisen menetelmän avulla voidaan löytää ennustemerkkejä potilasnäytteistä. Tutkimuksessa havaittiin, että
+152 geenin ilmentymä pystyy ennustamaan
+munuaissyöpää sairastavien potilaiden elinaikaa leikkauksen jälkeen.
+”Munuaissyövän ennuste on yleensä
+hyvä, jos syöpäpesäke on paikallinen. Keskimäärin puolelle potilaista kehittyy kuitenkin etäispesäkkeitä leikkauksen jälkeen.
+Tavoitteena on, että pystyttäisiin mahdollisimman aikaisin näkemään onko potilaan
+ennuste hyvä vai huono, jotta voidaan valita
+paras hoitostrategia.”
+Ennustemallin kehittämisessä hyödynnettiin kahta eri aineistoja. Yli 400 munuaissyöpäpotilaan geeni-ilmentymätiedot saatiin kansainvälisestä Cancer Genome Atlas (TCGA) -tietokannasta. Tutkimusryhmä
+
+vahvisti mallin toimivuuden käyttämällä
+riippumatonta japanilaista 100 potilaan aineistoa.
+
+Ykköstyypin diabeteksen
+syntymekanismien
+tunnistaminen solutasolla
+Laura Elo etsii potilasaineistosta erilaisia
+biomarkkereita, jotka voivat ennustaa sairauksien puhkeamisen tai kertoa jotakin
+hoitovasteesta. Biomarkkeri on tekijä tai
+ominaisuus, joka ilmentää biologisen tilan
+muutosta esimerkiksi geeneissä tai proteiineissa. Suomessa on pitkään yritetty selvittää tyypin 1 diabeteksen syntymekanismeja. Ykköstyypin diabetes johtuu insuliinia
+tuottavien solujen tuhoutumisesta. Haima
+ei tuota elimistön tarvitsemaa insuliinihormonia, jolloin verensokeri kohoaa.
+”Suomessa ykköstyypin diabetesta
+sairastetaan suhteessa väkilukuun eniten
+maailmassa. Sekä geeniperimällä että ympäristötekijöillä on sairauden syntyyn jokin
+
+osuus. Etsimme diabetekseen sairastuneista biomarkkereita, jotka voisivat kertoa jotakin taudin kehittymisestä.”
+Koska Suomessa on maailmassa eniten suhteessa asukaslukuun ykköstyypin
+diabetesta, on myös diabeteksen tutkimus
+täällä merkittävää. Jo vuonna 1994 Suomessa aloitettiin DIPP (Diabetes Prediction
+and Prevention) eli diabeteksen ennustamiseen ja ehkäisemiseen tähtäävä kunnianhimoinen ja laaja tutkimusprojekti. Vastasyntyneiltä etsitään verinäytteistä tyypin
+1 diabetekselle altistavia perintötekijöitä. Lapset, joilla todetaan geneettinen riski sairastua diabetekseen, kutsutaan seurantatutkimukseen. Näytteitä otetaan joka
+kolmas kuukausi ja 2-vuotiaasta eteenpäin
+puolen vuoden tai vuoden välein. Seulontaan osallistuvat Turun, Tampereen ja Oulun
+yliopistolliset keskussairaalat.
+”Niitä lapsia, joilla on geneettinen riski
+sairastua, on seurattu 15 ikävuoteen saakka. Tavoitteena on, että pystyttäisiin tunnis-
+
+”ELIXIRin tarjoama laskentakapasiteetti
+ja työkalut helpottavat muiden organisaatioiden tuottaman datan hyödyntämistä.
+Eurooppalaisen datan hyödyntäminen on
+tärkeää, mutta datan pitäisi olla standardoitua. Datan saaminen yhteensopivaksi on
+ison infrastruktuurin tehtävä.”
+Ari Turunen
+
+LISÄTIETOJA:
+Turun yliopiston Lääketieteellisen
+Bioinformatiikan keskus:
+http://elolab.utu.fi
+Suomen ELIXIR-keskuksen CSC:n
+tarjoamat bioinformatiikan palvelut:
+https://research.csc.fi/biosciences
+
+Koneoppimisessa algoritmit pystyvät tekemään ennusteita ja soveltamaan niitä analysoimalla datamassoja.
+
+tamaan sairauden syntyyn vaikuttavia tekijöitä solutasolla jo ennen kuin se pystytään
+nykykeinoin diagnosoimaan. ”
+Laura Elo tekee yhteistyötä professori
+Riitta Lahesmaan kanssa. Lahesmaan ryhmässä tutkitaan valkosoluja ja yritetään ymmärtää, mitkä asiat tekevät soluista diabetesta aiheuttavia. Näin voitaisiin tulevaisuudessa estää diabeteksen syntyminen sekä
+parantaa siihen sairastuneet.
+
+Uudet työkalut
+Laura Elo haluaa jatkossa keskittyä tautien
+syntymekanismeihin ja sairastumisen riskitekijöihin. Eri tekijöiden monimutkaisten
+vuorovaikutusten tilastollinen mallintaminen edellyttää monia uusia menetelmiä ja
+mittausteknologioita, joita tutkijat kehittävät ja kokeilevat.
+Tilastollisen mallinnuksen lisäksi Elo
+ryhmineen soveltaa koneoppimisen eri tekniikoita ennustavien mallien tekemiseen.
+Kone opetetaan seulomaan datasta olen-
+
+naisia tekijöitä. Kone voi esimerkiksi oppia
+ennustamaan binäärisesti taudin lääkehoidon seuraamukset: hyvä vaste/huono vaste.
+”Uudet työkalut ja menetelmät on tuotava mahdollisimmat lähelle potilasta. Pohdimme koko ajan sitä, mitä pitää tehdä, jotta
+mallia voidaan hyödyntää potilaiden hoidossa. Mitä ja miten pitäisi mitata? Onko jotain,
+joka voitaisiin tehdä paremmin? Mallin on
+oltava riittävän yksinkertainen ja helppokäyttöinen, että se päätyy klinikalle lääkärin päivittäiseen työhön. Tärkeää on tietää,
+miten lääkärit niitä käyttävät.”
+”Olennaista tässä työssä on, että tämä
+on tieteiden välistä. Miten paljon enemmän
+laskennan avulla voidaankaan saada informaatiota kuin että samaa aineistoa käytäisiin vain käsin läpi. Laskennasta on tullut
+osa lääketiedettä.”
+Turun biotekniikan keskuksella on oma
+tietokoneklusteri, jonka laskentakapasiteettia täydentää yhteys Suomen ELIXIR-keskuksen CSC:n ePouta-pilvipalveluun.
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+Biotools, ELIXIRin tarjoama valikoima
+bioinformatiikan työkaluja:
+https://www.elixir-europe.org/services/
+tools/biotools
+ELIXIR tekee yhteistyötä genomitiedon
+hyödyntämiseksi yhdysvaltalaisen
+GA4GH:n (Global Alliance for Genomics
+and Health) kanssa.
+https://www.ga4gh.org
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja
+kehittää valtion omistamaa keskitettyä
+tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21 Euroopan
+maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on
+CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Disease prediction models are becoming more
+accurate thanks to computational methods
+Computational methods can now be used to deduce from data sets as to who is at risk of developing,
+for example, diabetes or cancer. Laura Elo and her research group develop methods which are used
+to find different predictive markers for diseases. Combining clinical data with molecular data can
+also provide valuable information about suitable drug treatment.
+
+Research conducted on human biology produces a lot of new data for researchers to
+study. DNA sequencing generates an individual’s genetic profile. RNA sequencing,
+in turn, provides measurement data on the
+activity of genes. It tells which genes are
+expressed and possibly produce proteins in
+the cells at any given time.
+Thousands of different molecules and
+their interactions can be measured from a
+tissue sample. For example, it is possible to
+study different active forms, or transcripts,
+of a gene. When the goal is to determine
+the function of proteins or their deviations
+in connection with diseases, it is called proteomics. Mass spectrometers are used as
+aids to measure molecular mass.
+Laura Elo, Research Director of Bioinformatics at the Turku Centre for Biotechnology, and her research group develop
+modelling methods that allow the measurement data collected in follow-up studies to
+
+be utilised to determine disease risk on an
+individual basis.
+“I started my career as a mathematician at a time when bioinformatics was still
+a marginal field. I became excited about biology and medicine back then”, Elo says.
+One important material for the researchers is the data collected from different populations. The studies use data
+stored in Auria Biobank in the Turku region
+as well as data obtained from elsewhere
+in Finland and from other countries. The
+electronic medical records also have a lot
+of data collected from patient care that can
+be used in research, subject to consent.
+However, the data alone is not enough to
+determine the emergence and development of diseases. Computational methods
+and models are required to make comprehensible interpretations from data masses.
+The aim is to develop functional models for
+use by doctors.
+
+“Almost all of our research is related to medicine and the needs of doctors.
+One of our major goals is to provide practical tools for doctors. The data alone is
+not useful, unless it can be modelled and
+interpreted. In the future, our work will
+hopefully allow patients to be offered
+treatments that are increasingly individually targeted.”
+Effective treatment is always personal because drugs and treatment methods
+work in different ways for different individuals. A patient’s treatment response is
+affected by a number of factors, the information about which is obtained, for example, through laboratory measurements. In
+addition to clinical variables related to the
+patient’s health, there are many factors at
+the gene and protein level, which affect the
+efficacy of treatment methods. Mathematics helps with the analysis of data obtained
+about an individual.
+
+Computational modelling has resulted in the creation of a network whose nodes represent individuals and the arches between the
+nodes the relationships between individuals.
+
+“Biology is complex. One disease can actually present itself in many different ways
+at the molecular level, and different treatments can be effective for different people.
+A specific drug can cause serious adverse
+effects for some while being ineffective for
+others. Computational methods allow us
+to predict, who will suffer from the adverse
+effects and who are likely to benefit from
+the treatment. We mathematicians can help
+medical scientists to identify the key predictive factors”, Elo says.
+
+The model must also be
+suitable for new data
+Development of mathematical models requires large volumes of data as their raw
+material. For example, some of the predictive models have been developed using clinical patient data from the US, but they are
+also suitable for the patient data of the Turku University Hospital.
+“When a sufficiently large amount of
+genomic and clinical data is obtained, they
+can be combined and the modelling phase
+can start. This is only possible if the description of the data, metadata, is in order.”
+Many things have to be taken into account in the development of models. It is
+important to assess the prediction ability
+of the model in advance. Models easily be-
+
+come overfitted for the data that is used to
+create them. This means that the model is
+too well-suited for the data. Therefore, the
+predictive model works with one data, but
+the prediction is no longer good with new
+data. Validation is required to verify the
+model. This can be achieved, for example,
+by using patient cohorts from another hospital or country. Checking the model by using other patient data is important to allow
+for the general adoption of the model. Data
+from different biobanks helps with this.
+“If the model is built and tested using
+the same data, you may get it to work almost perfectly in that data. However, it may
+not work on new individuals. Therefore, we
+strive to build models which predict the
+outcome as closely as possible but can still
+be generalised to new data.”
+The work of Laura Elo and her research
+group with modelling involves continuous
+experimentation and change.
+“After developing a model and showing
+that it works with certain data, the validation process is continued. We aim to find as
+many new data sets as possible to test the
+accuracy of the predictions produced by the
+model. You can always develop a model that
+works in one data. However, it is only after
+it has been verified in several data sets that
+the predictive model can be considered re-
+
+liable enough to be given to doctors to support decision-making. The more widely the
+model can be tested, the better we can assess whether it only works for a specific population or if it is more universally applicable.”
+New factors are added to models and
+their effect on predictions is analysed. For
+example, linear, simplifying models are easy
+to understand and interpret in hospitals.
+However, sometimes the interactions between molecules are so complex that linear
+models do not work and, therefore, other
+solutions are needed.
+“The more new variables are added
+to a model, the more critical its validation
+becomes. An important question is understanding which variables are most significant for prediction and how their combinations provide the best predictions. You
+need to find balance for the model: it must
+be complex enough for prediction, but the
+model must not be overfitted to the data.”
+
+Predictive model for
+renal cell carcinoma
+Laura Elo and her team have been involved in
+the development of predictive models for renal cell carcinoma. Renal cell carcinoma originates in the epithelial cells of the renal cortex. The prognosis of renal cell carcinoma is
+poor as 40% of patients die within five years.
+
+The Medical Bioinformatics Centre develops computational data analysis tools and mathematical modelling methods for the needs of biomedical research. Special focus is put on the analysis and interpretation of the extensive measurement data produced by modern biotechnology (e.g. deep sequencing and mass spectrometry). The goal is to improve the diagnostics, prognoses and treatment of complex diseases, such as diabetes and cancer, in close cooperation with doctors and medical researchers.
+
+Patients
+
+The aim of personalised medicine is to identify factors that can be used to find the most suitable treatment strategy for each individual.
+
+Prostate cancer that spreads metastases and is resistant to hormonal treatment is a malignant disease leading to the patient’s death. The
+cytostatic drug docetaxel was introduced over a decade ago. However, approx. 10–20% of patients have side effects that force them to
+stop the treatment. International research groups created mathematical models that predict the side effects of cytostatic prostate cancer treatment for the Prostate Cancer DREAM 9.5 Challenge. The researchers developed a total of 61 models for the challenge, seven of
+which turned out to work and were awarded in the competition. A model developed by the joint research group of the University of Turku and the Turku University Hospital was one of the winning models. More information: Journal of Clinical Oncology Clinical Cancer Informatics: http://ascopubs.org/doi/abs/10.1200/CCI.17.00018
+
+A new computational method can be
+used to find predictive markers from patient samples. The study found that the expression of 152 genes can predict the life
+expectancy of patients with renal cell carcinoma after surgery.
+“The prognosis of renal cell carcinoma
+is usually good if the cancer is localized. On
+average, however, 50% of patients develop metastases after surgery. The goal is to
+predict as early as possible whether the patient’s prognosis is good or bad in order to
+select the best treatment strategy.”
+Two different sets of data were utilised
+in the development of the predictive model.
+The gene expression data of more than 400
+renal cell carcinoma patients were obtained
+from the international Cancer Genome Atlas (TCGA) database. The model was then
+validated using an independent Japanese
+data set of 100 patients.
+
+Identifying the underlying
+mechanisms of type 1 diabetes
+at the cellular level
+Laura Elo studies patient data to search for
+different biomarkers that can predict disease onset or treatment responses. A biomarker is a factor or characteristic that
+indicates a change in biological status, for
+example, in genes or proteins. In Finland,
+researchers have aimed at determining the
+underlying mechanisms of type 1 diabetes
+for a long time. Type 1 diabetes is caused by
+the destruction of insulin-producing cells.
+The pancreas does not produce the insulin
+hormone needed by the body, thereby causing blood sugar to rise.
+“Finland has the highest incidence of
+type 1 diabetes in the world relative to the
+size of the population. Both genetic and environmental factors play a role in the development of the disease. We look for bio-
+
+markers that could predict the development
+of the disease as early as possible.”
+Because Finland has the highest levels
+of type 1 diabetes relative to the population in the world, diabetes research here
+is also significant. As early as in 1994, the
+ambitious and extensive research project
+DIPP (Diabetes Prediction and Prevention) was started in Finland. Genes that
+predispose you to type 1 diabetes are being
+sought in the blood samples of newborns.
+Children who are found to have a genetic
+risk to develop diabetes are invited to a follow-up study. Samples are taken every three
+months and, from age 2 onwards, every six
+or twelve months. The screening participants include the university hospitals in
+Turku, Tampere and Oulu.
+“The children with a genetic risk of developing type 1 diabetes have been monitored until the age of 15. The goal is to iden-
+
+“The computing capacity and tools provided by ELIXIR facilitate the utilisation
+of data produced by other organisations.
+Utilising European data is important, but
+the data should be standardised. Making
+data compatible is a job for a large infrastructure.”
+Ari Turunen
+
+MORE INFORMATION:
+Medical Bioinformatics Centre,
+University of Turku:
+http://elolab.utu.fi
+Bioinformatics services provided by
+the Finnish ELIXIR node CSC:
+https://research.csc.fi/biosciences
+
+In machine learning, algorithms can make predictions and apply them by analysing data
+masses.
+
+tify the factors affecting the onset of the disease at the cellular level even before it can be
+diagnosed with the current methods.”
+Laura Elo collaborates with Professor Riitta Lahesmaa, whose research group studies leucocytes and aims to understand what
+factors make cells cause diabetes. In the future, this could lead to preventing the onset
+of diabetes and curing current patients.
+
+New tools
+Going forward, Laura Elo wants to focus on
+the underlying mechanisms of diseases and
+the risk factors for falling ill. The statistical
+modelling of the complex interactions between different factors requires many new
+methods and measurement technologies
+developed and tested by researchers.
+In addition to statistical modelling, Elo
+and her team applies different machine
+learning techniques to create predictive
+models. The machine is taught to learn the
+essential factors from the data. For example, the machine can learn to provide binary
+
+predictions of the consequences of treating
+an illness with medication: good response/
+bad response.
+“New tools and methods must be
+brought as close to the patient as possible.
+We are constantly thinking what is required
+so that the model can be used in treating patients. What should be measured and how?
+Is there anything that could be done better?
+The model must be sufficiently simple and
+easy to use in order to end up at a clinic to be
+used by a doctor in their everyday work. It is
+important to know how doctors use them.”
+“The essential thing about this work is
+that it is interdisciplinary. Just how much
+more information can be obtained using computational methods than sieving
+through the data only manually. Computation has become part of medicine.”
+The Turku Centre for Biotechnology has
+its own computer cluster whose computing
+capacity is supplemented by a connection
+to the ePouta cloud service of the Finnish
+ELIXIR node CSC.
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+Biotools, a range of bioinformatics tools
+provided by ELIXIR:
+https://www.elixir-europe.org/services/
+tools/biotools
+ELIXIR collaborates with the US-based
+GA4GH (Global Alliance for Genomics
+and Health) to utilise genomic data.
+https://www.ga4gh.org
+CSC – IT Center for Science
+CSC – The Finnish IT Center For Science is
+a non-profit, state-owned company administered by the Ministry of Education and
+Culture. CSC maintains and develops the
+state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+ELIXIR builds infrastructure in support
+of the biological sector. It brings together
+the leading organisations of 21 European
+countries and the EMBL European Molecular Biology Laboratory to form a common
+infrastructure for biological information.
+CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

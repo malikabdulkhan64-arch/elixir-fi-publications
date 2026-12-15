@@ -4,134 +4,398 @@ Tekoäly AlphaFold mullisti proteiinitutkimuksen, mutta osa proteiineista jää 
 eivät asetu yhteen muotoon vaan liikkuvat jatkuvasti. VTT:n Samuli Ollila rakentaa niille sitä, mikä
 AlphaFoldilla oli valmiina – menetelmiä, laskentaa ja laadukasta dataa.
 
-
-
-
 Proteiinin muotojen kirjo molekyylidynamiikkasimulaatioilla mallinnettuna. Lähde: Virtanen, Kiirikki, Mikula, Iwaï & Ollila: Heterogeneous
 dynamics in partially disordered proteins Phys. Chem. Chem. Phys. (2020)
+Hämähäkinseitti on yksi luonnon vahvim-
 
-Hämähäkinseitti on yksi luonnon vahvim-           hahmottaa tällaisia laskostumattomia pro-
-mista materiaaleista: painoonsa nähden se         teiineja”, kertoo tutkimuskeskus VTT:n joh-
-on viisi kertaa terästä vahvempaa. Millimet-      tava tutkija Samuli Ollila.
-rin paksuinen säie niin sanotuista silkkipro-       ”Ja ilman sitä emme oikein ymmärrä, mi-
-teiineista koostuvaa seittiä kantaisi aikuisen    ten ne toimivat ja ovat vuorovaikutuksessa
-miehen painon.                                    muiden molekyylien kanssa.”
-  Näin vahvalle aineelle olisi käyttöä. Vali-
-tettavasti hämähäkkien viljely seitin tuot-       AlphaFold ei ratkaise kaikkea
-tamiseksi ei ole mahdollista: suurissa viljel-    Proteiinien laskostuminen eli se, millaiseen
-missä hämähäkit syövät toisensa.                  muotoon proteiini taittuu, oli pitkään on-
-  Niinpä silkkiproteiinia on pyritty tuotta-      gelma. Vaikka proteiinin aminohappokoos-
-maan soluviljelmissä. Tuotanto on kuitenkin       tumus olisi tunnettu, sen muodon selvittä-
-toistaiseksi pientä ja kallista.                  miseen tarvittiin röntgenkristallografian
-  Yksi haasteista liittyy silkkiproteiinin        kaltaisia hitaita ja työläitä menetelmiä.
-muotoon: hämähäkin elimistössä syntyväl-            Vuosien ajan tiedeyhteisö järjesti kilpai-
-lä proteiinilla ei ole kiinteää muotoa, vaan se   luja, joissa tutkimusryhmät yrittivät kilpaa
-on jatkuvassa liikkeessä, hieman kuin vedes-      laskea proteiinien muotoja aminohappojen
-sä ajelehtiva kimppu langanpätkiä.                perusteella.                                    VTT:n johtava tutkija Samuli Ollila kehittää
-  ”Meillä ei ole olemassa toimivaa tapaa            Kaikki muuttui kuitenkin vuonna 2020,         menetelmiä laskostumattomien proteiinien
-                                                                                                  rakenteiden ja toiminnan tutkimiseen.
-kun Googlen omistaman DeepMind-yh-                  Juuri tätä puuttuvaa pohjaa Ollila on          vaikea päätellä, millaisia muotoja liikkuva
-tiön AlphaFold 2 -tekoäly voitti kilpailun        rakentamassa: sekä menetelmiä että               proteiini käy läpi.
-ylivoimaisesti.                                   tietokantoja.                                      Liikettä taas voidaan havainnollistaa
-  ”Uusiin teknologioihin liittyy yleensä                                                           atomitason simulaatioilla. Mallintamalla
-hype, mutta AlphaFold osoittautui parem-          Fyysikko biologian sotkuisessa                   atomien liikettä saadaan todennäköisyys-
-maksi kuin kukaan uskalsi toivoa”, Ollila         maailmassa                                       jakauma, joka kuvaa proteiinin liikettä vä-
-sanoo.                                            Taustaltaan Ollila on laskennallinen fyysik-     hän kuin elokuva.
-  AlphaFoldin kehittäjät Demis Hassabis           ko. Miksi fyysikko on eksynyt proteiinien ja       ”Sitten vertaamme NMR-mittaustuloksia
-ja John Jumper palkittiin kemian Nobe-            biologian maailmaan?                             simulaatioon ja katsomme, miten hyvin ne
-lilla vuonna 2024 yhdessä David Bakerin             ”Nuorena olin kiinnostunut biologiasta         vastaavat toisiaan”, Ollila kertoo.
-kanssa.                                           ja lääketieteestä. Yliopistossa valitsin kui-      Aiemmassa tutkimuksessaan Helsin-
-  Ohjelmistolla on silti merkittävä rajoi-        tenkin fysiikan, koska pidin sen tavasta hah-    gin yliopistossa Ollila pyrki selvittämään
-tus: se pystyy ratkaisemaan vain sellaisten       mottaa maailmaa matematiikan ja numeroi-         gramnegatiivisen bakteerin kalvojen välis-
-proteiinien rakenteen, joilla on yksi vakaa       den kautta”, Ollila kertoo.                      sä sijaitsevan TonB-proteiinin muotoa. TonB
-muoto. Määritelmästä riippuen noin 50–              ”Lopulta palasin biologiaan, mutta fysii-      auttaa kuljettamaan rautaa bakteerin pin-
-70 prosenttia elimistömme proteiineista           kan työkaluilla. Minua kiinnostaa tuoda fy-      nalta sen sisuksiin, ja sen toiminnan estämi-
-on tällaisia, niin sanottuja laskostuneita        siikan ratkaisumalleja biologiaan.”              nen voisi halvaannuttaa bakteerin.
-proteiineja.                                        Laskostumattomia proteiineja Ollila lä-          ”Hideo Iwaïn ryhmä oli kehittänyt uuden-
-  Loput ovat silkkiproteiinin tavoin enem-        hestyy kahdesta suunnasta yhtä aikaa.            laisen tavan merkitä proteiini NMR-mit-
-män tai vähemmän laskostumattomia. Pro-             Yhtäältä on ydinmagneettiseen reso-            tauksia varten, joten saatoimme verrata
-teiinien lisäksi AlphaFoldin ulottumattomiin      nanssiin perustuva NMR-mittaus. Siinä            mittaustuloksia simulaatioon. Kaksi ensim-
-jäävät myös solukalvojen lipidit, HDL- ja         proteiininäyte asetetaan voimakkaaseen           mäistä malliamme pakkasivat proteiinin
-LDL-partikkelit, sokerit sekä osa RNA:sta         magneettiin, jonka magneettiseen signaa-         todellista tiiviimmäksi, mutta kolmas oli oi-
-ja DNA:sta.                                       liin ydinmagneettisesti resonoivat atomit        keassa suunnassa”, Ollila muistelee.
-                                                  vastaavat omilla signaaleillaan. Signaalien        ”Kun keksimme lisätä malliin suolaa, si-
-Menestyksen takana data ja                        vaihto antaa tarkkaa mutta vaikeasti tul-        mulaatio ja mittaukset osuivat kohdilleen.”
-selkeä tavoite                                    kittavaa tietoa proteiinista. Signaaleista on
+hahmottaa tällaisia laskostumattomia pro-
+
+mista materiaaleista: painoonsa nähden se
+
+teiineja”, kertoo tutkimuskeskus VTT:n joh-
+
+on viisi kertaa terästä vahvempaa. Millimet-
+
+tava tutkija Samuli Ollila.
+
+rin paksuinen säie niin sanotuista silkkipro-
+
+”Ja ilman sitä emme oikein ymmärrä, mi-
+
+teiineista koostuvaa seittiä kantaisi aikuisen
+
+ten ne toimivat ja ovat vuorovaikutuksessa
+
+miehen painon.
+
+muiden molekyylien kanssa.”
+
+Näin vahvalle aineelle olisi käyttöä. Valitettavasti hämähäkkien viljely seitin tuot-
+
+AlphaFold ei ratkaise kaikkea
+
+tamiseksi ei ole mahdollista: suurissa viljel-
+
+Proteiinien laskostuminen eli se, millaiseen
+
+missä hämähäkit syövät toisensa.
+
+muotoon proteiini taittuu, oli pitkään on-
+
+Niinpä silkkiproteiinia on pyritty tuotta-
+
+gelma. Vaikka proteiinin aminohappokoos-
+
+maan soluviljelmissä. Tuotanto on kuitenkin
+
+tumus olisi tunnettu, sen muodon selvittä-
+
+toistaiseksi pientä ja kallista.
+
+miseen tarvittiin röntgenkristallografian
+
+Yksi haasteista liittyy silkkiproteiinin
+
+kaltaisia hitaita ja työläitä menetelmiä.
+
+muotoon: hämähäkin elimistössä syntyväl-
+
+Vuosien ajan tiedeyhteisö järjesti kilpai-
+
+lä proteiinilla ei ole kiinteää muotoa, vaan se
+
+luja, joissa tutkimusryhmät yrittivät kilpaa
+
+on jatkuvassa liikkeessä, hieman kuin vedes-
+
+laskea proteiinien muotoja aminohappojen
+
+sä ajelehtiva kimppu langanpätkiä.
+
+perusteella.
+
+”Meillä ei ole olemassa toimivaa tapaa
+
+Kaikki muuttui kuitenkin vuonna 2020,
+
+VTT:n johtava tutkija Samuli Ollila kehittää
+menetelmiä laskostumattomien proteiinien
+rakenteiden ja toiminnan tutkimiseen.
+
+kun Googlen omistaman DeepMind-yh-
+
+Juuri tätä puuttuvaa pohjaa Ollila on
+
+tiön AlphaFold 2 -tekoäly voitti kilpailun
+
+rakentamassa: sekä menetelmiä että
+
+ylivoimaisesti.
+
+tietokantoja.
+
+”Uusiin teknologioihin liittyy yleensä
+maksi kuin kukaan uskalsi toivoa”, Ollila
+
+Fyysikko biologian sotkuisessa
+maailmassa
+
+sanoo.
+
+Taustaltaan Ollila on laskennallinen fyysik-
+
+hype, mutta AlphaFold osoittautui parem-
+
+AlphaFoldin kehittäjät Demis Hassabis
+ja John Jumper palkittiin kemian Nobelilla vuonna 2024 yhdessä David Bakerin
+kanssa.
+
+ko. Miksi fyysikko on eksynyt proteiinien ja
+biologian maailmaan?
+”Nuorena olin kiinnostunut biologiasta
+
+vaikea päätellä, millaisia muotoja liikkuva
+proteiini käy läpi.
+Liikettä taas voidaan havainnollistaa
+atomitason simulaatioilla. Mallintamalla
+atomien liikettä saadaan todennäköisyysjakauma, joka kuvaa proteiinin liikettä vähän kuin elokuva.
+”Sitten vertaamme NMR-mittaustuloksia
+simulaatioon ja katsomme, miten hyvin ne
+vastaavat toisiaan”, Ollila kertoo.
+
+ja lääketieteestä. Yliopistossa valitsin kui-
+
+Aiemmassa tutkimuksessaan Helsin-
+
+Ohjelmistolla on silti merkittävä rajoi-
+
+tenkin fysiikan, koska pidin sen tavasta hah-
+
+gin yliopistossa Ollila pyrki selvittämään
+
+tus: se pystyy ratkaisemaan vain sellaisten
+
+mottaa maailmaa matematiikan ja numeroi-
+
+gramnegatiivisen bakteerin kalvojen välis-
+
+proteiinien rakenteen, joilla on yksi vakaa
+
+den kautta”, Ollila kertoo.
+
+sä sijaitsevan TonB-proteiinin muotoa. TonB
+
+muoto. Määritelmästä riippuen noin 50–
+
+”Lopulta palasin biologiaan, mutta fysii-
+
+auttaa kuljettamaan rautaa bakteerin pin-
+
+70 prosenttia elimistömme proteiineista
+
+kan työkaluilla. Minua kiinnostaa tuoda fy-
+
+nalta sen sisuksiin, ja sen toiminnan estämi-
+
+on tällaisia, niin sanottuja laskostuneita
+
+siikan ratkaisumalleja biologiaan.”
+
+nen voisi halvaannuttaa bakteerin.
+
+proteiineja.
+Loput ovat silkkiproteiinin tavoin enem-
+
+Laskostumattomia proteiineja Ollila lähestyy kahdesta suunnasta yhtä aikaa.
+
+”Hideo Iwaïn ryhmä oli kehittänyt uudenlaisen tavan merkitä proteiini NMR-mit-
+
+män tai vähemmän laskostumattomia. Pro-
+
+Yhtäältä on ydinmagneettiseen reso-
+
+tauksia varten, joten saatoimme verrata
+
+teiinien lisäksi AlphaFoldin ulottumattomiin
+
+nanssiin perustuva NMR-mittaus. Siinä
+
+mittaustuloksia simulaatioon. Kaksi ensim-
+
+jäävät myös solukalvojen lipidit, HDL- ja
+
+proteiininäyte asetetaan voimakkaaseen
+
+mäistä malliamme pakkasivat proteiinin
+
+LDL-partikkelit, sokerit sekä osa RNA:sta
+
+magneettiin, jonka magneettiseen signaa-
+
+todellista tiiviimmäksi, mutta kolmas oli oi-
+
+ja DNA:sta.
+
+liin ydinmagneettisesti resonoivat atomit
+
+keassa suunnassa”, Ollila muistelee.
+
+Menestyksen takana data ja
+selkeä tavoite
+
+vastaavat omilla signaaleillaan. Signaalien
+
+”Kun keksimme lisätä malliin suolaa, si-
+
+vaihto antaa tarkkaa mutta vaikeasti tul-
+
+mulaatio ja mittaukset osuivat kohdilleen.”
+
+kittavaa tietoa proteiinista. Signaaleista on
+
 AlphaFoldin menestys ei tullut tyhjästä,
-vaan sen takana oli kaksi asiaa. Ensimmäi-
-nen niistä oli data: tiedeyhteisö oli vuo-
-sikymmenten ajan kerännyt kokeellisesti
-ratkaistuja proteiinirakenteita PDB-tieto-
-kantaan, joka kuuluu nykyään ELIXIR-ver-
-koston ydintietovarantoihin. Juuri niistä
+vaan sen takana oli kaksi asiaa. Ensimmäinen niistä oli data: tiedeyhteisö oli vuosikymmenten ajan kerännyt kokeellisesti
+ratkaistuja proteiinirakenteita PDB-tietokantaan, joka kuuluu nykyään ELIXIR-verkoston ydintietovarantoihin. Juuri niistä
 tekoäly oppi.
-  Toinen oli tarkasti määritelty ongelma.
-Kilpailuissa oli sovittu yksiselitteisesti, mi-
-ten ratkaisujen laatu mitataan, joten kaikki
+Toinen oli tarkasti määritelty ongelma.
+Kilpailuissa oli sovittu yksiselitteisesti, miten ratkaisujen laatu mitataan, joten kaikki
 näkivät heti, että AlphaFold todella toimii.
-  ”Laskostumattomilta proteiineilta ja li-
-pideiltä puuttuvat molemmat. Niille ei ole
+”Laskostumattomilta proteiineilta ja lipideiltä puuttuvat molemmat. Niille ei ole
 PDB:tä vastaavaa tietopankkia, eikä ole
-edes yksimielisyyttä siitä, millainen tark-
-kuus riittää laskostumattoman proteiinin
-ratkaisemiseen”, Ollila sanoo.                    NMR-spektrien analysointi antaa tietoa proteiinien rakenteesta ja liikkeestä.
-    LUMIlla viikko, läppärillä                                Blogikirjoituksesta sadan                                Katse AlphaFoldin ulkopuolelle
-    kahdeksan vuotta                                          tutkijan yhteisöksi
-                                                                                                                       AlphaFoldin jälkeen Ollila näkee alansa ole-
-    Simulaatiot vaativat runsaasti laskentate-                AlphaFoldin esimerkki osoittaa, ettei las-               van käännekohdassa.
-    hoa. Yksi simulaatio Tieteen tietotekniikan               kentateho yksin riitä. Tarvitaan myös dataa                ”Nyt kun laskostuneet proteiinit on pit-
-    keskus CSC:n isännöimällä yhteiseurooppa-                 ja yhteisiä laatukriteerejä.                             kälti ratkaistu, meidän kaltaistemme tutki-
-    laisella LUMI-supertietokoneella vie noin                   Laskostuneille proteiineille on jo ole-                joiden pitää kääntää katse kaikkeen siihen,
-    570 noodituntia. Jos käyttöön saa neljä                   massa useita hyviä tietokantoja. Lipidi-                 mikä jää AlphaFoldin ja vastaavien työkalu-
-    noodia, aikaa kuluu noin viikko.                          en kohdalla tilanne oli kuitenkin pitkään                jen ulkopuolelle.”
-      ”Jos vastaavan simulaation yrittäisi tehdä              sekavampi.                                                 Ratkaisutapojen kehittäminen kuulostaa
-    vaikka huippuläppärillä, aikaa menisi neljä ja              Ollila perusti vuonna 2013 yhdessä                     maallikon korvaan perustutkimukselta.
-    puoli kuukautta”, Ollila kertoo.                          Markus Miettisen kanssa avoimen NMRli-                     VTT:llä työssä on kuitenkin aina selkeä,
-      Ollilan käyttämä QEBSS-protokolla voi                   pids-tutkimushankkeen. Blogikirjoituksesta               käytännönläheinen ote.
-    vaatia jopa 25 simulaatiota yhden proteii-                lähteneestä hankkeesta on kolmessatoista                   ”Esimerkiksi tämänhetkisessä tutkimuk-
-    nin rakenteen laskemiseen. LUMIlla se on-                 vuodessa kasvanut noin sadan tutkijan yh-                sessani keskitymme juuri hämähäkinseitin
-    nistuu parhaimmillaan viikossa. Läppärillä                teisö, jonka tietokanta kulkee nykyään ni-               ongelmaan. Vaikka silkkiproteiinia voidaan
-    siihen kuluisi hänen arvionsa mukaan noin                 mellä FAIRMD Lipids.                                     jo tuottaa soluviljelmissä, tuotanto on kal-
-    kahdeksan vuotta.                                           ”Kyseessä ei ole ainoa simulaatioiden                  lista ja rajallista, ja proteiinin parempi ym-
-      ”Olemme hakeneet Extreme Access -re-                    tietokanta, mutta etunamme on laadunar-                  märtäminen voisi mahdollistaa sen skaalaa-
-    sursseja, joilla voisimme ajaa jopa 50 pro-               viointi”, Ollila kertoo. ”Muut tietokannat               misen teollisuuden tarpeisiin”, Ollila kertoo.
-    teiinin simulaatiot”, Ollila kertoo.                      voivat olla parempia tietokantoina, mutta
-      Resurssien saaminen ei kuitenkaan ole                   laatuluokittelua ne eivät tee.”
-    itsestäänselvyys.                                           ”Toivoisimme tietysti, että tietokantam-
-      ”Tekoälybuumi on kasvattanut laskenta-                  me käytännöt leviäisivät laajemmallekin.
-    resurssien tarvetta valtavasti, ja kilpailu re-           FAIRMD Lipids on saanut ehdollisen hy-
-    sursseista on kasvanut”, Ollila kertoo.                   väksynnän Norjan ELIXIR-keskuksen kan-
-                                                              salliseksi palveluksi.”
+edes yksimielisyyttä siitä, millainen tarkkuus riittää laskostumattoman proteiinin
+ratkaisemiseen”, Ollila sanoo.
 
+NMR-spektrien analysointi antaa tietoa proteiinien rakenteesta ja liikkeestä.
 
+LUMIlla viikko, läppärillä
+kahdeksan vuotta
 
+Blogikirjoituksesta sadan
+tutkijan yhteisöksi
 
-                                                                                                                                                     Teksti: Juha Merimaa
-                                                                                                                                     Kuvat: Juha Merimaa ja Samuli Ollilan
-                                                                                                                                                           tutkimusryhmä.
-                                                                                                                                                       9. joulukuuta 2026
+Katse AlphaFoldin ulkopuolelle
 
-                                                                                LISÄTIETOJA
+Simulaatiot vaativat runsaasti laskentate-
 
-    FAIRMD Lipids                                             CSC – Tieteen tietotekniikan keskus Oy                   ELIXIR
-    on avoin lipidisimulaatioiden tietokanta, joka sisältää   on valtion omistama, opetus- ja kulttuuriministeriön     on hajautettu eurooppalainen bioalan tutkimusta
-    myös simulaatioiden laadunarvioinnin.                     hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC     palveleva infrastruktuuri. Se yhdistää 23 maan ja
-                                                              ylläpitää ja kehittää keskitettyä tietotekniikkainfra-   Euroopan molekyylibiologian laboratorion EMBL:n
-    lipids.fairmd.org                                         struktuuria.                                             dataresursseja, ohjelmistotyökaluja, koulutusta, pilvi-
-                                                                                                                       palveluita ja suurteholaskentaresursseja. Sen Suomen
-                                                              csc.fi                                                   keskus on CSC – Tieteen tietotekniikan keskus Oy.
-                                                              research.csc.fi/cloud-computing
-                                                                                                                       elixir-finland.org
-                                                                                                                       elixir-europe.org
+AlphaFoldin esimerkki osoittaa, ettei las-
 
+van käännekohdassa.
 
+hoa. Yksi simulaatio Tieteen tietotekniikan
 
+kentateho yksin riitä. Tarvitaan myös dataa
 
-SUOMEN ELIXIR                                                                        ELIXIR PÄÄMAJA
-Puh. +358 9 457 28 21 | email: servicedesk@csc.fi                                    EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland                              www.elixir-europe.org
+keskus CSC:n isännöimällä yhteiseurooppa-
+
+ja yhteisiä laatukriteerejä.
+
+AlphaFoldin jälkeen Ollila näkee alansa ole”Nyt kun laskostuneet proteiinit on pitkälti ratkaistu, meidän kaltaistemme tutki-
+
+laisella LUMI-supertietokoneella vie noin
+
+Laskostuneille proteiineille on jo ole-
+
+joiden pitää kääntää katse kaikkeen siihen,
+
+570 noodituntia. Jos käyttöön saa neljä
+
+massa useita hyviä tietokantoja. Lipidi-
+
+mikä jää AlphaFoldin ja vastaavien työkalu-
+
+noodia, aikaa kuluu noin viikko.
+
+en kohdalla tilanne oli kuitenkin pitkään
+
+jen ulkopuolelle.”
+
+”Jos vastaavan simulaation yrittäisi tehdä
+vaikka huippuläppärillä, aikaa menisi neljä ja
+puoli kuukautta”, Ollila kertoo.
+
+sekavampi.
+
+Ratkaisutapojen kehittäminen kuulostaa
+
+Ollila perusti vuonna 2013 yhdessä
+Markus Miettisen kanssa avoimen NMRli-
+
+maallikon korvaan perustutkimukselta.
+VTT:llä työssä on kuitenkin aina selkeä,
+
+Ollilan käyttämä QEBSS-protokolla voi
+
+pids-tutkimushankkeen. Blogikirjoituksesta
+
+vaatia jopa 25 simulaatiota yhden proteii-
+
+lähteneestä hankkeesta on kolmessatoista
+
+”Esimerkiksi tämänhetkisessä tutkimuk-
+
+nin rakenteen laskemiseen. LUMIlla se on-
+
+vuodessa kasvanut noin sadan tutkijan yh-
+
+sessani keskitymme juuri hämähäkinseitin
+
+nistuu parhaimmillaan viikossa. Läppärillä
+
+teisö, jonka tietokanta kulkee nykyään ni-
+
+ongelmaan. Vaikka silkkiproteiinia voidaan
+
+siihen kuluisi hänen arvionsa mukaan noin
+
+mellä FAIRMD Lipids.
+
+jo tuottaa soluviljelmissä, tuotanto on kal-
+
+kahdeksan vuotta.
+
+käytännönläheinen ote.
+
+”Kyseessä ei ole ainoa simulaatioiden
+
+lista ja rajallista, ja proteiinin parempi ym-
+
+”Olemme hakeneet Extreme Access -re-
+
+tietokanta, mutta etunamme on laadunar-
+
+märtäminen voisi mahdollistaa sen skaalaa-
+
+sursseja, joilla voisimme ajaa jopa 50 pro-
+
+viointi”, Ollila kertoo. ”Muut tietokannat
+
+misen teollisuuden tarpeisiin”, Ollila kertoo.
+
+teiinin simulaatiot”, Ollila kertoo.
+
+voivat olla parempia tietokantoina, mutta
+
+Resurssien saaminen ei kuitenkaan ole
+itsestäänselvyys.
+
+laatuluokittelua ne eivät tee.”
+”Toivoisimme tietysti, että tietokantam-
+
+”Tekoälybuumi on kasvattanut laskenta-
+
+me käytännöt leviäisivät laajemmallekin.
+
+resurssien tarvetta valtavasti, ja kilpailu re-
+
+FAIRMD Lipids on saanut ehdollisen hy-
+
+sursseista on kasvanut”, Ollila kertoo.
+
+väksynnän Norjan ELIXIR-keskuksen kansalliseksi palveluksi.”
+
+Teksti: Juha Merimaa
+Kuvat: Juha Merimaa ja Samuli Ollilan
+tutkimusryhmä.
+9. joulukuuta 2026
+
+LISÄTIETOJA
+FAIRMD Lipids
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on avoin lipidisimulaatioiden tietokanta, joka sisältää
+myös simulaatioiden laadunarvioinnin.
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC
+ylläpitää ja kehittää keskitettyä tietotekniikkainfrastruktuuria.
+
+on hajautettu eurooppalainen bioalan tutkimusta
+palveleva infrastruktuuri. Se yhdistää 23 maan ja
+Euroopan molekyylibiologian laboratorion EMBL:n
+dataresursseja, ohjelmistotyökaluja, koulutusta, pilvipalveluita ja suurteholaskentaresursseja. Sen Suomen
+keskus on CSC – Tieteen tietotekniikan keskus Oy.
+
+lipids.fairmd.org
+
+csc.fi
+research.csc.fi/cloud-computing
+
+elixir-finland.org
+elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 28 21 | email: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 
 
 Spider Silk That Never Stands Still: How Supercomputing
@@ -141,133 +405,415 @@ The AlphaFold artificial intelligence system revolutionised protein research, bu
 beyond its reach: instead of adopting a single structure, they are constantly in motion. VTT’s Samuli Ollila is
 developing what AlphaFold already had at its disposal: methods, computing resources and high-quality data.
 
-
-
-
 Conformational ensemble of the protein resolved with atomistic simulations. Source: Virtanen, Kiirikki, Mikula, Iwaï & Ollila: Heterogeneous
 dynamics in partially disordered proteins Phys. Chem. Chem. Phys. (2020)
+Spider silk is one of the strongest mate-
 
-Spider silk is one of the strongest mate-            “We currently lack an effective way to un-
-rials in nature: relative to its weight, it is     derstand and characterise proteins of this
-five times stronger than steel. A one-milli-       kind,” says Samuli Ollila, Principal Scientist
-metre-thick strand of spider silk, made of         at VTT Technical Research Centre of Finland.
-so-called silk proteins, could support the           “And without one, we do not really under-
-weight of an adult human.                          stand how they function and interact with
-  There would be many uses for a material          other molecules.”
+“We currently lack an effective way to un-
+
+rials in nature: relative to its weight, it is
+
+derstand and characterise proteins of this
+
+five times stronger than steel. A one-milli-
+
+kind,” says Samuli Ollila, Principal Scientist
+
+metre-thick strand of spider silk, made of
+
+at VTT Technical Research Centre of Finland.
+
+so-called silk proteins, could support the
+weight of an adult human.
+There would be many uses for a material
 this strong. Unfortunately, rearing spiders to
-produce silk is not feasible: in large colonies,   AlphaFold does not solve
-the spiders eat one another.                       everything
-  Researchers have therefore sought to             Protein folding, meaning the structure into
-produce silk protein in cell cultures. So far,     which a protein folds, long posed a problem.
-however, production has remained limited           Even if the amino acid composition of a pro-
-and expensive.                                     tein was known, determining its structure
-  One of the challenges relates to the form        required slow and laborious methods such
-of the silk protein. Inside the spider’s body,     as X-ray crystallography.
-the protein does not have a fixed structure          For years, the scientific community organ-     Samuli Ollila, Principal Scientist at VTT
-                                                                                                    Technical Research Centre of Finland, develops
-but is in constant motion, rather like a bundle    ised competitions in which research groups       methods for studying the structures and
-of pieces of thread drifting in water.             raced to calculate protein structures on the     functions of intrinsically disordered proteins.
-basis of their amino acid sequences.                This is precisely the missing foundation        signals which conformations the moving
-  Everything changed in 2020, however,            that Ollila is building: both methods and         protein passes through.
-when AlphaFold 2, an artificial intelligence      databases.                                          The movement, in turn, can be modelled
-system developed by the Google-owned                                                                using atomistic simulations. Modelling the
-company DeepMind, won the competition             A physicist in the messy world of                 movement of the atoms produces a probabil-
-by an overwhelming margin.                        biology                                           ity distribution that represents the protein’s
-  “New technologies are usually surrounded        Ollila’s background is in computational           motion rather like a film.
-by hype, but AlphaFold proved to be better        physics. How did a physicist end up in the          “We then compare the NMR measure-
-than anyone had dared to hope,” Ollila says.      world of proteins and biology?                    ment results with the simulation and see how
-  The AlphaFold developers Demis Hassabis           “When I was young, I was interested in bi-      closely they correspond,” Ollila says.
-and John Jumper were awarded the 2024             ology and medicine. At university, however,         In his earlier research at the University
-Nobel Prize in Chemistry together with            I chose physics because I liked the way it de-    of Helsinki, Ollila sought to determine the
-David Baker.                                      scribes the world through mathematics and         structure of the TonB protein, which is locat-
-  However, the software still has a signif-       numbers,” Ollila says.                            ed between the membranes of a Gram-neg-
-icant limitation: it can only determine the         “Eventually, I returned to biology, but with    ative bacterium. TonB helps transport iron
-structures of proteins that have a single sta-    the tools of physics. I am interested in bring-   from the surface of the bacterium into its
-ble form. Depending on the definition used,       ing the problem-solving methods of physics        interior, and preventing it from functioning
-approximately 50 to 70 per cent of the pro-       into biology.”                                    could incapacitate the bacterium.
-teins in our bodies are of this kind, known as      Ollila approaches intrinsically disordered        “Hideo Iwai’s group had developed a new
-structured proteins.                              proteins from two directions simultaneously.      way of labelling the protein for NMR meas-
-  Like silk proteins, the rest are more or less     One approach involves NMR measure-              urements, which allowed us to compare the
-intrinsically disordered. In addition to pro-     ments based on nuclear magnetic reso-             measurement results with the simulation.
-teins, cell-membrane lipids, HDL and LDL          nance. A protein sample is placed inside a        Our first two models packed the protein
-particles, sugars, and some RNA and DNA           powerful magnet, and atoms that undergo           more tightly than it is in reality, but the third
-also remain beyond AlphaFold’s reach.             nuclear magnetic resonance respond to its         was closer to reality,” Ollila recalls.
-                                                  magnetic signal with signals of their own.          “When we realised that we should add salt
-Data and a clear objective                        The exchange of signals provides detailed         to the model, the simulation and the meas-
-behind the success                                but difficult-to-interpret information about      urements aligned.”
-AlphaFold’s success did not come out of no-       the protein. It is difficult to infer from the
+produce silk is not feasible: in large colonies,
+the spiders eat one another.
+
+“And without one, we do not really understand how they function and interact with
+other molecules.”
+
+AlphaFold does not solve
+everything
+
+Researchers have therefore sought to
+
+Protein folding, meaning the structure into
+
+produce silk protein in cell cultures. So far,
+
+which a protein folds, long posed a problem.
+
+however, production has remained limited
+
+Even if the amino acid composition of a pro-
+
+and expensive.
+
+tein was known, determining its structure
+
+One of the challenges relates to the form
+of the silk protein. Inside the spider’s body,
+
+required slow and laborious methods such
+as X-ray crystallography.
+
+the protein does not have a fixed structure
+
+For years, the scientific community organ-
+
+but is in constant motion, rather like a bundle
+
+ised competitions in which research groups
+
+of pieces of thread drifting in water.
+
+raced to calculate protein structures on the
+
+Samuli Ollila, Principal Scientist at VTT
+Technical Research Centre of Finland, develops
+methods for studying the structures and
+functions of intrinsically disordered proteins.
+
+basis of their amino acid sequences.
+Everything changed in 2020, however,
+when AlphaFold 2, an artificial intelligence
+system developed by the Google-owned
+company DeepMind, won the competition
+by an overwhelming margin.
+
+This is precisely the missing foundation
+that Ollila is building: both methods and
+databases.
+
+A physicist in the messy world of
+biology
+
+“New technologies are usually surrounded
+
+Ollila’s background is in computational
+
+by hype, but AlphaFold proved to be better
+
+physics. How did a physicist end up in the
+
+than anyone had dared to hope,” Ollila says.
+
+world of proteins and biology?
+
+signals which conformations the moving
+protein passes through.
+The movement, in turn, can be modelled
+using atomistic simulations. Modelling the
+movement of the atoms produces a probability distribution that represents the protein’s
+motion rather like a film.
+“We then compare the NMR measurement results with the simulation and see how
+
+The AlphaFold developers Demis Hassabis
+
+“When I was young, I was interested in bi-
+
+and John Jumper were awarded the 2024
+
+ology and medicine. At university, however,
+
+In his earlier research at the University
+
+Nobel Prize in Chemistry together with
+
+I chose physics because I liked the way it de-
+
+of Helsinki, Ollila sought to determine the
+
+David Baker.
+
+scribes the world through mathematics and
+
+structure of the TonB protein, which is locat-
+
+numbers,” Ollila says.
+
+ed between the membranes of a Gram-neg-
+
+However, the software still has a signif-
+
+closely they correspond,” Ollila says.
+
+icant limitation: it can only determine the
+
+“Eventually, I returned to biology, but with
+
+ative bacterium. TonB helps transport iron
+
+structures of proteins that have a single sta-
+
+the tools of physics. I am interested in bring-
+
+from the surface of the bacterium into its
+
+ble form. Depending on the definition used,
+
+ing the problem-solving methods of physics
+
+interior, and preventing it from functioning
+
+approximately 50 to 70 per cent of the pro-
+
+into biology.”
+
+could incapacitate the bacterium.
+
+teins in our bodies are of this kind, known as
+structured proteins.
+
+Ollila approaches intrinsically disordered
+
+“Hideo Iwai’s group had developed a new
+
+proteins from two directions simultaneously.
+
+way of labelling the protein for NMR meas-
+
+Like silk proteins, the rest are more or less
+
+One approach involves NMR measure-
+
+urements, which allowed us to compare the
+
+intrinsically disordered. In addition to pro-
+
+ments based on nuclear magnetic reso-
+
+measurement results with the simulation.
+
+teins, cell-membrane lipids, HDL and LDL
+
+nance. A protein sample is placed inside a
+
+Our first two models packed the protein
+
+particles, sugars, and some RNA and DNA
+
+powerful magnet, and atoms that undergo
+
+more tightly than it is in reality, but the third
+
+also remain beyond AlphaFold’s reach.
+
+nuclear magnetic resonance respond to its
+
+was closer to reality,” Ollila recalls.
+
+Data and a clear objective
+behind the success
+AlphaFold’s success did not come out of no-
+
+magnetic signal with signals of their own.
+
+“When we realised that we should add salt
+
+The exchange of signals provides detailed
+
+to the model, the simulation and the meas-
+
+but difficult-to-interpret information about
+
+urements aligned.”
+
+the protein. It is difficult to infer from the
+
 where. It was founded on two things. The
-first was data: over several decades, the sci-
-entific community had collected experimen-
-tally determined protein structures in the
+first was data: over several decades, the scientific community had collected experimentally determined protein structures in the
 PDB database, which is now one of ELIXIR’s
 Core Data Resources. This was the data on
 which the AI system was trained.
-  The second was a precisely defined prob-
-lem. The competitions had established an un-
-ambiguous way of measuring the quality of
+The second was a precisely defined problem. The competitions had established an unambiguous way of measuring the quality of
 the solutions, so everyone could immediately
 see that AlphaFold really worked.
-  “Intrinsically disordered proteins and li-
-pids lack both. There is no equivalent of the
-PDB for them, and there is not even a con-
-sensus on the level of accuracy required to
-characterise an intrinsically disordered pro-
-tein,” Ollila says.                               Analysis of NMR spectra provides information about protein structure and dynamics.
-    One week on LUMI, eight years                               computing resources, and competition for              ly. FAIRMD Lipids has received condition-
-    on a laptop                                                 those resources has intensified,” Ollila says.        al approval as a national service of ELIXIR
-    Simulations require substantial computing                     From a blog post to a community of one              Norway.”
-    power. One simulation on LUMI, the Euro-                    hundred researchers
-    HPC supercomputer operated by CSC – IT                        AlphaFold’s example shows that comput-              Looking beyond AlphaFold
-    Center for Science and the LUMI consor-                     ing power alone is not enough. Data and               In the wake of AlphaFold, Ollila believes his
-    tium, requires approximately 570 node-                      shared quality criteria are also needed.              field is at a turning point.
-    hours. If four nodes are available, it takes                  Several good databases already exist for              “Now that folded proteins have large-
-    about a week.                                               folded proteins. For lipids, however, the sit-        ly been solved, researchers like us need to
-      “If you tried to run an equivalent simula-                uation was much less organised for a long             turn our attention to everything that re-
-    tion on even a high-end laptop, it would take               time.                                                 mains beyond the reach of AlphaFold and
-    four and a half months,” Ollila says.                         In 2013, Ollila and Markus Miettinen es-            similar tools.”
-      The QEBSS protocol used by Ollila may re-                 tablished the open NMRlipids research pro-              Developing methods for finding solutions
-    quire as many as 25 simulations to calculate                ject. What began as a blog post has grown             may sound like basic research to a layperson.
-    the structure of a single protein. On LUMI,                 over thirteen years into a community of               At VTT, however, the work always has a clear
-    this can be completed in as little as a week.               approximately one hundred researchers,                practical focus.
-    On a laptop, Ollila estimates that it would                 whose database is now known as FAIRMD                   “For example, my current research focuses
-    take approximately eight years.                             Lipids.                                               specifically on the problem of spider silk. Al-
-      “We have applied for Extreme Access re-                     “It is not the only database of simulations,        though silk protein can already be produced
-    sources that would allow us to run simula-                  but our advantage lies in quality assessment,”        in cell cultures, production is expensive and
-    tions of as many as 50 proteins,” Ollila says.              Ollila says. “Other databases may be better           limited. A better understanding of the pro-
-      However, obtaining the resources is not a                 as databases, but they do not provide quality         tein could make it possible to scale up pro-
-    given.                                                      classifications.”                                     duction to meet the needs of industry,” Ollila
-      “The artificial intelligence boom has driv-                 “Naturally, we hope that the practices used         says.
-    en an enormous increase in the demand for                   in our database will be adopted more wide-
+“Intrinsically disordered proteins and lipids lack both. There is no equivalent of the
+PDB for them, and there is not even a consensus on the level of accuracy required to
+characterise an intrinsically disordered protein,” Ollila says.
 
+Analysis of NMR spectra provides information about protein structure and dynamics.
 
+One week on LUMI, eight years
+on a laptop
+Simulations require substantial computing
+power. One simulation on LUMI, the Euro-
 
+computing resources, and competition for
 
-                                                                                                                                                     Text: Juha Merimaa
-                                                                                                                                 Photos: Juha Merimaa and Samuli Ollila’s
-                                                                                                                                                         research group.
-                                                                                                                                                      9 December 2026
+ly. FAIRMD Lipids has received condition-
 
-                                                                           MORE INFORMATION
+those resources has intensified,” Ollila says.
 
-    FAIRMD Lipids                                               CSC – IT Center for Science Ltd                       ELIXIR
-    is an open database of lipid simulations that also inclu-   is a non-profit limited company owned by the state    is a distributed European infrastructure serving life
-    des quality assessments of the simulations.                 and administered by the Ministry of Education and     science research. It offers, in a combined way, data
-                                                                Culture. CSC maintains and develops the state-owned   resources, software tools, training, cloud services
-    lipids.fairmd.org                                           centralised information technology infrastructure.    and high-performance computing resources from
-                                                                                                                      23 countries and the European Molecular Biology
-                                                                csc.fi                                                Laboratory EMBL. Its Finnish node is CSC – IT Center
-                                                                research.csc.fi/cloud-computing                       for Science Ltd.
+al approval as a national service of ELIXIR
 
-                                                                                                                      elixir-finland.org
-                                                                                                                      elixir-europe.org
+From a blog post to a community of one
+hundred researchers
 
+Norway.”
 
+Looking beyond AlphaFold
 
+HPC supercomputer operated by CSC – IT
 
-ELIXIR FINLAND                                                                        ELIXIR HEAD OFFICE
-Tel. +358 9 457 28 21 | email: servicedesk@csc.fi                                     EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland                               www.elixir-europe.org
+AlphaFold’s example shows that comput-
+
+Center for Science and the LUMI consor-
+
+ing power alone is not enough. Data and
+
+In the wake of AlphaFold, Ollila believes his
+
+tium, requires approximately 570 node-
+
+shared quality criteria are also needed.
+
+field is at a turning point.
+
+hours. If four nodes are available, it takes
+about a week.
+“If you tried to run an equivalent simulation on even a high-end laptop, it would take
+four and a half months,” Ollila says.
+
+Several good databases already exist for
+
+“Now that folded proteins have large-
+
+folded proteins. For lipids, however, the sit-
+
+ly been solved, researchers like us need to
+
+uation was much less organised for a long
+
+turn our attention to everything that re-
+
+time.
+
+mains beyond the reach of AlphaFold and
+
+In 2013, Ollila and Markus Miettinen es-
+
+similar tools.”
+
+The QEBSS protocol used by Ollila may re-
+
+tablished the open NMRlipids research pro-
+
+Developing methods for finding solutions
+
+quire as many as 25 simulations to calculate
+
+ject. What began as a blog post has grown
+
+may sound like basic research to a layperson.
+
+the structure of a single protein. On LUMI,
+
+over thirteen years into a community of
+
+At VTT, however, the work always has a clear
+
+this can be completed in as little as a week.
+
+approximately one hundred researchers,
+
+practical focus.
+
+On a laptop, Ollila estimates that it would
+
+whose database is now known as FAIRMD
+
+take approximately eight years.
+
+Lipids.
+
+“For example, my current research focuses
+specifically on the problem of spider silk. Al-
+
+“We have applied for Extreme Access re-
+
+“It is not the only database of simulations,
+
+though silk protein can already be produced
+
+sources that would allow us to run simula-
+
+but our advantage lies in quality assessment,”
+
+in cell cultures, production is expensive and
+
+tions of as many as 50 proteins,” Ollila says.
+
+Ollila says. “Other databases may be better
+
+limited. A better understanding of the pro-
+
+However, obtaining the resources is not a
+
+as databases, but they do not provide quality
+
+tein could make it possible to scale up pro-
+
+classifications.”
+
+duction to meet the needs of industry,” Ollila
+
+given.
+“The artificial intelligence boom has driv-
+
+“Naturally, we hope that the practices used
+
+en an enormous increase in the demand for
+
+in our database will be adopted more wide-
+
+says.
+
+Text: Juha Merimaa
+Photos: Juha Merimaa and Samuli Ollila’s
+research group.
+9 December 2026
+
+MORE INFORMATION
+FAIRMD Lipids
+
+CSC – IT Center for Science Ltd
+
+ELIXIR
+
+is an open database of lipid simulations that also includes quality assessments of the simulations.
+
+is a non-profit limited company owned by the state
+and administered by the Ministry of Education and
+Culture. CSC maintains and develops the state-owned
+centralised information technology infrastructure.
+
+is a distributed European infrastructure serving life
+science research. It offers, in a combined way, data
+resources, software tools, training, cloud services
+and high-performance computing resources from
+23 countries and the European Molecular Biology
+Laboratory EMBL. Its Finnish node is CSC – IT Center
+for Science Ltd.
+
+lipids.fairmd.org
+
+csc.fi
+research.csc.fi/cloud-computing
+
+elixir-finland.org
+elixir-europe.org
+
+ELIXIR FINLAND
+Tel. +358 9 457 28 21 | email: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 

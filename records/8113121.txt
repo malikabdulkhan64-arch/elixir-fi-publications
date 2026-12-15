@@ -1,0 +1,475 @@
+Quick DNA analysis of patient samples
+with artificial intelligence
+The human genome contains millions of genetic variants that make each individual unique. Some
+variants affect eye colour or blood type and others affect hereditary diseases. The DNA sequence
+may also include a pathogenic sequence variant that causes various disruptions in the function of
+the gene. The disruptions manifest themselves as hereditary diseases. Blueprint Genetics from Finland classifies genetic variants found in the genome from patient samples and analyses their connection to the described symptoms of the patients.
+
+Blueprint Genetics started its operations
+focusing on the diagnostics of cardiovascular diseases. The company is now able
+to analyse majority of hereditary diseases
+based on the patient samples it receives.
+More than 6,000 disorders resulting from
+a defect in a single gene are known in humans. On average, one in two hundred will
+inherit a genetic defect from their parents.
+There are also many multi-factor disorders in which the combination of multiple
+genetic variants causes the disease or increases the risk of illness. These include,
+for example, Alzheimer’s, diabetes, rheumatoid arthritis or cancer.
+
+Jussi Paananen, Director of Data Science at Blueprint Genetics and researcher
+at the University of Eastern Finland, has
+a background in computer science with
+data science as his field of specialisation.
+Paananen became interested in biomedicine at an early stage because it utilises
+technologies that produce a lot of data. In
+recent years, he has been interested in machine learning and artificial intelligence,
+which are on their way to becoming research methods in bioinformatics thanks
+to increasing computing power.
+“I am interested in how artificial intelligence can help geneticists in deci-
+
+sion-making as well as processing large
+amounts of data.”
+
+Artificial intelligence helps
+identify variants
+Research into artificial intelligence is on
+the rise and the methods are changing. In
+machine learning, the computer learns to
+arrive at a particular outcome independently. Machine learning algorithms find
+patterns that people are not able to detect from large data sets. Machine learning
+utilises neural network research, which
+has a long tradition in Finland. The neural
+network learns the non-linear dependen-
+
+When part of a chromosome disappears, it is called deletion. In such cases, the chromosome often breaks at two different points, whereupon
+the part that broke away disappears. This results in some of the genes also disappearing, which causes developmental disorders. A view from
+the IGV (Integrative Genomics Viewer) software in which a geneticist is examining a deletion in the ORF15 region of the RPGR gene. ORF15 is
+one part of the RPGR gene. In practice, it is one exon that controls the protein production of the RPGR gene. Mutations in the RPGR gene cause
+two thirds of all cases of retinal degeneration linked to the X chromosome. The coloured bars shown are nucleotide sequences sequenced from
+a patient sample. The colour indicates the direction from which the DNA molecule has been read. A deletion of two nucleotides is visible in the
+middle of the sequences read from the patient sample.
+cies of the variables directly from the observation data. It is able to classify the ears
+from animal-themed images, for example.
+“Neural networks are at their best
+in solving classification problems”, says
+Paananen.
+“In image analysis, images or parts of
+images are identified and classified. A machine can identify objects and things: this
+is a human, this is a car, this is a cancerous
+tumour. What we do is classify DNA variants. From patient samples, we try to find
+which DNA variants cause diseases as well
+as which genetic variants are a part of our
+normal genome.”
+
+Genetic variant is identified by
+screening different sources
+The customers of Blueprint Genetics are
+doctors treating patients. The doctors
+want to find out whether the illnesses of
+their patients are due to hereditary factors or not. Doctors from around the world send Blueprint Genetics their patients’
+blood or saliva samples, the isolated DNA
+of which is then sequenced. Sequencing
+
+generates a huge amount of data from
+which the interesting variants are drawn.
+In practice, this means that the patient’s
+genetic variants are compared to the average human reference DNA.
+Blueprint Genetics employs top professionals, geneticists and doctors who
+classify the variants. They go over the data mass that has already been processed
+and divided into smaller parts. The experts
+practically sieve through existing scientific
+literature and databases.
+“We are trying to figure out which of
+these variants explains the disease or its
+symptoms.”
+Since similar information has been
+collected around the world, a single DNA
+variant that explains the disease can often be found in scientific articles and databases.
+“We issue a clinical statement based
+on the results. The clinical statement is
+typically a few pages long document, that
+is delivered to the customer physician. The
+physician uses the statement as an aid in
+diagnosis and planning of treatment.”
+
+Blueprint Genetics utilises a variety of
+data sources. Where possible, the analysis
+of the data is automated. Software analyses the data and performs complex data processing. The field is under constant
+development. Software is updated several
+times a year, data volumes and computing
+power are increasing. Methods evolve and
+change rapidly.
+“We have our own software production combining different data sources and
+facilitating literature searches. However,
+the final interpretation is always carried
+out by a geneticist.”
+Analysis and interpretation of patient
+data is demanding work because it involves a lot of legislation and regulation.
+Blueprint Genetics provides medical doctors with processed information, but the
+doctors always make the actual decision.
+Blueprint Genetics is also interested in
+cooperation between the public and private sectors.
+“The utilisation of genetic data is an
+enormous challenge that concerns the
+whole human race. The solution requires
+
+Blueprint Genetics receives a blood or saliva sample, and the genetic variant caused by a possible disease is sought from the DNA obtained from
+the sample. The analysis takes about three weeks.
+
+cooperation from companies, academic research groups as well as publicly funded
+organisations. Blueprint Genetics strives
+to contribute to the development of open
+science solutions and is constantly looking
+for new partners.”
+
+Databases listing genetic variants
+are important
+Initially, Blueprint Genetics focused on
+certain interesting genes, or gene panels,
+based on the patient’s symptoms. A panel
+typically includes about a hundred known
+genes associated with a particular disease. A team of geneticists sieves through
+the approx. 2,000 variants studied using
+the panel. The company has now shifted to exome sequencing, meaning that it
+sequences all protein-encoding genes,
+of which there are approx. 21,000 in our
+genome.
+The human exome is the part of DNA
+with which all human proteins are produced. The part of the gene that encodes
+and directly guides protein production is
+called the exon. All the human exons in our
+genome together are called the exome.
+The human exome is approx. 1.5% of the
+entire genome.
+“When our analysis focused on gene
+panels, we obtained, for example, 2,000
+
+variants that a team of geneticists went
+through. Now, there may be 200,000 variants. As we advance to sequencing the entire genome, the number of variants will be
+5 million. This amount of data cannot be
+sieved through manually.”
+External databases are important in interpreting the data collected from patient
+samples. Genomic variants have been catalogued in various international databases, the most important of which are located in the organisations of EMBL-EBI in Europe and NCBI (The National Center for
+Biotechnology Information) in the US. In
+addition, ELIXIR coordinates the public
+biomedical infrastructure in Europe, enabling genetic variants to be mined from
+these international databases.
+Variant databases provide useful lists
+that can be used to find correlations between genetic variants and phenotypic data. EMBL-EBI classifies, stores and distributes information on genetic variants. The
+most important databases include the European Genome-phenome Archive (EGA)
+where patient data from biomedical research is stored, the European Variation
+Archive (EVA) that includes genetic variants, Ensembl that provides interpretation
+for these variants, the gnomAD service for
+population-level variant occurrence data
+
+and the ClinVar archive for clinically significant variants. Therefore, the doctor
+often needs information from more than
+one service in order to produce the correct
+interpretation of the genomic variant for
+the patient. For this reason, European and
+American services regularly exchange information on the latest research results so
+that the services would always provide the
+latest information on our genome for research and medicine.
+“Genetic variant databases are important because they have information on the
+prevalence of the variants in healthy people. This information can be utilised, for
+example, when it is known that only 1% of
+people have a certain rare hereditary disease. When we see that there is a variant
+that 5% of people have, it can be concluded that this cannot be the variant causing
+the disease. Thus, it is possible to filter out
+major, common DNA variants that cannot
+be associated with the rare disease.”
+Public sector data services offered by
+ELIXIR are important.
+“We utilise our own local copies of different data sources. Physical distance and
+communications links require the sources
+to be in the same place. From public services, I would like to see more measures related to the versioning of databases. Old
+
+College of Medical Genetics and Genomics
+(ACMG) has issued guidelines on how sequence variants should be classified.
+ACMG has proposed the following common terminology for single-gene disorders:
+pathogenic, likely pathogenic, uncertain significance, likely benign and benign.
+“We have our own modified version of
+ACMG’s classification.”
+The challenge for companies like Blueprint Genetics is the ability to utilise data. There is a lot of information in peer-reviewed publications, and the aim is to develop good text mining tools in order to
+automate the screening of articles.
+Ari Turunen
+
+MORE INFORMATION:
+
+versions should not be discarded. Longterm storage should be available for different versions.”
+
+Standardisation of metadata is
+challenging
+A major challenge in both public research
+organisations and the private sector is the
+standardisation of the data used for interpretation. Data notations can vary greatly.
+The big challenge for Blueprint Genetics is
+the so-called phenotypic data.
+“In one sense, it is metadata in itself, i.e.
+information accompanying a patient sample:
+symptoms, diagnosis and other background
+information. A sample may be accompanied
+by a lot of metadata or none at all.”
+The standardisation of phenotypic data has the same problem as patient data in
+health care, where the challenge is different notations.
+“We obtain information from different
+countries that has been recorded in different ways. The background information
+varies.”
+
+Jussi Paananen thinks that firms like
+Blueprint Genetics find it difficult to utilise data produced and managed by publicly funded and research-focused organisations.
+“Research organisations and joint infrastructures are interested in large population cohorts, in which case we are talking
+about a huge amount of data being collected and harmonised. We process information in different ways than cohorts which,
+for example, compile the information of
+tens of thousands of people living in the
+same geographical area. We, however, always deal with individuals.”
+Blueprint Genetics seeks to use internationally consistent classification, terminology and standards in its operations.
+“We produce the DNA data ourselves
+and can decide what form it is in and which
+standards it conforms to. However, we utilise guidelines provided by others when interpreting the results.”
+The first attempt at such a standard
+was made a few years ago. The American
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+https://blueprintgenetics.com
+https://www.elixir-europe.org/platforms/data/core-data-resources
+https://www.ebi.ac.uk/ena/
+https://www.ebi.ac.uk/eva/
+https://www.ensembl.org/
+https://www.ncbi.nlm.nih.gov/clinvar/
+http://gnomad.broadinstitute.org
+https://www.ebi.ac.uk/dgva
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the biological sector. It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common
+infrastructure for biological information.
+CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Potilasnäytteistä nopea DNA-analyysi
+tekoälyn avulla
+Ihmisen perimä sisältää miljoonia geneettisiä muunnelmia, variantteja, jotka tekevät jokaisesta yksilöstä ainutlaatuisen. Jotkut variantit vaikuttavat silmien väriin tai verityyppiin, toiset perinnöllisiin sairauksiin. DNA-sekvenssistä voi löytyä myös patogeeninen sekvenssivariantti, joka aiheuttaa geenin toiminnassa erilaisia häiriötä. Häiriöt ilmenevät perinnöllisinä sairauksina. Suomalainen
+Blueprint Genetics luokittelee potilasnäytteistä perimästä havaittuja geneettisiä variaatioita ja
+analysoi niiden yhteyden potilaista kuvattuihin oireisiin.
+
+Blueprint Genetics aloitti toimintansa keskittymällä sydän- ja verisuonitautien diagnostiikkaan. Nyt yritys pystyy analysoimaan saamistaan potilasnäytteistä valtaosan perinnöllisistä sairauksista. Ihmisistä
+tunnetaan yli 6000 yhden geenin virheestä syntynyttä sairautta. Keskimäärin yksi
+kahdesta sadasta perii geenivirheen vanhemmiltaan. On myös paljon monitekijäisiä sairauksia, joissa useamman geenivariaation yhdistelmä aiheuttaa sairauden tai
+nostaa sairastumisriskiä. Sellaisia ovat esimerkiksi Alzheimer, diabetes, nivelreuma
+tai syöpäsairaudet.
+
+Blueprint Geneticsin datatieteen johtaja ja Itä-Suomen yliopiston tutkija Jussi
+Paananen on taustaltaan tietojenkäsittelytieteilijä, joka on erikoistunut data-analytiikkaan. Paananen kiinnostui jo varhain
+biolääketieteestä, koska siinä hyödynnetään teknologioita, jotka tuottavat paljon
+dataa. Viime vuosina häntä on kiinnostanut koneoppiminen ja tekoäly, jotka ovat
+tulossa bioinformatiikan tutkimusmenetelmiksi kasvavan laskentatehon myötä.
+”Minua kiinnostaa, miten tekoälyllä
+voidaan auttaa geneetikkoja päätöksenteossa ja isojen datamäärien käsittelyssä. ”
+
+Tekoäly auttaa varianttien
+tunnistamisessa
+Tekoälyn tutkimus on kovassa kasvussa ja
+menetelmät muuttuvat. Koneoppimisessa
+tietokone oppii itsenäisesti päätymään tiettyyn lopputulokseen. Koneoppimisen algoritmit löytävät sellaisia säännönmukaisuuksia isoista aineistojoukoista, joita ihminen ei
+havaitse. Koneoppimisessa hyödynnetään
+neuroverkkotutkimusta, jossa Suomessa on
+pitkä perinne. Neuroverkko oppii muuttujien epälineaariset riippuvuussuhteet suoraan havaintoaineistosta. Se osaa esimerkiksi luokitella eläinaiheisista kuvista korvat.
+
+Kun kromosomista häviää jokin osa puhutaan häviämästä eli deleetiosta. Tällöin kromosomi usein katkeaa kahdesta eri kohdasta, jolloin irronnut pala häviää. Tämän seurauksena myös osa geeneistä häviää, mikä aiheuttaa kehityshäiriöitä. Näkymä IGV (Integrative Genomics Viewer)
+-ohjelmasta, jossa geneetikon tarkasteltavana on RPGR-geenin deleetio ORF15-alueella. ORF15 on yksi RPGR-geenin osa. Se on käytännössä yksi eksoni, joka ohjaa RGPR-geenin proteiintuotantoa. Mutaatiot RPGR-geenissä aiheuttavat kaksi kolmasosaa X-kromosomaalisista
+verkkokalvonrappeumatapauksista. Kuvassa näkyvät väripalkit ovat potilasnäytteestä sekvensoituja nukleotidisekvenssejä. Väri ilmaisee,
+kummasta suunnasta DNA-molekyyliä on luettu. Potilasnäytteestä luettujen sekvenssien keskellä näkyy kahden nukleotidin pituinen deleetio.
+
+”Kaikkein parhaimpia neuroverkot
+ovat juuri luokitteluongelmien ratkaisuissa”, sanoo Paananen.
+”Kuva-analytiikassa kuvia tunnistetaan
+tai kuvista tunnistetaan osia ja niitä luokitellaan. Kone pystyy tunnistamaan esineitä ja asioita: tässä on ihminen, tässä auto,
+tässä syöpäkasvain. Se, mitä me teemme,
+on DNA-varianttien luokittelu. Yritämme
+löytää potilasnäytteistä, mitkä DNA-variantit aiheuttavat sairauksia ja mitkä geneettiset variaatiot ovat osa normaalia perimäämme.”
+
+Geenimuunnos tunnistetaan
+eri lähteitä seulomalla
+Blueprint Geneticsin asiakkaina ovat potilaita hoitavat lääkärit. Lääkärit haluavat
+selvittää, johtuvatko heidän potilaidensa
+sairaudet perinnöllistä tekijöistä vai eivät.
+Lääkärit eri puolilta maailmaa lähettävät
+Blueprint Geneticsille potilaidensa veritai sylkinäytteen, josta eristetty DNA sekvensoidaan. Sekvensointi tuottaa valtavan
+määrän dataa, joista poimitaan kiinnostavat
+variantit. Käytännössä se tarkoittaa, että
+
+potilaan geenimuunnoksia verrataan keskimääräiseen ihmisen referenssi-DNA:han.
+Blueprint Geneticsin palveluksessa on
+huippuammattilaisia, geneetikkoja ja lääkäreitä, jotka luokittelevat variantteja. He
+käyvät läpi datamassaa, jota on jo käsitelty
+ja pilkottu pienempiin osiin. Asiantuntijat
+käyvät käytännössä läpi olemassa olevaa
+tieteellistä kirjallisuutta ja tietokantoja.
+”Yritämme selvittää, mitkä näistä varianteista selittäisivät sairauden tai sen oireet”.
+Koska vastaavaa informaatiota on kerätty ympäri maailmaa, usein tieteellisistä
+artikkeleista ja tietokannoista löytyy yksittäinen DNA-variantti, joka selittää sairauden.
+”Teemme aineistosta kliinisen lausunnon joka lähetetään asiakaslääkärille. Lääkäri käyttää lausuntoa apuna diagnoosissa
+ja hoidon suunnittelussa.”
+Blueprint Genetics hyödyntää erilaisia datalähteitä. Mahdollisuuksien mukaan data-aineiston analysointi automatisoidaan. Ohjelmistot analysoivat dataa
+ja tekevät monimutkaista datankäsittelyä. Ala on jatkuvassa kehityksessä. Oh-
+
+jelmistoja päivitetään useita kertoja vuodessa, datamäärät ja laskentatehot kasvavat. Menetelmät kehittyvät ja muuttuvat nopeasti.
+”Meillä on omaa ohjelmistotuotantoa,
+joka yhdistää eri datalähteitä ja helpottaa
+kirjallisuushakuja. Lopullisen tulkinnan tekee kuitenkin aina geneetikko. ”
+Potilasdatan analysointi ja tulkitseminen on vaativaa työtä, koska siihen liittyy
+paljon lainsäädäntöä ja säätelyä. Blueprint
+Genetics tarjoaa lääkäreille käsiteltyä tietoa, mutta lääkärit tekevät aina varsinaisen päätöksen.
+Blueprint Genetics on myös kiinnostunut myös julkisen- ja yksityissektorin välisestä yhteistyöstä.
+”Geneettisen tiedon hyödyntämisessä on kyse koko ihmiskuntaa koskevasta
+valtavasta haasteesta. Ratkaisu vaatii yhteistoimintaa niin yrityksiltä, akateemisilta
+tutkimusryhmiltä kuin julkisrahoitteisilta
+järjestöiltä. Blueprint Genetics pyrkii osallistumaan avoimen tieteen ratkaisujen kehittämiseen ja etsii jatkuvasti uusia yhteistyötahoja.”
+
+Blueprint Genetics ottaa vastaan veri- tai sylkinäytteen, josta saadusta DNA:sta etsitään mahdollisen taudin aiheuttama geenimuunnos.
+Analyysiin menee noin kolme viikkoa.
+
+Geenimuunnosten
+luettelotietokannat tärkeitä
+Alun perin Blueprint Genetics keskittyi potilaan oireiden perusteella tiettyihin kiinnostaviin geeneihin eli geenipaneeleihin.
+Paneelissa on tyypillisesti noin sata kappaletta tiettyyn tautiin liittyviä tunnettuja
+geenejä. Geneetikoista koostuva tiimi käy
+paneelin avulla tutkitut noin 2000 varianttia läpi. Nyt yritys on siirtynyt eksomisekvensointiin eli se sekvensoi kaikki proteiineja koodaavat geenit, joita meidän perimässämme on noin 21 000.
+Ihmisen eksomi on se osa DNA:sta, jonka avulla tuotetaan kaikki ihmisen proteiinit. Sitä geenin osaa, joka koodaa ja suoraan ohjaa proteiinien tuotantoa kutsutaan eksoniksi. Kaikkia ihmisen eksoneita
+perimässämme kutsutaan kokonaisuudessa eksomiksi. Ihmisen eksomi noin 1,5%
+koko genomista.
+”Kun analyysimme kohdistui geenipaneeleihin, saimme esimerkiksi 2000 varianttia, jota geneetikkojen tiimi kävi läpi. Nyt variantteja voi tulla 200 000. Kun
+olemme menossa koko genomin sekvensoitiin, variantteja saadaan 5 miljoonaa.
+Tätä datamäärää ei voida käsipelillä käydä läpi.”
+Potilasnäytteistä kerätyn datan tulkinnassa ulkopuoliset tietokannat ovat tärkei-
+
+tä. Genomin variaatioita on luetteloitu erilaisiin kansainvälisiin tietokantoihin, näistä tärkeimmät sijaitsevat eurooppalaisessa
+EMBL-EBI:ssä sekä yhdysvaltalaisessa NCBI (The National Center for Biotechnology
+Information) organisaatioissa. Lisäksi ELIXIR koordinoi Euroopassa julkisen biolääketieteen infrastruktuuria mahdollistaen
+geneettisten variaatioiden louhimisen
+näistä kansainvälisistä tietokannoista.
+Varianttitietokannat tarjoavat hyödyllisiä luetteloita, joilla voidaan löytää
+korrelaatioita geenimuunnosten ja fenotyyppidatan välillä. EMBL-EBI luokittelee,
+tallentaa ja jakaa tietoa geenimuunnoksista. Tärkeimpiä tietokantoja ovat European Genome-phenome Archive (EGA),
+johon säilötään biolääketieteen tutkimuksen aineistot potilaista, European
+Variation Archive (EVA), joka sisältää geneettiset variaatiot, Ensembl tarjoaa näille variaatioille tulkinnan, gnomAD palvelu
+väestötasoiselle varianttien esiintymistiedolle sekä kliinisesti merkittävien varianttien varasto ClinVar. Lääkäri tarvitsee siis usein tiedon useammasta palvelusta, jotta oikea tulkinta genomivariaatiosta voidaan tuottaa potilasta varten.
+Tästä syystä eurooppalaiset ja amerikkalaiset palvelut vaihtavat säännöllisesti
+tietoa viimeisimmistä tutkimustuloksista,
+
+jotta palvelut tarjoaisivat aina viimeisimmän tiedon perimästämme tutkimuksen
+ja lääketieteen käyttöön.
+”Geenivarianttitietokannat ovat tärkeitä, koska sieltä löytyy tietoa varianttien
+yleisyydestä terveessä ihmisessä. Tätä tietoa voidaan käyttää hyödyksi esimerkiksi
+silloin, kun tiedetään, että tietty periytyvä harvinainen sairaus on vain yhdellä prosentilla ihmisistä. Kun nähdään, että siellä on variantti, joka on viidellä prosentilla
+ihmisistä, voidaan todeta, että tämä ei voi
+olla se tautia aiheuttava variantti. Voidaan
+siis suodattaa pois isoja yleisiä DNA-variantteja, jotka eivät voi liittyä tähän sairauteen.”
+ELIXIRin tarjoamat julkisen sektorin
+datapalvelut ovat tärkeitä.
+”Me hyödynnämme omia paikallisia kopioita eri datalähteistä. Fyysinen etäisyys
+ja tietoliikenneyhteydet vaativat, että lähteet ovat samassa paikassa. Julkisilla palveluilta toivoisin lisää toimenpiteitä tietokantojen versioimiseen liittyen. Vanhoja
+versioita ei pitäisi hävittää pois. Eri versioihin pitäisi tarjota pitkäaikaissäilytystä.”
+
+Metadatan standardointi
+haasteellista
+Iso haaste niin julkisissa tutkimusorganisaatioissa kuin yksityissektorillakin on
+
+dennäköisesti hyvälaatuinen (likely benign) ja hyvälaatuinen (benign).
+
+”Meillä on ACMG:n luokittelusta
+oma muokattu versio.”
+Blueprint Geneticsin tapaisten yritysten
+haasteena on tiedon hyödynnettävyys.
+Tietoa on paljon referoiduissa julkaisuissa
+ja tavoitteena on kehittää hyviä tekstilouhintatyökaluja, jolloin artikkelien seulominen voitaisiin automatisoida.
+”Pitäisi saada keskitetty pääsy kaikkiin julkaisuihin. Nyt on pitkään neuvoteltu
+akateemisten kustantajien kanssa lisenssimaksuista, jotka ovat korkeat.”
+Ari Turunen
+
+LISÄTIETOA:
+
+tulkintaan käytetyn datan standardointi.
+Datan merkintätavat voivat vaihdella suuresti. Blueprint Geneticsin iso haaste on
+ns. fenotyyppidata.
+”Se on tavallaan metadata itsessään eli
+potilasnäytteen mukana tuleva informaatio:
+oireet, diagnoosi ja muut taustatiedot. Voi
+olla, että näytteen mukana saadaan paljon
+metadataa tai sitten sitä ei saada ollenkaan.”
+Fenotyyppidatan standardoinnissa on
+sama ongelma kuin terveydenhuollon potilasdatassa, jossa haasteena ovat erilaiset
+merkintätavat.
+”Meille tulee eri maista erilaisilla käytänteillä varustettua tietoa. Taustatieto
+vaihtelee.”
+Blueprint Geneticsin tapaisten firmojen on Jussi Paanasen mielestä hankalaa
+hyödyntää julkisrahoitteisten ja tutkimuskeskeisten organisaatioiden tuottamaa ja
+hallinnoimaa dataa.
+”Tutkimusorganisaatiot ja yhteiset infrastruktuurit ovat kiinnostuneita isoista
+väestökohorteista, jolloin kyse on valtavista datamäärästä, joita koetetaan harmoni-
+
+soida. Me käsittelemme tietoa eri tavoin
+kuin kohorteissa, jossa vaikkapa kootaan
+kymmenien tuhansien samalla alueella asuvien ihmisten tietoa. Meillä on kyse
+kuitenkin aina yksilöistä.”
+Blueprint Genetics pyrkii käyttämään
+kansainvälisesti yhdenmukaista luokittelua, terminologiaa ja standardeja toiminnassaan.
+”Tuotamme itse DNA-datan ja voimme
+päättää missä muodossa ja missä standardeissa se on. Me kuitenkin hyödynnämme
+muiden tekemää ohjeistusta kun tulkitsemme tuloksia.”
+Muutama vuosi sitten tuli ensimmäinen yritelmä tällaisesta standardista. Yhdysvaltalainen American College of Medical Genetics and Genomics (ACMG) on
+laatinut ohjeistuksen, miten sekvenssivariantteja voisi luokitella. ACMG on ehdottanut seuraavanlaista yhteistä terminologiaa yksittäisen geenin aiheuttamille sairauksille: patogeeninen, todennäköisesti
+patogeeninen (likely pathogenic), epävarma merkitys (uncertain significance), to-
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+https://blueprintgenetics.com
+https://www.elixir-europe.org/platforms/data/core-data-resources
+https://www.ebi.ac.uk/ena/
+https://www.ebi.ac.uk/eva/
+https://www.ensembl.org/
+https://www.ncbi.nlm.nih.gov/clinvar/
+http://gnomad.broadinstitute.org
+https://www.ebi.ac.uk/dgva
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja
+kehittää valtion omistamaa keskitettyä
+tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen
+keskus on CSC – Tieteen tietotekniikan
+keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

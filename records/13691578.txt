@@ -1,0 +1,241 @@
+European research community preparing
+for next pandemic
+The aim of the BeYond-COVID project (By-COVID) is to make COVID-19 data collected in different European countries available to researchers, hospitals and public administrations. Identifying
+data, combining it from different sources and integrating it for analysis is a major undertaking,
+one that has been taken up by no fewer than 53 organisations from 19 countries. The Finnish
+organisations involved are Tampere University and the Finnish Institute for Health and Welfare
+(THL). Data collected in Finland at THL has been processed in the CSC – IT Center for Science.
+
+According to THL research professor Markus
+Perola, the By-COVID project is simply preparing for the next pandemic by analysing
+the COVID-19 data.
+“We are now piloting how this kind of
+collaboration can be done when the next pandemic comes. This seems to be necessary.”
+There is a genuine need for data harmonisation between European countries,
+Perola says.
+“For instance, different countries may
+have very different ideas about what is considered essential in COVID infection chains.”
+Perola uses CSC’s computing and sensitive data storage and analysis services for
+almost all his research. In addition to genet-
+
+ic data, he makes extensive use of register
+data. In the By-COVID project, his research
+team has used Finnish communicable disease
+registers and mortality data from Statistics
+Finland. The data will be used for joint analyses in the By-COVID project. THL’s raw data
+is available in CSC’s sensitive data services,
+but it is kept within Finland. The By-COVID
+project is also collecting information about
+the virus itself. This is open research data.
+“THL is participating in one work package which involves federated analysis of
+register data from different countries. The
+project will extract specific issues from different registers and combine them to move
+towards a common analysis across Europe.”
+
+The register data collected from Finland
+includes all Finnish residents who have a
+personal identity code.
+According to Perola, it is necessary to
+collect and analyse this kind of data. In his
+view, it would be unethical not to use the
+important data that is collected on European citizens.
+“Why collect data if you’re not going to
+use it? Statistics are important, but they’re
+enough to translate the information into
+clinical work or social policy-making. This
+requires peer-reviewed scientific research,
+and that is what By-COVID provides.”
+The project will end in autumn 2024.
+
+COVID-19 portal
+A portal with COVID-19 data is available on
+the By-COVID project website. The project
+is coordinated by the ELIXIR infrastructure,
+whose member organisation EMBL-EBI has
+compiled the main coronavirus datasets on
+the portal. Researchers can use the portal to
+analyse the COVID-19 reference data. It contains more than 8 million COVID sequences.
+The Research Council of Finland funded
+the Finnish ELIXIR Node’s CSC experiment,
+where data from the portal was analysed and
+tested on the Finnish LUMI supercomputer.
+
+The work supports the By-COVID project:
+an important role of the CSC is to promote
+the use of supercomputers in data-intensive
+computing.
+According to Tommi Nyrönen, Director of the ELIXIR Finland node, the project
+overcame many of the technical challenges
+of data management.
+“Computational work at the EMBL-EBI
+European Bioinformatics Institute enabled
+the analysis of the COVID-19 viral data,
+and this work was done in collaboration
+with experts from the CSC and EMBL-EBI.
+
+With European supercomputing, we can
+now transfer hundreds of thousands of virus data points daily between computing
+centres with the help of European research
+networks.”
+As a result, the capacity of a supercomputer will be needed in the future to analyse
+all the data.
+“This is essential for a rapid response in
+the event of a new pandemic, and also to update the data available on the COVID-19
+portal.”
+20.2.2023 | Ari Turunen
+
+MORE INFORMATION:
+FIRI
+
+Finnish Institute for Health and Welfare THL
+
+Article was supported by the Research council of Finland https://thl.fi/en
+grant No: 345591 for ELIXIR European Life-Sciences
+Infrastructure for Biological Information (FIRI 2021). CSC – IT Center for Science
+is a non-profit, state-owned company adminisCOVID-10 Data Portal
+tered by the Ministry of Education and Culture.
+CSC maintains and develops the state-owned,
+https://www.covid19dataportal.org
+centralised IT infrastructure.
+BeYond COVID
+http://www.csc.fi
+https://by-covid.org
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological
+sector. It brings together the leading organisations
+of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form a common
+infrastructure for biological information. CSC – IT
+Center for Science is the Finnish centre within
+this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Euroopan tutkimusyhteisö valmistautuu
+seuraavaan pandemiaan
+BeYond-COVID -projektin (By-COVID) tavoitteena on saattaa eri Euroopan maista kerätty COVID-19 data tutkijoiden, sairaaloiden ja julkishallinnon saataville. Datan tunnistaminen, yhdistäminen eri lähteistä ja sen integroiminen analyysejä varten on iso urakka. Tähän haasteeseen
+on tarttunut 53 organisaatiota 19 eri maasta. Suomesta mukana on THL ja Tampereen yliopisto.
+Suomesta THL:ssä kerättyä dataa on käsitelty CSC:ssä.
+
+THL:n tutkimusprofessori Markus Perolan
+mukaan By-COVID -projekti yksinkertaisesti
+valmistautuu seuraavaan pandemiaan analysoimalla COVID-19 dataa.
+”Nyt pilotoidaan, miten tällaista yhteistyötä voidaan tehdä kun seuraava pandemia
+tulee. Tämä näyttää olleen tarpeen.”
+Perolan mukaan datan harmonisaatiota
+todella tarvitaan Euroopan maiden kesken.
+”Esimerkiksi eri maiden käsitykset, mitä
+pidetään COVID -tartuntaketjuissa olennaisina tekijöinä voivat poiketa paljonkin toisistaan.”
+Perola käyttää lähes kaikissa tutkimuksissaan CSC:n laskentaa ja sensitiivisen datan
+tallennus- ja analyysipalveluja. Geneettisen
+aineiston lisäksi hän hyödyntää paljon rekis-
+
+teriaineistoja. By-COVID -projektissa hänen
+tutkimusryhmänsä on hyödyntänyt suomalaisia tartuntatautirekistereitä sekä Tilastokeskuksesta saatua kuolinsyydataa. Dataa
+käytetään yhteisiin analyyseihin By-COVID
+-projektissa. THL:n raakadata on käytettävissä CSC:n sensitiivisen datan palveluissa,
+mutta se ei poistu Suomen rajojen ulkopuolelle. Tämän lisäksi By-COVID -hanke kerää
+tietoa viruksesta itsestään. Tämä tieto on
+avointa tutkimusdataa.
+”THL osallistuu hankkeessa yhteen työpakettiin, jossa federoidusti analysoidaan eri
+maista saatua rekisteridataa. Hankkeessa
+poimitaan tiettyjä asioita eri rekistereistä ja
+yhdistetään niitä ja edetään yhteiseen analyysin Euroopan laajuisesti.”
+
+Suomesta kerätty rekisteridata pitää sisällään kaikki Suomen asukkaat, joilla on henkilötunnus.
+Markus Perolan mukaan tällainen datan kerääminen ja analysoiminen on välttämätöntä tehdä. Hänen mielestään olisi
+jopa epäeettistä jättää käyttämättä tärkeä tieto, joka Euroopan kansalaisista kerätään.
+”Miksi dataa kerätään jos sitä ei käytetä?
+Tilastointi on tärkeää, mutta se ei riitä, että
+informaatio saadaan siirrettyä kliiniseen
+työhön tai yhteiskuntapoliittiseen päätöksentekoon. Tähän tarvitaan vertaisarvioitua
+tieteellistä tutkimusta ja sitä By-COVID
+tarjoaa.”
+Projekti päättyy syksyllä 2024.
+
+COVID-19- portaali
+By-COVID -projektin sivuilla on saatavilla
+COVID-19-dataa sisältämä portaali. Hanketta koordinoi ELIXIR -infrastruktuuri, jonka jäsenorganisaatio EMBL-EBI on koonnut portaalin tärkeimmät koronaviruksen
+data-aineistot. Tutkijat pääsevät portaalin
+kautta analysoimaan COVID-19 viitedataa.
+Se sisältää yli 8 miljoonaa COVID-viruksen
+sekvenssiä.
+Suomen Akatemia rahoitti Suomen
+ELIXIR -keskuksen CSC:n kokeilua, jossa portaalin sisältämää dataa analysoitiin ja testat-
+
+tiin Suomen LUMI -supertietokoneella. Työ
+tukee By-COVID -hanketta: CSC:n tärkeä
+tehtävä on edistää supertietokoneiden käyttöä dataintensiivisessä laskennassa.
+Suomen ELIXIR-keskuksen johtajan Tommi
+Nyrösen mukaan projekti selviytyi monista
+teknisistä datan hallinnan haasteista
+“Laskennan työvuot Euroopan bioinformatiikan instituutista EMBL-EBI:stä
+mahdollistivat COVID-19 virusdatan analysoimisen ja tämä työ tehtiin yhteistyössä CSC:n ja EMBL-EBI:n asiantuntijoiden
+kanssa. Eurooppalaisessa superlaskennassa
+
+voimme nyt siirtää satoja tuhansia viruksen
+datapisteitä päivittäin laskentakeskusten
+välillä ja tässä apuna ovat eurooppalaiset
+tutkimusverkot.”
+Tästä seuraa, että supertietokoneen kapasiteettia tarvitaan tulevaisuudessa analysoimaan koko dataa.
+“Tätä vaaditaan nopean vastatoimen
+takia pandemian ollessa kyseessä ja myös
+COVID-19-portaalissa olevan datasta saadun
+tiedon päivittämiseksi.”
+20.2.2023 | Ari Turunen
+
+LISÄTIETOJA:
+FIRI
+Suomen Akatemia on tukenut artikkelin tuotantoa
+apurahalla numerolla 345591, joka on myönnetty
+FIRI 2021-hankkeelle ”ELIXIR European Life-Sciences
+Infrastructure for Biological Information”.
+COVID-19 Data Portal
+https://www.covid19dataportal.org
+BeYond COVID
+https://by-covid.org
+
+Terveyden ja hyvinvoinnin laitos THL
+https://thl.fi/fi/
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon
+osakeyhtiö. CSC ylläpitää ja kehittää valtion
+omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+– Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

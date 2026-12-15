@@ -20,12 +20,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.25056365",
     "url": "https://zenodo.org/records/25056365",
+    "updated": "2026-12-10T14:31:33.095693+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/25056365/files/Ollila_FI.pdf/content",
       "https://zenodo.org/api/records/25056365/files/Ollila_EN.pdf/content"
     ],
-    "text_file": "records_new/25056365.txt"
+    "text_file": "records/25056365.txt"
   },
   {
     "id": "24523556",
@@ -46,12 +47,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.24523556",
     "url": "https://zenodo.org/records/24523556",
+    "updated": "2026-11-25T07:12:46.989990+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/24523556/files/Veripalvelut_EN.pdf/content",
       "https://zenodo.org/api/records/24523556/files/Veripalvelut_FI.pdf/content"
     ],
-    "text_file": "records_new/24523556.txt"
+    "text_file": "records/24523556.txt"
   },
   {
     "id": "23732587",
@@ -72,11 +74,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.23732587",
     "url": "https://zenodo.org/records/23732587",
+    "updated": "2026-11-09T13:46:51.568880+00:00",
     "pdfs": [],
     "pdf_urls": [
-      "https://zenodo.org/api/records/23732587/files/Niemeyer_EN.pdf/content"
+      "https://zenodo.org/api/records/23732587/files/Niemeyer_EN.pdf/content",
+      "https://zenodo.org/api/records/23732587/files/Niemeyer_FI.pdf/content"
     ],
-    "text_file": "records_new/23732587.txt"
+    "text_file": "records/23732587.txt"
   },
   {
     "id": "23081411",
@@ -93,12 +97,12 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.23081411",
     "url": "https://zenodo.org/records/23081411",
+    "updated": "2026-10-01T11:28:19.047601+00:00",
     "pdfs": [],
     "pdf_urls": [
-      "https://zenodo.org/api/records/23081411/files/Onkamo-FI.pdf/content",
       "https://zenodo.org/api/records/23081411/files/Onkamo-EN.pdf/content"
     ],
-    "text_file": "records_new/23081411.txt"
+    "text_file": "records/23081411.txt"
   },
   {
     "id": "22207242",
@@ -139,11 +143,12 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.22207242",
     "url": "https://zenodo.org/records/22207242",
+    "updated": "2026-09-02T06:35:14.778206+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/22207242/files/REMS-2026-manuscript-pre-print-for-Zenodo.pdf/content"
     ],
-    "text_file": "records_new/22207242.txt"
+    "text_file": "records/22207242.txt"
   },
   {
     "id": "21903703",
@@ -168,36 +173,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.21903703",
     "url": "https://zenodo.org/records/21903703",
+    "updated": "2026-08-12T12:26:54.495818+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/21903703/files/Wartiovaara_EN.pdf/content",
       "https://zenodo.org/api/records/21903703/files/Wartiovaara_FI.pdf/content"
     ],
-    "text_file": "records_new/21903703.txt"
-  },
-  {
-    "id": "21701368",
-    "title": "Resource Entitlement Management System (REMS)",
-    "date": "2018-05-29",
-    "type": "Software",
-    "authors": [
-      "CSC, IT Center for Science Ltd."
-    ],
-    "description": "Resource Entitlement Management System (REMS) is a tool for managing access rights to resources, such as research datasets. Applicants can use their federated identities to log in to REMS, submit data access requests, and agree to a dataset's terms of use. REMS routes the requests to the resource owner or a designated Data Access Committee (DAC) for review and approval. The system also provides reporting on submitted requests and granted data access rights. REMS is a Single Page Application implemented in Clojure and ClojureScript. This record contains the source code for REMS version 2.39.1.",
-    "keywords": [
-      "REMS",
-      "AAI",
-      "authorisation",
-      "access management",
-      "ELIXIR",
-      "authentication"
-    ],
-    "license": "mit-license",
-    "doi": "10.5281/zenodo.21701368",
-    "url": "https://zenodo.org/records/21701368",
-    "pdfs": [],
-    "pdf_urls": [],
-    "text_file": ""
+    "text_file": "records/21903703.txt"
   },
   {
     "id": "20716126",
@@ -221,12 +203,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.20716126",
     "url": "https://zenodo.org/records/20716126",
+    "updated": "2026-06-17T11:49:15.727121+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/20716126/files/Vainio_EN.pdf/content",
       "https://zenodo.org/api/records/20716126/files/Vainio_FI.pdf/content"
     ],
-    "text_file": "records_new/20716126.txt"
+    "text_file": "records/20716126.txt"
   },
   {
     "id": "20307413",
@@ -251,12 +234,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.20307413",
     "url": "https://zenodo.org/records/20307413",
+    "updated": "2026-05-20T11:02:02.739632+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/20307413/files/Jacquemet_FI.pdf/content",
       "https://zenodo.org/api/records/20307413/files/Jacquemet_EN.pdf/content"
     ],
-    "text_file": "records_new/20307413.txt"
+    "text_file": "records/20307413.txt"
   },
   {
     "id": "19492300",
@@ -279,12 +263,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.19492300",
     "url": "https://zenodo.org/records/19492300",
+    "updated": "2026-04-10T11:23:07.064955+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/19492300/files/Tuulari-EN.pdf/content",
       "https://zenodo.org/api/records/19492300/files/Tuulari-FI.pdf/content"
     ],
-    "text_file": "records_new/19492300.txt"
+    "text_file": "records/19492300.txt"
   },
   {
     "id": "18802188",
@@ -307,12 +292,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.18802188",
     "url": "https://zenodo.org/records/18802188",
+    "updated": "2026-02-27T14:29:05.164450+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/18802188/files/Postila-FI.pdf/content",
       "https://zenodo.org/api/records/18802188/files/Postila-EN.pdf/content"
     ],
-    "text_file": "records_new/18802188.txt"
+    "text_file": "records/18802188.txt"
   },
   {
     "id": "18402461",
@@ -336,11 +322,12 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.18402461",
     "url": "https://zenodo.org/records/18402461",
+    "updated": "2026-01-28T12:37:45.814860+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/18402461/files/REMS-Final_tnc2013_fullpaper.pdf/content"
     ],
-    "text_file": "records_new/18402461.txt"
+    "text_file": "records/18402461.txt"
   },
   {
     "id": "15721768",
@@ -361,12 +348,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.15721768",
     "url": "https://zenodo.org/records/15721768",
+    "updated": "2025-06-23T14:04:44.000514+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/15721768/files/LAITINEN-SU.pdf/content",
       "https://zenodo.org/api/records/15721768/files/LAITINEN-EN.pdf/content"
     ],
-    "text_file": "records_new/15721768.txt"
+    "text_file": "records/15721768.txt"
   },
   {
     "id": "15696511",
@@ -386,11 +374,12 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.15696511",
     "url": "https://zenodo.org/records/15696511",
+    "updated": "2025-06-19T09:52:48.012859+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/15696511/files/SPE%20and%20TRE%20terminology_EN.pdf/content"
     ],
-    "text_file": "records_new/15696511.txt"
+    "text_file": "records/15696511.txt"
   },
   {
     "id": "15690397",
@@ -414,11 +403,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.15690397",
     "url": "https://zenodo.org/records/15690397",
+    "updated": "2025-06-18T13:33:23.787984+00:00",
     "pdfs": [],
     "pdf_urls": [
-      "https://zenodo.org/api/records/15690397/files/taxol-EN.pdf/content"
+      "https://zenodo.org/api/records/15690397/files/taxol-EN.pdf/content",
+      "https://zenodo.org/api/records/15690397/files/taxol-SU.pdf/content"
     ],
-    "text_file": "records_new/15690397.txt"
+    "text_file": "records/15690397.txt"
   },
   {
     "id": "15689168",
@@ -442,12 +433,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.15689168",
     "url": "https://zenodo.org/records/15689168",
+    "updated": "2025-06-18T10:43:35.975827+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/15689168/files/VINKA-SU.pdf/content",
       "https://zenodo.org/api/records/15689168/files/VINKA-EN.pdf/content"
     ],
-    "text_file": "records_new/15689168.txt"
+    "text_file": "records/15689168.txt"
   },
   {
     "id": "14823385",
@@ -463,9 +455,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.14823385",
     "url": "https://zenodo.org/records/14823385",
+    "updated": "2025-02-06T08:15:17.539788+00:00",
     "pdfs": [],
-    "pdf_urls": [],
-    "text_file": ""
+    "pdf_urls": [
+      "https://zenodo.org/api/records/14823385/files/Niemi-SU.pdf/content",
+      "https://zenodo.org/api/records/14823385/files/Niemi-EN.pdf/content"
+    ],
+    "text_file": "records/14823385.txt"
   },
   {
     "id": "14823370",
@@ -481,12 +477,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.14823370",
     "url": "https://zenodo.org/records/14823370",
+    "updated": "2025-02-06T08:12:43.653009+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/14823370/files/Ruusuvuori-EN.pdf/content",
       "https://zenodo.org/api/records/14823370/files/Ruusuvuori-SU.pdf/content"
     ],
-    "text_file": "records_new/14823370.txt"
+    "text_file": "records/14823370.txt"
   },
   {
     "id": "14823362",
@@ -502,12 +499,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.14823362",
     "url": "https://zenodo.org/records/14823362",
+    "updated": "2025-02-06T08:10:21.323806+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/14823362/files/NIKU-EN.pdf/content",
       "https://zenodo.org/api/records/14823362/files/NIKU-SU.pdf/content"
     ],
-    "text_file": "records_new/14823362.txt"
+    "text_file": "records/14823362.txt"
   },
   {
     "id": "14823352",
@@ -523,12 +521,13 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.14823352",
     "url": "https://zenodo.org/records/14823352",
+    "updated": "2025-02-06T08:07:35.274877+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/14823352/files/Gronroos-SU.pdf/content",
       "https://zenodo.org/api/records/14823352/files/Gronroos-EN.pdf/content"
     ],
-    "text_file": "records_new/14823352.txt"
+    "text_file": "records/14823352.txt"
   },
   {
     "id": "14810576",
@@ -549,11 +548,36 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.14810576",
     "url": "https://zenodo.org/records/14810576",
+    "updated": "2025-02-05T13:08:19.233022+00:00",
     "pdfs": [],
     "pdf_urls": [
-      "https://zenodo.org/api/records/14810576/files/BARTOS-SU.pdf/content"
+      "https://zenodo.org/api/records/14810576/files/BARTOS-SU.pdf/content",
+      "https://zenodo.org/api/records/14810576/files/BARTOS-EN.pdf/content"
     ],
-    "text_file": "records_new/14810576.txt"
+    "text_file": "records/14810576.txt"
+  },
+  {
+    "id": "13692099",
+    "title": "REMS – Resource Entitlement Management System",
+    "date": "2024-09-05",
+    "type": "Poster",
+    "authors": [
+      "Leinonen, Jaakko",
+      "Hakala, Meeri",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Manage access to sensitive data: REMS software facilitates the reuse of sensitive data published under controlled access.",
+    "keywords": [
+      "REMS",
+      "ECCB"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13692099",
+    "url": "https://zenodo.org/records/13692099",
+    "updated": "2024-09-05T09:55:49.616102+00:00",
+    "pdfs": [],
+    "pdf_urls": [],
+    "text_file": ""
   },
   {
     "id": "14810551",
@@ -569,11 +593,39 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.14810551",
     "url": "https://zenodo.org/records/14810551",
+    "updated": "2025-02-05T13:04:14.980669+00:00",
     "pdfs": [],
     "pdf_urls": [
+      "https://zenodo.org/api/records/14810551/files/POSO-SU.pdf/content",
       "https://zenodo.org/api/records/14810551/files/POSO-EN.pdf/content"
     ],
-    "text_file": "records_new/14810551.txt"
+    "text_file": "records/14810551.txt"
+  },
+  {
+    "id": "13691983",
+    "title": "New machine learning method speeds up drug screening hundred-fold",
+    "date": "2024-08-31",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "The University of Eastern Finland performed a virtual search of 1.56 billion molecules to test two drug candidates. This was the world’s most extensive screening of its kind.",
+    "keywords": [
+      "machine learning",
+      "drug screening",
+      "elixir"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13691983",
+    "url": "https://zenodo.org/records/13691983",
+    "updated": "2024-09-05T09:16:34.762970+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691983/files/New%20machine%20learning%20method%20speeds%20up%20drug%20screening%20hundred-fold_ENG.pdf/content",
+      "https://zenodo.org/api/records/13691983/files/New%20machine%20learning%20method%20speeds%20up%20drug%20screening%20hundred-fold_SUOMI.pdf/content"
+    ],
+    "text_file": "records/13691983.txt"
   },
   {
     "id": "14810518",
@@ -594,12 +646,40 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.14810518",
     "url": "https://zenodo.org/records/14810518",
+    "updated": "2025-02-05T13:01:16.507270+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/14810518/files/SALOJARVI-EN.pdf/content",
       "https://zenodo.org/api/records/14810518/files/SALOJARVI-SU.pdf/content"
     ],
-    "text_file": "records_new/14810518.txt"
+    "text_file": "records/14810518.txt"
+  },
+  {
+    "id": "13691962",
+    "title": "Mapping the coffee genome to improve disease resistance",
+    "date": "2024-07-22",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Sequencing of the Arabica coffee genome was published in April 2024. It was one of the latest major crop plants for which genome sequencing had not yet been published. According to Jarkko Salojärvi, who led the research, genes can now be found that will improve coffee’s yield and resistance to disease.",
+    "keywords": [
+      "coffee",
+      "coffee genome",
+      "genome mapping",
+      "elixir"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13691962",
+    "url": "https://zenodo.org/records/13691962",
+    "updated": "2024-09-05T09:13:02.458377+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691962/files/Mapping%20the%20coffee%20genome%20to%20improve%20disease%20resistance_ENG.pdf/content",
+      "https://zenodo.org/api/records/13691962/files/Mapping%20the%20coffee%20genome%20to%20improve%20disease%20resistance_SUOMI.pdf/content"
+    ],
+    "text_file": "records/13691962.txt"
   },
   {
     "id": "14810467",
@@ -619,33 +699,2329 @@
     "license": "cc-by-4.0",
     "doi": "10.5281/zenodo.14810467",
     "url": "https://zenodo.org/records/14810467",
+    "updated": "2025-02-05T12:57:56.204780+00:00",
     "pdfs": [],
     "pdf_urls": [
       "https://zenodo.org/api/records/14810467/files/PEROLA-2-SU.pdf/content",
       "https://zenodo.org/api/records/14810467/files/PEROLA-2-EN.pdf/content"
     ],
-    "text_file": "records_new/14810467.txt"
+    "text_file": "records/14810467.txt"
   },
   {
-    "id": "13692099",
-    "title": "REMS – Resource Entitlement Management System",
-    "date": "2024-09-05",
-    "type": "Poster",
+    "id": "13691998",
+    "title": "An AI model that understands health data warns of future diseases",
+    "date": "2024-05-30",
+    "type": "Journal article",
     "authors": [
-      "Leinonen, Jaakko",
-      "Hakala, Meeri",
+      "Turunen, Ari",
       "Nyrönen, Tommi"
     ],
-    "description": "Manage access to sensitive data: REMS software facilitates the reuse of sensitive data published under controlled access.",
+    "description": "By combining genomic data with data in national health registries, an artificial intelligence model can be developed that can be asked questions about potential future disease treatment. Such statistical and machine learning models are able to predict the occurrence of a disease.",
     "keywords": [
-      "REMS",
-      "ECCB"
+      "AI",
+      "AI Model",
+      "Health data",
+      "ELIXIR",
+      "FIMM",
+      "FinRegistry"
     ],
     "license": "cc-by-4.0",
-    "doi": "10.5281/zenodo.13692099",
-    "url": "https://zenodo.org/records/13692099",
+    "doi": "10.5281/zenodo.13691998",
+    "url": "https://zenodo.org/records/13691998",
+    "updated": "2024-09-05T09:20:57.161499+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691998/files/An%20AI%20model%20that%20understands%20health%20data%20warns%20of%20future%20diseases_ENG.pdf/content",
+      "https://zenodo.org/api/records/13691998/files/An%20AI%20model%20that%20understands%20health%20data%20warns%20of%20future%20diseases_SUOMI.pdf/content"
+    ],
+    "text_file": "records/13691998.txt"
+  },
+  {
+    "id": "13691924",
+    "title": "Finnish Use Cases 2",
+    "date": "2024-05-10",
+    "type": "Publication",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Finnish Use Cases 2 publications present a range of Finnish biomedical research that has benefited from the resources of the European biomedical infrastructure ELIXIR. Almost 200 research organisations have joined the ELIXIR infrastructure, contributing to the work of more than half a million researchers across Europe. Its Finnish operations are run by the CSC IT – Center for Science. The publication presents a variety of research that has made use of new bioinformatics methods. The subjects range from drug development, disease mechanisms, cell modelling, microbiomes, utilisation of AI models in diagnostics and personalised drug treatments. Biomedical research has become data- and computation-intensive. Data analysis calls for more and more sophisticated software and combinations of it. Researchers also need services and resources for data storage and description for further processing. For example, translational medicine uses basic research in clinical trials, patient samples and disease models to identify disease mechanisms and drug effect targets. The starting point is interdisciplinarity, which helps patients as well as serving research well. The idea behind combining several different data sources is to make more information available. The integration is very much computational, and requires CSC – IT Center for Science’s resources and infrastructures like ELIXIR. CSC has created services in the infrastructure that are particularly suited for sensitive data. “The management of research data of humans must be carried out professionally, and this is one of the key objectives of ELIXIR Finland. A combination of high-quality management of sensitive data and high-performance computing creates unprecedented opportunities for Finnish scientists to create models that predict human health, ultimately benefiting all of us – we just need to get the different parts of the ecosystem to work together,” says Tommi Nyrönen , head of the Finnish ELIXIR node. The construction of the bioscience infrastructure ELIXIR began in Europe in 2013. ELIXIR enables biomedical researchers access to biomedical databases and the computational resources and software to process it, and training in using the system. By April 2024, CSC had 2,386 biomedical and healthcare researchers as its customers.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13691924",
+    "url": "https://zenodo.org/records/13691924",
+    "updated": "2024-09-05T09:03:39.512439+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691924/files/Finnish_Use_Cases_2.pdf/content"
+    ],
+    "text_file": "records/13691924.txt"
+  },
+  {
+    "id": "13691595",
+    "title": "An infrastructure for genomic data",
+    "date": "2024-04-29",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "The CSC ­– IT Center for Science co-led the European Beyond One Million Genomes (B1MG) project, which focused on creating a secure cross-border federated infrastructure for the use of genomic data. The project is now being followed by the European Genomic Data Infrastructure (GDI) to allow researchers to access European genomic and clinical data.",
+    "keywords": [
+      "European Beyond One Million Genomes",
+      "B1MG",
+      "The Genomic Data Infrastructure project",
+      "GDI",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13691595",
+    "url": "https://zenodo.org/records/13691595",
+    "updated": "2024-09-05T07:53:22.440933+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691595/files/An%20infrastructure%20for%20genomic%20data_SUOMI.pdf/content",
+      "https://zenodo.org/api/records/13691595/files/An%20infrastructure%20for%20genomic%20data_ENG.pdf/content"
+    ],
+    "text_file": "records/13691595.txt"
+  },
+  {
+    "id": "13691578",
+    "title": "European research community preparing for next pandemic",
+    "date": "2024-04-01",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "The aim of the BeYond-COVID project ( By-COVID ) is to make COVID-19 data collected in different European countries available to researchers, hospitals and public administrations. Identifying data, combining it from different sources and integrating it for analysis is a major undertaking, one that has been taken up by no fewer than 53 organisations from 19 countries. The Finnish organisations involved are Tampere University and the Finnish Institute for Health and Welfare ( THL ). Data collected in Finland at THL has been processed in the CSC – IT Center for Science.",
+    "keywords": [
+      "BeYond-COVID",
+      "By-COVID",
+      "elixir"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13691578",
+    "url": "https://zenodo.org/records/13691578",
+    "updated": "2024-09-05T07:49:15.034789+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691578/files/European%20research%20community%20preparing%20for%20next%20pandemic_ENG.pdf/content",
+      "https://zenodo.org/api/records/13691578/files/European%20research%20community%20preparing%20for%20next%20pandemic_SUOMI.pdf/content"
+    ],
+    "text_file": "records/13691578.txt"
+  },
+  {
+    "id": "13691466",
+    "title": "Evolutionary dynamics of viruses and other microbes affect human health",
+    "date": "2024-03-08",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Ville Pimenoff, associate professor in evolutionary medicine at the University of Oulu, makes extensive use of the supercomputing environment and sensitive data services of the CSC – IT Center for Science to study the population genetics of viruses and other biological exposures to humans. Pimenoff specialises in environmental exposures and the human exposome based on biobank data. The concept of an exposome refers to the totality of exposures an individual is subjected to throughout their lifetime in their living environment. The aim of exposome research is to understand the impact of different exposome components in human health.",
+    "keywords": [
+      "virus",
+      "HPV",
+      "papillomavirus",
+      "elixir"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13691466",
+    "url": "https://zenodo.org/records/13691466",
+    "updated": "2024-09-05T07:23:31.757930+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691466/files/Evolutionary%20dynamics%20of%20viruses%20and%20other%20microbes%20affect%20human%20health%20_ENG.pdf/content"
+    ],
+    "text_file": "records/13691466.txt"
+  },
+  {
+    "id": "13691032",
+    "title": "A million European genomes",
+    "date": "2024-03-02",
+    "type": "Journal article",
+    "authors": [
+      "Nyrönen, Tommi",
+      "Turunen, Ari"
+    ],
+    "description": "The Finnish Institute for Health and Welfare (THL), together with CSC, has simulated the genomes of one million Europeans. The data used for the simulation was publicly available full-genome sequences, but in the simulations they were formed into synthetic genomes, no longer representing real people. The simulation was done with CSC’s LUMI supercomputer. This is one of the most comprehensive human genome simulations in the world. The simulation was done for the EU’s 1+MG Initiative.",
+    "keywords": [
+      "THL",
+      "CSC",
+      "ELIXIR",
+      "1+MG Initiative",
+      "1+Million Genomes",
+      "The Genome of Europe"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13691032",
+    "url": "https://zenodo.org/records/13691032",
+    "updated": "2024-09-05T07:45:29.932400+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691032/files/A%20million%20European%20genomes_SUOMI.pdf/content"
+    ],
+    "text_file": "records/13691032.txt"
+  },
+  {
+    "id": "13691344",
+    "title": "Improving breast cancer treatment prognoses with liquid biopsy",
+    "date": "2024-01-23",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Cancer cell DNA can be isolated from a breast cancer patient’s blood sample, and the degree of fragmentation of the DNA can be assessed to determine whether the patient has a poor or good prognosis for treatment.",
+    "keywords": [
+      "breast cancer treatment",
+      "liquid biopsy",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13691344",
+    "url": "https://zenodo.org/records/13691344",
+    "updated": "2024-09-05T06:53:47.490877+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13691344/files/Improving%20breast%20cancer%20treatment%20prognoses%20with%20liquid%20biopsy_SUOMI.pdf/content"
+    ],
+    "text_file": "records/13691344.txt"
+  },
+  {
+    "id": "13690987",
+    "title": "New method for measuring gut microbiota",
+    "date": "2023-11-16",
+    "type": "Journal article",
+    "authors": [
+      "Nyrönen, Tommi",
+      "Turunen, Ari"
+    ],
+    "description": "Gut microbiota have an effect on human health, but how they work is not known well enough. The behaviour of microbiota at protein level is studied at the University of Turku by means of metaproteomics. Previous studies have mainly focused on discovering the composition of microbiota, while there is still very little information about the behaviour of gut microbiota at protein level. Proteins perform most cell operations, and studying them in more detail may help us understand the interaction between cells and their environment. Metaproteomics is a good method for studying human gut microbiota, because it can identify and categorise the proteins involved.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13690987",
+    "url": "https://zenodo.org/records/13690987",
+    "updated": "2024-09-05T06:13:35.466636+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13690987/files/New%20method_SUOMI%20for%20measuring%20gut%20microbiota.pdf/content"
+    ],
+    "text_file": "records/13690987.txt"
+  },
+  {
+    "id": "13690962",
+    "title": "Purifying mining wastewater with plant-associated microbes",
+    "date": "2023-10-31",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "Kaisa Lehosmaa studies the potential of Arctic microbes and plants to purify industrial wastewater. Such method can help to reduce environmental contamination caused by the mining industry. In addition to mining, nitrogen and heavy metal loads to waterbodies come from wastewater treatment plants, stormwater, agriculture, and peat production. The suitable plant-associated microbes for bioremediation are mainly determined by sequencing methods, but also by isolating microbes from the moss.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.13690962",
+    "url": "https://zenodo.org/records/13690962",
+    "updated": "2024-09-05T06:09:13.811095+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/13690962/files/EN_Purifying%20mining%20wastewater%20with%20plant-associated%20microbes.pdf/content",
+      "https://zenodo.org/api/records/13690962/files/SUOMI_Purifying%20mining%20wastewater%20with%20plant-associated%20microbes.pdf/content"
+    ],
+    "text_file": "records/13690962.txt"
+  },
+  {
+    "id": "10796468",
+    "title": "Artificial intelligence helps researchers find suitable drugs based on patient's genetic data and cancer cell samples",
+    "date": "2023-09-12",
+    "type": "Journal article",
+    "authors": [
+      "Turunen, Ari",
+      "Nyrönen, Tommi"
+    ],
+    "description": "The iCAN-PEDI study, investigating drug treatments and drug responses in children with cancer, is a part of the large-scale iCAN Flagship project of Academy of Finland. The study combines genetic and epigenetic information on the patients’ cancer with data on the drug testing of patient derived cancer cells. Together with collaborators, the team also develops artificial intelligence (AI) -guided analysis for the drug testing data. The project aims to deliver findings that may affect treatment approaches back to the doctors. This helps the doctors to construct more individualised treatment approaches.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.10796468",
+    "url": "https://zenodo.org/records/10796468",
+    "updated": "2024-07-06T23:08:01.531025+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/10796468/files/Artificial_suom%20intelligence%20helps%20researchers%20find%20suitable%20drugs%20based%20on%20patient%E2%80%99s%20genetic%20data%20and%20cancer%20cell%20samples.pdf/content",
+      "https://zenodo.org/api/records/10796468/files/Artificial_eng%20intelligence%20helps%20researchers%20find%20suitable%20drugs%20based%20on%20patient%E2%80%99s%20genetic%20data%20and%20cancer%20cell%20samples.pdf/content"
+    ],
+    "text_file": "records/10796468.txt"
+  },
+  {
+    "id": "10020649",
+    "title": "Combining data from different sources for personalised treatment",
+    "date": "2023-09-01",
+    "type": "Journal article",
+    "authors": [
+      "Nyrönen, Tommi",
+      "Turunen, Ari"
+    ],
+    "description": "The Bioinformatics Center at the University of Eastern Finland (UEF), led by Virpi Ahola, is developing new applications for analysing biomedical and multimodal data. These can be used to study cancers, metabolics, cardiovascular and neurodegenerative diseases.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.10020649",
+    "url": "https://zenodo.org/records/10020649",
+    "updated": "2024-07-11T01:46:38.154434+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/10020649/files/Dataa%20eri%20l%C3%A4hteist%C3%A4%20yhdist%C3%A4m%C3%A4ll%C3%A4%20saadaan%20yksil%C3%B6llisi%C3%A4%20hoitoja.pdf/content"
+    ],
+    "text_file": "records/10020649.txt"
+  },
+  {
+    "id": "10020637",
+    "title": "Better treatments for leukaemia",
+    "date": "2023-08-15",
+    "type": "Journal article",
+    "authors": [
+      "Nyrönen, Tommi",
+      "Turunen, Ari"
+    ],
+    "description": "Professor Merja Heinäniemi and her research team at the University of Eastern Finland use computational methods to interpret cancer samples in order to determine which cellular processes are defective and how cells behave during drug treatments. The aim is to find effective medicinal treatments for leukaemia.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.10020637",
+    "url": "https://zenodo.org/records/10020637",
+    "updated": "2024-07-11T01:46:40.325076+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/10020637/files/Better%20treatment%20for%20leukemia.pdf/content",
+      "https://zenodo.org/api/records/10020637/files/Leukemiaan%20parempia%20hoitoja.pdf/content"
+    ],
+    "text_file": "records/10020637.txt"
+  },
+  {
+    "id": "8154641",
+    "title": "DNA isolated from Baltic Sea sediment shedding light on climate change and biodiversity",
+    "date": "2023-07-17",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Petri Auvinen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Geneticist Petri Auvinen and his research team are using DNA samples to find out what has been happening in the Baltic ecosystem during the past 10,000 years.",
+    "keywords": [
+      "DNA samples",
+      "Baltic Sea sediment",
+      "Metagenomics",
+      "Climate change",
+      "Biodiversity",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154641",
+    "url": "https://zenodo.org/records/8154641",
+    "updated": "2024-07-11T17:16:35.248528+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154641/files/DNA%20isolated%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8154641/files/DNA%20isolated%20from%20Baltic%20Sea%20sediment%20shedding%20light%20on%20climate%20change%20and%20biodiversity.pdf/content"
+    ],
+    "text_file": "records/8154641.txt"
+  },
+  {
+    "id": "8154548",
+    "title": "Personalised medicine against cancer and viruses",
+    "date": "2023-07-17",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Sampo Sillanpää",
+      "Esa Pitkänen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Modelling cells and simulating how they work gives a boost to personalised treatment plans. The PerMedCoE project combines clinical patient data with data related to the operation of genes, proteins and cells. The goal is to develop tools that can be used in precision medicine. The modelling of cells in detail is, however, a major undertaking, requiring a lot of computing power by supercomputers.",
+    "keywords": [
+      "Personalised medicine",
+      "Cancer treatment",
+      "Viral diseases",
+      "Cellular-level modelling",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154548",
+    "url": "https://zenodo.org/records/8154548",
+    "updated": "2024-07-11T17:16:51.398926+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154548/files/Personalised%20medicine%20against%20cancer%20and%20viruses.pdf/content",
+      "https://zenodo.org/api/records/8154548/files/Personalised%20medicine%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8154548.txt"
+  },
+  {
+    "id": "8135303",
+    "title": "Teaching an algorithm to identify cancer from sequence data",
+    "date": "2023-07-11",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Esa Pitkänen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Deep learning has revolutionised cancer research. Deep neural networks can automatically detect features within a patient’s sample data that can be used to identify cancers. In the future, learning algorithms will be able to identify potential early-stage cancers from a blood sample. Esa Pitkänen and his research group at the Institute for Molecular Medicine Finland (FIMM) are developing a new generation of deep-learning algorithms.",
+    "keywords": [
+      "Deep learning",
+      "Cancer research",
+      "DNA sequencing",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8135303",
+    "url": "https://zenodo.org/records/8135303",
+    "updated": "2024-07-11T18:04:15.055424+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8135303/files/Teaching%20an%20algorithm%20FIN.pdf/content"
+    ],
+    "text_file": "records/8135303.txt"
+  },
+  {
+    "id": "10017409",
+    "title": "MicroRNAs may reveal type 1 diabetes",
+    "date": "2023-06-10",
+    "type": "Journal article",
+    "authors": [
+      "Nyrönen, Tommi",
+      "Turunen, Ari"
+    ],
+    "description": "MicroRNAs are short RNA strands, of which more than 2,300 have been identified in humans. Their abnormal expression contributes to the development of many diseases, such as cardiovascular and immunological diseases and cancer. Researchers at the University of Turku discovered a microRNA that may be an early indicator of the risk of developing type 1 diabetes.",
+    "keywords": [],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.10017409",
+    "url": "https://zenodo.org/records/10017409",
+    "updated": "2024-07-11T01:52:50.101967+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/10017409/files/ENG_MicroRNAs%20may%20reveal%20type%201%20diabetes.pdf/content",
+      "https://zenodo.org/api/records/10017409/files/Mikro-RNA-t%20voivat%20paljastaa%20nuoruusi%C3%A4n%20diabeteksen.pdf/content"
+    ],
+    "text_file": "records/10017409.txt"
+  },
+  {
+    "id": "8181240",
+    "title": "MicroRNAs may reveal type 1 diabetes",
+    "date": "2023-06-10",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Laura Elo",
+      "Tommi Nyrönen"
+    ],
+    "description": "MicroRNAs are short RNA strands, of which more than 2,300 have been identified in humans. Their abnormal expression contributes to the development of many diseases, such as cardiovascular and immunological diseases and cancer. Researchers at the University of Turku discovered a microRNA that may be an early indicator of the risk of developing type 1 diabetes.",
+    "keywords": [
+      "MicroRNAs",
+      "Type 1 diabetes",
+      "Biomarkers",
+      "RNA sequencing",
+      "Computational biomedicine",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8181240",
+    "url": "https://zenodo.org/records/8181240",
+    "updated": "2024-07-11T16:10:53.204364+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8181240/files/MicroRNAs%20may%20reveal%20type%201%20diabetes_FIN.pdf/content",
+      "https://zenodo.org/api/records/8181240/files/MicroRNAs%20may%20reveal%20type%201%20diabetes.pdf/content"
+    ],
+    "text_file": "records/8181240.txt"
+  },
+  {
+    "id": "8181234",
+    "title": "Single-cell RNA sequencing enabling individual disease treatment",
+    "date": "2023-05-16",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Päivi Saavalainen",
+      "Tommi Nyrönen"
+    ],
+    "description": "The revolutionary single-cell RNA sequencing (scRNA-seq) measures the activity of all genes separately in each cell, giving a more accurate picture of how cells differ from each other. This technology will produce a vast amount of information on diseases, such as cancer. There are millions of cancer cells in a tumour. Data analysis requires increasingly more computing capacity and efficient algorithms as the number of cells and samples analysed increases.",
+    "keywords": [
+      "Single-cell RNA sequencing",
+      "scRNA-seq",
+      "Gene expression",
+      "Spatial sequencing",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8181234",
+    "url": "https://zenodo.org/records/8181234",
+    "updated": "2024-07-11T16:10:53.474677+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8181234/files/Single-cell%20RNA%20sequencing%20enabling%20individual%20disease%20treatment.pdf/content",
+      "https://zenodo.org/api/records/8181234/files/Single-cell%20RNA%20sequencing%20enabling%20individual%20disease%20treatment_FIN.pdf/content"
+    ],
+    "text_file": "records/8181234.txt"
+  },
+  {
+    "id": "8154655",
+    "title": "Tissue samples analysed with Sensitive Data (SD) services provide new information on celiac disease and other autoimmune diseases",
+    "date": "2023-04-12",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Helka Kaunisto",
+      "Tommi Nyrönen",
+      "Francesca Morello"
+    ],
+    "description": "Celiac disease is a condition in which gluten in cereal-containing food products containing rye, wheat and barley cause inflammation and damage to the small intestinal mucosa. Because of the damage, nutrients are not properly absorbed. RNA sequencing of patient tissue samples and cells makes it possible to study the immune system, and whether it’s functioning properly.",
+    "keywords": [
+      "Tissue samples",
+      "Sensitive Data (SD) services",
+      "Celiac disease",
+      "Autoimmune diseases",
+      "RNA sequencing",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154655",
+    "url": "https://zenodo.org/records/8154655",
+    "updated": "2024-07-11T17:16:32.490596+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154655/files/Tissue%20samples%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8154655/files/Tissue%20samples%20analysed%20with%20Sensitive%20Data%20(SD)%20services%20provide%20new%20information%20on%20celiac%20disease%20and%20other%20autoimmune%20diseases.pdf/content"
+    ],
+    "text_file": "records/8154655.txt"
+  },
+  {
+    "id": "8154628",
+    "title": "Organoids grown from stem cells boost cancer research",
+    "date": "2023-02-27",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Seppo Vainio",
+      "Anatoliy Samoylenko",
+      "Ilya Skovorodkin",
+      "Susanna Kaisto",
+      "Tommi Nyrönen"
+    ],
+    "description": "Organoids grown from stem cells enable new ways to model a variety of diseases such as cancer. At the University of Oulu, new techniques to engineer embryonic tissue are used to find cancer genes.",
+    "keywords": [
+      "Organoids",
+      "Stem cells",
+      "Cancer research",
+      "Cell-cell interaction",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154628",
+    "url": "https://zenodo.org/records/8154628",
+    "updated": "2024-07-11T17:16:37.049642+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154628/files/Organoids%20grown%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8154628/files/Organoids%20grown%20from%20stem%20cells%20boost%20cancer%20research.pdf/content"
+    ],
+    "text_file": "records/8154628.txt"
+  },
+  {
+    "id": "8154610",
+    "title": "Sensitive Data (SD) services for Research: with a few clicks a researcher can launch a personal secure computing environment",
+    "date": "2022-12-19",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Francesca Morello",
+      "Tommi Nyrönen"
+    ],
+    "description": "Francesca Morello works as Customer Liaison Officer for CSC’s sensitive data services. Morello and her colleagues are developing tools and services to analyse, share and publish data. CSC will also host the Finnish part of the Federated EGA (European Genome-phenome Archive), a distributed network of repositories for sharing human sensitive biomedical data.",
+    "keywords": [
+      "Sensitive data services",
+      "Secure computing environment",
+      "SD Connect",
+      "SD Desktop",
+      "Finnish Federated EGA",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154610",
+    "url": "https://zenodo.org/records/8154610",
+    "updated": "2024-07-11T17:16:40.183651+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154610/files/Sensitive%20Data%20(SD)%20services%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8154610/files/Sensitive%20Data%20(SD)%20services%20for%20Research-%20with%20a%20few%20clicks%20a%20researcher%20can%20launch%20a%20personal%20secure%20computing%20environment.pdf/content"
+    ],
+    "text_file": "records/8154610.txt"
+  },
+  {
+    "id": "8154600",
+    "title": "Microbiota in permafrost play an important role in climate change",
+    "date": "2022-11-30",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Jenni Hultman",
+      "Tommi Nyrönen"
+    ],
+    "description": "Jenni Hultman, Senior Scientist at the Natural Resources Institute Finland (Luke), is interested in microbiota in cold climates that may also have an effect on the global climate. For example, there are bacteria and archaea on the tundra that eat methane, a potent greenhouse gas.",
+    "keywords": [
+      "Microbiota",
+      "Permafrost",
+      "Climate change",
+      "Greenhouse gases",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154600",
+    "url": "https://zenodo.org/records/8154600",
+    "updated": "2024-07-11T17:16:41.652078+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154600/files/Microbiota%20in%20permafrost%20FIN.pdf/content"
+    ],
+    "text_file": "records/8154600.txt"
+  },
+  {
+    "id": "8154582",
+    "title": "Reusable, accurately described and high-quality data – tools created by the research community for agile data management",
+    "date": "2022-10-20",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Minna Ahokas",
+      "Tommi Nyrönen"
+    ],
+    "description": "Proper data management enables high-quality research. Data management is now guided by the FAIR principles, which have been put in place to ensure that data is findable, accessible, interoperable (capable of being integrated with other data) and reusable. Under these principles, the ELIXIR infrastructure offers useful data management tools that support researchers at various stages of the process.",
+    "keywords": [
+      "Reusable data",
+      "Agile data management",
+      "FAIR principles",
+      "RDMkit",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154582",
+    "url": "https://zenodo.org/records/8154582",
+    "updated": "2024-07-11T17:16:44.423136+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154582/files/Reusable,%20accurately%20described%20and%20high-quality%20data%20%E2%80%93%20tools%20created%20by%20the%20research%20community%20for%20agile%20data%20management.pdf/content",
+      "https://zenodo.org/api/records/8154582/files/Reusable,%20accurately%20FIN.pdf/content"
+    ],
+    "text_file": "records/8154582.txt"
+  },
+  {
+    "id": "8154571",
+    "title": "Gene sequencing used for study of structure and functioning of microbial communities in oceans",
+    "date": "2022-09-29",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Guilhaume Sommeria-Klein",
+      "Leo Lahti",
+      "Tommi Nyrönen"
+    ],
+    "description": "Post-doctoral Researcher Guilhem Sommeria-Klein at the Academy of Finland is developing mathematical models of microbial communities. He aims to build a unified statistical framework for describing the assembly of microbial communities. These models can then be applied to various environments, such as the ocean microbiome or the human gut microbiome. The goal is to better understand the role of microbiota in the functioning of ecosystems or human health. The research, carried out at the University of Turku, will result in open-source computing methods available for other researchers to use in their work.",
+    "keywords": [
+      "Gene sequencing",
+      "Microbial communities",
+      "Ocean microbiome",
+      "High-throughput DNA sequencing",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154571",
+    "url": "https://zenodo.org/records/8154571",
+    "updated": "2024-07-11T17:16:46.895256+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154571/files/Gene%20sequencing%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8154571/files/Gene%20sequencing%20used%20for%20study%20of%20structure%20and%20functioning%20of%20microbial%20communities%20in%20oceans.pdf/content"
+    ],
+    "text_file": "records/8154571.txt"
+  },
+  {
+    "id": "8154563",
+    "title": "Antibiotic-resistant bacteria are a global problem",
+    "date": "2022-09-01",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Katariina Pärnänen",
+      "Leo Lahti",
+      "Tommi Nyrönen"
+    ],
+    "description": "Antibiotic-resistant bacteria carry resistance genes and often become dominant in microbial populations. Bacteria can also mutate and receive genes from other microbes that make them resistant to antibiotics. Katariina Pärnänen, post-doctoral researcher at the Academy of Finland , searches for and identifies these genes that have been collected from different environments around the world and stored in databases.",
+    "keywords": [
+      "Antibiotic-resistant bacteria",
+      "Resistance genes",
+      "Microbial populations",
+      "Resistance crisis",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154563",
+    "url": "https://zenodo.org/records/8154563",
+    "updated": "2024-07-11T17:16:48.435021+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154563/files/Antibiotic-resistant%20bacteria%20are%20a%20global%20problem.pdf/content",
+      "https://zenodo.org/api/records/8154563/files/Antibiotic-resistant%20bacteria%20FIN.pdf/content"
+    ],
+    "text_file": "records/8154563.txt"
+  },
+  {
+    "id": "8154534",
+    "title": "Studying the human microbiome is a key towards holistic understanding of our health",
+    "date": "2022-06-30",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Leo Lahti",
+      "Tommi Nyrönen"
+    ],
+    "description": "Together, microbes and their interactions with the host are called a microbiome. Microbiome composition is unique to each person. The microbiome helps the body’s defence system fight infections, for instance. If the microbiome is disturbed, the body could be exposed to diseases such as diabetes.",
+    "keywords": [
+      "Microbiome",
+      "DNA sequencing",
+      "Gut microbiome",
+      "Diagnostic potential",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154534",
+    "url": "https://zenodo.org/records/8154534",
+    "updated": "2024-07-11T17:16:55.359239+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154534/files/Studying%20the%20human%20microbiome%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8154534/files/Studying%20the%20human%20microbiome%20is%20a%20key%20towards%20holistic%20understanding%20of%20our%20health.pdf/content"
+    ],
+    "text_file": "records/8154534.txt"
+  },
+  {
+    "id": "8154515",
+    "title": "FINRISK: one of the world's longest-running population survey time series",
+    "date": "2022-05-23",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Kati Kristiansson",
+      "Tommi Nyrönen"
+    ],
+    "description": "The large-scale FINRISK population survey of risk factors for chronic, noncommunicable diseases has been used to collect health data on the population every five years since 1972. The data can be analysed to identify risk factors for chronic diseases. More and more genetic data is also being collected, and when combined with registry data it makes it possible to develop measures to prevent diseases and to create more effective treatments.",
+    "keywords": [
+      "FINRISK",
+      "population survey",
+      "biomarkers",
+      "genome genotyping",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154515",
+    "url": "https://zenodo.org/records/8154515",
+    "updated": "2024-07-11T17:16:58.698458+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154515/files/FINRISK%20(FIN).pdf/content",
+      "https://zenodo.org/api/records/8154515/files/FINRISK-%20one%20of%20the%20world%E2%80%99s%20longest-running%20population%20survey%20time%20series.pdf/content"
+    ],
+    "text_file": "records/8154515.txt"
+  },
+  {
+    "id": "8154505",
+    "title": "Combining biobank data with data from health registers enables research towards personalised treatment",
+    "date": "2022-04-08",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Kaisa Silander",
+      "Heidi Marjonen",
+      "Tommi Nyrönen"
+    ],
+    "description": "THL Biobank contains a large amount of data on the health and lifestyles of the Finnish population, the collection of which began already in the 1960s. When this is combined with genetic data stored in the biobank and with national health registers, illness risk factors can be effectively identified and predicted.",
+    "keywords": [
+      "Biobank",
+      "genetic data",
+      "THL",
+      "health registers",
+      "FinnGen project",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154505",
+    "url": "https://zenodo.org/records/8154505",
+    "updated": "2024-07-11T17:17:00.977338+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154505/files/Combining%20biobank%20data%20with%20data%20from%20health%20registers%20enables%20research%20towards%20personalised%20treatment.pdf/content",
+      "https://zenodo.org/api/records/8154505/files/Combining%20biobank%20data%20FIN.pdf/content"
+    ],
+    "text_file": "records/8154505.txt"
+  },
+  {
+    "id": "8154493",
+    "title": "Finnish research team sequences the genomes of thousands of individuals with diabetes to look for genetic risk factors",
+    "date": "2022-03-03",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Niina Sandholm",
+      "Tommi Nyrönen"
+    ],
+    "description": "Diabetes is a major chronic disease that comes with a number of associated conditions that pose remarkable challenges. Such diseases include diabetic kidney disease, diabetic retinopathy, coronary heart disease and strokes. Now, a Finnish research team sequences the genomes of thousands of individuals with diabetes to look for genetic risk factors.",
+    "keywords": [
+      "Genome sequencing",
+      "genetic risk factors",
+      "genetic variants",
+      "gene regulation",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154493",
+    "url": "https://zenodo.org/records/8154493",
+    "updated": "2024-07-11T17:17:03.269689+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154493/files/Finnish%20research%20team%20sequences%20the%20genomes%20of%20thousands%20of%20individuals%20with%20diabetes%20to%20look%20for%20genetic%20risk%20factors.pdf/content",
+      "https://zenodo.org/api/records/8154493/files/Finnish%20research%20team%20sequences%20the%20genomes%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8154493.txt"
+  },
+  {
+    "id": "8154477",
+    "title": "BIGPICTURE helps pathology go digital",
+    "date": "2022-02-10",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Yossra HS Zidi-Mouaffak",
+      "Tommi Nyrönen"
+    ],
+    "description": "The six-year BIGPICTURE project that began in February 2021 will collect three million scanned, digital pathology slides from various European hospitals, research organisations and pharmaceutical companies. One of the participating scientists is pathologist Yossra HS Zidi-Mouaffak, co-coordinator of BIGPICTURE’s Finnish node. She is focusing on how artificial intelligence can be used in pathology.",
+    "keywords": [
+      "BIGPICTURE",
+      "digital pathology",
+      "Helsinki Biobank",
+      "morphological features",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8154477",
+    "url": "https://zenodo.org/records/8154477",
+    "updated": "2024-07-11T17:17:05.654366+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8154477/files/BIGPICTURE%20helps%20pathology%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8154477/files/BIGPICTURE%20helps%20pathology%20go%20digital.pdf/content"
+    ],
+    "text_file": "records/8154477.txt"
+  },
+  {
+    "id": "8135532",
+    "title": "Sensitive data infrastructure",
+    "date": "2021-12-30",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Pasi Kankaanpää",
+      "Sirpa Soini",
+      "Tommi Nyrönen"
+    ],
+    "description": "Sharing biomedical data collected of humans is a prerequisite for disease prevention and treatment in the modern world. The Finnish ELIXIR node CSC is building an infrastructure in which human data obtained from Finland’s biobanks and research organisations has been pre-processed and described and saved in a secure way. The parties responsible for sharing the data can automate their authorisation process with the CSC platform. This improves licensed availability of data for research and healthcare purposes.",
+    "keywords": [
+      "Sensitive data infrastructure",
+      "Biomedical data sharing",
+      "Personalized drug treatments",
+      "Secure transfer of data",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8135532",
+    "url": "https://zenodo.org/records/8135532",
+    "updated": "2024-07-11T18:03:27.272697+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8135532/files/Sensitive%20data%20infrasturcture%20FIN.pdf/content"
+    ],
+    "text_file": "records/8135532.txt"
+  },
+  {
+    "id": "8135469",
+    "title": "In the future, an algorithm may diagnose glaucoma from fundus photos",
+    "date": "2021-11-23",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Esa Pitkänen",
+      "Ara Taalas",
+      "Matti Seppänen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Glaucoma is a progressive disease of the optic nerve that causes damage to the optic nerve head and nerve fibre layer. The risk of developing glaucoma increases with age. Some 2% of people over the age of 50 have glaucoma, and more than 5% of those over 75. There are estimated to be more than 60 million patients with glaucoma globally, of which around 6 million are categorised as being visually handicapped.",
+    "keywords": [
+      "Glaucoma",
+      "Fundus photos",
+      "Artificial intelligence models",
+      "Optic nerve",
+      "Nerve fibre layer",
+      "Ophthalmology",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8135469",
+    "url": "https://zenodo.org/records/8135469",
+    "updated": "2024-07-11T18:03:38.073349+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8135469/files/In%20the%20future,%20an%20algorithm%20may%20diagnose%20glaucoma%20from%20fundus%20photos.pdf/content"
+    ],
+    "text_file": "records/8135469.txt"
+  },
+  {
+    "id": "8135413",
+    "title": "Patient data creating better artificial intelligence models",
+    "date": "2021-10-16",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Lila Kallio",
+      "Arho Virkki",
+      "Tommi Nyrönen"
+    ],
+    "description": "Medical research will not progress without data and its re-use. Collected data can be used to create artificial intelligence models to make speedier diagnoses and to support care decisions. New data analysis technologies emerge all the time, but how to make data available for all researchers?",
+    "keywords": [
+      "Patient data",
+      "Artificial intelligence models",
+      "Biobanks",
+      "Genetic variation",
+      "Text-based AI models",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8135413",
+    "url": "https://zenodo.org/records/8135413",
+    "updated": "2024-07-11T18:03:48.085908+00:00",
     "pdfs": [],
     "pdf_urls": [],
     "text_file": ""
+  },
+  {
+    "id": "8135239",
+    "title": "Efficient processing and sharing of data improving disease diagnosis and treatment",
+    "date": "2020-12-03",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Esa Pitkänen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Next-generation analysis methods of genes and RNA molecules enable faster and easier analyses. Data can also be stored well and shared with research teams through the Allas user interface of CSC.",
+    "keywords": [
+      "Efficient processing",
+      "Data sharing",
+      "Next-generation sequencing",
+      "Allas user interface",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8135239",
+    "url": "https://zenodo.org/records/8135239",
+    "updated": "2024-07-11T18:04:24.636240+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8135239/files/Efficient%20processing%20and%20sharing%20of%20data%20improving%20disease%20diagnosis%20and%20treatment.pdf/content"
+    ],
+    "text_file": "records/8135239.txt"
+  },
+  {
+    "id": "8135131",
+    "title": "Bioinformatics to revolutionise healthcare: Efficient data processing speeds up diagnoses and enables personalised drug treatments",
+    "date": "2020-11-10",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Katja Kivinen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Data obtained from human genes and proteins enables quick diagnosis of illnesses and more detailed and personalised patient treatment. Those at risk can be screened better and more effective medication can be chosen once the patient’s genome is known. The challenge lies in how data is processed and where it is stored.",
+    "keywords": [
+      "Bioinformatics",
+      "+1 million genomes project",
+      "Bioinformatics measurement methods",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8135131",
+    "url": "https://zenodo.org/records/8135131",
+    "updated": "2024-07-11T18:04:43.676343+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8135131/files/Bioinformatics%20to%20revolutionise%20healthcare-%20Efficient%20data%20processing%20speeds%20up%20diagnoses%20and%20enables%20personalised%20drug%20treatments%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8135131/files/Bioinformatics%20to%20revolutionise%20healthcare.pdf/content"
+    ],
+    "text_file": "records/8135131.txt"
+  },
+  {
+    "id": "8134949",
+    "title": "Tissue samples into digital images, interpreted by artificial intelligence",
+    "date": "2020-08-27",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Antti Karlsson",
+      "Lila Kallio",
+      "Tommi Nyrönen"
+    ],
+    "description": "Turku University Hospital and Auria Biobank aim to have all tissue specimens in digital format. The samples would be scanned from glass slides, with diagnostics in pathology performed on computers. They will also develop artificial intelligence models, or classifiers, to identify e.g. cancer from digitalised samples.",
+    "keywords": [
+      "Tissue samples",
+      "Digital images",
+      "Auria Biobank",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8134949",
+    "url": "https://zenodo.org/records/8134949",
+    "updated": "2024-07-11T18:04:51.517839+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8134949/files/Tissue%20samples%20into%20digital%20images%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8134949/files/Tissue%20samples%20into%20digital%20images,%20interpreted%20by%20artificial%20intelligence.pdf/content"
+    ],
+    "text_file": "records/8134949.txt"
+  },
+  {
+    "id": "8131372",
+    "title": "Digital pathology speeds up diagnosis",
+    "date": "2020-06-09",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Markus Kallajoki",
+      "Tommi Nyrönen"
+    ],
+    "description": "Digitalisation is revolutionising pathology. Scanners can be used to convert microscope samples into digital format. The scanner captures the sample one view at a time and a computer combines them into a virtual microscopy image.",
+    "keywords": [
+      "Digital pathology",
+      "Pathologists",
+      "Biopsies",
+      "Digital imaging",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131372",
+    "url": "https://zenodo.org/records/8131372",
+    "updated": "2024-07-11T18:12:41.198353+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131372/files/Digital%20pathology%20speeds%20up%20diagnosis.pdf/content",
+      "https://zenodo.org/api/records/8131372/files/Digital%20pathology%20speeds%20up%20diagnosis%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8131372.txt"
+  },
+  {
+    "id": "8131311",
+    "title": "Searching markers for breast cancer by machine learning",
+    "date": "2020-05-18",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Hamid Behravan",
+      "Tommi Nyrönen"
+    ],
+    "description": "In addition to gene variants there are also genomic variants in the locations of the single base pairs in the DNA stretch. The variations cause differences between individuals, but they can also help localise the disease-causing genes. These single nucleotide polymorphisms (SNP’s) can act as markers indicating the disease. The artificial intelligence model developed at the University of Eastern Finland searches breast cancer interacting SNP’s.",
+    "keywords": [
+      "Breast cancer",
+      "Single nucleotide polymorphisms (SNPs)",
+      "Genomic variants",
+      "Estrogen metabolism",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131311",
+    "url": "https://zenodo.org/records/8131311",
+    "updated": "2024-07-11T18:12:43.213930+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131311/files/Searching%20markers%20for%20breast%20cancer%20by%20machine%20learning.pdf/content",
+      "https://zenodo.org/api/records/8131311/files/Searching%20markers%20for%20breast%20cancer%20by%20machine%20learning%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8131311.txt"
+  },
+  {
+    "id": "8131264",
+    "title": "Metabolomics measures and analyses metabolic changes caused by illness, diet or medication",
+    "date": "2020-04-08",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Seppo Auriola",
+      "Marko Lehtonen",
+      "Tommi Nyrönen"
+    ],
+    "description": "During metabolism, molecules are created and broken up, and some of these have an effect on health. Their concentrations are measured from blood, urine and tissue samples. Metabolomics enables the detection of biomarkers that can give an indication of a person’s lifestyle, diet, illnesses and the effects of medication and other xenobiotics.",
+    "keywords": [
+      "Metabolomics",
+      "Metabolic changes",
+      "Biomarkers",
+      "Liquid chromatography-mass spectrometry (LC-MS)",
+      "Endogenous compounds",
+      "Exogenous compounds",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131264",
+    "url": "https://zenodo.org/records/8131264",
+    "updated": "2024-07-11T18:12:45.250322+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131264/files/Metabolomics%20measures%20and%20analyses%20metabolic%20changes%20caused%20by%20illness,%20diet%20or%20medication.pdf/content",
+      "https://zenodo.org/api/records/8131264/files/Metabolomics%20measures%20and%20analyses%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8131264.txt"
+  },
+  {
+    "id": "8131233",
+    "title": "Deep learning algorithms help in breast cancer screening",
+    "date": "2020-03-01",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen",
+      "Raju Gudhe"
+    ],
+    "description": "Researcher Raju Gudhe has studied computer science with a focus on intelligent systems. He is now developing deep learning algorithms for breast cancer risk analysis using radiology and clinical data. These algorithms have been trained using massive data sets from Kuopio University Hospital to predict the density of breasts on mammograms",
+    "keywords": [
+      "Deep learning algorithms",
+      "Breast cancer screening",
+      "Radiology and clinical data",
+      "Mammography",
+      "Fibroglandular tissues",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131233",
+    "url": "https://zenodo.org/records/8131233",
+    "updated": "2024-07-11T18:12:50.677572+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131233/files/Deep%20learning%20algorithms%20help%20in%20breast%20cancer%20screening%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8131233/files/Deep%20learning%20algorithms%20help%20in%20breast%20cancer%20screening.pdf/content"
+    ],
+    "text_file": "records/8131233.txt"
+  },
+  {
+    "id": "8131216",
+    "title": "All breast cancer risk factors evaluated with AI",
+    "date": "2020-02-13",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Arto Mannermaa",
+      "Tommi Nyrönen"
+    ],
+    "description": "Breast cancer is the most common type of cancer in women. One quarter of all cancers in women are breast cancers. Until now, genetic risk factors for breast cancer have usually been studied as single factors. Professor Arto Mannermaa intends to explore the big picture and look for more factors which significantly increase the risk of illness when they interact. This is where artificial intelligence comes in.",
+    "keywords": [
+      "Breast cancer risk factors",
+      "Genetic epidemiology consortium",
+      "Single nucleotide polymorphisms (SNPs)",
+      "Oestrogen metabolism",
+      "Apoptosis",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131216",
+    "url": "https://zenodo.org/records/8131216",
+    "updated": "2024-07-11T18:12:54.050309+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131216/files/All%20breast%20cancer%20risk%20factors%20evaluated%20with%20AI%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8131216/files/All%20breast%20cancer%20risk%20factors%20evaluated%20with%20AI.pdf/content"
+    ],
+    "text_file": "records/8131216.txt"
+  },
+  {
+    "id": "8131208",
+    "title": "A dog can smell diseases",
+    "date": "2020-02-06",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Soile Rummukainen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Metabolomics involves the study of the body’s metabolic products, also known as metabolites, and their structure and operation in cells, the blood and secretions. The key issue is understanding the significance of metabolites and their effect on human wellbeing and health. Soile Rummukainen is using metabolomics to study canine and human cancers. Her goal is to identify olfactory molecules related to cancer.",
+    "keywords": [
+      "Metabolomics",
+      "Canine cancer detection",
+      "Olfactory molecules",
+      "Non-targeted metabolomics",
+      "Metabolite identification",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131208",
+    "url": "https://zenodo.org/records/8131208",
+    "updated": "2024-07-11T18:12:56.737751+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131208/files/A%20dog%20can%20smell%20diseases.pdf/content"
+    ],
+    "text_file": "records/8131208.txt"
+  },
+  {
+    "id": "8131182",
+    "title": "ELIXIR Compute Platform for life and health sciences",
+    "date": "2019-12-02",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen"
+    ],
+    "description": "ELIXIR has built researchers a versatile computing platform that includes a number of important services. Once authorised to use the platform, a researcher can make use not only of the computing features, but also various data sources, in addition to storing, transferring and analysing data. All services are combined into a seamless workflow.",
+    "keywords": [
+      "ELIXIR Compute Platform",
+      "ELIXIR",
+      "Biomedical data management",
+      "Authentication and Authorisation Infrastructure (AAI)",
+      "High-capacity network",
+      "European Genome-phenome Archive (EGA)"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131182",
+    "url": "https://zenodo.org/records/8131182",
+    "updated": "2024-07-11T18:13:03.350567+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131182/files/ELIXIR%20Compute%20Platform%20for%20life%20and%20health%20sciences.pdf/content",
+      "https://zenodo.org/api/records/8131182/files/ELIXIR%20Compute%20Platform%20for%20life%20and%20health%20sciences%20FIN.pdf/content"
+    ],
+    "text_file": "records/8131182.txt"
+  },
+  {
+    "id": "8131176",
+    "title": "New bioinformatics methods and measurement technologies call for continuously updated courses and analysis software",
+    "date": "2019-11-18",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Eija Korpelainen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Laboratory technologies evolve all the time. New measurement instruments are producing a huge amount of data that needs to be analysed correctly. Being in a continuous state of change and development, biomedicine needs experts who can train researchers in the latest analysis methods.",
+    "keywords": [
+      "Bioinformatics methods",
+      "Chipster analysis software",
+      "High-throughput sequencing",
+      "Single cell sequencing",
+      "scRNA-seq",
+      "Transcriptome analysis",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131176",
+    "url": "https://zenodo.org/records/8131176",
+    "updated": "2024-07-11T18:13:05.560356+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131176/files/New%20bioinformatics%20methods%20and%20measuremen%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8131176/files/New%20bioinformatics%20methods%20and%20measurement%20technologies%20call%20for%20continuously%20updated%20courses%20and%20analysis%20software.pdf/content"
+    ],
+    "text_file": "records/8131176.txt"
+  },
+  {
+    "id": "8131086",
+    "title": "No need to turn up personally: SisuID improves electronic authentication",
+    "date": "2019-09-30",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Mikael Linden",
+      "Joonatan Henriksson",
+      "Tommi Nyrönen"
+    ],
+    "description": "In order for researchers to access the digital services of various research infrastructures, their identity and relationship with the research organisation must be verified. Until now, this has required a personal visit to a registration point where their identity document has been checked. Finland has been testing a new solution for strong electronic identity proofing that does not require a personal visit to a registration point.",
+    "keywords": [
+      "Electronic authentication",
+      "SisuID",
+      "Identity proofing",
+      "Federated identity management",
+      "Facial recognition",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131086",
+    "url": "https://zenodo.org/records/8131086",
+    "updated": "2024-07-11T18:13:16.348520+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131086/files/No%20need%20to%20turn%20up%20personally-%20SisuID%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8131086/files/No%20need%20to%20turn%20up%20personally-%20SisuID%20improves%20electronic%20authentication.pdf/content"
+    ],
+    "text_file": "records/8131086.txt"
+  },
+  {
+    "id": "8131074",
+    "title": "Risk assessment of cardiovascular diseases for all citizens",
+    "date": "2019-09-30",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Andrea Ganna",
+      "Tommi Nyrönen"
+    ],
+    "description": "Cardiovascular diseases are the most common cause of death in the world. More than a third of deaths in Finland are caused by cardiovascular diseases. The current objective is to create an assessment, based on health data, of each person’s risk of illness before they consult a doctor.",
+    "keywords": [
+      "Cardiovascular diseases",
+      "Personalized medicine",
+      "Epidemiology",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131074",
+    "url": "https://zenodo.org/records/8131074",
+    "updated": "2024-07-11T18:13:17.217866+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131074/files/Risk%20assessment%20of%20cardiovascular%20diseases%20for%20all%20citizens.pdf/content"
+    ],
+    "text_file": "records/8131074.txt"
+  },
+  {
+    "id": "8131049",
+    "title": "Targeted treatment for venous diseases with vascular system modelling",
+    "date": "2019-09-04",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Lauri Eklund",
+      "Tommi Nyrönen"
+    ],
+    "description": "Lauri Eklund does research on disturbances in the growth and functioning of blood vessels. The aim is, among others, to develop targeted treatments for venous diseases.",
+    "keywords": [
+      "Venous diseases",
+      "Vascular system modeling",
+      "Blood vessel formation",
+      "Venous malformations",
+      "Angiopoietin-4 (Angpt4)",
+      "TIE2 receptor",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131049",
+    "url": "https://zenodo.org/records/8131049",
+    "updated": "2024-07-11T18:13:19.226710+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131049/files/Targeted%20treatment%20for%20venous%20diseases%20with%20vascular%20system%20modelling.pdf/content",
+      "https://zenodo.org/api/records/8131049/files/Targeted%20treatment%20for%20venous%20diseases%20FIN.pdf/content"
+    ],
+    "text_file": "records/8131049.txt"
+  },
+  {
+    "id": "8176724",
+    "title": "Federated user ID management: a single identity giving access to numerous bioinformatics services",
+    "date": "2019-08-20",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Life Science AAI attempts to make logging in and access to available services as simple as possible.",
+    "keywords": [
+      "Federated user ID management",
+      "ELIXIR AAI",
+      "Research infrastructures",
+      "User identification",
+      "Authentication and Authorization Infrastructure",
+      "ELIXIR Beacon",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8176724",
+    "url": "https://zenodo.org/records/8176724",
+    "updated": "2024-07-11T16:20:47.251458+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8176724/files/Federated%20user%20ID%20management-%20a%20single%20identity%20giving%20access%20to%20numerous%20bioinformatics%20services.pdf/content",
+      "https://zenodo.org/api/records/8176724/files/Federated%20user%20ID%20management-%20a%20single%20identity%20giving%20access%20to%20numerous%20bioinformatics%20services_FIN.pdf/content"
+    ],
+    "text_file": "records/8176724.txt"
+  },
+  {
+    "id": "8131030",
+    "title": "Research on rare genetic disorders can be utilised in understanding the mechanisms behind even more common diseases",
+    "date": "2019-07-04",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Reetta Hinttala",
+      "Tommi Nyrönen"
+    ],
+    "description": "The population in the north of Finland has a unique genetic background. This has enabled the study of rare diseases and the discovery of new genes, proteins and reaction paths.",
+    "keywords": [
+      "Rare genetic disorders",
+      "NHLRC2 gene",
+      "FINCA disease",
+      "Neurodegeneration",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8131030",
+    "url": "https://zenodo.org/records/8131030",
+    "updated": "2024-07-11T18:13:21.157225+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8131030/files/Research%20of%20genetic%20disorders%20can%20be%20utilised%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8131030/files/Research%20on%20rare%20genetic%20disorders%20can%20be%20utilised%20in%20understanding%20the%20mechanisms%20behind%20even%20more%20common%20diseases.pdf/content"
+    ],
+    "text_file": "records/8131030.txt"
+  },
+  {
+    "id": "8119016",
+    "title": "VEIL.AI: patient data in a veil",
+    "date": "2019-06-03",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tuomo Pentikäinen",
+      "Timo Miettinen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Patient data is important for research. Personal data is protected by hiding or modifying identity attributes, while maintaining the level of statistical data significant for research purposes. This is enabled by a new, AI-based service.",
+    "keywords": [
+      "VEIL.AI",
+      "Patient data",
+      "Synthetic data",
+      "Artificial intelligence",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8119016",
+    "url": "https://zenodo.org/records/8119016",
+    "updated": "2024-07-11T18:42:09.483032+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8119016/files/VEIL.AI-%20patient%20data%20in%20veil%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8119016/files/VEIL.AI-%20patient%20data%20in%20a%20veil.pdf/content"
+    ],
+    "text_file": "records/8119016.txt"
+  },
+  {
+    "id": "8176718",
+    "title": "Biocenter Oulu: technology services for biomedical research",
+    "date": "2019-05-20",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Lauri Eklund",
+      "Tommi Nyrönen"
+    ],
+    "description": "Biocenter Oulu offers services for the study of proteins, cells and genes, and the generation creation of transgenic animals. One of its strengths is the light and electron microscope imaging of tissues and cells.",
+    "keywords": [
+      "Biocenter Oulu",
+      "Biomedical research",
+      "Light microscopy",
+      "Mesoscopic imaging",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8176718",
+    "url": "https://zenodo.org/records/8176718",
+    "updated": "2024-07-11T16:20:48.763125+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8176718/files/Biocenter%20Oulu-%20technology%20services%20for%20biomedical%20research.pdf/content",
+      "https://zenodo.org/api/records/8176718/files/Biocenter%20Oulu-%20technology%20services%20for%20biomedical%20research_FIN.pdf/content"
+    ],
+    "text_file": "records/8176718.txt"
+  },
+  {
+    "id": "8118927",
+    "title": "Mouse models provide insights into the causal mechanisms of diseases",
+    "date": "2019-04-23",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Reetta Hinttala",
+      "Tommi Nyrönen"
+    ],
+    "description": "Small differences in our genome distinguish us from each other. Although diversity is a good thing, many diseases are caused by genetic variants. Due to the around 80-percent similarity between the mouse and human genome, mice are of great assistance in the study of human diseases. Mouse strains can therefore be used to build models of genetic diseases that affect humans. Such models can be used to study the causal mechanisms of diseases and to design drugs.",
+    "keywords": [
+      "Mouse models",
+      "Genetic diseases",
+      "Genome editing",
+      "INFRAFRONTIER",
+      "EMMA repository",
+      "Genotype-phenotype interactions",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8118927",
+    "url": "https://zenodo.org/records/8118927",
+    "updated": "2025-02-13T08:17:31.238453+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8118927/files/Mouse%20models%20provide%20insights%20into%20the%20causal%20mechanisms%20of%20diseases.pdf/content",
+      "https://zenodo.org/api/records/8118927/files/Mouse%20models%20provide%20insights%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8118927.txt"
+  },
+  {
+    "id": "8118919",
+    "title": "Euro-BioImaging: imaging infrastructure",
+    "date": "2019-03-04",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Pasi Kankaanpää",
+      "Tommi Nyrönen"
+    ],
+    "description": "An infrastructure has been created in Europe to enable European researchers and companies to utilise various organisations’ technologies and services related to bioimaging. Euro-BioImaging, headquartered in Turku, Finland, currently consists of 29 service units, called nodes, and involves 12 member countries and the European Molecular Biology Laboratory EMBL.",
+    "keywords": [
+      "Euro-BioImaging",
+      "Imaging infrastructure",
+      "Research instruments",
+      "Image analysis",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8118919",
+    "url": "https://zenodo.org/records/8118919",
+    "updated": "2024-07-11T18:42:22.442875+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8118919/files/Euro-Bioimaging-%20imaging%20infrastructure%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8118919/files/Euro-BioImaging-%20imaging%20infrastructure.pdf/content"
+    ],
+    "text_file": "records/8118919.txt"
+  },
+  {
+    "id": "8118822",
+    "title": "Imaging helps to highlight significance of data",
+    "date": "2019-02-26",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Pasi Kankaanpää",
+      "Tommi Nyrönen"
+    ],
+    "description": "Bioinformatics has been used to crack the human genome. New imaging techniques will now provide us with a direct view of how genes interact with each other and their environment.",
+    "keywords": [
+      "Bioimaging",
+      "Imaging techniques",
+      "Bioimage informatics",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8118822",
+    "url": "https://zenodo.org/records/8118822",
+    "updated": "2024-07-11T18:42:35.097494+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8118822/files/Imaging%20helps%20to%20highlight%20significance%20of%20data.pdf/content",
+      "https://zenodo.org/api/records/8118822/files/Imaging%20helps%20to%20highlight%20significance%20of%20data%20FIN.pdf/content"
+    ],
+    "text_file": "records/8118822.txt"
+  },
+  {
+    "id": "8118815",
+    "title": "Data harmony and standards: data must be processed, described and stored by uniform means",
+    "date": "2019-01-14",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Aarno Palotie",
+      "Tommi Nyrönen"
+    ],
+    "description": "A lot of genetic data and clinical data is easily generated from measurement instruments. It is important, however, to decide in good time how and in which format the raw data is stored and how the postprocessed data is classified and described, the measurement event included.",
+    "keywords": [
+      "Data harmony",
+      "Data standards",
+      "Metadata",
+      "VCF (Variant Call Format)",
+      "BAM (Binary Alignment/Map)",
+      "GA4GH (Global Alliance for Genomics and Health)",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8118815",
+    "url": "https://zenodo.org/records/8118815",
+    "updated": "2024-07-11T18:42:37.427285+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8118815/files/Data%20harmony%20and%20standards%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8118815/files/Data%20harmony%20and%20standards-%20data%20must%20be%20processed,%20described%20and%20stored%20by%20uniform%20means.pdf/content"
+    ],
+    "text_file": "records/8118815.txt"
+  },
+  {
+    "id": "8118783",
+    "title": "Hundreds of genes could lie behind a single disease",
+    "date": "2018-12-10",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Aarno Palotie",
+      "Tommi Nyrönen"
+    ],
+    "description": "Professor Aarno Palotie from the Institute for Molecular Medicine Finland (FIMM) focuses on genetic analysis of diseases by utilising large quantities of data gathered from subjects. Together with his research team, he has been able to use data analysis to demonstrate that the underlying causes of various neurological diseases consist of numerous genes, instead of a single genetic mutation. For example, there are hundreds of different genes that affect a person’s predisposition to migraine, epilepsy, Parkinson’s disease or Alzheimer’s disease.",
+    "keywords": [
+      "Genetic analysis",
+      "Neurological diseases",
+      "Genome-wide association studies",
+      "GWAS",
+      "Rare genetic variants",
+      "Genotyping",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8118783",
+    "url": "https://zenodo.org/records/8118783",
+    "updated": "2024-07-11T18:42:43.840847+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8118783/files/Hundreds%20of%20genes%20could%20lie%20behind%20a%20single%20disease.pdf/content",
+      "https://zenodo.org/api/records/8118783/files/Hundreds%20of%20genes%20could%20lie%20behind%20a%20single%20disease%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8118783.txt"
+  },
+  {
+    "id": "8118771",
+    "title": "Help from the Finnish genome for the prevention of cardiovascular diseases",
+    "date": "2018-11-05",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Samuli Ripatti",
+      "Tommi Nyrönen"
+    ],
+    "description": "Professor Samuli Ripatti’s group at the Institute for Molecular Medicine Finland and the Faculty of Medicine of the University of Helsinki studies the underlying mechanisms of cardiovascular diseases through genetic variation. The genetic heritage of the Finnish population provides a good opportunity for this.",
+    "keywords": [
+      "Finnish genome",
+      "Cardiovascular diseases",
+      "Genetic variation",
+      "Hereditary diseases",
+      "Silenced genes",
+      "SISu database",
+      "FinnGen project",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8118771",
+    "url": "https://zenodo.org/records/8118771",
+    "updated": "2024-07-11T18:42:46.403162+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8118771/files/Help%20from%20the%20Finnish%20genome%20for%20the%20prevention%20of%20cardiovascular%20diseases.pdf/content",
+      "https://zenodo.org/api/records/8118771/files/Help%20from%20the%20Finnish%20genome%20FIN.pdf/content"
+    ],
+    "text_file": "records/8118771.txt"
+  },
+  {
+    "id": "8118762",
+    "title": "Disease prediction models are becoming more accurate thanks to the computational methods",
+    "date": "2018-10-08",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Laura Elo",
+      "Tommi Nyrönen"
+    ],
+    "description": "Computational methods can now be used to deduce from data sets as to who is at risk of developing, for example, diabetes or cancer. Laura Elo and her research group develop methods which are used to find different predictive markers for diseases. Combining clinical data with molecular data can also provide valuable information about suitable drug treatment.",
+    "keywords": [
+      "Disease prediction models",
+      "Molecular data",
+      "Proteomics",
+      "Diabetes",
+      "Personalized medicine",
+      "Biomarkers",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8118762",
+    "url": "https://zenodo.org/records/8118762",
+    "updated": "2024-07-11T18:42:48.403984+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8118762/files/Disease%20prediction%20models%20are%20becoming%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8118762/files/Disease%20prediction%20models%20are%20becoming%20more%20accurate%20thanks%20to%20the%20computational%20methods.pdf/content"
+    ],
+    "text_file": "records/8118762.txt"
+  },
+  {
+    "id": "8113213",
+    "title": "Genetic data under control and in the desired format",
+    "date": "2018-09-11",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Timo Kanninen",
+      "Anita Eliasson",
+      "Tommi Nyrönen"
+    ],
+    "description": "Biotechnology industry research produces a huge volume of data, and the amount doubles every few months. That is why data management requires sophisticated tools. This can be implemented in cooperation between public biological data infrastructures, such as ELIXIR, and companies, such as BC Platforms.",
+    "keywords": [
+      "Genetic data",
+      "Biotechnology industry",
+      "BC Platforms",
+      "ELIXIR infrastructure",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8113213",
+    "url": "https://zenodo.org/records/8113213",
+    "updated": "2024-07-11T18:54:09.662960+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8113213/files/Genetic%20data%20under%20control%20and%20in%20the%20desired%20format%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8113213/files/Genetic%20data%20under%20control%20and%20in%20the%20desired%20format.pdf/content"
+    ],
+    "text_file": "records/8113213.txt"
+  },
+  {
+    "id": "8113203",
+    "title": "Massive data management project. Finns' heredity is collected and safeguarded",
+    "date": "2018-08-23",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Ilkka Lappalainen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Over the past three years, over 500 TB of sequencing data from Finnish research samples was transferred over fibre optic cable from the United States to Finland. The licensed and protected data were transferred to Finnish biobanks and will significantly contribute to the study of genetic diseases.",
+    "keywords": [
+      "Finns' heredity",
+      "Sequencing data",
+      "Finnish biobanks",
+      "Genomic data",
+      "eSISu project",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8113203",
+    "url": "https://zenodo.org/records/8113203",
+    "updated": "2024-07-11T18:54:10.550211+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8113203/files/Massive%20data%20management%20project-%20Finns%E2%80%99%20heredity%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8113203/files/Massive%20data%20management%20project-%20Finns%E2%80%99%20heredity%20is%20collected%20and%20safeguarded.pdf/content"
+    ],
+    "text_file": "records/8113203.txt"
+  },
+  {
+    "id": "8070212",
+    "title": "Ordered and secured",
+    "date": "2018-08-07",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Jalkanen",
+      "Tommi Nyrönen"
+    ],
+    "description": "To start with, personal medical data is private and strictly protected. However, progress cannot be made in medicine without human data. The solution is a data management software program that provides security and only grants access to authorised material.",
+    "keywords": [
+      "Data management software",
+      "Information security protocols",
+      "REMS tool",
+      "Federated system",
+      "Single Sign-On (SSO)",
+      "Programming interface support",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8070212",
+    "url": "https://zenodo.org/records/8070212",
+    "updated": "2024-07-11T20:49:33.550902+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8070212/files/Ordered%20and%20Secured.pdf/content"
+    ],
+    "text_file": "records/8070212.txt"
+  },
+  {
+    "id": "8113184",
+    "title": "Half of all drug ingredients affect only three protein families",
+    "date": "2018-06-14",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Up to 50% of all the approved drugs affect only three protein families: nuclear receptors, G protein receptors and ion channels.",
+    "keywords": [
+      "Drug ingredients",
+      "Protein families",
+      "Nuclear receptors",
+      "Signal transduction",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8113184",
+    "url": "https://zenodo.org/records/8113184",
+    "updated": "2024-07-11T18:54:12.177412+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8113184/files/Half%20of%20all%20drug%20ingredients%20affect%20only%20three%20protein%20families%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8113184/files/Half%20of%20all%20drug%20ingredients%20affect%20only%20three%20protein%20families.pdf/content"
+    ],
+    "text_file": "records/8113184.txt"
+  },
+  {
+    "id": "8113165",
+    "title": "Looking for a good drug",
+    "date": "2018-06-12",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen"
+    ],
+    "description": "A good drug molecule will not be created unless it is known which proteins it affects in our body. That is why, in drug design, it is important to utilise massive databases with all the discovered protein structures and protein families as well as knowledge about how proteins function in our cells.",
+    "keywords": [
+      "Drug design",
+      "Protein structures",
+      "Drug targets",
+      "Personalized medicine",
+      "Human Protein Atlas",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8113165",
+    "url": "https://zenodo.org/records/8113165",
+    "updated": "2024-07-11T18:54:14.310288+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8113165/files/Looking%20for%20a%20good%20drug%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8113165/files/Looking%20for%20a%20good%20drug.pdf/content"
+    ],
+    "text_file": "records/8113165.txt"
+  },
+  {
+    "id": "21701368",
+    "title": "Resource Entitlement Management System (REMS)",
+    "date": "2018-05-29",
+    "type": "Software",
+    "authors": [
+      "CSC, IT Center for Science Ltd."
+    ],
+    "description": "Resource Entitlement Management System (REMS) is a tool for managing access rights to resources, such as research datasets. Applicants can use their federated identities to log in to REMS, submit data access requests, and agree to a dataset's terms of use. REMS routes the requests to the resource owner or a designated Data Access Committee (DAC) for review and approval. The system also provides reporting on submitted requests and granted data access rights. REMS is a Single Page Application implemented in Clojure and ClojureScript. This record contains the source code for REMS version 2.39.1.",
+    "keywords": [
+      "REMS",
+      "AAI",
+      "authorisation",
+      "access management",
+      "ELIXIR",
+      "authentication"
+    ],
+    "license": "mit-license",
+    "doi": "10.5281/zenodo.21701368",
+    "url": "https://zenodo.org/records/21701368",
+    "updated": "2026-07-30T11:19:27.175770+00:00",
+    "pdfs": [],
+    "pdf_urls": [],
+    "text_file": ""
+  },
+  {
+    "id": "8113121",
+    "title": "Quick DNA analysis of patient samples with artificial intelligence",
+    "date": "2018-05-29",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Jussi Paananen",
+      "Tommi Nyrönen"
+    ],
+    "description": "The human genome contains millions of genetic variants that make each individual unique. Some variants affect eye colour or blood type and others affect hereditary diseases. The DNA sequence may also include a pathogenic sequence variant that causes various disruptions in the function of the gene. The disruptions manifest themselves as hereditary diseases. Blueprint Genetics from Finland classifies genetic variants found in the genome from patient samples and analyses their connection to the described symptoms of the patients.",
+    "keywords": [
+      "DNA analysis",
+      "Genetic variants",
+      "Genomic variants",
+      "Phenotypic data",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8113121",
+    "url": "https://zenodo.org/records/8113121",
+    "updated": "2024-07-11T18:54:18.194872+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8113121/files/Quick%20DNA%20analysis%20of%20patient%20samples%20with%20artificial%20intelligence.pdf/content",
+      "https://zenodo.org/api/records/8113121/files/Quick%20DNA%20analysis%20of%20patient%20samples%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8113121.txt"
+  },
+  {
+    "id": "8112378",
+    "title": "Secret of the intestines",
+    "date": "2018-05-07",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Anu Kantele",
+      "Tommi Nyrönen"
+    ],
+    "description": "In recent years, intestinal bacteria have become more and more resistant to antibiotics. The bacteria that cause diarrhoea are also increasingly resistant. Antibiotic-resistant bacteria are a global threat. Professor Anu Kantele is interested in knowing what happens in the intestines as people travel to the tropics and back home again.",
+    "keywords": [
+      "Intestinal bacteria",
+      "Diarrhoea vaccine",
+      "ETVAX",
+      "Enterotoxigenic coliform bacteria (ETEC)",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8112378",
+    "url": "https://zenodo.org/records/8112378",
+    "updated": "2024-07-11T18:56:36.318397+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8112378/files/Secrets%20of%20the%20intestines%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8112378/files/Secrets%20of%20the%20Intestines.pdf/content"
+    ],
+    "text_file": "records/8112378.txt"
+  },
+  {
+    "id": "8082229",
+    "title": "Algorithm determines the appropriate drug",
+    "date": "2018-04-04",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Mikko Niemi",
+      "Tommi Nyrönen"
+    ],
+    "description": "The goal of Professor Mikko Niemi is to devise an interpretation algorithm that helps doctors determine the appropriate drug and correct dosage for a patient. Treatments become more effective and side effects are reduced, thereby decreasing the costs.",
+    "keywords": [
+      "Interpretation algorithm",
+      "Drug dosage",
+      "Pharmacogenetics",
+      "Individual drug metabolism",
+      "Drug metabolism",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8082229",
+    "url": "https://zenodo.org/records/8082229",
+    "updated": "2024-07-11T20:22:15.665424+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8082229/files/Algorithm%20Determines%20the%20Appropriate%20Drug.pdf/content",
+      "https://zenodo.org/api/records/8082229/files/Algorithm%20determines%20the%20appropriate%20drug%20FIN.pdf/content"
+    ],
+    "text_file": "records/8082229.txt"
+  },
+  {
+    "id": "8081169",
+    "title": "Bank of million patient samples",
+    "date": "2018-03-19",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen",
+      "Perttu Terho",
+      "Lila Kallio"
+    ],
+    "description": "More than a million tissue samples and tens of thousands of blood samples are stored in Auria, the first hospital biobank in Finland. The biobank is also able to combine donor-related data to the collections, providing significant assistance for research. The data can be requested from the donor of the sample, patient records or national registers.",
+    "keywords": [
+      "Biobank",
+      "Tissue samples",
+      "Donor-related data",
+      "DNA isolation",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8081169",
+    "url": "https://zenodo.org/records/8081169",
+    "updated": "2024-07-11T20:24:40.201885+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8081169/files/Bank%20of%20million%20patient%20samples%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8081169/files/Bank%20of%20million%20patient%20samples.pdf/content"
+    ],
+    "text_file": "records/8081169.txt"
+  },
+  {
+    "id": "8070219",
+    "title": "Mapping the genomes of all organisms enables the development of new vaccines and medicines",
+    "date": "2018-02-20",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen"
+    ],
+    "description": "With the development of the methods used in bioinformatics, also the costs have lowered. It has become faster and cheaper to find out the genome of various organisms. However, we have a formidable task to be done to understand the information contained in the genome of various organisms and humans. It will require cooperation between various research organisations and well organised databases.",
+    "keywords": [
+      "Genomes",
+      "Bioinformatics",
+      "Human Genome Project",
+      "Pathogenetic mechanism",
+      "Earth Bio-Genome Project",
+      "EBP",
+      "Biomolecular interactions",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8070219",
+    "url": "https://zenodo.org/records/8070219",
+    "updated": "2024-07-11T20:49:31.644151+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8070219/files/Mapping%20the%20genomes%20of%20all%20organisms%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8070219/files/Mapping%20the%20Genomes%20of%20all%20Organisms%20Enables%20the%20Development%20of%20New%20Vaccines%20and%20Medicines.pdf/content"
+    ],
+    "text_file": "records/8070219.txt"
+  },
+  {
+    "id": "8070200",
+    "title": "Striving for a national service to utilise genomic data in health care",
+    "date": "2017-11-02",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen"
+    ],
+    "description": "The data obtained from the human genome will become part of health care decision-making. Combining a patient’s genomic data with the information available on the current state of the patient’s health enables the development of new algorithms, making it possible for a doctor to quickly select the best possible treatment and medication for the patient.",
+    "keywords": [
+      "Genomic data",
+      "Health care decision-making",
+      "Pharmacotherapy",
+      "Personalized medicine",
+      "Individual genome",
+      "Adverse drug reactions",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8070200",
+    "url": "https://zenodo.org/records/8070200",
+    "updated": "2024-07-11T20:49:35.533320+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8070200/files/Striving%20for%20a%20national%20service%20to%20utilise%20genomic%20data%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8070200/files/Striving%20for%20a%20National%20Service%20to%20Utilise%20Genomic%20Data%20in%20Health%20Care.pdf/content"
+    ],
+    "text_file": "records/8070200.txt"
+  },
+  {
+    "id": "8070177",
+    "title": "Better harvests on the horizon? Data will also be harvested",
+    "date": "2017-08-11",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Kristiina Himanen",
+      "Markku Keinänen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Plant growth and physiology are analysed with imaging methods, generating enormous amounts of data on the genomic and environmental response of plants. The aim of this is to improve the productivity of crops, allowing food and raw materials to be produced for the growing human race in an ecologically sustainable manner.",
+    "keywords": [
+      "Plant growth",
+      "Plant physiology",
+      "Imaging methods",
+      "Genomic data",
+      "Crop productivity",
+      "National Plant Phenotyping Infrastructure",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8070177",
+    "url": "https://zenodo.org/records/8070177",
+    "updated": "2023-07-03T14:26:45.762125+00:00",
+    "pdfs": [],
+    "pdf_urls": [],
+    "text_file": ""
+  },
+  {
+    "id": "8070142",
+    "title": "Microbes and climate change",
+    "date": "2017-06-19",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen",
+      "Jenni Hultman"
+    ],
+    "description": "Genetic research has revealed that there are a lot more microbes with much more diverse communities than we even knew about. Studying the genetics of microbial communities gave rise to a new branch of life sciences, metagenomics. Jenni Hultman studies the significance of the microflora in Arctic regions on climate change.",
+    "keywords": [
+      "Genetic research",
+      "Microbes",
+      "Climate change",
+      "Metagenomics",
+      "Microflora",
+      "Arctic regions",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8070142",
+    "url": "https://zenodo.org/records/8070142",
+    "updated": "2024-07-11T20:49:39.018583+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8070142/files/Microbes%20and%20climate%20change%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8070142/files/Microbes%20and%20Climate%20Change.pdf/content"
+    ],
+    "text_file": "records/8070142.txt"
+  },
+  {
+    "id": "8070146",
+    "title": "Storing the whole genome of the Finnish population? The data will benefit disease research",
+    "date": "2017-05-21",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen"
+    ],
+    "description": "Extensive research projects are being conducted on Finnish genetic heritage and genomic data is being produced and analysed all the time. However, the national objective is to store the data produced on Finnish people in Finland, allowing analysts to combine the data with other health information. The utilisation of genomic data in health care is still in its early stages. Data analysis offers many opportunities for companies in the bio-industry, including in Finland.",
+    "keywords": [
+      "Genomic data",
+      "Bioinformatics",
+      "Gene sequencing",
+      "DNA sequencing",
+      "Protein folding",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8070146",
+    "url": "https://zenodo.org/records/8070146",
+    "updated": "2023-07-04T02:26:46.005511+00:00",
+    "pdfs": [],
+    "pdf_urls": [],
+    "text_file": ""
+  },
+  {
+    "id": "8070130",
+    "title": "\"Smart life insurances\" offered: human biological data is only useful when interpreted correctly",
+    "date": "2017-04-06",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen"
+    ],
+    "description": "As more and more data is collected about the human genome and lifestyle, it is important that you look after your personal information and are aware of the overall security of your data. Is it reasonable to put this burden on an individual? Should it be transferred to a trusted broker?",
+    "keywords": [
+      "Human genome",
+      "Biological data",
+      "Biological information",
+      "Genetic premises",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8070130",
+    "url": "https://zenodo.org/records/8070130",
+    "updated": "2024-07-11T20:49:43.065607+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8070130/files/%E2%80%9CSmart%20life%20insurances%E2%80%9D%20offered%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8070130/files/%E2%80%9DSmart%20Life%20Insurances%E2%80%9D%20Offered-%20Human%20Biological%20Data%20Is%20Only%20Useful%20When%20Interpreted%20Correctly.pdf/content"
+    ],
+    "text_file": "records/8070130.txt"
+  },
+  {
+    "id": "8068984",
+    "title": "New drug molecules through determining the structure of proteins",
+    "date": "2016-01-15",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Tommi Nyrönen",
+      "Jukka Lehtonen"
+    ],
+    "description": "The Bioinformatics Unit of BioCity Turku focuses on the analysis of gene and protein data. The data analyses are useful in understanding various disease mechanisms. Cancer diseases and type 1 diabetes in adults, in particular, have been studied in the unit. The goal of the unit is to improve the diagnostics, treatment and predictability of complex diseases by combining computational, experimental and clinical research.",
+    "keywords": [
+      "BBMRI",
+      "Biobanking and Biomolecular Resources Research Infrastructure",
+      "Biobanks",
+      "Sample collections",
+      "protein structures",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8068984",
+    "url": "https://zenodo.org/records/8068984",
+    "updated": "2024-07-11T20:52:56.817499+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8068984/files/New%20drug%20molecules%20through%20determining%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8068984/files/New%20drug%20molecules%20through%20determining%20the%20structure%20of%20proteins.pdf/content"
+    ],
+    "text_file": "records/8068984.txt"
+  },
+  {
+    "id": "8068915",
+    "title": "BBMRI.fi: an IT Infrastructure for shared biobanks",
+    "date": "2015-10-26",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Juha Knuuttila",
+      "Tommi Nyrönen"
+    ],
+    "description": "The BBMRI (Biobanking and Biomolecular Resources Research Infrastructure) is an infrastructure established by 16 European states. Its aim is to promote the high quality, research-based use of the sample collections and associated data of European biobanks. Use of such collections assists in the development of diagnostics and treatment, as well as health promotion and disease prevention. Finland has several biobanks in operation. A common IT infrastructure is being created for these based on cooperation between the BBMRI and ELIXIR.",
+    "keywords": [
+      "BBMRI",
+      "Biobanking and Biomolecular Resources Research Infrastructure",
+      "Biobanks",
+      "Sample collections",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8068915",
+    "url": "https://zenodo.org/records/8068915",
+    "updated": "2024-07-11T20:52:59.156924+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8068915/files/BBMRI.fi-%20an%20IT%20Infrastructure%20for%20Shared%20Biobanks.pdf/content",
+      "https://zenodo.org/api/records/8068915/files/BBMRI.FI-%20IT%20infrastructure%20for%20shared%20biopank%20FIN.pdf/content"
+    ],
+    "text_file": "records/8068915.txt"
+  },
+  {
+    "id": "8068837",
+    "title": "Saimaa ringed seal aids the study of population genomes",
+    "date": "2015-10-08",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Petri Auvinen",
+      "Tommi Nyrönen"
+    ],
+    "description": "The research groups of Jukka Jernvall and Petri Auvinen at the Institute of Biotechnology are investigating the genomes of different species and the structures of populations. The objective is to understand when the species arose and diverged from one another. The groups are particularly interested in the Saimaa ringed seal, whose full genome will be determined.",
+    "keywords": [
+      "Saimaa ringed seal",
+      "Genome sequencing",
+      "Genetic diversity",
+      "Population research",
+      "Reference genome",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8068837",
+    "url": "https://zenodo.org/records/8068837",
+    "updated": "2024-07-11T20:53:01.336863+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8068837/files/Saimaa%20Ringed%20Seal%20Aids%20the%20Study%20of%20Population%20Genomes.pdf/content",
+      "https://zenodo.org/api/records/8068837/files/Saimaa%20ringed%20seal%20aids%20the%20study%20of%20population%20genomes%20%20FIN.pdf/content"
+    ],
+    "text_file": "records/8068837.txt"
+  },
+  {
+    "id": "8068867",
+    "title": "Fighting cancer with mathematics",
+    "date": "2015-09-24",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Sampsa Hautaniemi",
+      "Tommi Nyrönen"
+    ],
+    "description": "Extensive data sets and databases are increasingly being used in cancer research. The research group of Sampsa Hautaniemi, Professor of Systems Biology at the Faculty of Medicine of the University of Helsinki, develops methods that can be used to integrate data from various sources, such as DNA, gene expression and protein function. When the analysis results are combined with biomedical databases, it becomes possible to generate experimentally testable predictions. This is useful in the diagnostics and design of treatment methods, for example.",
+    "keywords": [
+      "Systems biology",
+      "Computational analysis",
+      "Genomic profiling",
+      "Cancer research",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8068867",
+    "url": "https://zenodo.org/records/8068867",
+    "updated": "2024-07-11T20:53:00.094769+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8068867/files/Fighting%20cancer%20with%20mathematics%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8068867/files/Fighting%20Cancer%20with%20Mathematics.pdf/content"
+    ],
+    "text_file": "records/8068867.txt"
+  },
+  {
+    "id": "8068745",
+    "title": "Webmicroscope stores tissue samples in the cloud",
+    "date": "2015-08-01",
+    "type": "Journal article",
+    "authors": [
+      "Ari Turunen",
+      "Kaisa Helminen",
+      "Tommi Nyrönen"
+    ],
+    "description": "An invention of the Finnish doctors Johan and Mikael Lundin provides an effective solution for the analysis and storage of tissue section images.",
+    "keywords": [
+      "WebMicroscope®",
+      "Tissue section images",
+      "Compression algorithms",
+      "Digital microscopy",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8068745",
+    "url": "https://zenodo.org/records/8068745",
+    "updated": "2024-07-11T20:53:04.572205+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8068745/files/Webmicroscope%20stores%20tissue%20samples%20in%20the%20cloud%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8068745/files/Webmicroscope%20Stores%20Tissue%20Samples%20in%20the%20Cloud.pdf/content"
+    ],
+    "text_file": "records/8068745.txt"
+  },
+  {
+    "id": "7923092",
+    "title": "Pups and pooches behind genetic discoveries in human diseases: Canine genetic research benefits from ELIXIR databases",
+    "date": "2015-07-15",
+    "type": "Journal article",
+    "authors": [
+      "Tiina Autio",
+      "Hannes Lohi",
+      "Tommi Nyrönen"
+    ],
+    "description": "Would you have thought that the beloved tail-wagging pet resting on your couch could serve as a source for human genetic discoveries? Few people know or even come to think that the genome and diseases of dogs are 95% the same as those of humans. The genetic research conducted by Professor Hannes Lohi at the University of Helsinki brings forwards significant information regarding the eye, bone and neurological diseases of both dogs and humans. The field of study represented by Lohi is promoted by a Europe-wide bio and medical research infrastructure (ELIXIR) for which Finland is a co-founder.",
+    "keywords": [
+      "Genetic research",
+      "Disease genes",
+      "Canine model",
+      "Next-Generation Sequencing (NGS)",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.7923092",
+    "url": "https://zenodo.org/records/7923092",
+    "updated": "2024-07-12T03:11:11.310160+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/7923092/files/Canine%20genetic%20reserach%20benefits%20from%20ELIXIR%20databases%20%20FIN.pdf/content",
+      "https://zenodo.org/api/records/7923092/files/Pups%20and%20Pooches%20Behind%20Genetic%20Discoveries%20in%20Human%20Diseases%20Canine%20Genetic%20Research%20Benefits%20from%20ELIXIR%20Databases.pdf/content"
+    ],
+    "text_file": "records/7923092.txt"
+  },
+  {
+    "id": "8176710",
+    "title": "Life science in European cloud",
+    "date": "2015-06-05",
+    "type": "Journal article",
+    "authors": [
+      "Elina Kuorelahti",
+      "Tommi Nyrönen"
+    ],
+    "description": "Science costs money, and the bill is paid by society. However, what happens to the data generated in research? Data is the capital of life sciences, and it should be invested right.",
+    "keywords": [
+      "Life sciences",
+      "European cloud",
+      "Genetic databases",
+      "ELIXIR"
+    ],
+    "license": "cc-by-4.0",
+    "doi": "10.5281/zenodo.8176710",
+    "url": "https://zenodo.org/records/8176710",
+    "updated": "2024-07-11T16:20:50.898784+00:00",
+    "pdfs": [],
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8176710/files/Life%20sciences%20in%20European%20cloud.pdf/content",
+      "https://zenodo.org/api/records/8176710/files/Life%20sciences%20in%20European%20cloud_FIN.pdf/content"
+    ],
+    "text_file": "records/8176710.txt"
   }
 ]

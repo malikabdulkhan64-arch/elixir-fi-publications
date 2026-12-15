@@ -1,0 +1,406 @@
+Bioinformatiikka mullistaa terveydenhuollon
+Datan tehokas käsittely nopeuttaa diagnooseja ja mahdollistaa yksilölliset lääkehoidot.
+
+Ihmisen geeneistä ja proteiineista saatu data
+mahdollistaa sairauksien nopean diagnoosin
+sekä hyvät ja yksilölliset potilashoidot. Riskiryhmään kuuluvat voidaan seuloa paremmin
+ja lääkityksen tehoa voidaan parantaa kun
+tiedetään potilaan geeniperimä. Haasteena on, miten data käsitellään ja minne se
+tallennetaan.
+Uusien datan analyysimenetelmien ja
+tietokoneiden lisääntyneen laskentatehon
+ansiosta geeni- ja proteiinidatan käsittely
+saadaan nopeutettua useista päivistä jopa
+alle puoleen tuntiin. Tämä edellyttää, että
+data on esikäsiteltyä eli siitä on poistettu
+toisteisuus ja että se on nopeasti ja tietoturvallisesti saatavissa.
+Bioinformatiikan mittausmenetelmät
+ovat kehittyneet huimasti ja ne tuottavat
+valtavasti dataa. Nyt voidaan ymmärtää kokonaisen biologisen järjestelmän toiminta.
+Tällöin kaikkia geenejä tai niiden tuottamia
+proteiineja tutkitaan samanaikaisesti. Näitä
+
+ns. omiikkoja ovat DNA-sekvenssin selvittäminen (genomiikka) ja proteiinien rakenteiden tietokonemallinnus (proteomiikka),
+solukudoksessa ilmentyvät geenit (transkriptomiikka)sekä aineenvaihduntatuotteet
+(metabolomiikka). Näiden menetelmien
+avulla voidaan tutkia molekyylien vuorovaikutuksia ja löytää elimistön tilan muutoksista merkkejä tautien tunnistamiseksi.
+”Nyt pystytään tekemään todella paljon,
+mutta geenidatan ja kliinisen datan yhdistäminen vaatii vielä paljon datan tallennus- ja
+laskentakapasiteettia ja kaiken tiedon käsittelyä tietoturvallisesti,” sanoo Suomen
+molekyylilääketieteen instituutin (FIMM)
+teknologiakeskuksen johtaja Katja Kivinen.
+
+Tautien riskiseulonta
+Datan oikeaoppinen esikäsittely ja mallintaminen ovat edellytys tulevaisuuden tutkimukselle, joka lupaa entistä tehokkaampia
+ennusteita taudeista ja jopa yksilöllistä täs-
+
+mälääkitystä. Kivinen antaa kaksi esimerkkiä: tautien riskitekijöiden esiseulonnan ja
+lääkehoidot.
+Nature Medicine -lehdessä julkaistiin keväällä 2020 artikkeli, joka perustui Finngen
+-hankkeessa tehtyihin data-analyyseihin.
+Professori Samuli Ripatin tutkimusryhmä
+Suomen molekyylilääketieteen instituutista
+pystyi genomitiedon perusteella tunnistamaan suomalaisen väestöryhmän, jolla oli
+60% todennäköisyys sairastua elämänsä jossakin vaiheessa sydän- ja verisuonisairauksiin tai diabetekseen. Tutkimusaineistossa
+oli 135 000 suomalaista näytteenantajaa.
+Yksittäisistä riskitekijöistä saatu tieto yhdistettiin ns. perimänlaajuiseksi riskipistemääräksi.
+”Kun geneettinen tausta selvitetään,
+lääkärit voivat kohdentaa sekä ennaltaehkäiseviä toimenpiteitä että hoitoja tarpeen
+mukaan ja yhteiskunta säästää aikaa ja rahaa”, sanoo Kivinen.
+
+© Li Yu, Kefeng Li and Xiaoye Zhang. Oncotarget, Advance Publications 2017
+
++1 million genomes-hankkeessa sekvensoidaan miljoonan europpalaisen genomi vuoteen
+2022 mennessä. Ihmisen genomissa on noin 20–25 000 proteiineja koodaavaa geeniä
+DNA:ssa. Proteiineja on ihmisessä noin 250 000–1 000 000. Ihmisen kehossa on tuhansia
+metaboliitteja eli aineenvaihduntatuotetta.
+”Tulevaisuudessa väestölle tehtävät seulonnat voidaan kohdentaa nykyistä paremmin. Osalle väestöstä esimerkiksi kutsu rintasyöpäseulontaan tulee perinnöllisen riskin
+puolesta aivan liian aikaisin, toisille puolestaan aivan liian myöhään. Kun perinnölliset
+riskitekijät otetaan huomioon, voidaan seulontoihin kutsua optimaaliseen aikaan syövän
+varhaisen havaitsemisen kannalta ja samalla
+minimoida toistuvista mammografioista aiheutuvaa tarpeetonta säteilyannosta.”
+
+Yksilölliset lääkehoidot tulevat
+Ihmiset reagoivat lääkkeisiin eri tavoin, osalla
+lääkehoidon teho jää puutteelliseksi ja osalle
+se aiheuttaa haittavaikutuksia. Syynä poikkeavaan vasteeseen voivat olla fyysiset ominaisuutemme, muu lääkitys ja geneettinen
+perimämme. HUS e-care for me -projektin
+pilottivaiheessa kehitetään parempia hoitomenetelmiä leukemiaan ja muihin verisyö-
+
+piin. Kesällä 2019 aloitetussa projektissa
+yhdistetään Suomen molekyylilääketieteen
+instituutissa tuotetusta potilaskohtaisesta
+biologisesta datasta kliinisiin tietoihin syövän tyypistä ja leviämisasteesta ja etsitään
+tekoälyn avulla kullekin potilaalle sopivin
+lääkitys syövän leviämisen pysäyttämiseksi.
+”Joskus voi käydä niin, että lääke ei tehoa tai se on lakannut tehoamasta. Leukemiapotilaiden verinäytteistä otetaan soluviljelmät ja sitten analysoidaan, mitkä
+lääkeaineiden yhdistelmät toimivat.”
+Samasta verinäytteestä tehdään genomija transkriptomi -sekvensointi. Transkriptomi antaa tietoa mahdollisten geenimuutosten aiheuttamista muutoksista geenien
+toiminnassa.
+”Jos lääkeaine ei enää toimi, voidaan
+selvittää minkälaisia geneettisiä muutoksia
+eli mutaatioita on tullut. Toimivatko jotkut
+geenit tai eivät mutaation seurauksena?
+
+Entä miten mutaatio vaikuttaa aineenvaihduntareitteihin? Nyt voidaan suoraan verikokeista katsoa, mikä lääke sopii parhaiten
+eri verisyöpäpotilaille.”
+
+Sairauksien diagnosointi
+nopeutuu huimasti
+Yksikölliset lääkehoidot ovat mahdollisia, jos
+dataa on potilaasta tarjolla ja se on tallennettu ja esikäsitelty oikein. Suomen ELIXIR
+-keskus CSC ja Barcelonan supertietokonekeskus (BSC) yhdessä yhdentoista muun
+akateemisen ja kaupallisen toimijan kanssa,
+aloittivat lokakuussa 2020 European HPC
+Center of Excellence for Personalised Medicine (PerMedCoE) -hankkeen. Hankkeessa
+kehitetään algoritmeja, joilla pystytään merkittävästi lyhentämään analyysin vaatimaa
+laskenta-aikaa. Geeni- ja proteiinidatan analysointi nopeutuu, mikä helpottaa ja nopeuttaa sairauksien tunnistamista ja oikeiden
+hoitojen löytämistä. Nykyisin genomianalyysi voi kestää viikkoja tai jopa kuukausia.
+Superlaskennan ja oikeiden ohjelmistojen
+myötä esimerkiksi sairauksien diagnosointi
+onnistuu jatkossa tuntien tai päivien sisällä.
+Tällaiset projektit ovat tärkeitä Suomen
+molekyylilääketieteen instituutin tutkimusryhmille, jotka ovat koko ajan tekemisissä
+valtavien datamäärien kanssa.
+”Datan määrä kasvaa kiihtyvällä tahdilla
+entistä tehokkaampien laitteiden ja menetelmien myötä, sanoo Katja Kivinen. ”Tällä
+hetkellä datan tallennustilasta on jatkuva
+pula ja datan esikäsittely kestää liian kauan,
+jotta pääsisimme purkamaan muodostuvaa
+sumaa ja lähettämään valmiit datat eteenpäin tutkimusryhmille. Tietoturvallinen
+datan tallennus- ja käsittely-ympäristö on
+elintärkeä ihmisdataa käsitellessä. Kaupalliset pilvipalvelut tarjoavat turvallisia
+käyttöympäristöjä, mutta ovat liian kalliita
+useimmille tutkijoille. Lisäksi osa datoista
+vaatii tarkasti räätälöidyn esikäsittely- ja
+analyysiympäristön ja soveltuu huonosti
+kaupallisten pilvipalveluiden tarjoamiin
+vaihtoehtoihin.”
+Datan käsittelyyn saadaan apua CSC:n ja
+FIMM:n työnjaolla. Pilottivaiheessa genomidata siirretään FIMM:istä CSC:lle huippunopean ja turvallisen valopolkuyhteyden
+ansiosta. Datan esikäsittely ja laadunvarmistus analyysia varten on nopeaa, koska
+data sijaitsee CSC:llä. CSC toimii jatkossa
+myös datan valtakunnallisena jakajana takaisin tutkimusryhmille.
+
+Genomiikka Willian Crochotin kuvauksen mukaan.
+
+”Aiemmin sen selvittäminen, minkälaisia
+genomisia muutoksia ihmisen genomissa
+on, on vienyt meiltä 2–3 päivää per genomi.
+Yhteistyön ansiosta olemme saaneet käyttöön sekventointilaitteemme valmistajalta
+optimoidun laskentapalvelimen, joka tiivistää yhden genomin prosessoinnin 20
+minuuttiin. Tämä auttaa meitä purkamaan
+genomidatan käsittelyyn kertyneen jonon
+FIMM:issä ja vapauttamaan bioinformaatikoidemme aikaa muihin töihin – esimerkiksi
+erilaisten datojen integraation suunnitteluun ja mahdollistamiseen.”
+CSC on kehittänyt FIMM:istä tulevan
+genomidatan jakamiseen suomalaisten tutkimusryhmien käyttöön yhteisen käyttöliittymän CSC:n Allas-palveluun. Tutkimus-
+
+ryhmät saavat viestin, kun heidän genomidatansa on valmis ja siirtävät sen omalle
+projektialueelleen CSC:n ePouta -ympäristössä. Pilottivaiheen jälkeen portaalin
+toimintaperiaatetta on tarkoitus tarjota
+laajemmin kaikille omiikka -dataa tuottaville tutkimusryhmille suomalaisissa yliopistoissa.
+”Käyttöliittymä on meille elintärkeä mm.
+siksi, että datamäärän kasvun ja toisaalta
+tietoturvavaatimusten kiristymisen myötä
+meidän on yhä vaikeampi ylläpitää FIMMissä datan tallennus- ja prosessointiympäristöä.. Meidän on pakko alkaa siirtää enenevässä määrin raakadataa tai käsiteltyä dataa
+CSC:lle, josta tutkimusryhmät voivat ottaa
+sen käyttöönsä. ”
+
+Toinen tärkeä kehityskohde Kivisen mukaan ovat mikroskooppien tuottaman datan
+talllentamisen ja siihen liittyvät kuvantamispalvelut.
+”Kuvien prosessointi tapahtuu yleensä
+itse instrumenttiin liitetyllä palvelimella,
+jossa on prosessointiin tarvittavat ohjelmistot. Prosessoinnin siirtäminen pilvipalveluun ei aina ole varteenotettava vaihtoehto varsinkaan koko maassa liian hitaan
+siirtonopeuden vuoksi. Kuvien prosessointi
+saattaa siis jatkossakin tapahtua ”paikan
+päällä”, mutta prosessoidun datan jakamisen tulisi mielestäni siirtyä genomidatan
+tapaan CSC:n jaettavaksi.”
+Ari Turunen
+
+LISÄTIETOJA:
+https://www.fimm.fi/en/
+https://www.cleverhealth.fi/fi/ecarefor-me
+https://ec.europa.eu/digital-singlemarket/en/european-1-million-genomes-initiative
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se
+yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen
+Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Bioinformatics to revolutionise healthcare
+Efficient data processing speeds up diagnoses and enables personalised drug treatments.
+
+Data obtained from human genes and proteins enables quick diagnosis of illnesses
+and more detailed and personalised patient
+treatment. Those at risk can be screened
+better and more effective medication can be
+chosen once the patient’s genome is known.
+The challenge lies in how data is processed
+and where it is stored.
+Owing to new data analysis methods
+and improved computing power, the processing of gene and protein data can be accelerated from several days to less than half an
+hour. But in order to do this, data must be
+pre-processed, that is, redundancies removed, and be quickly and securely available.
+Bioinformatics measurement methods
+have developed apace, producing huge
+amounts of data. Now we are in a position
+to understand the operation of an entire
+
+biological system. This means that genes
+– or the proteins created by them – are studied simultaneously. These ‘omics’, if you
+like, include determining DNA sequences
+(genomics), computer modelling of protein
+structures (proteomics), study of genes in
+cell tissue (transcriptomics) and metabolic
+products (metabolomics). Such methods can
+be used to study molecular interaction and
+find signs of changes in the human body to
+identify diseases.
+“We can already do a great deal, but
+combining genetic and clinical data requires a lot more data storage and computing
+power, and all this in a secure way,” says
+Katja Kivinen, Head of the FIMM Technology Center from the Institute for Molecular
+Medicine Finland (FIMM).
+
+Screening for disease risk
+The proper pre-processing and modelling of
+data are requirements for future research,
+with a view to providing more accurate disease prediction and even personalised ‘silver bullets’ in terms of medication. Kivinen
+gives two examples: pre-screening of disease
+risk factors, and drug treatments.
+Nature Medicine ran an article in spring
+2020 based on data analyses made in the
+Finngen project. On the basis of genomic
+data, Professor Samuli Ripatti’s research
+team at FIMM was able to identify a Finnish
+population group that had a 60% probability
+of suffering from cardiovascular diseases
+or diabetes at some point in their lives. The
+research material consisted of 135,000 Finnish people providing a blood sample. Data
+obtained about individual risk factors was
+
+© Li Yu, Kefeng Li and Xiaoye Zhang. Oncotarget, Advance Publications 2017
+
+combined into a genome-wide risk score.
+“Once a person’s genetic background is
+known, clinicians will be able to offer preventive measures and treatments to improve health as well as save time and money,”
+says Kivinen.
+“In future, population-wide screening
+can be customised. For example, some women are now screened too early for breast
+cancer given their small inherited risk, while
+others are screened far too late. If we use
+genomic data to take account of inherited
+risk factors, women could be invited for
+their first mammography at the optimal
+time, thereby maximising the chances of
+discovering cancer at an early stage while minimising unnecessary radiation from
+repeated screening.”
+
+Personalised drug
+treatments arriving
+People react to drugs differently: some do
+not get the necessary dose, while others suffer from side effects. The reason for varying
+responses may be our physical characteristics, other medication, or genome. Through
+the pilot phase of ‘HUS e-care for me’ project, we are optimising treatment for patients
+with leukaemia and other blood cancers. The
+project kicked off in summer 2019 and uses
+artificial intelligence to combine patient-specific biological data produced at FIMM with
+information about cancer type and status to
+identify suitable, personalised treatments
+and stop cancer progression.
+“Sometimes a drug may not be effective,
+or have lost its effect. Cell cultures are made
+from leukaemia patients’ blood samples, in
+order to analyse which combination of drugs works best.”
+Genome and transcriptome sequencing
+are performed on the same blood sample. A
+transcriptome provides information on whether the operation of genes has changed as a
+result of genetic mutations.
+“If a drug no longer has the desired effect, we can find out what kinds of mutations
+have occurred. Are some genes working, or
+not, as a result of a mutation? And how do
+mutations affect metabolic pathways? Now
+we can see which drug is the best suited for
+different blood cancer patients directly from
+blood samples.”
+
+In the ‘+1 million genomes’ project, the genome of one million Europeans will be sequenced by
+2022. In human genome, there are about 20,000—25,000 known protein—coding DNA genes
+and in the proteome there are about 250,000—1,000,000 proteins, while in the human body
+there are thousands small molecule metabolites.
+
+Disease diagnosis much quicker
+Personalised drug treatments are possible
+if enough data is available on the patient,
+and it has been stored and pre-processed
+correctly. Alongside eleven other academic and commercial players, the Finnish
+ELIXIR Center CSC and the Barcelona Supercomputing Center (BSC) kicked off the
+European HPC Center of Excellence for
+Personalised Medicine (PerMedCoE) project in October 2020. The project is developing algorithms that can significantly
+reduce the computing time required for
+analysis. Analysis of genetic and protein
+data is becoming faster, facilitating and
+speeding up disease diagnosis and identification of the appropriate treatments. A
+genome analysis can take weeks or even
+months. Thanks to super computation and
+better software, diseases can be diagnosed
+in future within just hours or days.
+
+Projects like this are important for research teams at FIMM who are routinely
+working with massive amounts of data.
+“The amount of data is increasing at an
+accelerating pace owing to more powerful
+equipment and methods,” says Katja Kivinen. “At the moment, we are chronically in
+short supply of data storage space, and data
+pre-processing takes too long to enable us
+to clear up job backlogs and send analysed
+data to research teams. A secure environment for storing and processing data is vital
+when dealing with human data. Commercial
+cloud services offer a secure operating environment, but are too expensive for most
+researchers. What is more, some data requires a carefully tailored pre-processing and
+analysis environment and is poorly suited
+to the options available in cloud services.”
+Data processing can be alleviated by dividing work between CSC and FIMM. In the
+
+Genomics according to the description by William Crochot.
+
+pilot stage, genomic data is transferred from
+FIMM to CSC on a superfast and secure optic cable. Data pre-processing and quality
+assurance of analysis are fast, because the
+data is located at CSC. In future, CSC will
+distribute data back to research teams on
+a national basis.
+“Previously, it took us 2–3 days per human genome to determine what kinds of
+changes had taken place. Thanks to this
+cooperation, the manufacturer of our sequencing equipment has given us access
+to an optimised computing server that can
+compress the processing of one genome into 20 minutes. This will help us deal with the
+backlog of genomic data processing at FIMM
+and free our bioinformatics specialist to per-
+
+form other work – such as planning and facilitating various data integration procedures.”
+CSC has developed a new interface to its
+Allas -service for genomic data from FIMM,
+to be used by Finnish research teams. The
+research teams will receive a message once their genomic data is ready, and transfer
+it to their own project area in CSC’s ePouta
+environment. Following the pilot stage, the
+portal’s operating principle will be offered
+on a larger scale to all research teams in
+Finnish universities producing ‘omics’ data.
+“The interface is vital for us, as data volumes are increasing and data security requirements are becoming tighter, and it is
+increasingly difficult for us to maintain a
+data storage and processing environment at
+
+FIMM. We must start moving more and more
+raw data and process data to CSC and make
+it accessible for research teams.”
+Another important area of development,
+according to Kivinen, relates to data storage
+and related imaging services.
+“Image processing is usually done on the
+server connected to the actual instrument,
+which contains the necessary processing
+software. Owing to slower transfer speeds,
+moving processing to a cloud service is not
+always a viable alternative, at least not in all
+parts of the country. So image processing
+may also occur on location in the future but,
+like genomic data, processed data should be
+shared through CSC.”
+Ari Turunen
+
+MORE INFORMATION:
+https://www.fimm.fi/en/
+https://www.cleverhealth.fi/fi/ecarefor-me
+https://ec.europa.eu/digital-singlemarket/en/european-1-million-genomes-initiative
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by
+the Ministry of Education and Culture. CSC maintains
+and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s • e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

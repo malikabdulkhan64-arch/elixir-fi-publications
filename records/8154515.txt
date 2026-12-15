@@ -1,0 +1,394 @@
+FINRISKI: yksi maailman pisimmistä väestötutkimuksen
+aikasarjoista
+Mittavassa FINRISKI -tutkimusprojektissa on vuodesta 1972 lähtien kerätty viiden vuoden välein terveystietoa suomalaisista. Aineistoa voidaan käyttää kroonisten tautien riskitekijöiden selvittämiseen.
+Yhä enemmän kerätään myös geenidataa, jonka yhdistäminen rekisteritietoihin mahdollistaa sairauksien ennaltaehkäisemisen ja entistä tehokkaampien hoitomenetelmien kehittämisen.
+
+Suomalaisia tutkimusaineistoja on paljon,
+mutta THL:n johtavan tutkijan Kati Kristianssonin mukaan FINRISKI sisältää poikkeuksellisen paljon monipuolista dataa suomalaisen
+väestön terveydestä. Tutkittavat on valittu
+satunnaisotoksella eri alueiden väestöistä.
+Terveystarkastuksiin osallistuneilta kysellään
+myös elintavoista, sairauksien perhehistoriasta, mielialasta sekä muista terveyteen ja hyvinvointiin liittyvistä asioista. Rekisteri- ja kyselytiedot voidaan yhdistää geeninäytteisiin.
+”Kun kaikki nämä laboratoriomittaukset ja kyselyaineistot saadaan yhdistettyä
+terveysrekisteritietoihin, saadaan selville
+sairaushistoria, minkälaisia lääkityksiä henkilöillä on ollut ja kaikki kuolinsyyt.”
+
+FINRISKI-kokoelmia siirrettiin vuonna
+2015 THL Biopankkiin. Kaksi vuotta myöhemmin FINRISKI- ja Terveys 2000 -tutkimukset yhdistettiin uudeksi FinTerveys
+-väestötutkimukseksi. Biopankkiaineistoja, joihin on tallennettu genomidataa ja
+terveystarkastuksissa saatua dataa on toki muuallakin. FINRISKI-aineistosta tekee
+poikkeuksellisen laadukkaan sen aikajänne.
+”Henkilöstä mitataan ensimmäisessä
+terveystarkastuksessa erilaisia arvoja. Tämän lähtötilanteen jälkeen samaa henkilöä voidaan seurata edelleen rekistereistä
+vaikka 30 vuotta eteenpäin ja nähdä mitä
+henkilölle on tapahtunut. Voidaan nähdä,
+minkälaisia riskitekijöitä on jo alussa, min-
+
+kälaisia sairauksia tulee tai mihin henkilö
+mahdollisesti kuolee. ”
+Kristianssonin mukaan FINRISKI-väestöaineistossa erityisen arvokasta on ajassa
+seuraaminen alkumittausten jälkeen.
+”Tällainen analyysi edesauttaa arvioimaan minkälaiset tekijät nostavat tulevan
+sairastumisen riskiä. Sitä pystyään hyvin
+arvioimaan perinnöllisten ja elintapatekijöiden avulla.”
+FINRISKI-aineistot on tallennettu THL
+Biopankkiin. Lisää dataa tallennetaan koko
+ajan eri tutkimusprojekteista. Kristianssonin
+tutkimus nojaa vahvasti biopankkiaineistoihin. Hän vetää THL:ssä Väestönterveysyksikössä Kansantautien tutkimus -tiimiä
+
+ja on mukana keräämässä dataa vuonna
+2022 alkaneessa Terve Suomi -tutkimusprojektissa, joka tuottaa ajankohtaista tietoa
+Suomessa asuvien aikuisten terveydestä ja
+hyvinvoinnista.
+Kati Kristiansson on käyttänyt FINRISKI
+-aineistoa koko tutkijanuransa ajan.
+”Kun aloitin tutkijan urani, tutkin kansantautien perinnöllisyystekijöitä keskittyen erityisesti sydän- ja verisuonisairauksien riskitekijöihin. Tätä olen tehnyt siitä
+lähtien. Kansansairauksien riskitekijöiden
+selvittäminen ja mahdollisten ennaltaehkäisevien toimenpiteiden arviointi on ollut
+sydäntäni lähellä koko työurani.”
+FINRISKI -tutkimukseen on kutsuttu
+10 000 ihmistä terveystarkastuksiin viiden
+vuoden välein. Uusimmissa terveystarkastuksissa on otettu myös ulostenäyte ja siitä
+on tutkittu bakteeristo eli mikrobiomi ja
+verinäytteistä metabolomi, eli satoja aineenvaihduntatuotteita.
+”Saamme myös tietoa väestön lihomisesta. Eli saadaan painoindeksit ja paljon
+sellaista tietoa, mitä ei ole rekistereissä.”
+
+Genomidata auttaa selvittämään
+riskitekijöitä
+Kristiansson on tutkinut tyypin 2 diabeteksen ja sepelvaltimotaudin riskitekijöitä.
+Erityisesti häntä kiinnostaa genomitiedon
+hyödyntäminen kansantautien ehkäisyssä.
+”Suomessa on hienot rekisterit ja niitä
+eri aineistoihin yhdistämällä saadaan hienoa tutkimusta aikaan. Kyselyt, terveystarkastukset tai rekisterit yksinään eivät
+kuitenkaan riitä. Jos halutaan selvittää kansansairauksien perinnöllisiä riskitekijöitä,
+tarvitaan rekistereiden lisäksi genomitieto.”
+Kattavien mittausten lisäksi terveystarkastuksissa on otettu verinäyte. Näin
+saadaan talteen DNA sekä selville erilaiset rasva-arvot, lipidien kolesteroli ja verensokeri.
+Vuodesta 1992 alettiin eristää DNA:ta
+terveystarkastuksista saaduista näytteistä.
+Nyt näytteille on tehty koko perimän kattava genotyypitys. jossa DNA:n sisältämä
+geneettinen tieto määritetään mikrosirutekniikalla. Genotyypityksessä luetaan
+satoja tuhansia kohtia kromosomeista, ja
+sen jälkeen tieto vielä laajennetaan käsittämään miljoonia muita kohtia tilastollisilla menetelmillä. Näissä kohdissa esiintyy
+
+Väestöaineistot ovat tunnettuja ja haluttuja aineistoja. FINRISKI–aineisto on yksi maailman
+pisimmistä väestön elintapojen ja terveyden mittaussarjoista. Aineistosta voidaan seurata
+yksittäisen henkilön terveyshistoriaa vuosikymmenten ajan. Aineistosta voidaan selvittää esimerkiksi sydän- ja verisuonitautien riskitekijöitä.
+paljon erilaisiin tauteihin liittyviä geenivariantteja.
+FINRISKI-aineistoa on yhdistetty myös
+muista maista kerättyihin aineistoihin. Kansainvälisissä tutkimusprojekteissa kerätään
+usein mahdollisimman iso määrä näytteitä,
+jotta voitaisiin tehdä kattavia koko perimän
+assosiaatioanalyyseja (GWAS). Näissä tutkimuksissa selvitetään eri sydän- ja verisuonitauteihin liittyviä geenialueita. FINRISKI
+-aineistosta löytyy paljon tutkimusdataa
+sydän- ja verisuonitaudeista ja niiden riskitekijöistä, joita ovat muun muassa lihavuus,
+diabetes, veren kolesteroli, verensokeri ja
+perimä.
+Kristianssonia kiinnostavat aineistosta
+löytyvät biomarkkerit, jotka kertova biologisen tilan muutoksista. Yksi tutkimuskohde
+FINRISKI-aineistoissa on ollut peptidit, alle
+
+50 aminohapon ”pienet proteiinit”. Natriureettiset peptidit saavat aikaan munuaisissa
+natriumionien ja veden eritystä ja vähentävät verenpainetta.
+ANP (eteispeptidi) ja BNP (B-tyypin natriureettinen peptidi) erittyvät sydämestä
+verenkiertoon ja toimivat hormonien tavoin.
+Näiden peptidien eritystä säätelee
+sydänlihaksen painekuormitus. Sydämen
+vajaatoiminnassa peptidien pitoisuudet
+plasmassa suurenevat. Ne ovat hyviä kliinisiä biomarkkereita ilmaisemaan sydänrasitusta.
+Tutkimuksessa, jossa Kristiansson oli
+mukana, havaittiin mielenkiintoisia eroja
+peptidien määrässä eri ihmisissä. Tutkimusryhmä selvitti geenivarianttien vaikutusta peptidien määrään ja vertasivat
+varianttien vaikutusta verenpaineeseen.
+
+Sekvenssi
+Variantit
+Mikrosiruun perustuva
+Fenotyypit
+
+EGA
+
+GWAS-yhteenvetotilastot
+
+Osia FINRISK-aineistosta (ulostenäytteet) on jo nyt tallennettuna Euroopan Genomi-femomi-arkistoon (EGA). Suomen ELIXIR-keskus CSC kehittää suomalaista FEGA-palvelua, ja se on tutkijoiden käytettävissä vuoden 2022 aikana. FEGA perustuu genomi-fenomi-arkistoon. FEGA-palveluun voidaan ladata sekä aineistot että julkiset metatiedot. FEGA on on tarkoitettu biolääketieteellisten tietojen tallentamiseen ja jakamiseen
+tutkimusta varten, mutta dataa ei ole tarkoitus levittää täysin julkisesti. Tulevaisuudessa FINRISK-aineistoja ja genomitietoja olisi tarkoitus
+tallentaa palveluun. FEGA:n avulla voidaan tallentaa arkaluonteisia tietoja Suomessa tavalla, joka täyttää kaikki yleisen tietosuoja-asetuksen
+(GDPR) vaatimukset.Metadata tulee kansainvälisesti saataville EGA:n kautta.
+Tutkimuksissa otettiin huomioon asuinpaikka, ikä, sukupuoli, tupakointi, verenpaine
+sekä hiussuonikerästen suodatusnopeus
+munuaisissa. Huononeva munuaistoiminta
+ilmenee suodatusnopeuden (GFR) laskuna.
+Geenitutkimus voisi tuoda lisävalaistusta
+siihen, mitkä tekijät ja geenialueet erityisesti vaikuttavat peptidien määrään ja verenpaineen vaihteluun.
+Kristianssonin mukaan tällaiset tutkimustulokset FINRISKI-aineistosta antavat
+
+osviittaa, minkälaisiin geenialueisiin jatkotutkimuksen ja lääkekehityksen voisi suunnata.
+”Kun tiedetään näitä genomin alueita,
+jotka vaikuttavat sairauksien biomarkkereihin, niin jatkotutkimuksessa voidaan yrittää
+etsiä hyvä lääkeproteiini.”
+Kristianssonin mukaan hyviä esimerkkejä tällaisesta ovat tällaiset kolesterolia
+alentavat lääkkeet. Lääkekehitystä tehdään
+muun muassa Helsingin yliopiston koordinoimassa FinnGen-tutkimuksessa. Sen
+
+tuottama aineisto on jatkossa muidenkin
+kansallisten ja kansainvälisten tutkijoiden
+ja yritysten hyödynnettävissä.
+FINRISKI-aineistot hyödyttävät Kristianssonin mukaan erityisesti sairauksien
+ennaltaehkäisyssä.
+”Tässähän tarkoituksena on elintapojen muutos.”
+Ari Turunen
+
+LISÄTIETOJA:
+Terveyden ja hyvinvoinnin laitos THL
+www.thl.fi
+FINRISKI-laskuri
+https://thl.fi/fi/web/kansantaudit/sydan-ja-verisuonitaudit/finriski-laskuri
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+FINRISK: one of the world’s longest-running population
+survey time series
+The large-scale FINRISK population survey of risk factors for chronic, noncommunicable diseases has
+been used to collect health data on the population every five years since 1972. The data can be analysed to identify risk factors for chronic diseases. More and more genetic data is also being collected, and
+when combined with registry data it makes it possible to develop measures to prevent diseases and to
+create more effective treatments.
+
+There are many Finnish survey datasets,
+but according to Kati Kristiansson of the
+Finnish Institute for Health and Welfare
+(THL), FINRISK contains exceptionally rich
+and diverse data on the health of the Finnish
+population. The participants are randomly
+selected from populations in different regions of the country. They are asked about
+their lifestyle, family history of illness, mood
+and other factors related to health and wellbeing. Registry and survey data can be combined with genetic samples.
+“When all these laboratory measurements
+and questionnaire data are combined with
+health registry data, we can learn about people’s medical histories, what medications they
+have taken and all the causes of death in the
+population.”
+
+In 2015, the FINRISK data collections
+were transferred to the THL Biobank. Two
+years later, the FINRISK and Health 2000
+surveys were combined into a new FinHealth
+population survey. Naturally, there are also
+other biobank datasets containing genomic data and data from health examinations.
+What makes the FINRISK data of exceptional
+quality is its time span.
+“Various values are measured at the
+person’s first health examination. When this
+baseline has been established, the same person can be tracked in the registers for up to
+30 years to see the developments over time
+regarding their health. You can see what kind
+of risk factors were present at the beginning,
+what kind of illnesses occur over the years, or
+the cause of death.”
+
+According to Kristiansson, what is particularly valuable in the FINRISK population data is the monitoring over time after
+the initial measurements have been taken.
+“This kind of analysis helps in determining the factors that increase the risk
+of future illness. Hereditary and lifestyle
+factors are a very useful aid in this regard.”
+FINRISK data is stored in the THL
+Biobank. New data from different research
+projects is being added all the time. Kristiansson’s research relies heavily on biobank data. She leads the Public Health
+Research team in the Population Health
+Unit at THL and is involved in collecting
+data for the Terve Suomi (Healthy Finland)
+research project, which began in 2022 and
+will provide up-to-date information on
+
+the health and wellbeing of adults living
+in Finland.
+Kati Kristiansson has used the FINRISK
+data throughout her research career.
+“In my early days as a researcher, I studied
+the genetic determinants of diseases affecting broad segments of the population, with
+a particular focus on risk factors for cardiovascular disease. This is what I have been
+doing ever since – I have always had a keen
+interest in identifying risk factors for public
+health diseases and assessing possible preventive measures.”
+In the FINRISK study, 10,000 people are
+asked to participate in health examinations
+every five years. The most recent examination also involved taking a stool sample, and
+sampling the person’s microbiome – the population of microorganisms inhabiting their
+body. In addition, a blood sample was taken
+to study each research participant’s metabolome, which is the full range of hundreds of
+metabolites that are present within the body.
+“We also obtain data on obesity in the
+population, through body mass index measurements and a lot of other information that
+is not otherwise in the registers.”
+
+Genomic data to identify
+risk factors
+Kristiansson has studied risk factors for type
+2 diabetes and coronary heart disease. She is
+particularly interested in the use of genomic
+data for the prevention of diseases affecting
+broad segments of the population.
+“Finland has excellent registers, and combining them with different data makes for a
+very high standard of research. But surveys,
+health examinations or registers alone are not
+enough. To identify hereditary risk factors for
+common diseases, in addition to registries it’s
+essential to have genomic data.”
+Blood samples are also taken at health
+examinations, in addition to the aforementioned comprehensive measurements. This
+allows the isolation and storage of the person’s DNA and the measurement of various
+lipid values, lipid cholesterol and blood sugar.
+In Finland, DNA has been isolated from
+samples taken at FINRISK health examinations since 1992. The samples have now been
+subjected to whole genome genotyping, which
+uses DNA microarray technology to determine the genetic information contained in
+the DNA. Genotyping involves reading hun-
+
+Population survey datasets are valuable sources of research information. The FINRISK Finnish
+population survey of risk factors for chronic, noncommunicable diseases is one of the world’s
+longest-running projects tracking population lifestyle and health. The data can be analysed to
+track the health history of an individual person over decades, and can be used for purposes such
+as identifying risk factors for cardiovascular disease.
+dreds of thousands of chromosomal loci, and
+then extrapolating the information to millions
+more using statistical methods. These sites
+contain many genetic variants associated
+with different diseases.
+FINRISK data has also been combined
+with data collected in other countries. International research projects often collect
+as many samples as possible in order to conduct comprehensive genome-wide association studies (GWAS). The purpose of these
+is to examine the genetic loci associated with
+various diseases and traits. The FINRISK database contains a wealth of research data on
+cardiovascular disease and its risk factors,
+including obesity, diabetes, blood cholesterol
+level, blood sugar and genetics.
+Kristiansson is interested in the biomarkers found in the data that indicate changes in
+biological status. One focus area in analyses
+of the FINRISK data is peptides, the relatively
+
+short proteins that each consist of a sequence
+of less than 50 amino acids. Natriuretic peptides are peptides that induce natriuresis,
+which is the excretion of sodium ions and
+water by the kidneys. The effect of this is to
+reduce blood pressure.
+Two of these small proteins, atrial natriuretic peptide (ANP) and (atrial peptide) and
+brain natriuretic peptide, also known as
+B-type natriuretic peptide (BNP), are secreted from the heart into the bloodstream and
+function as hormones.
+The secretion of these peptides is regulated by the pressure load on the muscular layer
+of the heart wall. Heart failure involves an
+increase in the concentrations of these peptides in the blood plasma. This makes them
+effective clinical biomarkers of cardiac stress.
+The study in which Kristiansson was involved found interesting differences in the
+amount of peptides in the blood of different
+
+Sekvenssi
+Variantit
+Mikrosiruun perustuva
+Fenotyypit
+
+EGA
+
+GWAS-yhteenvetotilastot
+
+FINRISK data are even partly (faeces samples) stored in the European Genome-phenome Archive EGA already. The Finnish ELIXIR node CSC is
+developing the Finnish FEGA service and it will be available for users in 2022. Finnish FEGA is a national service based on EGA. Data, as well as the
+public metadata, can be uploaded to the FEGA. FEGA is a service for storing and sharing all types of biomedical data consented for research but
+not for fully public dissemination. In the future, FINRISK data and genomic information should be stored on the CSC’s FEGA service. FEGA allows
+to store sensitive data in Finland in a way that fulfils all the requirements of the General Data Protection Regulation (GDPR). The metadata will be
+made internationally available in the central EGA.
+people. The research team investigated the
+effect of gene variants on peptide levels and
+compared the effect of the these variants on
+blood pressure. The studies took into account
+place of residence, age, gender, whether the
+person smoked and how heavily, blood pressure, and the glomular filtration rate (GFR),
+the filtration rate of capillaries in the kidneys.
+Deteriorating kidney function is manifested
+as a drop in the GFR. Genetic research can
+shed further light on the specific factors and
+gene regions that affect peptide levels and
+cause changes in blood pressure.
+
+According to Kristiansson, such findings
+from analysis of the FINRISK data provide
+an indication of which gene regions could
+be targeted for further research and drug
+development.
+“Once we know these regions of the genome that affect biomarkers of disease, further research can be done to try to find a good
+drug protein.”
+According to Kristiansson, cholesterol-lowering drugs such as these are good examples of these innovations. Drug development is carried out through several projects,
+
+including the FinnGen research project coordinated by the University of Helsinki. The data
+generated in the course of the project will be
+made available to other researchers and companies, both in Finland and internationally.
+According to Kristiansson, the FINRISK
+data is particularly useful for studies of disease prevention.
+“One aim of the project is to gather information which can be used to help people
+adopt a healthier lifestyle.”
+Ari Turunen
+
+MORE INFORMATION:
+Finnish institute for health and
+welfare THL
+www.thl.fi/en
+FINRISK Calculator
+https://thl.fi/web/chronic-diseases/cardiovascular-diseases/finrisk-calculator
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

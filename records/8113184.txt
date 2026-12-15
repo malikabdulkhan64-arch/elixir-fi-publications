@@ -1,0 +1,440 @@
+Puolet lääkeaineista vaikuttaa vain
+kolmeen proteiiniperheeseen
+Jopa 50% hyväksytyistä lääkeaineista vaikuttaa kolmeen proteiiniperheeseen, tumareseptoreihin,
+G-proteiinireseptoreihin ja ionikanaviin.
+
+Lääkeaineet vaikuttavat tavallisesti solujen reseptoreihin tai elimistön entsyymeihin, jotka ovat molemmat proteiineja.
+Monet lääkeaineet sitoutuvat myös entsyymireseptoreihin ja solukalvolla oleviin
+kantajaproteiineihin. Lääke voi esimerkiksi sitoutua entsyymin aktiiviseen kohtaan,
+jolloin se estää entsyymin säätelemän kemiallisen reaktion. Useimmiten entsyymeinä, jotka katalysoivat lääkkeen aiheuttavan kemikaalisen reaktion, ovat sytokromi
+P450-entsyymit.
+Suurin osa lääkkeiden kohdeproteiineista kuuluu vain kymmeneen proteiiniperheeseen, jopa puolet vain kolmeen perheeseen. Tiettyyn perheeseen kuuluvilla
+proteiineilla on samalla tavalla laskostunut
+
+kolmiulotteinen rakenne, toiminta ja merkittävä samankaltaisuus aminohapposekvensseissä, mikä kertoo yleensä yhteisestä muinaisesta historiasta. Saman perheen
+proteiinit ovat peräisin yhdestä alkuperäisestä kantamuodosta, joka on evoluution myötä muokkaantunut ja erikoistunut
+ympäristön paineessa myös alkuperäisestä roolistaan poikkeaviin toiminnallisiin
+rooleihin solujen prosesseissa.
+
+Tumareseptorit ja
+hormoniperäiset sairaudet
+Proteiiniperheet keksittiin, kun alettiin
+tuntea muutaman proteiinin rakenne ja
+aminohapposekvenssit. Silloin havaittiin
+että, proteiinit muodostuvat useita itse-
+
+näisiä rakenteellisesti erottuvia alueita,
+jolla on jokin erikoistehtävä. Näitä alettiin
+kutsua domeeneiksi.
+Uusia proteiiniperheitä on löydetty eri
+sairauksien syntymekanismeja tutkittaessa. Esimerkiksi tumareseptorit löydettiin
+rintasyöpää tutkittaessa. Pitkään oli tiedetty, että kolmannekselta rintasyöpään
+sairastuneilta naisista, joilta oli poistettu
+munasarjat tai lisämunuaiset, kasvaimen
+kasvu loppui. Rintasyövän molekylaarinen perusta oli kuitenkin vielä mysteeri.
+Vuonna 1947 lääketieteen tutkija Elwood
+Jensen alkoi selvittää tätä. Jensen löysi
+estrogeeni-reseptorin ja havaitsi, että kun
+estrogeenireseptori aktivoituu, kun siihen
+sitoutuu sen luontainen estrogeeni, estra-
+
+Vasemmalta oikealle: estrogeenireseptori, androgeenireseptori, D-vitamiinireseptori ja keltarauhashormonireseptori. Nämä proteiinit
+ovat rakenteeltaan ja molekyyliseltä toiminnaltaan samanlaisia, vaikka vaikuttavat elimistössä täysin erilaisiin toimintoihin. Reseptorit kuuluvat samaan tumareseptorien proteiiniperheeseen. Tämä tarkoittaa mm. sitä, että reseptoreilla on sama esihistoriallinen alkuperä. Jokaisen reseptorin kanssa vuorovaikuttava pieni molekyyli, esimerkiksi testosteroni androgeenireseptorissa näkyy rakenteen
+yläosassa harmaana pallo-tikku mallina. Protein Data Bankissa eli PDB-proteiinitietokannassa on yli 100 000 proteiinirakennetta,
+jotka jakautuvat proteiiniperheisiin. Proteiiniperheen jäsenet ovat yleensä kolmiulotteiselta rakenteeltaan samankaltaisia, ja siksi ne
+myös toimivat samantapaisesti.
+
+dioli. Tämän jälkeen aktivoitunut estrogeenireseptori matkustaa solun tumaan, missä
+se osallistuu geenien toiminnan säätelyyn.
+Tumareseptorien perheeseen kuuluva
+proteiinimolekyyli, estrogeenireseptori,
+on erittäin tärkeä ihmiselle. Jos sen toiminnassa tapahtuu muutoksia, niillä on suuri
+merkitys solujen terveyteen. Estrogeenireseptorilla on diagnosoitu olevan tärkeä
+rooli rintasyövän synnyssä. Normaalisti
+estrogeenit säätelevät estrogeenireseptorin aktiivisuutta solussa. Estrogeenireseptorin muuttunut muoto on koko ajan aktiivinen, eivätkä solun normaalit estrogeenipitoisuuteen perustuvat säätelymekanismit siten toimi oikein. Tämä voi johtaa syövän, eli säätelemättä kasvavien normalista
+poikkeavien solukkojen syntyyn.
+Elwood Jensen osoitti, että rintasyöpäpotilaat, joilla oli alhainen estrogeenireseptoripitoisuus syöpäsoluissaan eivät
+hyötyneet munasarjojen poistosta. Munasarjat tuottavat suuren osan naisten
+aktiivisesta estrogeenista. Reseptoripitoisuus osoittaa, kenen kannattaa mennä
+leikkaukseen ja kenen kannattaa jättää se
+väliin. 1970-luvun puolivälissä Jensen ja
+hänen kollegansa Craig Jordan havaitsivat, että syöpäpotilaat, joiden kasvaimien
+muuttuneissa soluissa oli suuri määrä estrogeenireseptoreja ovat myös todennäköisesti niitä, jotka hyötyvät tamoksifeenista. Se on antiestrogeeni eli se kumoaa estrogeenin vaikutusta soluissa. Ne potilaat,
+
+joilla oli vähäisiä määriä reseptoreja, voitiin puolestaan heti siirtää muihin hoitoihin. Vuoteen 1980 mennessä Jensenin kehittämästä testistä, jolla mitataan reseptorien määrää rintasyöpänäytteistä, oli tullut
+standarditesti rintasyöpäpotilailla.
+
+“Vuoteen 1980 mennessä
+Jensenin kehittämästä testistä,
+jolla mitataan reseptorien
+määrää rintasyöpänäytteistä,
+oli tullut standarditesti
+rintasyöpäpotilailla.”
+Löydöt paljastivat soluissa toimivan
+proteiinien superperheen, tumareseptorit, joihin estrogeenireseptori kuuluu. Tumareseptoriperheeseen kuuluvat mm. estroneegireseptorit alfa ja beta, androgeenireseptori, keltarauhashormonireseptori
+ja D-vitamiinireseptori. Tumareseptoreille
+on yhteistä, että ne aktivoituvat solukalvon läpäisevän viestimolekyylin eli ligandin, tumareseptorihormonin, sitouduttua
+niihin ja matkustavat tämän jälkeen tumaan vaikuttamaan solun prosesseihin.
+Hormonit, jotka aktivoivat tumareseptorien suurperheeseen kuuluvia jäseniä ovat
+mm. testosteroni, estradioli, progesteroni eli keltarauhshormoni, glukokortikoidit,
+mineralokortikoidit ja D-vitamiini ja lääkeainesuunnittelun avulla luodut luonnollisten ligandien rakennetta matkivat mo-
+
+lekyylit. Esimerkiksi Norjan vuoden 2016
+hiihtomaajoukkueen Therese Johaugin
+huulivoiteessa saattoi olla klostebolia, joka
+on androgeenireseptorin ligandi. Klosteboli toimii anabolisena eli lihassolujen proteiinien kasvua edistävänä tekijänä.
+Ihmisen elimistöön lääkeiden tai muun
+reitin kautta tulevat pienet molekyylit voivat siten vaikuttaaa tumareseptoreihin niitä aktivoimalla tai sammuttamalla, ja siten
+vaikuttavat solun geenien toimintaan. Tumareseptorien löytäminen on muuttanut
+vallankumouksellisesti biokemiallisen endokrinologian tutkimuksen. Endokrinologia on erikoisala, joka tutkii ja hoitaa hormoneja tuottavien elinten sairauksia. Sairaudet voivat johtua hormonien liikatuotannosta tai niiden puutteesta, lisäksi hormoneja tuottavissa kudoksissa voi ilmetä
+sekä hyvän- että pahanlaatuisia kasvaimia.
+Ennen tumareseptoreiden keksimistä ihmiskehon hormoonien toiminta oli täysi
+mysteeri, nyt toimintaa osataan jo hieman
+muokata.
+
+G-proteiinit ja solujen
+signaalinvälitys
+Jotta organismi voisi toimia, signaalien pitää välittyä kehon soluissa ja niistä muodostuneissä elimissä. Elimistö kokonaisuutena
+lähettää ja vastaanottaa signaaleita sähkövirtojen ja tiettyjen molekyylien avulla.
+Martin Rodbell ja Alfred Gilman selvittivät
+, miten signaalinvälitys tapahtuu solukalvon
+
+Estradioli kuuluu estrogeneenihormoonien ryhmään.
+
+Estrogeenireseptori ja tamoksifeeni. Estrogeeni on kehon oma solujen estrogeenireseptorin
+toimintaa aktivoiva hormooni. Rintasyöpäsolussakin estrogeeni toimii myös aktivoivana
+tekijänä, mikä voi pahentaa tautia lisäämällä syöpäsolujen kasvua. Tamoksifeeni on nk. antiestrogneeni. Sitä käytetään syövän hoidossa estämään estrogeenin toimintaa. Tamofikseeni
+on pieni lääkeainemolekyyli, joka matkii estrogeenin muotoa ja sitoutuu tiukasti estrogeenireseptoriin. Kun se sitoutuu, se muuttaa reseptorin pinnalla olevan, signaalien välitykseen osallistuvan aminohapposilmukan muodon, joka on kuvattuna vihreänä. Alemmassa rakenteessa
+näkyy lääkesidos. Koska lääkemolekyyli on suurempi kuin estrogeenihormoni, se pakottaa silmukan ei-aktiiviseen muotoon ja estää siten kasvainta kasvamasta. Kuva: Protein Data Base
+
+läpi molekyylien yhteistoiminnan kautta.
+Vuonna 1970 Martin Rodbell osoitti, että
+signaalinsiirto tapahtuu kolmessa vaiheessa: signaalin vastaanotto, siirto ja vahvistus. Siirto tapahtuu siten, että solun pinnan
+proteiinista välitetään käsky vaihtaa solukalvon toisella puolella sijaitsevaan proteiiniin sitoutunut guanisiinidifosfaatti (GDP)
+guanosiinitrifosfaattiin (GTP). Tämä ilmiö
+on tiedonsiirtoa molekyylitasolla.
+Vuonna 1980 Alfred Gilman tutki leukemiasoluja ja havaitsi, että ne eivät vas-
+
+tanneet hormonien välittämään ulkoiseen
+signaaliin. Syynä oli reseptoriproteiinin
+mutaatio, joka aiheutti sen, että hormonien signaalinvälitys estyi. Gilman eristi
+proteiinin normaaleista soluista ja näillä
+proteiineilla hän pystyi korjaamaan vaurioituneen solun. Molekyylit, jotka ovat
+mukana signaalinvälityksessä ovat suuri
+perhe proteiineja, jotka sitoutuvat guanosiinitrifosfaattiin. Kun ne ovat sidoksissa
+GTP:hen, ne ovat ”päällä” ja kun ne ovat sidoksissa GDO:hen, ne ovat ”pois päältä.”
+
+Gilman kutsui niitä G-proteiineiksi (guanine nucleotide-binding proteins).
+G-proteiinit ovat kenties tärkeimpiä
+signaalinvälitykseen osallistuvia molekyylejä. Ne liittyvät joidenkin syöpämuotojen
+lisäksi diabetekseen, alkoholismiin sekä
+monien muiden sairauksien molekyylaarisiin syntymekanismeihin.
+Solukalvossa olevien G-proteiineihin
+kytkeytyneiden reseptorien proteiiniperhe kuljettaa signaalit solun G-proteiineille
+solukalvon sisäpuolella. G-proteiinit puolestaan ottavat vasteen vaihtamalla GDP:n
+GTP:ksi. Seuraus tästä aktivoitumisesta on
+esimerkiksi solun sisäpuolella solulimassa
+pilkkomistyöhön vapautuva entsyymi, solukalvossa sijaitsevan ionikanavan avautuminen tai sulkeutuminen.
+Tällä mekanismilla toimii esimerkiksi
+silmässä rodopsiini, joka on avulla havaitsemme silmillämme valon eli näemme. Kolmasosa tunnetuista lääkeaineista vaikuttaa G-proteiineihin kytkeytyneisiin reseptoreihin. Katekoliamiinit (mm. adrenaliini,
+noradrenaliini ja dopamiini), peptidit, glykoproteiinihormonit sekä rodopsiini ovat
+esimerkkejä ligandeista, jotka sitoutuvat näihin reseptoreihin. Alfred Gilman ja
+Martin Rodbell saivat 1994 Nobelin lääketieteen palkinnon G-proteiinien keksimisestä. Kemian Nobel myönnettiin vuonna
+2012 Robert Lefkowitzille and Brian Kobilkalle G-proteiineihin kytkeytyneiden proteiinien toiminnan selittämisestä.
+Proteiinit suorittavat työtään syklisesti ja tarkasti vaihtamalla muotoja ja molekyylejä signaalien perusteella. G-proteiinin ja G-proteiinikytkettyjen reseptorien
+muodot ovat jatkuvassa dynaamisesti
+muuttuvassa biokemiallisessa tasapainoreaktiossa keskenään. G-proteiinien herkässä tasapainossa tapahtuvat muutokset
+voivat aiheuttaa sairauksia. Esimerkiksi
+kolerabakteerin myrkky lukitsee G-proteiinit yhteen muotoon ja vaikuttaa hermoihin, jotka ohjaavat suolan ja nesteen
+imeytymistä suolistossa.
+
+Ionikanavareseptorien
+aktiivisuus addiktion hoidossa
+Ionikanavat kuuluvat integraalisiin solukalvon proteiineihin eli proteiineihin, jotka
+ovat osa solukalvon rakennetta. Ne voivat
+olla ligandivälitteisiä, reseptoriohjattuja ja
+jänniteohjattuja.
+
+Dopamiini.
+Jotkin ionikanavat ovat monimutkaisia moniosaisia ja molekyylikooltaan valtavia rakennelmia. Valtavat ionikanavien
+toimintaan kytkeytyneet reseptorit reagoivat suoraan pienen pieniin ligandimolekyyleihin, kuten aivoissa sijaitseva
+ionotrooppinen glutamaatti-aminohappoon reagoiva reseptori. Neljästä domeenista muodostuva proteiini muuttaa auliisti muotoaan tuhansia kertoja pienemmän glutamaatin sitoutuessa signaalinvälitykseen tarkoitettuun domeeniin ja avaa
+
+solukalvon läpisevä ionikanavan. Memantiinia käytetään Alzheimerin tautiin. Se
+suojaa aivojen hermosoluja tuhoutumiselta estämällä liiallisen glutamaatti-välittäjäaineen vaikutuksen.
+Reseptoriohjatut ionikanavat aukeavat, kun niihen kiinnittyy tietty kemiallinen
+yhdiste. Kemiallinen yhdiste voi olla solun
+ulkoinen molekyyli kuten hormoni, hermoston välittäjäaine, lääkeaine tai myrkky
+tai solun sisäinen molekyyli. Ymmärtämällä ionikanavareseptorien toimintaa tutki-
+
+jat voivat kehittää esimerkiksi addiktion
+hoitomuotoja muuttamalla reseptorien aktiivisuutta.
+Tommi Nyrönen
+Ari Turunen
+
+LISÄTIETOJA:
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa
+tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen
+informaation infrastruktuuriksi. Sen
+Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+Beta-amyloidi on peptidi. Amyloidiplakkia kertyy Alzheimirin tautia sairastavan aivoihin.
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Half of all drug ingredients affect
+only three protein families
+Up to 50% of all the approved drugs affect only three protein families: nuclear receptors, G protein
+receptors and ion channels.
+
+Drugs usually affect the cell receptors
+or enzymes in the body, both of which
+are proteins. Many drug molecules also bind themselves to enzyme receptors
+and transport proteins on the cell membrane. The drug may, for example, bind itself to the active site of an enzyme, thereby inhibiting the chemical reaction controlled by the enzyme. Most often the enzymes that catalyse the chemical reaction
+caused by the drug are metabolised by cytochrome P450 enzymes before they are
+in active form.
+Most of the target proteins of drugs belong to only ten protein families, and up to
+half to only three families. Proteins belonging to a specific family have a similarly folded three-dimensional structure, function
+
+and significant similarity in amino acid sequences, which usually indicates a common
+ancient history. Proteins of the same family are derived from a single original form
+which, through evolution, has adapted and
+specialised due to environmental pressures
+as well as functional roles that differ from
+their original role in cellular processes.
+
+Nuclear receptors and
+endocrine diseases
+Protein families were discovered when the
+structure and amino acid sequences of a
+few proteins began to be known. It was
+then found that proteins consist of several independent, structurally distinct areas
+with a special task. These became known
+as domains.
+
+New protein families have been discovered when studying the underlying mechanisms of various diseases. Nuclear receptors, for example, were discovered while
+studying breast cancer. It has been known
+for a long time that tumour growth ceased
+in one third of women with breast cancer
+whose ovaries or adrenal glands had been
+removed. However, the molecular basis of
+breast cancer was still a mystery. In 1947,
+medical researcher Elwood Jensen began
+to investigate this. Jensen discovered the
+estrogen receptor and found that the estrogen receptor is activated when its natural
+estrogen, estradiol, binds itself to it. After
+this, the activated estrogen receptor travels to the nucleus of the cell where it participates in regulating the function of genes.
+
+From left to right: the estrogen receptor, androgen receptor, vitamin D receptor and progesterone receptor. These proteins are similar in
+structure and their molecular mechanism, although they affect entirely different functions in the body. The receptors belong to the same
+protein family of nuclear receptors. This means, among other things, that the receptors share the same prehistoric origin. The small
+molecule interacting with each receptor, such as testosterone in the androgen receptor, is visible at the top of the structure as a grey
+ball-and-stick model. The Protein Data Bank, i.e. the PDB protein database, includes more than 100,000 protein structures divided into
+protein families. The members of a protein family are usually similar in terms of their three-dimensional structure, which is why they
+also function in a similar manner.
+
+The estrogen receptor, a protein molecule belonging to the nuclear receptor family, is very important to humans. If
+changes occur in its function, they have a
+great significance for cell health. The estrogen receptor plays an important role in
+the emergence of breast cancer. Normally,
+estrogens regulate the activity of the estrogen receptor in the cell. The changed
+shape of the estrogen receptor is active all
+the time, meaning that the normal regulation mechanisms of the cell based on the
+level of estrogen do not function correctly. This can lead to cancer, i.e. uncontrolled
+growth of abnormal cells.
+Elwood Jensen proved that breast cancer patients with a low estrogen receptor
+concentration in their cancer cells did not
+benefit from the removal of the ovaries.
+The ovaries produce a large proportion of
+women’s active oestrogen. The receptor
+concentration indicates who should have
+surgery and who should skip it. In the mid1970s, Jensen and his colleague Craig Jordan discovered that cancer patients whose
+mutated tumour cells had a large number
+of oestrogen receptors were also likely to
+benefit from tamoxifen. It is an antioestrogen, meaning that it overrides the effect
+of estrogen in cells. The patients with low
+numbers of receptors, in turn, could immediately be transferred to other treatments.
+By 1980, the test developed by Jensen,
+which was used to measure the number
+
+of receptors in breast cancer samples, had
+become a standard test for breast cancer
+patients.
+The discoveries revealed a protein superfamily functioning in the cells, the nu-
+
+“By 1980, the test
+developed by Jensen,
+which was used to measure
+the number of receptors in
+breast cancer samples, had
+become a standard test for
+breast cancer patients.”
+clear receptors, which includes the oestrogen receptor. The nuclear receptor family
+includes, among others, the estrogen receptors alpha and beta, androgen receptor, progesterone receptor and vitamin D
+receptor. What nuclear receptors have in
+common is that they are activated when
+a cell membrane-penetrating the signal
+molecule, i.e. a ligand, a nuclear receptor
+hormone, binds itself to them, after which
+they travel to the nucleus to influence cellular processes. Hormones that activate
+the members of the nuclear receptor superfamily include, among others, testosterone, estradiol, progesterone, glucocorticoids, mineralocorticoids and vitamin D
+as well as molecules created through drug
+design that mimic the structure of natural ligands. For example, the lip balm of
+
+Therese Johaug of Norway’s 2016 national skiing team may have contained clostebol, a ligand of the androgen receptor.
+Clostebol functions as an anabolic factor,
+meaning that it promotes muscle cell protein growth.
+Small molecules introduced to the human body through drugs or other routes
+can thus affect nuclear receptors by activating or deactivating them, thereby affecting the functioning of the cell’s genes.
+The discovery of nuclear receptors has
+revolutionised biochemical endocrinology research. Endocrinology is a speciality that studies and treats diseases of hormone-producing organs. The diseases can
+result from the excessive production of
+hormones or lack thereof; furthermore,
+both benign and malignant tumours can
+occur in endocrine tissues. Prior to the discovery of nuclear receptors, the functioning of the hormones in the human body
+was a complete mystery. Now it can already be slightly modified.
+
+G proteins and cell
+signal transduction
+In order for an organism to function, signals must be transmitted in the body’s cells
+and the organs they form. The body as a
+whole sends and receives signals through
+electrical currents and certain molecules.
+Martin Rodbell and Alfred Gilman determined how signal transduction occurs
+
+Estradiol is an estrogen steroid hormone.
+
+Estrogen receptor and tamoxifen. Tamoxifen is used to treat breast cancer. In the case of breast
+cancer, estrogen can enhance unnatural growth and make the disease worse. The drug tamoxifen
+is used to treat cancer by blocking the action of estrogen. Tamoxifen is a small drug that mimics
+the shape of estrogen and binds tightly to the estrogen receptor. When it binds, it changes the
+shape of a signaling loop on the surface the receptor, colored green here. The lower structure has
+the drug bound. Since the drug is larger than the hormone, it forces the activation loop out into
+an inactive conformation, blocking the signal to grow. Image: Protein Data Base
+
+through the cell membrane via cooperation of molecules. In 1970, Martin Rodbell
+proved that the signal transmission takes
+place in three stages: signal reception,
+transmission and amplification. The transmission takes place so that a cell surface
+protein transmits a command to exchange
+the guanosine diphosphate (GDP) bound
+to the protein located on the other side of
+the cell membrane for guanosine triphosphate (GTP). This phenomenon is data
+transfer at the molecular level.
+
+In 1980, Alfred Gilman studied leukaemia cells and found that they did not respond to the external signals transmitted
+by hormones. This was due to a mutation of
+the receptor protein which caused the signal transduction of hormones to be inhibited. Gilman isolated the protein from normal cells, and, with these proteins, he was
+able to repair the damaged cell. The molecules involved in the signal transduction are
+a large family of proteins that bind themselves to guanosine triphosphate. When
+
+they are bound to GTP, they are ‘on’, and,
+when they are bound to GDP, they are ‘off’.
+He called them G proteins (also known as
+guanine nucleotide-binding proteins).
+G proteins are perhaps the most important molecules involved in signal transduction. In addition to some forms of cancer, they are associated with diabetes, alcoholism and the underlying molecular
+mechanisms of many other diseases.
+The protein family of the G protein-coupled receptors in the cell membrane conveys signals to the G proteins inside the cell
+membrane. G proteins, in turn, respond by
+exchanging GDP for GTP. The consequence
+of this activation is, for example, an enzyme
+released for the breakdown work in the cytoplasm inside the cell, opening or closing of
+an ion channel located in the cell membrane.
+This mechanism is how rhodopsin, with
+which we detect light, or see, with our
+eyes, works in the eye, for example. One
+third of all the known drug ingredients
+affect G protein-coupled receptors. Catecholamines (e.g. adrenaline, noradrenaline and dopamine), peptides, glycoprotein
+hormones and rhodopsin are examples of
+ligands that bind themselves to these receptors. Alfred Gilman and Martin Rodbell
+received the 1994 Nobel Prize in Medicine
+for the discovery of G proteins. In 2012,
+the Nobel Prize for Chemistry was awarded to Robert Lefkowitz and Brian Kobilka for explaining the workings of G protein-coupled receptors.
+Proteins perform their work cyclically
+and accurately by exchanging shapes and
+molecules based on signals. The shapes of
+the G protein and G protein-coupled receptors are in a continuous, dynamically
+changing biochemical equilibrium reaction
+with each other. Changes in the sensitive
+balance of G proteins may result in illness.
+For example, the toxin of the cholera bacterium locks G proteins into one shape and
+affects the nerves that control the absorption of salt and liquid in the intestines.
+
+Activity of ion channel receptors
+in the treatment of addiction
+Some ion channels are complex, multi-part
+structures that are huge in terms of molecule size. Huge ion channel-coupled receptors react directly to tiny ligand mole-
+
+Dopamine.
+cules, such as the ionotropic receptor located in the brain that reacts to the amino acid
+glutamate. The protein, consisting of four
+domains, readily changes its shape as the
+thousands of times smaller glutamate binds
+itself to the domain for signal transduction and opens the ion channel permeating
+the cell membrane. Memantine is used for
+Alzheimer’s disease. It protects brain neurons from destruction by blocking the excessive glutamate transmitter effect.
+
+Receptor-gated ion channels open
+when a particular chemical compound
+binds itself to them. The chemical compound may be an extracellular molecule,
+such as a hormone, a neurotransmitter, a
+drug ingredient or a toxin, or an intracellular molecule.
+By understanding the functioning of
+ion channel receptors, researchers can
+develop, for example, treatments for addiction by changing the activity of the re-
+
+ceptors.
+Tommi Nyrönen
+Ari Turunen
+
+MORE INFORMATION:
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the
+biological sector. It brings together the
+leading organisations of 21 European
+countries and the EMBL European Molecular Biology Laboratory to form a common
+infrastructure for biological information.
+CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+
+Beta-amyloid (Abeta) peptide, 3D rendering. Major component of plaques found in Alzheimer’s
+disease. Stick representation combined with semi-transparent molecular surface.
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

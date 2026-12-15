@@ -1,0 +1,303 @@
+Purifying mining wastewater with plant-associated microbes
+Kaisa Lehosmaa studies the potential of Arctic microbes and plants to purify industrial wastewater.
+Such method can help to reduce environmental contamination caused by the mining industry. In addition to mining, nitrogen and heavy metal loads to waterbodies come from wastewater treatment plants,
+stormwater, agriculture, and peat production. The suitable plant-associated microbes for bioremediation are mainly determined by sequencing methods, but also by isolating microbes from the moss.
+
+Industrial processes such as mining have led
+to increased concentrations of nitrogen and
+heavy metals in soil and water. Post-doctoral researcher Lehosmaa works in Anna Maria Pirttilä’s research group at the University of Oulu, studying endophytic microbes
+living inside moss and other plants and their
+suitability for water purification. The use
+of microbial ‘symbionts’ in bioremediation
+is a relatively little researched field. Some
+plants can store or even evaporate harmful
+substances such as metals and nutrients
+into the atmosphere. Plant-associated microbes play an important role in nutrient
+and metal uptake and transformation within the plants.
+
+Floating hook-moss, a plant with
+high potential
+In particular, Lehosmaa has studied floating
+hook-moss, Warnstorfia fluitans, which grows
+in Finland in low-nutrient peatlands and in
+groundwater-dependent spring ecosystems.
+The moss also grows in Pyhäjärvi in areas
+around the Pyhäsalmi mine. Pyhäsalmi is
+Europe’s deepest base metal mine, yielding
+copper and zinc.
+“We have found this moss in a mining area, which is naturally adapted to the harsh
+conditions. The microbes found in floating
+hook-moss tissue can be used with the moss
+to improve purification of mining wastewater
+in cold climate conditions,” Lehosmaa explains.
+
+Mining activities create acidic and metal-rich wastewater that is made mobile by
+gravity. The wastewater is highly acidic, and
+contains high levels of metals considered
+harmful – zinc, aluminium, copper and cadmium. Such wastewater must be treated
+and cleaned carefully, as it is harmful to the
+environment.
+In Lehosmaa’s research, floating hookmoss proved to be an effective accumulator
+for metal-rich waters even at low temperatures. When combined with a woodchip bioreactor, the combined unit removed nitrogen
+particularly well. Lehosmaa and her colleagues
+used sequencing methods to identify the microbial symbionts of floating hook-moss.
+
+Which
+microbe?
+
+Which
+metal?
+
+Where?
+
+Indicators for metals
+which could be applied
+in purifications processes
+
+The metals and microbes accumulated in the moss tissue are identified through sequencing and traditional microbiological cultivation methods.
+After identification, metals and microbes are localized in the moss tissue. Identification and localization are used to determine microbes adapted
+to metal-rich conditions, which could potentially be applied in purification processes. Purification processes are enhanced by adding microbes to
+the moss tissue.
+“Sequencing gives an overall picture of
+the microbial diversity of the moss – that is,
+how many and what kind of microbes are
+present.
+We also want to know which microbial
+genes are active under various conditions, so
+that we can understand how microbes could
+be used more widely in bioremediation.”
+
+Plant-associated microbes are
+poorly understood
+To analyse microbiome composition, Lehosmaa has used the computational resources
+of the Finnish ELIXIR node’s CSC – IT Center
+for Science and its Chipster software.
+“The microbiome of the moss is quite unknown – the microbial symbionts of plants
+
+in general are relatively poorly known. We
+have identified symbionts in the moss using
+amplicon and genome sequencing.”
+Amplicon sequencing targets the specific
+gene regions, in this case, the 16S and ITS ribosomal RNA (rRNA) gene regions. The 16S
+and ITS rRNA gene regions have remained
+the same over millions of years in evolution
+
+for bacteria and fungi, which is why these
+regions can be used to identify different species. The 16S and ITS rRNA gene regions are
+sequenced and identified through publicly
+accessible databases.
+“After identifying the microbes, the next
+step is to find out what they do. We already
+have preliminary results that interesting
+
+processes take place within the moss tissue.”
+According to Lehosmaa, it is important
+to know what happens inside the moss and
+how the microbes are able to process metals.
+“Acidic water usually contains metals
+in soluble form. It is not possible to remove
+metals from water, since they are inorganic
+compounds. However, we can use microbial
+
+symbionts to change the solubility of metals. Bioremediation often uses live microbes
+to precipitate metals into particulate form,
+thereby making them easier to control and
+remove.”
+It is crucial that the microbes found can
+also be grown in the laboratory.
+“We can’t use microbes in purification
+purposes if we can’t grow and thus add them
+to the same or different plant species to
+promote metal uptake processes,” Lehosmaa says. Microbial symbionts help plants
+to survive in difficult biological conditions.
+In addition to moss, one effective plant
+used in bioremediation is the common reed.
+Like moss, it absorbs harmful substances effectively. The common reed creates a large
+amount of biomass and grows easily. The
+algae in its rhizome binds soil structures
+and prevents blue-green algal blooms. The
+common reed is also used for metal recovery; called phytomining or agromining. Lehosmaa and her colleagues have mapped
+the accumulation of copper and zinc in the
+common reed at the Pyhäsalmi mine.
+The next goal is to assess the ability of
+other natural plants, fungi, and bacteria
+adapted to northern climate conditions to
+remove nitrogen and metals from water.
+“Since the indicator microbes can be cultivated and added, the next step is to expand
+the research to other mosses. It is interesting to find out whether the microbes can
+function as well in other plants than floating
+hook-moss.”
+31.10.2023 | Ari Turunen
+
+MORE INFORMATION
+Oulun yliopisto
+www.oulu.fi
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Kasvien mikrobikumppanit kaivosjätteiden puhdistajana
+Kaisa Lehosmaa tutkii arktisten mikrobien ja kasvien käyttöä teollisuuden valumavesien puhdistamisessa. Tämä voi auttaa kaivosteollisuuden aiheuttamien ympäristöhaittojen vähentämisessä. Typpi ja
+raskasmetallipitoista kuormitusta vesistöihin muodostuu kaivostoiminnan lisäksi jätevedenpuhdistamoilta, hulevesistä, maataloudesta ja turvetuotannosta. Mikrobien soveltuvuutta biopuhdistukseen
+analysoidaan pääasiassa sekvensointimenetelmillä, mutta myös eristäen mikrobeja sammalesta.
+
+Ihmisen aiheuttamat teolliset prosessit, kuten kaivosteollisuus, ovat johtaneet siihen,
+että maaperän ja vesistöjen typpi ja raskasmetallipitoisuudet ovat lisääntyneet. Tutkijatohtori Kaisa Lehosmaa Oulun yliopistosta tutkii professori Anna Maria Pirttilän
+tutkimusryhmässä sammalen sekä muiden
+kasvien sisällä eläviä mikrobeja ja niiden
+sovellettavuutta vesienpuhdistuksessa. Kasvien mikrobikumppaneiden käyttö biopuhdistuksessa on suhteellisen vähän tutkittu
+aihe. Joukko kasveja voi varastoida tai jopa
+haihduttaa haitta-aineita, kuten metalleja
+ja ravinteita ilmakehään. Kasvien mikrobikumppanit ovat merkittävässä roolissa ravinteiden ja metallien keräämisessä ja muunnostyössä kasvien sisällä.
+
+Nevasirppisammal on lupaava
+Lehosmaa on tutkinut erityisesti nevasirppisammalta (Warnstorfia fluitans), joka kasvaa Suomessa vähäravinteisilla soilla ja
+pohjavesiriippuvaisissa lähde-ekosysteemeissä. Sammalta esiintyy Pyhäjärvellä
+Pyhäsalmen kaivosta ympäröivillä alueilla.
+Pyhäsalmi on Euroopan syvin perusmetalleja louhiva kaivos. Sieltä saadaan kuparia ja
+sinkkiä.
+”Olemme löytäneet tämän sammalen
+kaivosalueelta ja se on luontaisesti sopeutunut poikkeaviin olosuhteisiin. Sammalesta
+löytyneitä mikrobeja voidaan yhdessä sammalen kanssa käyttää kaivosteollisuuden
+valumavesien puhdistajana kylmissä ilmasto-olosuhteissa,” sanoo Lehosmaa.
+
+Kaivostoiminta muodostaa hapanta ja
+metallipitoista ja painovoiman ansiosta liikkuvaa suotovettä. Suotovedet ovat erittäin
+happamia ja sisältävät runsaasti haitallisena
+pidettäviä metalleja (Zn, Al, Cu, Cd). Tällaista jätevettä on käsiteltävä ja puhdistettava
+huolellisesti, koska sillä on kielteisiä ympäristövaikutuksia.
+Lehosmaan tutkimuksissa nevasirppisammal osoittautui tehokkaaksi metallien
+poistajaksi myös alhaisissa lämpötiloissa.
+Se pystyy poistamaan myös typpeä erityisen hyvin yhdistettäessä puuhakebioreaktori-puhdistusyksikköön. Lehosmaa ja
+hänen kollegansa tunnistivat nevasirppisammalen mikrobikumppanit sekvensointimenetelmillä.
+
+Mikä
+mikrobi?
+
+Mikä
+metalli?
+
+Missä?
+Metallien indikaattorit
+puhdistusprosessin
+hyödyntämisessä
+
+Sammalen solukosta tunnistetaan sinne kertyneet metallit ja mikrobit sekvensoinnila ja perinteisillä mikrobiologisilla kasvatusmenetelmillä.
+Tunnistuksen jälkeen paikannetaan solukosta metallit ja mikrobit. Tunnistuksen ja paikannuksen avulla selvitetään metallipitoisiin olosuhteisiin
+adaptoituneet mikrobit, joita mahdollisesti voidaan hyödyntää puhdistusprosesseissa. Puhdistusprosessien tehostaminen tapahtuu lisäämällä
+mikrobeja sammaleeseen.
+”Sekvensoinnilla saadaan kokonaiskuva siitä, minkälainen sammalen mikrobien monimuotoisuus on eli kuinka paljon ja
+minkälaisia mikrobeja siellä on. Haluamme
+myös tietää, mitkä mikrobien geenit ovat
+aktiivisia eri olosuhteissa, jotta ymmärtäisimme, miten mikrobeja voidaan laajemmin
+hyödyntää.”
+
+Kasvien mikrobikumppanit
+huonosti tunnettuja
+Lehosmaa on käyttänyt tutkimuksessa Suomen ELIXIR-keskuksen CSC:n laskentaresursseja ja Chipster-ohjelmistoa mikrobiomi-aineistojen analysoinnissa.
+”Sammalen mikrobiomi on aika tuntematon. Kasvien mikrobikumppanit ovat yleisesti
+
+ottaen melko huonosti tunnettuja. Olemme
+alustavasti amplikonisekvensoinnilla tunnistaneet niitä.”
+Amplikonisekvensointi kohdentaa analyysin tietyille geenialueille, tässä tapauksessa 16S- ja ITS-ribosomaalisen RNA:n (rRNA)
+geenialueelle. 16S- ja ITS-rRNA-geenialueet
+ovat säilyneet evoluutiossa muuttumatto-
+
+mana miljoonia vuosia bakteereilla ja sienillä, minkä vuoksi näiden geenialueiden
+perusteella voidaan tunnistaa eri lajeja.
+16S- ja ITS-rRNA geenialueet sekvensoidaan ja tunnistetaan julkisten tietokantojen kautta.
+”Seuraava askel mikrobien tunnistamisen
+jälkeen on selvittää mitä ne tekevät. Meillä
+on jo alustavaa näyttöä siitä, että sammalen
+solukossa tapahtuu mielenkiintoisia prosesseja.”
+
+Lehosmaan mukaan on tärkeää tietää,
+mitä sammalen sisällä tapahtuu ja miten sammalen mikrobit pystyvät käsittelemään metalleja.
+”Happamassa vedessä on yleensä metalleja liukoisessa muodossa. Mikrobien avulla
+ei voida välttämättä poistaa metalleja vedestä, koska ne ovat epäorgaanisia yhdisteitä.
+Voimme kuitenkin mikrobien avulla muuttaa metallien liukoisuutta. Usein biopuhdistuksessa käytetäänkin eläviä mikrobeja
+
+saostamaan metalleja partikkelimuotoon,
+jolloin ne ovat helpommin hallittavissa ja
+poistettavissa.”
+Olennaista on, että löydettyjä mikrobeja
+pystyy kasvattamaan myös laboratoriossa.
+”Mehän emme voi hyödyntää potentiaalisia mikrobeja, jos emme voi kasvattaa
+ja täten jatkojalostaa ja lisätä niitä saman tai
+eri kasvilajin edustajiin,” sanoo Lehosmaa ja
+tarkoittaa tällä, että potentiaalisilla mikrobikumppaneilla voi tehostaa biopuhdistusta.
+Mikrobikumppanit auttavat kasveja selviytymään haastavissa biologisissa olosuhteissa.
+Sammalen lisäksi eräs tehokas biopuhdistukseen käytetty kasvi on järviruoko. Sammalen tavoin se sitoo tehokkaasti itseensä haitta-aineita. Järviruoko tuottaa paljon
+biomassaa ja lähtee helposti kasvamaan.
+Juurakossa elävät levät sitovat maaperän
+rakenteita ja estävät sinileväkukintoja. Järviruokoa hyödynnetäänkin metallien talteenotossa (phytomining). Yhdessä Lehosmaan
+tutkimuksessa kartoitettiin Pyhäsalmen kaivoksen kupari- ja sinkkipäästöjen kertymistä
+järviruokoon.
+Seuraavaksi tavoitteena on tutkia ja optimoida pohjoisiin olosuhteisiin sopeutuneiden muiden luonnonkasvien, sienten ja
+bakteerien kykyä pidättää vedestä typpeä
+ja raskasmetalleja.
+”Koska löydettyjä mikrobeja voidaan kasvattaa ja lisätä, niin nyt tarkoitus on laajentaa
+muihin sammaliin. On hyvä selvittää pystyvätkö mikrobit toimimaan yhtä hyvin muissa
+kasveissa kuin nevasirppisammalessa.”
+31.10.2023 | Ari Turunen
+
+LISÄTIETOJA:
+Oulun yliopisto
+www.oulu.fi
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

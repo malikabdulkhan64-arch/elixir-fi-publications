@@ -1,0 +1,368 @@
+Imaging helps to highlight significance of data
+
+@ Mayank Modi,Turku Centre for Biotechnology, Eriksson Laboratory
+
+Bioinformatics has been used to crack the human genome. New imaging techniques will now provide
+us with a direct view of how genes interact with each other and their environment.
+
+Super-resolution is about the use of fluo rescent proteins, or fluorophores. Cancer cells
+viewed through a stimulated emission depletion (STED)
+microscope, visualising two different types of cell structure.
+This picture show two different intra-cell structures using fluorescent markers: the strand-like structures are vimentin (a cytoskeletal component) and the structures at the end of the cells are
+focal adhesions (structures with which the cell adheres to the substratum).
+
+Modern imaging methods can be used to obtain accurate structural images of the body.
+They can be used to diagnose diseases, and
+plan treatments and monitor their effects.
+Imaging has taken huge leaps ahead. Nowadays, we can examine and analyse even living
+cells to the accuracy of individual molecules.
+Turku BioImaging (TBI), provided jointly
+by the University of Turku and Åbo Akademi
+University, offers top-quality imaging tech-
+
+nology to researchers. TBI also trains researchers in the use of modern biomedical
+imaging techniques and develops international infrastructures in the field. Computer modelling and software development is
+needed for the processing and analysis of
+image data.
+“Some of the methods were already invented in the 1950s, but technology enabling
+their use by researchers took a long time to
+
+arrive. Now, the situation is different. Use
+of these methods has simply snowballed.
+This has been made possible by better lasers and computers, and the discovery of
+certain self-illuminating molecules and super-resolution techniques. Thanks to these
+advanced methods and techniques, we can
+see things that used to be in the realm of
+science fiction,” says TBI’s Administrative
+Director Pasi Kankaanpää.
+
+Kuva: Ari Turunen
+
+TBI is building a pan-European imaging infrastructure (Euro-BioImaging) and its global extension (Global BioImaging).
+
+Various techniques are used in imaging.
+Turku offers at least the following imaging
+services: light microscopy, electron microscopy, atomic force microscopy, positron emission tomography (PET) and magnetic resonance imaging (MRI). Turku also offers facilities for analysing thousands of cells and their
+properties on the basis of flow cytometry.
+Plenty of open-source software is available
+for analysing any data obtained.
+“Imaging is important for research. You
+can comfortably say that it is now one of the
+most important areas in biological and medical research of all kinds,” says Kankaanpää.
+He refers to surveys carried out in Finland to determine key biomedical research
+methods and their use. Although bioinformatics has helped to determine many aspects
+of the human genome and other species, and
+biomedical research has made huge progress,
+Kankaanpää says that this is not enough.
+Research also requires imaging.
+“Now we need to find out what genes do
+and how they interact with other genes and
+their environment. What would be a better
+way to do this than simply seeing what is
+going on.”
+According to Kankaanpää, image material
+in itself is not enough to guarantee results. In
+recent years, a new field of science, known as
+bioimage informatics, has emerged. It means
+methods that are used to manage images and
+specifically analyse them quantitatively. The
+
+size of a single three-dimensional model can
+run up to several gigabytes. A huge amount
+of image data is processed to extract genuine information and to understand what
+is going on in the images. Analysis can also
+be automated through machine learning,
+for instance.
+
+“Bioimage informatics has
+been forecast to have the same
+kind of revolutionary potential
+as gene technology had a
+few decades ago.”
+“Bioimage informatics has been forecast to have the same kind of revolutionary potential as gene technology had a few
+decades ago. Now we can use imaging to
+analyse the birth of illnesses and the operation of cells.”
+TBI offers, for example, cell imaging services that utilise the best light microscopy
+available. Such equipment can be used to
+take images of individual molecules or small
+living creatures in their entirety.
+
+Breakthrough of modern light
+microscopy in Turku
+Microscopy is based on the wave movement
+of light or electrons. As the name implies,
+the light source of electron microscopes
+is a ray of electron particles with which
+
+the sample is bombarded. An electron microscope has a much better resolution than
+a light microscope. The resolution is up to
+thousands of times better, capable of an
+accuracy of 0.2 nanometres. Although on
+electron microscope enables us to obtain
+images of structures and cell organelles, it
+cannot be used on living cells, because the
+sample preparation will destroy the sample
+in practice.
+The Turku unit has hosted some major
+achievements in terms of microscopy. Stefan Hell, who used to work at the Biophysics Laboratory of the University of Turku,
+received the Nobel prize in chemistry in
+2014 together with Eric Betzig and William
+Moerner for the development of extremely
+accurate light microscopy. He conducted the
+crucial experiments in Turku in 1993–1996.
+Light waves cannot directly create as
+high a resolution as an electron microscope
+can, but you can get around this with clever use of lasers and fluorescent molecules.
+These methods make use of fluorescence,
+that is, a molecule’s ability to absorb light at
+certain wavelengths and to send back light
+at a higher wavelength.
+The fluorescent protein, or fluorophore,
+is attached to the molecule being studied
+within the cell for instance by means of genetic engineering or antibodies. In a manner
+of speaking, the fluorophore is used to “dye”
+the object being studied.
+
+@ Mayank Modi,Turku Centre for Biotechnology, Eriksson Laboratory
+
+By using fluorescent markers by, so to
+speak, switching the light “on” or “off” in
+various ways, the latest light microscopes
+can see structures that were once only visible
+to electron microscopes. One such method
+is stimulated emission depletion (STED) mi-
+
+croscopy. This can reach an accuracy of just
+of few nanometres, that is, millionths of a
+millimetre. The wavelengths of visible light
+are several hundred nanometres.
+STED microscopes can show the cell organelle structures and even individual mole-
+
+cules and their functions in tissue. STED microscopes can also create three-dimensional
+image data and can be used for living samples.
+“We have used advanced light microscopes to examine flu viruses to see how they
+invade a cell. The analysis software we have
+developed has enabled us to calculate the
+percentage of the viruses that has entered
+the host cell and how many have remained
+outside. We can also follow where the viruses go within a cell, how fast they move and
+when they break down.”
+Imaging has been used as a model to develop nanoparticles that can deliver drugs
+with precision inside a cell, by imitating the
+operating mechanism of the viruses. In cancer treatment, for example, small particles
+have been inserted into a metastasis with
+a catheter to target radiation treatment at
+a tumour.
+“We can now obtain 3D image data of
+living cancer cells and see how the particles
+move. In the same way as with flu viruses, we
+imaged how particles enter a cell and how
+they break down.”
+The objective is to obtain a silver bullet
+that does not affect healthy cells.
+“Our goal is to target the drug directly
+at the cancer we want to kill and no other
+cells. This would reduce the side effects of
+cancer drugs. Imaging enables this type of
+development work. It is extremely difficult
+to imagine how this type of work could be
+done without modern imaging,” says Pasi
+Kankaanpää.
+Ari Turunen
+
+MORE INFORMATION:
+Turku BioImaging (TBI)
+http://www.bioimaging.fi
+Euro BioImaging
+https://www.eurobioimaging-interim.eu
+
+ELIXIR
+CSC – IT Center for Science
+is a non-profit, state-owned company adminis- builds infrastructure in support of the biological
+tered by the Ministry of Education and Culture. sector. It brings together the leading organisaCSC maintains and develops the state-owned, tions of 21 European countries and the EMBL
+European Molecular Biology Laboratory to form
+centralised IT infrastructure.
+a common infrastructure for biological informahttp://www.csc.fi
+tion. CSC – IT Center for Science is the Finnish
+https://research.csc.fi/cloud-computing
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Kuvantaminen auttaa havainnoimaan
+datan merkitystä
+@ Mayank Modi,Turku Centre for Biotechnology, Eriksson Laboratory
+
+Bioinformatiikan avulla on selvitetty ihmisen perimä. Nyt uusien kuvantamistekniikoiden avulla päästään katsomaan suoraan, miten geenit vuorovaikuttavat toistensa ja ympäristön kanssa.
+
+Superresoluutiossa on kyse siitä, miten fluoresoivia proteiinia eli fluoroforeja käytetään.
+Kuvassa superresoluutiomikroskoopilla (STED) kuvattuja syöpäsoluja, joissa on visualisoitu kahta eri tyyppistä solun rakennetta. Kuvassa on värjätty kaksi eri solunsisäistä
+rakennetta fluoresoivilla merkkiaineilla: säikeiset rakenteet ovat
+vimentiiniä (kuuluu solunsisäiseen tukirankaan) ja solujen kärjissä olevat rakenteet fokaaliadheesioita (rakenteita, joilla solu tarttuu alustaansa).
+
+Nykyaikaisilla kuvantamismenetelmillä saadaan tarkkoja rakennekuvia elimistöstä. Niiden perusteella voidaan diagnosoida sairauksia, suunnitella hoitoa ja seurata hoidon
+tehokkuutta. Kuvantaminen on kehittynyt
+huimasti. Nykyisin voidaan tutkia ja analysoida myös eläviä soluja jopa yksittäisen
+molekyylien tarkkuudella.
+Turun yliopiston ja Åbo Akademin yhteinen Turku BioImaging (TBI) tarjoaa huippu-
+
+luokan kuvantamisteknologiaa tutkijoiden
+käyttöön. TBI myös kouluttaa tutkijoita moderneihin biolääketieteen kuvantamistekniikoihin sekä kehittää alan kansainvälisiä
+infrastruktuureja. Tietokonemallinnusta ja
+ohjelmistokehitystä tarvitaan kuvallisen datan käsittelemiseksi ja sen analysoimiseksi.
+”Osa menetelmistä keksittiin jo 1950-luvulla, mutta tekninen valmius ei vielä pitkään
+riittänyt siihen, että tutkijat olisivat voineet
+
+niitä käyttää. Nyt tilanne on toinen. Menetelmien käyttö on ollut räjähdysmäisessä kasvussa. Tämän on mahdollistanut lasereiden
+ja tietokoneiden kehittyminen ja tiettyjen
+itsevalaisevien molekyylien löytyminen sekä superresoluutiotekniikat. Näiden kehittyneiden menetelmien ja tekniikoiden ansiosta voimme nähdä sellaisia asioita, jotka
+aiemmin olivat lähinnä tieteiskirjallisuutta”,
+sanoo TBI:n hallintojohtaja Pasi Kankaanpää.
+
+Kuva: Ari Turunen
+
+TBI rakentaa yleiseurooppalaista kuvantamisinfrastruktuuria (Euro-BioImaging) ja sen maailmanlaajuista laajennusta (Global BioImaging).
+
+Kuvantamisessa hyödynnetään eri tekniikoita. Turussa tarjotaan kuvantamispalveluja
+mm. valomikroskopiasta, elektromikroskopiasta ja atomivoimamikroskopiasta positroniemissiotomografiaan (PET) ja magneettiresonanssikuvantamiseen (MRI). Turussa
+voidaan analysoida myös tuhansia soluja ja
+niiden ominaisuuksia virtaussytometrialla.
+Kerätyn datan analysointiin on tarjolla useita
+vapaan lähdekoodin ohjelmistoja.
+”Kuvantamisen merkitys on tutkimukselle suuri. Liioittelematta voi sanoa, että
+se on nykyään yksi tärkeimpiä osa-alueita
+kaikessa biologisessa ja lääketieteellisessä
+tutkimuksessa,” sanoo Kankaanpää.
+Kankaanpää viittaa mm. Suomessa tehtyihin kyselyihin, jossa on selvitetty tärkeimpiä biolääketieteen tutkimusmenetelmiä ja
+niiden käyttöä. Vaikka bioinformatiikan ansiosta ihmisen ja monien muiden lajien geeniperimä on selvitetty ja biolääketieteellinen
+tutkimus on edistynyt huomattavasti, se ei
+vielä Kankaanpään mukaan riitä. Tutkimus
+edellyttää myös kuvantamista.
+”Nyt täytyy saada tietää, mitä geenit tekevät ja miten ne vuorovaikuttavat kaikkien
+muiden geenien ja ympäristön kanssa. Ja mikä olisikaan parempi keino tähän kuin yksinkertaisesti katsoa, mitä tapahtuu.”
+Kuvamateriaali ei Kankaanpään mukaan
+itsessään kuitenkaan vielä riitä tulosten saamiseksi. Viime vuosina on kehittynyt uusi
+tieteenala, jota kutsutaan biokuvien informatiikaksi (bioimage informatics). Se tar-
+
+koittaa menetelmiä, joilla kuvia hallitaan ja
+ennen kaikkea analysoidaan kvantitatiivisesti. Pelkästään yhden kolmiulotteisen solun
+mallin koko voi olla useita gigatavuja. Valtavaa määrää kuvadataa käsitellään siten, että
+siitä saadaan irti todellista informaatiota ja
+ymmärretään, mitä kuvissa tapahtuu. Analysointia voidaan myös automatisoida mm.
+koneoppimisen avulla.
+
+“Biokuvainformatiikalle on
+ennustettu vastaavaa
+mullistavaa potentiaalia kuin
+mitä geenitekniikalla oli muutamia vuosikymmeniä sitten.”
+”Biokuvainformatiikalle on ennustettu
+vastaavaa mullistavaa potentiaalia kuin mitä
+geenitekniikalla oli muutamia vuosikymmeniä sitten. Nyt voidaan myös kuvantamisen
+perusteella analysoida sairauksien syntyä ja
+solujen toimintaa.”
+TBI tarjoaa esimerkiksi solukuvantamispalveluja, joissa hyödynnetään huippuluokan
+valomikroskopiaa. Laitteilla voidaan kuvantaa yksittäisiä molekyylejä tai vaikka kokonaisia pieniä, eläviä eliöitä.
+
+Nykyaikaisen valomikroskopian
+läpimurto Turussa
+Mikroskopia perustuu valon tai elektronien aaltoliikkeeseen. Nimensä mukaisesti
+elektronimikroskooppien valonlähteenä on
+
+elektronipartikkeleista koostuva säde, jolla
+näytettä pommitetaan. Elektronimikroskoopissa on valomikroskooppia huomattavasti
+parempi erotuskyky. Jopa tuhansia kertoja
+parempi erotuskyky yltää 0.2 nanometriin.
+Vaikka elektronimikroskoopin ansiosta saadaan kuvannettua solun sisäisiä rakenteita ja soluelimiä, sitä ei voi käyttää eläviin
+soluihin, sillä näytevalmistus käytännössä
+tuhoaa näytteen.
+Turun yksiköllä on ansiokas historia mikroskopiassa. Turun biofysiikan laboratoriossa työskennellyt tukija Stefan Hell sai
+kemian Nobelin vuonna 2014 yhdessä Eric
+Betzigin ja William Moernerin kanssa erittäin tarkan valomikroskopian kehittämisessä.
+Hell teki Turussa ratkaisevat kokeet vuosina
+1993–1996.
+Valoaaltojen avulla ei saada niin tarkkaa
+resoluutiota kuin elektronimikroskoopilla,
+mutta lasereiden ja fluoresoivien molekyylien nerokkaalla käytöllä tämä rajoitus voidaan kiertää. Menetelmissä hyödynnetään
+fluoresenssia eli molekyylin kykyä imeä valoa tietyllä aallonpituudella ja lähettää valoa takaisin korkeammalla aallonpituudella.
+Fluoresoiva proteiini eli fluorofori kiinnitetään tutkittavaan molekyyliin solussa esimerkiksi geenitekniikan tai vasta-aineiden
+avulla. Fluoroforilla tavallaan ”värjätään”
+tutkittava kohde.
+Käyttämällä fluoresoivia merkkiaineita
+niin, että niiden valoa esimerkiksi ”sytytetään” ja ”sammutetaan” eri tavoilla, voi-
+
+@ Mayank Modi,Turku Centre for Biotechnology, Eriksson Laboratory
+
+daan uusilla valomikroskoopeilla päästä
+näkemään rakenteita, jotka olivat ennen
+nähtävissä vain elektronimikroskoopilla. Yksi tällainen menetelmä on Turussa
+kehitetty STED-mikroskopia (stimulated
+emission depletion). Sen avulla päästään
+jopa muutaman nanometrin, eli millimetrin miljoonasosan tarkkuuteen. Näkyvän
+
+valon aallonpituudet ovat useita satoja
+nanometrejä.
+STED-mikroskoopilla voidaan nähdä soluelinten rakenteet ja jopa yksittäisiä molekyylejä ja niiden toimintoja kudoksessa. STED-mikroskoopilla saadaan myös kolmiulotteista kuvadataa ja sitä voidaan käyttää elävillä näytteillä.
+
+”Olemme kuvanneet kehittyneillä valomikroskoopeilla esimerkiksi flunssaa aiheuttavia viruksia ja sitä, miten ne tunkeutuvat
+soluun. Kehittämillämme analyysiohjelmistoilla olemme voineet laskea, kuinka monta
+prosenttia viruksista on mennyt isäntäsolun sisälle ja kuin monta jäänyt ulkopuolelle.
+Voimme myös seurata, mihin virukset solussa
+menevät, miten nopeasti ne liikkuvat ja milloin ne hajoavat.”
+Kuvantamista on käytetty mallina kehittämään nanopartikkeleita, jotka voivat
+kuljettaa lääkeaineita täsmäohjatusti solun
+sisään matkimalla näiden virusten toimintamekanismia. Esimerkiksi syövän hoitamisessa on voitu etäpesäkkeeseen laittaa katetrilla
+pieniä partikkeleita, joiden avulla sädehoito
+on kohdistettu täsmällisesti kasvaimeen.
+”Nyt saadaan kolmiulotteista kuvadataa elävästä syöpäsolusta ja nähdään, miten partikkelit liikkuvat. Samalla tavoin kuin
+flunssaviruksia, olemme kuvanneet, kuinka
+partikkelit pääsevät soluun sisälle ja miten
+ne hajoavat. ”
+Tavoitteena on kohdistaa lääkkeen vaikutus siten, että se ei vaikuta terveisiin soluihin.
+”Päämääränä on ohjata lääkeainetta suoraan syöpäsoluun, joka halutaan tappaa, eikä
+muihin soluihin. Näin syöpälääkkeen haittavaikutukset radikaalisti vähentyisivät. Kuvantaminen mahdollistaa tällaisen kehitystyön. Olisi hyvin vaikea kuvitella, miten tällaista työtä voitaisiin tehdä ilman modernia
+kuvantamista,” sanoo Pasi Kankaanpää.
+Ari Turunen
+
+LISÄTIETOJA:
+Turku BioImaging (TBI)
+http://www.bioimaging.fi
+Euro BioImaging
+https://www.eurobioimaging-interim.eu
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää
+valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus
+on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

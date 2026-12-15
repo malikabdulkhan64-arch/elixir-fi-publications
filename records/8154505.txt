@@ -1,0 +1,421 @@
+Combining biobank data with data from health registers
+enables research towards personalised treatment
+THL Biobank contains a large amount of data on the health and lifestyles of the Finnish population, the
+collection of which began already in the 1960s. When this is combined with genetic data stored in the
+biobank and with national health registers, illness risk factors can be effectively identified and predicted.
+
+“Data in the biobank can be used for practically any health research,” says research
+manager Kaisa Silander, who has contributed to the descriptions and classification
+of THL Biobank’s population cohorts.
+“We have plenty of data from various
+population research studies and when these
+are put together, researchers have an impressively large material at their disposal.”
+Silander considers the material to be
+significant also by international standards.
+“I think it is as valuable as UK Biobank
+or Estonia Biobank. When biobank data is
+combined with health registers, we have
+
+health information about certain people
+over a period of 40 years. We know exactly, for example, which diseases a certain
+person has had.”
+Silander has been working with cohort
+data for a long time. Projects funded by e.g.
+EU Health programmes built the infrastructure. After that she helped combine the
+metadata for research cohorts managed by
+the Finnish Institute for Health and Welfare
+(THL) into a searchable database.
+“We built a common infrastructure for
+data storage, because all these cohorts contain similar data. First we created a cat-
+
+alogue in which these cohorts were described in a uniform manner. We saved the
+variable metadata into the same database,
+in order to make them easy to search and
+to find. The description of the variables
+was done in Finnish and English. The same
+protocol will also be used for future cohort
+description,” says Silander.
+THL Biobank was established in 2014.
+The population cohorts collected by THL
+had two traditional lines of research. Between 1965 and 1980 population health
+examination surveys were carried out
+by driving around the country on buses
+
+modified into mobile clinics. The mobile
+clinic examined more than 50,000 Finns
+around the country. THL’s population cohorts are composed of information provided
+by the participants of the health surveys,
+of a baseline clinical examination, and of a
+sample bank. Most of the samples have been
+turned into data. For some participants up
+to 40 years or more of health register follow-up can be obtained. The mobile clinic
+was followed up in 2000–2001 by the nationwide Health 2000 study and a further
+follow-up of the latter in 2011–2012. The
+mobile clinic research included pulmonary
+diseases, heart conditions, anaemia and iron
+deficiency, diabetes, kidney and urinary
+tract conditions, thyroid conditions, calcium
+metabolism diseases and coronary artery
+disease. Later the range of diseases has
+been extended, and today biobank studies
+can be conducted on any disease.
+The FINRISK study has collected information mainly about risk factors for cardiovascular diseases and diabetes, originally
+in eastern and central Finland. Later the
+study was expanded to cover several other
+areas in Finland, and the range of diseases
+studied was also increased. In 2017, these
+two lines of research were combined in the
+FinHealth study.
+“The cohorts contain plenty of lifestyle
+data obtained with survey questionnaires,”
+says Silander.
+The questionnaires include questions
+about smoking, alcohol use and diet, sleeping and exercise habits. The health checks
+have included height, weight, blood pressure and other measurable matters. Blood,
+stool and urine samples have also been
+taken.
+“The samples are used to determine
+biomarker levels, such aslipids and inflammation (C-reactive protein, CRP). CRP is a
+protein produced by the liver, and its concentration in the body increases rapidly
+during inflammation.”
+Kaisa Silander hopes that in the future
+we would be able to obtain much more biomarker data describing changes in a person’s body that may give an indication of
+an illness.
+“There are good methods for high
+throughput biomarker analysis. Currently
+
+we have at the biobank information about
+more than two hundred biomarkers, which
+were analyzed by NMR spectroscopy. However, there are laboratories that can produce thousands of biomarkers from a single
+serum sample. This type of information,
+combined with the FINRISK material, for
+example, would be valuable. There are still
+suitable serum samples for many of the
+FINRISK participants.”
+
+Genomic data of cohorts
+Thanks to the FinnGen research project, THL
+Biobank may offer genetic data for other
+biobank studies.
+The goal of the FinnGen project, started in autumn 2017, is to collect the genome
+data of half a million Finns. The project
+utilises samples collected by all Finnish
+biobanks. Genome data is combined with
+data available in national healthcare registers. This gives a better understanding
+on how diseases develop, and identify new
+treatments. Phenotypes used in FinnGen
+are age, gender, height, weight and smoking. Genome data created in the FinnGen
+project is returned twice a year to the biobanks.
+“If you can combine health register,
+questionnaire and genome data, it certainly enables extensive research areas,” says
+postdoctoral researcher Heidi Marjonen.
+She works as a genome expert at THL Biobank, processing genomic data of all THL
+Biobank cohorts.
+
+THL Biobank’s sample collections contain genotype data of densely mapped single variants of DNA, and also data of whole
+genome sequence, and exome sequence
+data of the protein coding regions of DNA.
+All exome and whole genome sequence
+data related to the FINRISK and Health
+2000 were produced at Washington University and the Broad Institute / Massachusetts Institute of Technology, which are
+
+among the leading laboratories for genomic
+studies. The FINRISK cohort includes data
+of 10,000 exome sequences and 4000 whole
+genome sequences.
+“Now it will be possible to create personalized treatment methods. When lifestyle data is combined with genetic data,
+better drug treatments can be developed,”
+says Marjonen.
+According to Marjonen, DNA samples
+can also be used to produce epigenetic data.
+Epigenetic inheritance means the transfer of hereditary data to an offspring of a
+cell or organism without the data being coded into the DNA or RNA sequence. Epigenetic factors are affected by many external
+factors, such as dietary habits.
+Another interesting dataset is the microbiome, which is data about the microbes
+in the human intestine. Stool samples from
+the 2002 FINRISK cohort have been studied to determine the sequence data of all
+microbes. This data can be utilised to see
+how the microbiome affects human health.
+
+53391 sample donors
+1965–1977
+
+7217 sample donors
+1978–2011
+
+8680 sample donors
+2000 and 2011
+
+34739 sample donors
+1992–2012
+
+FINRISK
+
+1992
+
+2012
+
+34739FINMONICA
+sample 1982
+donors 1992
+1992–2012
+1972
+1997
+
+Nort Carelia Project
+
+Researchers can buy a service from THL Biobank in which a personal polygenic risk score for a specific disease for a person in cohort under study
+is calculated. This means that the researcher does not have to request the ‘raw’ genetic data and learn to do the necessary calculations.
+
+Personal polygenic risk score
+Heidi Marjonen took part in a study in
+which more than 3,000 persons were given information of their 10-year disease risk
+for the most common diseases in Finland.
+When genetic data is combined with clinical data, one can predict individual´s disease susceptibility. The overall 10-year risk
+evaluation was based on the genetic data
+and other traditional risk factors, such as
+
+gender, age, body mass index, blood pressure and cholesterol levels. The genetic
+risk was calculated as a personal polygenic risk score, taking into account millions
+genetic variations.
+This data was stored on the ePouta
+platform for sensitive data in Finland’s
+ELIXIR node CSC, which enables a secure
+transfer between the portal’s user interface
+and the database.
+
+The polygenic risk score, says Heidi
+Marjonen, is a major research trend. The
+risk score is a single value that reveals the
+genetic burden of a disease.
+“Researchers receive information about
+the genome in a convenient way, which allows tostudy the effect of genome on a disease or other traits in an individual.”
+Ari Turunen
+
+MORE INFORMATION:
+THL Biobank
+https://thl.fi/web/thl-biobank
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Biopankkien ja terveysrekisterien tiedon yhdistäminen
+mahdollistaa personoidun hoidon kehittämisen
+THL Biopankki sisältää valtavasti suomalaisen väestön elintapoihin liittyviä aineistoja, joiden kerääminen aloitettiin jo 1960-luvulla. Kun tähän lisätään pankkiin tallennettu geenitieto, voidaan tehokkaasti
+tunnistaa ja ennustaa sairauksien riskitekijöitä.
+
+”Biopankissa olevaa tietoa voi käyttää lähes
+mihin tahansa terveystutkimukseen”, sanoo
+tutkimuspäällikkö Kaisa Silander, joka on ollut mukana kuvailemassa ja luokittelemassa
+THL Biopankin väestöaineistoja.
+”Meillä on paljon dataa erilaisista väestötutkimuksista ja kun nämä tiedot yhdistetään, niin tutkijoilla on käytössä todella
+iso aineisto.”
+Silander pitää aineistoa merkittävänä
+myös kansainvälisesti.
+”Ainestokokonaisuus on mielestäni yhtä
+arvokas kuin UK Biobank tai Estonia Biobank. Joistakin henkilöistä on terveystie-
+
+toa 40 vuoden ajalta kun tiedot yhdistää
+terveysrekistereihin. Voimme tietää esimerkiksi tarkasti mihin tauteihin kyseinen
+henkilö on sairastunut.”
+Silander on tehnyt kohorttiaineistojen
+kanssa pitkään töitä. EU:n Health-ohjelmien rahoitetuissa projekteissa rakennettiin
+infrastruktuuria. Sen jälkeen hän oli yhdistämässä THL:n tutkimusryhmien hallinnoimat kohortit yhdeksi metatietokannaksi.
+”Rakensimme datan tallentamiselle yhteisen infrastruktuurin, sillä kaikista näistä
+kohorteista löytyy samanlaista tietoa. Laadimme ensin katalogin, jossa näitä aineisto-
+
+ja kuvattiin samalla tavalla. Sitten aloimme
+tallentaa muuttujia samaan tietokantaan,
+jotta ne olisivat haettavissa ja helposti löydettävissä. Muuttujien metadataluokittelu
+tehtiin suomeksi ja englanniksi. Samaa luokittelua käytetään myös tuleviin kohorttiaineistoihin”, Silander sanoo.
+Vuonna 2014 THL:n biopankki aloitti
+toimintansa. THL:n kerätyissä väestöaineistoissa oli kaksi perinteistä tutkimuslinjaa. Vuosina 1965–1980 väestöstä tehtiin terveystarkastuksia ja kerättiin tietoja
+ajamalla laboratoriolla varustettuja busseja paikan päälle. Autoklinikka tutki yli
+
+50 000 suomalaista ympäri Suomea. Väestöaineistot muodostuvat tutkittavien terveystarkastuksessa antamista tiedoista,
+näytepankista ja jopa yli 40 vuoden ajalta
+terveyttä koskevista rekisteriseurantatiedoista. Autoklinikan jatkona toteutettiin
+vuosina 2000−2001 kansallinen Terveys
+2000 -tutkimus ja vuosina 2011−2012 sen
+seurantavaihe. Tutkimuskohteita ovat olleet
+mm. keuhkosairaudet, sydänviat, anemia ja
+raudanpuute, diabetes, munuaisten ja virtsateiden taudit, kilpirauhasen sairaudet,
+kalkkiaineenvaihdunnan sairaudet ja sepelvaltimotauti. Myöhemmin tutkittavien
+sairauksien valikoima on monipuolistunut
+ja nykyään biopankissa tutkimuksen kohteena voi olla mikä tahansa sairaus.
+FINRISKI-linjassa on kerätty tietoa sydän- ja verisuonitaudeista ja diabeteksesta
+alun perin lähinnä Itä- ja Keski-Suomesta.
+Myöhempinä vuosina tutkimus laajeni kattamaan useita alueita Suomessa ja lisää sairauksia. Vuonna 2017 nämä kaksi tutkimuslinjaa yhdistyivät FinTerveys-tutkimuksessa.
+”Aineistossa on paljon elämäntapatietoa, jota on saatu kyselylomakkeilla”, sanoo Silander.
+Lomakkeissa on kysytty tupakointitottumuksista, alkoholinkäytöstä ja miten syödään,
+nukutaan ja liikutaan. Terveystarkastuksissa
+on mitattu pituus, paino, verenpaine ja muita
+mitattavia asioita. Lisäksi on otettu verinäytteitä, ulostenäytteitä ja virstanäytteitä.
+”Otetuista näytteistä määritellään hyvin
+paljon erilaisia biomarkkereita, esimerkiksi
+lipidejä eli veren rasva-arvoja sekä tulehdusarvoja (CRP). CRP on maksan tuottama
+valkuaisaine, jonka määrä elimistössä kohoaa nopeasti erilaisissa tulehdustiloissa.”
+Kaisa Silander toivoo, että tulevaisuudessa saataisiin enemmän hyvää biomarkkeridataa, joka kuvaa henkilön elimistössä tapahtuvia muutoksia, jotka voivat viitata sairauteen.
+”Nyt on olemassa biomarkkereiden tuottamiseen ja analysoimiseen hyviä työkaluja. Tällä hetkellä meillä on NMR-spektroskopiasta saatua tietoa kahdesta sadasta
+biomarkkerista. On kuitenkin firmoja, jotka voivat tuottaa tuhansia biomarkkereita
+yhdestä seeruminäytteestä. Tällainen tieto
+olisi esimerkiksi FINRISKI-aineistoon yhdistettynä arvokasta. Aineistosta löytyy
+edelleen sopivia seeruminäytteitä.”
+
+Kohorttien genomidata
+FinnGen-tutkimusprojektin ansiosta THL
+biopankin aineistoihin kertyy myös geneettistä materiaalia.
+Joulukuussa 2017 käynnistyneen Helsingin yliopiston vetämän FinnGen-projektin tavoitteena on taltioida puolen miljoonan suomalaisen genomit. Hankkeessa
+hyödynnetään kaikkien suomalaisten biopankkien keräämiä näytteitä. Perimästä saatava tieto yhdistetään kansallisissa tervey-
+
+FINRISKI ja Terveys 2000 -tutkimusten
+koko genomin ja eksomin -sekvenssidata, eli perimän emäsjärjestys, on tuotettu
+Washingtonin yliopistossa ja Broad/MIT
+(Massachusettsin teknillisen korkeakoulun)
+-instituuteissa Yhdysvalloissa. FINRISKI
+kohorttiaineistossa on 10 000 eksomisekvenssiä ja 4000 koko genomin sekvenssiä.
+Nämä tiedot yhdistetään suomalaisiin terveystietoihin, mikä mahdollistaa tautien
+paremman tutkimisen.
+
+denhuollon rekistereissä olevaan tietoon.
+Näin pystytään ymmärtämään sairauksien
+syntymekanismeja paremmin ja laatimaan
+uusia hoitokeinoja. Toistaiseksi FinnGenin
+fenotyyppitiedot ovat ikä, sukupuoli, pituus,
+paino ja tupakointi. FinnGen-projektissa
+tuotettu genomidata palautuu vuoden välein biopankeille.
+”Jos pystyy yhdistämään rekisteridataa, kyselylomakkeiden datat ja geenidatan
+niin kyllähän se mahdollistaa tosi laajan
+tutkimuksen eri aihealueista”, sanoo erikoistutkija Heidi Marjonen. Marjonen on
+genomiasiantuntijana THL Biopankissa. Hän
+käsittelee kaikkien THL Biopankin kohorttien genomidataa.
+THL biopankin kohorttiaineistoissa on
+geneettistä sirudataa, jossa on määritetty
+tiheä kartta yksittäisiä variantteja DNA:sta
+sekä sekvenssidataa koko genomin laajuisesti ja proteiinien rakennusohjeita sisältävää eksomisekvenssidataa.
+
+”Yksilöllisten hoitomenetelmien laatiminen on nyt mahdollista. Kun yhdistetään elintapatieto geenitietoon, voidaan
+kehittää parempia lääkehoitoja”, Marjonen sanoo.
+DNA-näytteistä voidaan Marjosen mukaan tuottaa myös epigeneettistä dataa.
+Epigeneettinen periytyminen tarkoittaa perinnöllisen tiedon siirtoa solun tai
+eliön jälkeläiselle ilman, että perinnöllinen tieto on koodattuna DNA:n tai RNA:n
+sekvenssiin. Epigeneettisiin tekijöihin vaikuttavat monet ulkoiset tekijät, kuten ravintotottumukset.
+Toinen mielenkiintoinen aineisto liittyy
+mikrobiomiin eli ihmisen suolessa oleviin
+mikrobeihin. Vuonna 2002 FINRISKI kohortissa kerätyistä ulostenäytteistä on
+määritetty kaikkien näytteissä olevien mikrobien sekvenssitiedot. Nyt voidaan hyödyntää biomarkkeridataa ja tutkia miten
+mikrobiomi vaikuttaa ihmisten terveyteen.
+
+53391 näytteenantajaa
+1965–1977
+
+7217 näytteenantajaa
+1978–2011
+
+8680 näytteenantajaa
+2000 ja 2011
+
+34739 näytteenantajaa
+1992–2012
+
+FINRISK
+
+1992
+
+2012
+
+34739FINMONICA
+sample 1982
+donors 1992
+1992–2012
+1997
+Pohjois-Karjala 1972
+-projekti
+
+Tutkijat voivat ostaa THL biopankilta palvelun. jossa lasketaan PRS tutkittavalle taudille ja tutkimuksen kohteena olevan kohortin henkilöille.
+Tällöin tutkijan ei tarvitse pyytää ns. raakaa geenidataa ja opetella laskemaan erikseen lukuarvoja.
+
+Henkilökohtainen monigeeninen
+riskisumma
+Heidi Marjonen oli mukana tutkimuksessa,
+jossa yli 3000 tutkittavaa sai tietoa sairastumisriskistään kansantauteihin. Kun geenidatan yhdistää kliiniseen dataan voidaan
+ennustaa yksilöllinen sairastumisriski. Kokonaisriskin arviointi pohjautuu perimään ja
+muihin tekijöihin kuten sukupuoleen, ikään,
+painoindeksiin, verenpaineeseen ja koles-
+
+teroliin. Geneettinen riski lasketaan henkilökohtaisen monigeenisen riskisumman (engl.
+polygenic risk score, PRS) avulla, jossa on
+otettu huomioon miljoonia perimän kohtia
+eli geneettisiä variaatioita.
+Data on tallennettu Suomen ELIXIR-keskuksen CSC:n sensitiivisen datan ePouta
+-alustalle, joka mahdollistaa tietoturvallisen datan siirron portaalin käyttöliittymän
+ja tietokannan välillä.
+
+Monigeeninen riskisumma on Heidi
+Marjosen mielestä yksi merkittävä tutkimustrendi. Riskisumma lasketaan niin, että miljoonista eri geneettisistä muodoista
+perimässämme muodostetaan yksi luku.
+”Tutkija saa koko genomista infoa kätevästi yhteen lukuarvoon. Nyt voidaan tutkia
+vaikka genomin vaikutusta sairauksiin tai
+yksilön muihin ominaisuuksiin.”
+Ari Turunen
+
+LISÄTIETOJA:
+THL Biopankki
+https://thl.fi/fi/web/thl-biopankki
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

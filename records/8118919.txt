@@ -1,0 +1,328 @@
+Euro-BioImaging: kuvantamisen infrastruktuuri
+
+Mayank Modi, Turku Centre for Biotechnology, Eriksson Laboratory
+
+Eurooppaan on perustettu infrastruktuuri, jonka kautta eurooppalaiset tutkijat ja yritykset pääsevät
+hyödyntämään eri organisaatioiden tarjoamia biokuvantamiseen liittyviä teknologioita ja palveluja.
+Turussa päämajaansa pitävä Euro-BioImaging koostuu tällä hetkellä 29 palveluyksiköstä (”Node”) ja
+mukana on 12 jäsenmaata sekä Euroopan molekyylibiologian laboratorio EMBL.
+
+Rintasyöpäsoluja, jotka ilmentävät geneettisesti muunneltua vimentiini-proteiinia.
+Vimentiini on mahdollinen kohdemolekyyli
+syövän hoidossa.
+
+Tutkijoille tarjotaan mahdollisuutta hyödyntää esimerkiksi solujen ja kudosten kuvantamiseen liittyviä tekniikoita, eläinmalleja ja prekliinisen kuvantamisen palveluja.
+Euro-BioImaging-infrastruktuurin palvelut
+ovat kokoelma Euroopan huippuluokan kuvantamiskeskusten tarjonnasta. Saatavilla
+on useita kymmeniä erilaisia biologian ja
+lääketieteen kuvantamisteknologioita. Niitä
+ovat mm. positroniemissiotomografia (PET),
+magneettiresonanssikuvantaminen (MRI)
+sekä erilaiset valomikroskopian superresoluutiotekniikat. Tutkimusinstrumentteja on
+saatavilla yli 200.
+
+Infrastuktuurin päämaja on Turussa. Turku BioImaging (TBI) jakaa hallintovastuun
+yhdessä EMBL:n Heidelbergin yksikön sekä
+Torinon yliopiston kanssa. EMBL keskittyy
+biologiseen kuvantamiseen ja Torino lääketieteelliseen kuvantamiseen. TBI vastaa
+koko infrastruktuurin koordinoinnista ja sen
+web-portaalin (Euro-BioImaging Web Portal)
+kehityksestä. Portaalin kautta tutkijat pääsevät hyödyntämään infrastruktuurin teknologioita, datakokoelmia ja koulutustarjontaa.
+”Euro-BioImaging toimii toistaiseksi vapaaehtoisen väliaikaistoiminnan kautta, ja
+virallisesti infrastruktuuri perustettaneen
+
+Euroopan komission päätöksellä vuoden
+2019 aikana. Infrastruktuurin isäntämaaksi
+tulee Suomi ja sen muodoksi ERIC (European
+Research Infrastructure Consortium),” sanoo TBI:n hallintojohtaja Pasi Kankaanpää.
+
+Kuva-analyysiä kehitetään
+voimakkaasti
+Euro-BioImaging tarjoaa tutkimusinstrumenttien lisäksi kuva-analyysiin työkaluja sekä
+yleisiä kuvan tallentamiseen ja dataan liittyviä
+palveluja, kuten kuvakokoelmia. Kokoelmiin
+on tallennettu teratavujen verran kuvia, joita
+voidaan käyttää mm. referenssidatana.
+
+Guillaume Jacquemet , Turku Centre for Biotechnology, Ivaska Laboratory
+
+Rintasyöpäsolu visualisoituna. EOSC-Life (European Open Science Cloud) on ELIXIR -infrastruktuurin koordinoima projekti, joka tavoitteena tarjota kaikille eurooppalaisille tutkijoille laajan valikoiman bioalan IT-palveluja. Sen tarkoituksena on integroida erilaiset federoidut infrastruktuurit ja datapalvelut.
+
+”Tavoittena on laittaa tulevaisuudessa
+kaikki julkaistu kuvadata pilveen ja keskitettyihin palveluihin. Materiaalia on jo nyt aika
+laajasti planktonin kuvantamisesta syöpäsoluihin,” sanoo Kankaanpää.
+”Kuva-analyysin palveluja ja menetelmiä liitetään myös enenevissä määrin eri
+teknologioihin ja datakokoelmiin. Tutkijat
+voivat esimerkiksi katsoa, miten kokoelmiin
+tallennettuja kuvia on analysoitu aiemmin. ”
+Jo käytössä oleva IDR (Image Data
+Resource) kertoo myös tallennetun kuvanäytteen biologisen merkityksen. Kuvanäytteen yhteydessä voi olla saatavilla esimerkiksi tietoja, mitä näytteen geeneistä on
+tutkittu ja miten.
+
+Pasi Kankaanpään mukaan IDR:ää ja muita Euro-BioImagingin datapalveluita kehitetään aktiivisesti.
+”Tärkeää on miettiä myös palveluiden
+yhteentoimivuutta Euro-BioImagingin
+web-portaalin kanssa. Miten tutkija pääsee
+dataan käsiksi ja miten data on tallennettu
+ja linkitetty eri kuvantamisteknologioihin?
+Metadata on tässä hyvin olennaista.”
+
+Uusi autentikointipalvelu tulossa
+Tutkijoiden tarvitsemia datakokoelmia ja tutkimusinstrumentteja on saatavilla lukuisissa
+eurooppalaisissa tutkimusinfrastruktuureissa. Resursseihin pääsy edellyttää usein
+lupaprosessia. Yksinkertainen ja hallinnol-
+
+“Yhdellä salasanalla ja
+oman kotiorganisaation
+käyttäjätunnuksella tutkijat
+saavat tietoturvallisen ja
+luotettavan pääsyn
+infrastruktuurien tarjontaan.”
+lisesti ketterä ratkaisu on federoitu käyttäjäidentiteetin hallinta. Yhdellä salasanalla ja
+oman kotiorganisaation käyttäjätunnuksella
+tutkijat saavat tietoturvallisen ja luotettavan
+pääsyn infrastruktuurien tarjontaan.
+Euro-BioImaging -portaali nojaa käyttäjän tunnistamisessa ja todentamisessa
+
+Guillaume Jacquemet , Turku Centre for Biotechnology, Ivaska Laboratory
+
+ELIXIR AAI –palveluun, joka tulevaisuudessa mahdollisesti muuttuu Life Science AAI
+-palveluksi (Life Science Authentication and
+Authorisation Infrastructure). Se on ELIXIR
+-infrastruktuurissa kehitetyn autentikointipalvelun seuraava vaihe. Eri bioalojen infrastruktuurit, kuten ELIXIR ja Euro-BioImaging,
+ovat mukana EOSC Life -projektissa, jossa mm. toteutetaan tätä uutta ja laajempaa
+
+tunnistuspalvelua. TBI ja Suomen ELIXIR
+ovat mm. yhdessä tehneet Life Science AAI:n
+teknisiä vaatimusmäärittelyjä. TBI on myös
+yksi pilottitestaajista.
+”Euro-BioImagingin tämän hetkiset datapalvelut ovat täysin julkisia eikä niihin pääsy
+edellytä lupaprosessia tai kirjautumista. Eri
+asia on sitten tulevaisuudessa, jos tallennetaan keskitetysti myös muuta kuin julkista
+
+dataa ja linkitetään tällaista dataa esimerkiksi käyttäjien portaalissamme tekemiin
+instrumenttien käyttöhakemuksiin.”
+Euro-BioImaging-infrastruktuurin Suomen palvelukeskus toimii kolmella paikkakunnalla (Turku, Oulu ja Helsinki). Se on rakentanut korkeatasoiset ja kattavat näkyvän
+valon mikroskopiaan perustuvat palvelut.
+Suomen ELIXIR on pitkään kehittänyt pilvipohjaista laskentaa sekä käyttäjähallintaa.
+Pasi Kankaanpään mukaan näillä kahdella
+infrastruktuurilla on useita yhtymäkohtia erityisesti mietittäessä datanhallinnan periaatteita sekä käyttäjien autentikointiratkaisuja.
+”Yhteistyö eri infrastruktuurien kanssa
+voi olla mahdollista myös esimerkiksi opetusmateriaalien jakamisessa tai muiden online-ratkaisujen kehittämisessä. Mielestäni
+voisi myös kehittää pidemmälle ratkaisuja,
+joissa käyttäjille tarjottaisiin palveluita yhteistyössä. Esimerkiksi käyttäjä voisi tuottaa kuvadataa Euro-BioImagingin avulla ja
+jatkokäsitellä sitä ELIXIRin kautta.”
+Datan hallinta ja sen jatkokäsittely vaativat koko ajan lisää kapasiteettia. Pasi Kankaanpään mukaan pelkästään Suomen palvelukeskusten datamäärä voi nykyisellään olla
+noin 100 teratavua vuodessa. Tulossa olevat
+uudet kuvantamislaitteet voivat kuitenkin
+tuottaa vastaavanlaisen datamäärän viikossa.
+”Kuvantamiseen siis todennäköisesti
+tarvittaan tulevaisuudessa paljon datankäsittelyä ja myös ELIXIR -infrastruktuurin
+tarjoamaa laskentaa.”
+Ari Turunen
+
+LISÄTIETOJA:
+Turku BioImaging (TBI)
+http://www.bioimaging.fi
+Euro BioImaging
+https://www.eurobioimaging-interim.eu
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää
+valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus
+on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Euro-BioImaging: imaging infrastructure
+
+Mayank Modi, Turku Centre for Biotechnology, Eriksson Laboratory
+
+An infrastructure has been created in Europe to enable European researchers and companies to utilise
+various organisations’ technologies and services related to bioimaging. Euro-BioImaging, headquartered in Turku, Finland, currently consists of 29 service units, called nodes, and involves 12 member
+countries and the European Molecular Biology Laboratory EMBL.
+
+Breast cancer cells expressing genetically
+altered vimentin-protein. Vimentin is a potential molecular target in cancer therapy.
+
+Researchers are offered an opportunity to
+utilise, for example, cell and tissue imaging
+technologies and animal and preclinical
+imaging services. The services of the Euro-BioImaging infrastructure consists of
+the best selection of top-quality imaging
+centres in Europe. Users can access dozens of biological and medical imaging technologies. These include positron emission
+tomography (PET), magnetic resonance
+imaging (MRI) and various super resolution techniques based on light microscopy. More than 200 research instruments
+are available.
+
+The infrastructure headquarters are in
+Turku. Turku BioImaging (TBI) shares administrative responsibility with EMBL’s Heidelberg unit and the University of Turin. EMBL
+focuses on biological imaging and Turin on
+medical imaging. TBI is responsible for the
+coordination of the entire infrastructure and
+the development of the Euro-BioImaging
+Web Portal. Through the portal, researchers can utilise technologies, data collections
+and educational opportunities within the
+infrastructure.
+“For the time being, Euro-BioImaging
+operates on the basis of voluntary resourc-
+
+es, but an official infrastructure should be
+established, under a European Commission
+decision, in 2019. The infrastructure will be
+headquartered in Finland and take the form
+of an European Research Infrastructure Consortium (ERIC),” says TBI’s Administrative
+Director Pasi Kankaanpää.
+
+Image analysis developed
+vigorously
+Euro-BioImaging offers not only research
+instruments but also image analysis tools and
+general services, such as image collections,
+related to image storage and data. The colle-
+
+Guillaume Jacquemet , Turku Centre for Biotechnology, Ivaska Laboratory
+
+Breast cancer cell visualised. EOSC Life (European Open Science Cloud) is a project coordinated by the ELIXIR infrastructure with the
+objective of offering all European researchers a wide selection of bioindustry IT services. Its purpose is to integrate various federal infrastructures and data services.
+
+ctions contain images by the terabyte, which
+can be used as reference data, for example.
+“Our objective is that in future all published image data will be stored in the cloud
+and centralised services. We already have a
+fair amount of material, ranging from plankton imaging to cancer cells,” says Kankaanpää.
+“Image analysis services and methods
+will also increasingly be used in various technologies and data collections. Researchers
+can, for example, look at how the images
+stored in the collections have been analysed
+previously.”
+Image Data Resource (IDR) already
+shows the biological significance of the
+stored image sample. The data available on
+
+“With a single password
+and their own organisation’s
+user ID, researchers will gain
+secure and reliable access
+to infrastructures.”
+an image sample may, for example, reveal
+what aspects of the sample’s genes have been
+studied, and how.
+According to Pasi Kankaanpää, IDR and
+other Euro-BioImaging data services are under active development.
+“It is important to ensure that the services are compatible with the Euro-BioImaging
+Web Portal. How can researchers access the
+
+data and how has the data been stored and
+linked to various imaging technologies? This
+is where metadata comes in.”
+
+New authentication service
+on its way
+Data collections and research instruments
+needed by researchers are available in a number of European research infrastructures.
+Access to such resources often requires an
+authorisation process. Federal user identity
+management is a simple and administratively agile solution. With a single password and
+their own organisation’s user ID, researchers
+will gain secure and reliable access to infrastructures.
+
+Guillaume Jacquemet , Turku Centre for Biotechnology, Ivaska Laboratory
+
+The Euro-BioImaging portal uses the
+ELIXIR AAI service for identification and
+authorisation. In the future, its name may
+change to the Life Science Authentication
+and Authorisation Infrastructure service.
+This is the next step in the authentication service developed within the ELIXIR infrastructure. Infrastructure from various bioindustries, such as ELIXIR and Euro-BioImaging,
+are included in the EOSC Life project, which
+
+involves the implementation of this new and
+more comprehensive identification service.
+TBI and Finland’s ELIXIR have, for example,
+been working on the technical requirement
+specifications of Life Science AAI. TBI is also
+one of the pilot testers.
+“Euro-BioImaging’s current data services are entirely public, requiring no permit
+process or login. This may change if we use
+central storage for other than public data and
+
+link such data to user applications created
+by users in our portal, for example.”
+The Finnish service centre of the Euro-BioImaging infrastructure operates from three
+locations: Turku, Oulu and Helsinki. It has
+built high-quality and comprehensive light
+microscopy services. Finland’s ELIXIR has
+been developing cloud-based computing and
+user management for a long time.
+According to Pasi Kankaanpää, these
+two infrastructures have many aspects in
+common, especially in terms of data management principles and authentication solutions
+concerning users.
+“Cooperation between various infrastructures can also be possible when sharing
+educational material or developing other
+online solutions. I think we should also be
+able to develop solutions further, offering
+users services in cooperation. For example, a user could produce image data with
+Euro-BioImaging and process it further
+through ELIXIR.”
+Data management and its further processing require more and more capacity.
+According to Pasi Kankaanpää, the current
+amount of data in the Finnish service centres
+alone can total around 100 terabytes a year.
+On the other hand, the forthcoming imaging
+equipment can produce similar data volumes
+in just a week.
+“This means that we will probably need
+plenty of data processing, as well as the computing capacity offered by the ELIXIR infrastructure.”
+Ari Turunen
+
+MORE INFORMATION:
+Turku BioImaging (TBI)
+http://www.bioimaging.fi
+Euro BioImaging
+https://www.eurobioimaging-interim.eu
+
+ELIXIR
+CSC – IT Center for Science
+is a non-profit, state-owned company adminis- builds infrastructure in support of the biological
+tered by the Ministry of Education and Culture. sector. It brings together the leading organisaCSC maintains and develops the state-owned, tions of 21 European countries and the EMBL
+European Molecular Biology Laboratory to form
+centralised IT infrastructure.
+a common infrastructure for biological informahttp://www.csc.fi
+tion. CSC – IT Center for Science is the Finnish
+https://research.csc.fi/cloud-computing
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

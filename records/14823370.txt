@@ -4,311 +4,507 @@ Pekka Ruusuvuori, Associate Professor of the Institute of Biomedicine at the Uni
 the ComPatAI consortium, which is developing new ways to model histopathological tissue samples
 with generative and predictive AI.
 
+In medicine, histological samples are used
+to assess a patient’s need for treatment. The
+consortium’s goal is to use big data to create
+AI models that would produce more accurate
+diagnostic information in pathology.
+In addition, they are developing virtual
+histological staining models based on generative AI. Besides Ruusuvuori, the consortium consists of research director and
+Adjunct Professor Leena Latonen of University of Eastern Finland and Teemu Tolonen, Adjunct Professor and chief physician at the department of pathology at the
+Fimlab laboratories.
+The ComPatAI consortium focuses on
+analysing histological samples related to
+breast and prostate cancer. Using digitalised
+images allows the researchers to measure and
+automatically compute different cell types.
+“Our work has focused mainly on prostate and breast cancer. There is ample data
+available on these types of cancers, as they
+are the most commonly encountered cancers in men and women. However, we want
+to create a very general-purpose model that
+could then be further refined for different
+and new applications.”
+According to Ruusuvuori, the field of pathology is becoming increasingly digitalised.
 
+He says that in this sense, the Finnish pathological community is among the pioneers.
+”In Tampere and Turku, we have moved
+completely to using digital pathology in diagnostics. Each time a sample is taken, it is
+scanned into a high-resolution digital image.
+There is a lot of routine diagnostics. As the
+population ages, we encounter more and
+more patients with cancer. This also means
+that there are loads of data coming in.”
 
+600,000 histological whole-slide
+images
+The consortium receives scanned images of
+histological slides from Fimlab, the largest
+healthcare laboratory company in Finland.
+Fimlab’s clientele includes hospitals, health
+centres, occupational healthcare service providers and private medical stations. The Finnish Medicines Agency FIMEA has currently
+granted the consortium a licence for using
+data from 160,050 cases, which translates
+to a total of approximately 600,000 slide
+images. Together, the images add up to about
+0.8 petabytes of data, meaning that each file
+accounts for approximately 1.3 gigabytes.
+The massive amounts of data are currently
+being anonymised and transferred to the
+LUMI supercomputer in the CSC – IT Center
 
-In medicine, histological samples are used       He says that in this sense, the Finnish patho-   for Science, an ELIXIR node in Finland. The
-to assess a patient’s need for treatment. The    logical community is among the pioneers.         project is one of the largest data transfers
-consortium’s goal is to use big data to create       ”In Tampere and Turku, we have moved         made to LUMI so far.
-AI models that would produce more accurate       completely to using digital pathology in di-         “It is incredible that we get to use these
-diagnostic information in pathology.             agnostics. Each time a sample is taken, it is    data for our research. We want to use this
-    In addition, they are developing virtual     scanned into a high-resolution digital image.    data to create AI solutions that function well
-histological staining models based on gen-       There is a lot of routine diagnostics. As the    in pathological work”, Ruusuvuori explains.
-erative AI. Besides Ruusuvuori, the con-         population ages, we encounter more and               The researchers are currently set to have
-sortium consists of research director and        more patients with cancer. This also means       up to 2.5 million digitised whole-slide imag-
-Adjunct Professor Leena Latonen of Uni-          that there are loads of data coming in.”         es at their disposal by the end of the project.
-versity of Eastern Finland and Teemu To-                                                          This corresponds to a total of three peta-
-lonen, Adjunct Professor and chief physi-        600,000 histological whole-slide                 bytes of data.
-cian at the department of pathology at the       images                                               “We have been granted permission to use
-Fimlab laboratories.                             The consortium receives scanned images of        technically all data produced in Fimlab’s rou-
-    The ComPatAI consortium focuses on           histological slides from Fimlab, the largest     tine digital pathology operations.”
-analysing histological samples related to        healthcare laboratory company in Finland.
-breast and prostate cancer. Using digitalised    Fimlab’s clientele includes hospitals, health    Neural network learns from the
-images allows the researchers to measure and     centres, occupational healthcare service pro-    image things that the human eye
-automatically compute different cell types.      viders and private medical stations. The Fin-    cannot perceive
-    “Our work has focused mainly on pros-        nish Medicines Agency FIMEA has currently        Pekka Ruusuvuori has a strong background
-tate and breast cancer. There is ample data      granted the consortium a licence for using       in signal processing, and he specialises in
-available on these types of cancers, as they     data from 160,050 cases, which translates        image analysis. Ruusuvuori is interested in
-are the most commonly encountered can-           to a total of approximately 600,000 slide        how deep neural networks that are used in
-cers in men and women. However, we want          images. Together, the images add up to about     AI applications could be developed to be a
-to create a very general-purpose model that      0.8 petabytes of data, meaning that each file    better fit for diverse use cases.
-could then be further refined for different      accounts for approximately 1.3 gigabytes.            According to him, machine can generally
-and new applications.”                           The massive amounts of data are currently        be taught to recognise the same things that
-    According to Ruusuvuori, the field of pa-    being anonymised and transferred to the          humans would pick up on. It can learn to tell
-thology is becoming increasingly digitalised.    LUMI supercomputer in the CSC – IT Center        apart different tissue types or to distinguish
-    Data                                                                                                                          Tasks
-                                                                                                                                  Question
-    Text                                                                                                                         Answering
+for Science, an ELIXIR node in Finland. The
+project is one of the largest data transfers
+made to LUMI so far.
+“It is incredible that we get to use these
+data for our research. We want to use this
+data to create AI solutions that function well
+in pathological work”, Ruusuvuori explains.
+The researchers are currently set to have
+up to 2.5 million digitised whole-slide images at their disposal by the end of the project.
+This corresponds to a total of three petabytes of data.
+“We have been granted permission to use
+technically all data produced in Fimlab’s routine digital pathology operations.”
 
-                                                                                                                                  Sentiment
-    Images                                                                                                                          Analysis
+Neural network learns from the
+image things that the human eye
+cannot perceive
+Pekka Ruusuvuori has a strong background
+in signal processing, and he specialises in
+image analysis. Ruusuvuori is interested in
+how deep neural networks that are used in
+AI applications could be developed to be a
+better fit for diverse use cases.
+According to him, machine can generally
+be taught to recognise the same things that
+humans would pick up on. It can learn to tell
+apart different tissue types or to distinguish
 
-                                                                                                                               Information
-                                                                                                                                 Extraction
-    Speech
-                                                                                                                                     Image
-                                                                                                                                 Captioning
-    Structured
-    Data                                                                                                                            Object
-                                                                                                                                Recognition
+Data
 
-    3D signals                                                                                                                   Instruction
-                                                           Foundation Model                                                       Following
+Tasks
 
+Text
+
+Question
+Answering
+
+Images
+
+Sentiment
+Analysis
+Information
+Extraction
+
+Speech
+
+Image
+Captioning
+
+Structured
+Data
+3D signals
+
+Object
+Recognition
+
+Foundation Model
+
+Instruction
+Following
 
 : Overview of the foundation model. Foundation models rely on deep neural networks and their ability to learn complex patterns and structures
 based on different datasets. They are increasingly used for analysing image data. The models learn to combine visual cues such as colours, shapes
 or textures with semantic information, like the meaning or object of certain images. They break the images down into pixel-level information to
 learn about more complex features. A mathematical technique called self-attention helps them to prioritise the correct elements in the picture and
 understand how they relate to one another.
+cancerous tissues from healthy ones. It can
+be used to measure different factors in images or cells, such as how aggressive a cancer
+is and how far it has progressed. Artificial
+intelligence can identify cancerous areas in
+tissue samples before examination by a pathologist. It may also suggest a score based
+on the data it has assessed. For example,
+prostate cancer tumours are given a Gleason
+score, which indicates how aggressive or advanced the disease is.
+“It’s entirely possible to train AI to perform many tasks that human pathologists
+usually take care of.”
+“Previously machine learning models have
+been built with a certain variable and teaching
+material that shows a certain object appearing in a specific part of the image and which
+score this finding corresponds to. It would
+take countless hours of work for us to mark
+this information on all the hundreds of thousands of images we are using.”
+This annotation data has previously
+played a key role in teaching artificial intelligence to automatically detect abnormalities such as cancer cells in the samples.
+Ruusuvuori says that algorithms have been
 
-cancerous tissues from healthy ones. It can       improved and are consequently able to use
-be used to measure different factors in im-       unannotated raw data.
-ages or cells, such as how aggressive a cancer        “I think the most interesting thing about
-is and how far it has progressed. Artificial      what we are doing with these algorithms is
-intelligence can identify cancerous areas in      what else we can extract from these images. In
-tissue samples before examination by a pa-        other words, to look at the features that ma-
-thologist. It may also suggest a score based      chines can detect but humans cannot. These
-on the data it has assessed. For example,         slide images include all visual data that we       Healthy Tissue: Within the connective tissue,
-prostate cancer tumours are given a Gleason       have. If there is a statistical link to be found   regular milk ducts and lobules (glandular
-score, which indicates how aggressive or ad-      there, the machine learning algorithm will         segments) are observed. Image: Fimlab
-vanced the disease is.                            find it. However, these links may be extremely
-    “It’s entirely possible to train AI to per-   complex. Modern neural networks can accu-
-form many tasks that human pathologists           rately detect complex links between spatial
-usually take care of.”                            data and the predicted variable. These things
-    “Previously machine learning models have      can be very difficult for us humans to grasp.”
-been built with a certain variable and teaching       Together with his research group, Ruu-
-material that shows a certain object appear-      suvuori has been able to successfully predict
-ing in a specific part of the image and which     gene expression and mutations directly from
-                                                                                                     Breast Cancer: The tumor forms fibrous struc-
-score this finding corresponds to. It would       histological images. Gene expression refers to
-                                                                                                     tures and small clusters that grow irregularly
-take countless hours of work for us to mark       the process of a cell producing the molecules
-                                                                                                     into the stroma (the connective tissue network
-this information on all the hundreds of thou-     that is encoded in its DNA. The gene expres-
-                                                                                                     of the tumor) and fat. Image: Fimlab
-sands of images we are using.”                    sion varies across different tissues. Based on
-    This annotation data has previously           the images, AI can detect miniscule changes        notype variations, including those that we as
-played a key role in teaching artificial intel-   that are invisible to the human eye.               humans are not trained to see. I want to high-
-ligence to automatically detect abnormal-             “Based on the images, the machine can          light that so far, we only have indicative re-
-ities such as cancer cells in the samples.        identify effects of gene expression in cells and   sults, and that the method will not work for all
-Ruusuvuori says that algorithms have been         tissues. It can detect even the slightest phe-     tissue types or genes. Some gene expressions
-                                                                                                         Pekka Ruusuvuori’s research project (To-
-                                                                                                         wards an AI-enabled Computational Pathol-
-                                                                                                         ogy) has received funding from the Research
-                                                                                                         Council of Finland. It is also a part of the
-                                                                                                         LUMI Extreme Scale Access project, which
-                                                                                                         tests how high-performance computing can
-                                                                                                         make use of public data. Ruusuvuori and
-                                                                                                         Leena Latonen are also working on another
-                                                                                                         project funded by the Research Council of
-                                                                                                         Finland. This project focuses on high-perfor-
-                                                                                                         mance computing and virtual staining of his-
-                                                                                                         tological samples. Funding from the Research
-                                                                                                         Council helps to increase the use of European
-                                                                                                         High-Performance Computing (EuroHPC)
-                                                                                                         resources and the LUMI supercomputer for
-                                                                                                         scientific research on flagship topics.
+improved and are consequently able to use
+unannotated raw data.
+“I think the most interesting thing about
+what we are doing with these algorithms is
+what else we can extract from these images. In
+other words, to look at the features that machines can detect but humans cannot. These
+slide images include all visual data that we
+have. If there is a statistical link to be found
+there, the machine learning algorithm will
+find it. However, these links may be extremely
+complex. Modern neural networks can accurately detect complex links between spatial
+data and the predicted variable. These things
+can be very difficult for us humans to grasp.”
+Together with his research group, Ruusuvuori has been able to successfully predict
+gene expression and mutations directly from
+histological images. Gene expression refers to
+the process of a cell producing the molecules
+that is encoded in its DNA. The gene expression varies across different tissues. Based on
+the images, AI can detect miniscule changes
+that are invisible to the human eye.
+“Based on the images, the machine can
+identify effects of gene expression in cells and
+tissues. It can detect even the slightest phe-
 
-do not lead to tissue-level changes that could        these models in Finland. I do not want us to            Digital pathological data and other po-
-be predicted from a whole slide image.”               rely solely on big foreign firms or research       tentially sensitive health data types, such as
-     ComPatAI consortium is currently devel-          groups, and instead wish that we would be          registry and omics datasets, are going to be-
-oping a so-called foundation model for utilis-        able to be build a model based on Finnish          come more readily available through CSC’s
-ing large datasets. As the name suggests, this        data. We have high-quality, population-level       data secure user environment.
-model would create a general-purpose foun-            cohort data that need to put to good use. I             “We’re just getting started with the de-
-dation for developing further AI solutions.           hope that this will lead to the establishment      velopment work”, says Tommi Nyrönen, who
-The model is trained in histology based on a          of companies in Finland that will develop          leads the ELIXIR Finland Node.
-large set of samples, without target variables        solutions to benefit patients in routine di-            “ELIXIR’s node in Finland has helped
-or annotation data.                                   agnostics.”                                        transform the biomedical resources re-
-     “When you start teaching a model like this           One of the key questions is how quickly        quired by ComPatAI to a platform service
-to recognise diseases such as breast or pros-         data can be transferred and used. Computing        operated by CSC. The CSC Sensitive Data
-tate cancer, it starts to learn to perform the        and data storage capacity are constantly in high   platform emerged from this need. However,
-task it has been given. This will allow us to         demand. This is where the services provided by     it continues to serve various other research-
-reach more accurate solutions much faster             CSC, the Finnish ELIXIR node, come in.             er projects in the field. One of these is the
-than before. It allows us to use large, unanno-           “We’re extremely pleased with the sup-         EU’s digital pathology archive initiative big-
-tated datasets. This is a big step forward for us.”   port CSC has given us, since this is an excep-     picture.eu, which is set to launch in 2026. It
-     ComPatAI consortium is currently build-          tionally large project that uses very large da-    is a sustainable solution for managing dig-
-ing its own foundation model based on a Finn-         tasets. We are in a privileged position because    ital pathology datasets and bringing them
-ish dataset.                                          we have the support of an organisation like        to high-performance computing services
-     “This is basic research that will allow          CSC. This is a clear competitive advantage         across Europe.”
-us to be among the first to further refine            for us, and we really appreciate it.”                                   14.12.2024 | Ari Turunen
+Healthy Tissue: Within the connective tissue,
+regular milk ducts and lobules (glandular
+segments) are observed. Image: Fimlab
 
+Breast Cancer: The tumor forms fibrous structures and small clusters that grow irregularly
+into the stroma (the connective tissue network
+of the tumor) and fat. Image: Fimlab
+notype variations, including those that we as
+humans are not trained to see. I want to highlight that so far, we only have indicative results, and that the method will not work for all
+tissue types or genes. Some gene expressions
 
-                                                                MORE INFORMATION
+Pekka Ruusuvuori’s research project (Towards an AI-enabled Computational Pathology) has received funding from the Research
+Council of Finland. It is also a part of the
+LUMI Extreme Scale Access project, which
+tests how high-performance computing can
+make use of public data. Ruusuvuori and
+Leena Latonen are also working on another
+project funded by the Research Council of
+Finland. This project focuses on high-performance computing and virtual staining of histological samples. Funding from the Research
+Council helps to increase the use of European
+High-Performance Computing (EuroHPC)
+resources and the LUMI supercomputer for
+scientific research on flagship topics.
+do not lead to tissue-level changes that could
+be predicted from a whole slide image.”
+ComPatAI consortium is currently developing a so-called foundation model for utilising large datasets. As the name suggests, this
+model would create a general-purpose foundation for developing further AI solutions.
+The model is trained in histology based on a
+large set of samples, without target variables
+or annotation data.
+“When you start teaching a model like this
+to recognise diseases such as breast or prostate cancer, it starts to learn to perform the
+task it has been given. This will allow us to
+reach more accurate solutions much faster
+than before. It allows us to use large, unannotated datasets. This is a big step forward for us.”
+ComPatAI consortium is currently building its own foundation model based on a Finnish dataset.
+“This is basic research that will allow
+us to be among the first to further refine
 
-Ruusuvuorilab                                  CSC – IT Center for Science                          ELIXIR
-https://ruusuvuorilab.utu.fi                   is a non-profit, state-owned company administe-      builds infrastructure in support of the biological sector.
-                                               red by the Ministry of Education and Culture. CSC    It brings together the leading organisations of 21 Eu-
+these models in Finland. I do not want us to
+rely solely on big foreign firms or research
+groups, and instead wish that we would be
+able to be build a model based on Finnish
+data. We have high-quality, population-level
+cohort data that need to put to good use. I
+hope that this will lead to the establishment
+of companies in Finland that will develop
+solutions to benefit patients in routine diagnostics.”
+One of the key questions is how quickly
+data can be transferred and used. Computing
+and data storage capacity are constantly in high
+demand. This is where the services provided by
+CSC, the Finnish ELIXIR node, come in.
+“We’re extremely pleased with the support CSC has given us, since this is an exceptionally large project that uses very large datasets. We are in a privileged position because
+we have the support of an organisation like
+CSC. This is a clear competitive advantage
+for us, and we really appreciate it.”
+
+Digital pathological data and other potentially sensitive health data types, such as
+registry and omics datasets, are going to become more readily available through CSC’s
+data secure user environment.
+“We’re just getting started with the development work”, says Tommi Nyrönen, who
+leads the ELIXIR Finland Node.
+“ELIXIR’s node in Finland has helped
+transform the biomedical resources required by ComPatAI to a platform service
+operated by CSC. The CSC Sensitive Data
+platform emerged from this need. However,
+it continues to serve various other researcher projects in the field. One of these is the
+EU’s digital pathology archive initiative bigpicture.eu, which is set to launch in 2026. It
+is a sustainable solution for managing digital pathology datasets and bringing them
+to high-performance computing services
+across Europe.”
+14.12.2024 | Ari Turunen
+
+MORE INFORMATION
+Ruusuvuorilab
+https://ruusuvuorilab.utu.fi
 Fimlab
-                                               maintains and develops the state-owned, centra-      ropean countries and the EMBL European Molecular
 https://fimlab.fi/en/
-                                               lised IT infrastructure.                             Biology Laboratory to form a common infrastructure
-University of Turku                            http://www.csc.fi                                    for biological information. CSC – IT Center for Science
-https://www.utu.fi/en                          https://research.csc.fi/cloud-computing              is the Finnish centre within this infrastructure.
-                                                                                                    http://www.elixir-finland.org
-                                                                                                    http://www.elixir-europe.org
+University of Turku
+https://www.utu.fi/en
 
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
 
-
-
-ELIXIR FINLAND                                                          ELIXIR HEAD OFFICE
-Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi                      EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland                 www.elixir-europe.org
-
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 
 
 ComPatAI-konsortio hyödyntää suuria datamääriä
 oppivan tekoälymallin luomiseksi patologiaan
-Turun yliopiston biolääketieteen laitoksen apulaisprofessori Pekka Ruusuvuori johtaa ComPatAI-
-konsortiota, jossa kehitetään histopatologisten kudosnäytteiden mallinnusta uutta sisältöä luovien
+Turun yliopiston biolääketieteen laitoksen apulaisprofessori Pekka Ruusuvuori johtaa ComPatAIkonsortiota, jossa kehitetään histopatologisten kudosnäytteiden mallinnusta uutta sisältöä luovien
 ja ennustavien tekoälymenetelmien avulla.
 
+Histologisen eli kudosopillisen näytteen perusteella arvioidaan, tarvitseeko potilas hoitoa. Tavoitteena on kehittää erittäin suuriin
+data-aineistoihin perustuvia tekoälymalleja,
+joiden avulla saadaan entistä tarkempaa patologian diagnostiikkaa.
+CompPatAI-konsortiossa on lisäksi kehitteillä generatiiviseen tekoälyyn perustuvia
+kudoksen virtuaalivärjäysmalleja. Konsortion muut osapuolet ovat tutkimusjohtaja,
+dosentti Leena Latonen Itä-Suomen yliopistosta sekä patologian osaston ylilääkäri, dosentti Teemu Tolonen Fimlab-laboratorioista.
+ComPatAI-konsortioissa analysoidaan
+ensisijaisesti rintasyöpään ja eturauhassyöpään liittyviä kudosleikekuvia. Digitoitu kuva
+antaa mahdollisuuden mittauksiin ja erilaisten solutyyppien automaattiseen laskentaan.
+”Olemme toimineet eturauhassyövän ja
+rintasyövän parissa. Näistä on ollut dataa
+tarjolla, koska ne ovat kaikkein yleisimmät
+syöpätyypit naisilla ja miehillä. Tavoitteena
+on kuitenkin, että meillä olisi hyvin yleiskäyttöinen malli, jonka päälle voitaisiin rakentaa
+ratkaisuja erilaisiin ja uusiin käyttökohteisiin.”
+Ruusuvuoren mukaan digitalisaatio on
+tapahtumassa patologiassa nyt ja Suomi on
+tietyssä mielessä edelläkävijä.
 
+”Tampereella ja Turussa on siirrytty kokonaan digitaaliseen patologiaan diagnostiikassa. Joka kerta kun näyte otetaan, se
+skannataan korkearesoluutioiseksi digitaalikuvaksi. Rutiinidiagnostiikkaa tehdään paljon. Koska väestö ikääntyy, syöpätapaukset
+ovat nousussa. Dataa saadaan koko ajan
+kovalla tahdilla.”
 
+600 000 kokoleikekuvaa
+Skannatut kokolasikuvat saadaan tutkimukseen Fimlabista, joka on Suomen suurin terveydenhuollon laboratorioyhtiö. Sen asiakkaita
+ovat sairaalat, terveyskeskukset, työterveyshuolto ja yksityiset lääkäriasemat. Lääkealan
+turvallisuus- ja kehittämiskeskus Fimean lupa käsittää tällä hetkellä 160 050 tapausta
+eli noin 600 000 kokoleikekuvaa. Koko on
+yhteensä noin 0,8 petatavua, jolloin yhden
+tiedoston koko on noin 1,3 GB. Massiivista
+datamäärää siirretään parhaillaan anonymisoinnin jälkeen Suomen ELIXIR-keskuksen
+CSC:n LUMI- supertietokoneelle. Se on suurimpia koneelle tehtyjä datan siirtoja.
+”Se, että saamme hyödyntää näitä aineistoja tutkimuskäytössä, on valtavan hieno juttu. Tarkoitus on käyttää tätä isoa datamassaa
+siihen, että pystyttäisiin tekemään mahdolli-
 
-Histologisen eli kudosopillisen näytteen pe-             ”Tampereella ja Turussa on siirrytty ko-    simman hyvin toimivia tekoälyratkaisuja pa-
-rusteella arvioidaan, tarvitseeko potilas hoi-       konaan digitaaliseen patologiaan diagnos-       tologien käyttöön”, sanoo Ruusuvuori.
-toa. Tavoitteena on kehittää erittäin suuriin        tiikassa. Joka kerta kun näyte otetaan, se          Tavoitteena on, että projektin lopussa
-data-aineistoihin perustuvia tekoälymalleja,         skannataan korkearesoluutioiseksi digitaa-      tutkijoiden käytössä olisi jopa 2,5 miljoonaa
-joiden avulla saadaan entistä tarkempaa pa-          likuvaksi. Rutiinidiagnostiikkaa tehdään pal-   digitoitua kokoleikekuvaa, jolloin dataa olisi
-tologian diagnostiikkaa.                             jon. Koska väestö ikääntyy, syöpätapaukset      kolme petatavua.
-     CompPatAI-konsortiossa on lisäksi kehit-        ovat nousussa. Dataa saadaan koko ajan              ”Meillä on lupateknisesti mahdollisuus
-teillä generatiiviseen tekoälyyn perustuvia          kovalla tahdilla.”                              käyttää kaikkea sitä dataa mitä rutiinisti
-kudoksen virtuaalivärjäysmalleja. Konsor-                                                            FIMLABilla tuotetaan digipatologiassa.”
-tion muut osapuolet ovat tutkimusjohtaja,            600 000 kokoleikekuvaa
-dosentti Leena Latonen Itä-Suomen yliopis-           Skannatut kokolasikuvat saadaan tutkimuk-       Neuroverkko oppii kuvasta
-tosta sekä patologian osaston ylilääkäri, do-        seen Fimlabista, joka on Suomen suurin terve-   sellaista, mitä ihmissilmä ei
-sentti Teemu Tolonen Fimlab-laboratorioista.         ydenhuollon laboratorioyhtiö. Sen asiakkaita    havaitse
-     ComPatAI-konsortioissa analysoidaan             ovat sairaalat, terveyskeskukset, työterveys-   Pekka Ruusuvuoren tausta on signaalinkä-
-ensisijaisesti rintasyöpään ja eturauhassyö-         huolto ja yksityiset lääkäriasemat. Lääkealan   sittelyssä ja hänen erityisosaamisalueensa
-pään liittyviä kudosleikekuvia. Digitoitu kuva       turvallisuus- ja kehittämiskeskus Fimean lu-    on kuva-analyysi. Hän on kiinnostunut siitä,
-antaa mahdollisuuden mittauksiin ja erilais-         pa käsittää tällä hetkellä 160 050 tapausta     miten tekoälymenetelmissä hyödynnetyistä
-ten solutyyppien automaattiseen laskentaan.          eli noin 600 000 kokoleikekuvaa. Koko on        syvistä neuroverkoista voitaisiin kehittää
-     ”Olemme toimineet eturauhassyövän ja            yhteensä noin 0,8 petatavua, jolloin yhden      kohti paremmin erilaisiin käyttötarkoituk-
-rintasyövän parissa. Näistä on ollut dataa           tiedoston koko on noin 1,3 GB. Massiivista      siin yleistyviä.
-tarjolla, koska ne ovat kaikkein yleisimmät          datamäärää siirretään parhaillaan anony-             Ruusuvuoren mukaan lähtökohtaisesti
-syöpätyypit naisilla ja miehillä. Tavoitteena        misoinnin jälkeen Suomen ELIXIR-keskuksen       kone voidaan opettaa tunnistamaan samoja
-on kuitenkin, että meillä olisi hyvin yleiskäyt-     CSC:n LUMI- supertietokoneelle. Se on suu-      asioita kuin ihminen. Se voidaan opettaa tun-
-töinen malli, jonka päälle voitaisiin rakentaa       rimpia koneelle tehtyjä datan siirtoja.         nistamaan erilaisia kudostyyppejä ja erotta-
-ratkaisuja erilaisiin ja uusiin käyttökohteisiin.”        ”Se, että saamme hyödyntää näitä aineis-   maan syöpäkudos terveestä kudoksesta. Se
-     Ruusuvuoren mukaan digitalisaatio on            toja tutkimuskäytössä, on valtavan hieno jut-   voi mitata solusta tai kuvista erilaisia asioi-
-tapahtumassa patologiassa nyt ja Suomi on            tu. Tarkoitus on käyttää tätä isoa datamassaa   ta, kuten kuinka aggressiivinen syöpä on ja
-tietyssä mielessä edelläkävijä.                      siihen, että pystyttäisiin tekemään mahdolli-   kuinka pitkälle se on edistynyt. Tekoäly voi
-     Data                                                                                                                         Tehtävät
-                                                                                                                                  Kysymyksiin
-     Tekstit                                                                                                                     vastaaminen
+simman hyvin toimivia tekoälyratkaisuja patologien käyttöön”, sanoo Ruusuvuori.
+Tavoitteena on, että projektin lopussa
+tutkijoiden käytössä olisi jopa 2,5 miljoonaa
+digitoitua kokoleikekuvaa, jolloin dataa olisi
+kolme petatavua.
+”Meillä on lupateknisesti mahdollisuus
+käyttää kaikkea sitä dataa mitä rutiinisti
+FIMLABilla tuotetaan digipatologiassa.”
 
-                                                                                                                                     Ajatuksen
-     Kuvat                                                                                                                             analyysi
+Neuroverkko oppii kuvasta
+sellaista, mitä ihmissilmä ei
+havaitse
+Pekka Ruusuvuoren tausta on signaalinkäsittelyssä ja hänen erityisosaamisalueensa
+on kuva-analyysi. Hän on kiinnostunut siitä,
+miten tekoälymenetelmissä hyödynnetyistä
+syvistä neuroverkoista voitaisiin kehittää
+kohti paremmin erilaisiin käyttötarkoituksiin yleistyviä.
+Ruusuvuoren mukaan lähtökohtaisesti
+kone voidaan opettaa tunnistamaan samoja
+asioita kuin ihminen. Se voidaan opettaa tunnistamaan erilaisia kudostyyppejä ja erottamaan syöpäkudos terveestä kudoksesta. Se
+voi mitata solusta tai kuvista erilaisia asioita, kuten kuinka aggressiivinen syöpä on ja
+kuinka pitkälle se on edistynyt. Tekoäly voi
 
-                                                                                                                              Tiedon louhinta
-     Puhe
-                                                                                                                                  Kuvan selite
-     Strukturoitu
-     data                                                                                                                            Objektin
-                                                                                                                               tunnistaminen
+Data
 
-     3D signaali                                                                                                                      Ohjeen
-                                                                 Foundation-malli                                                seuraaminen
+Tehtävät
 
+Tekstit
+
+Kysymyksiin
+vastaaminen
+
+Kuvat
+
+Ajatuksen
+analyysi
+Tiedon louhinta
+
+Puhe
+Kuvan selite
+Strukturoitu
+data
+3D signaali
+
+Objektin
+tunnistaminen
+
+Foundation-malli
+
+Ohjeen
+seuraaminen
 
 Foundation-mallin yleisesitys. Foundation-mallien toiminta perustuu syviin neuroverkkoihin ja niiden kykyyn oppia monimutkaisia kuvioita ja
 rakenteita datasta. Foundation-malleja hyödynnetään yhä enemmän kuvadatan analysoinnissa. Mallit oppivat yhdistämään visuaalisia piirteitä
-(kuten värit, muodot ja tekstuurit) ja semanttista tietoa (kuvien merkitystä tai tarkoitusta). Mallit hajottavat kuvan pikselitason tietoihin ja oppi-
-vat monimutkaisia piirteitä. Ne käyttävät matemaattista tekniikkaa nimeltä itsehuomio (self-attention) ymmärtääkseen, mitkä kuvan osat ovat
+(kuten värit, muodot ja tekstuurit) ja semanttista tietoa (kuvien merkitystä tai tarkoitusta). Mallit hajottavat kuvan pikselitason tietoihin ja oppivat monimutkaisia piirteitä. Ne käyttävät matemaattista tekniikkaa nimeltä itsehuomio (self-attention) ymmärtääkseen, mitkä kuvan osat ovat
 tärkeitä ja millä tavalla kuvan elementit liittyvät toisiinsa.
+tehdä erottelua ja löytää kudosnäytteestä
+syöpäalueet ennen kuin patologi alkaa tutkia
+näytettä. Se voi myös ehdottaa luokitusta.
+Esimerkiksi eturauhasen syöpäkasvaimesta
+annetaan ns. Gleason-luokitus, joka kertoo
+miten aggressiivinen tai edennyt tauti on.
+”Tekoälylle on opetettavissa melko tarkasti siis sellaiset tehtävät mitä patologit tekevät”,
+Ruusuvuori toteaa.
+”Perinteisesti koneoppimismenetelmät
+on rakennettu niin, että meillä on joku kohdemuuttuja ja opetusaineisto, jossa näytetään,
+että tässä kohtaa tätä kuvaa on tämä objekti
+ja se kuvaa tätä luokkaa. Sehän on hirveän
+työlästä, jos meidän pitäisi merkitä kaikkiin
+satoihin tuhansiin kuviin tätä tietoa.”
+Nämä ns. annotaatiotiedot ovat olleet
+olennaisia, jotta on voitu opettaa tekoälyä
+automaattisesti tunnistamaan näytteistä esimerkiksi syöpäsolut. Ruusuvuoren mukaan
+algoritmit ovat kuitenkin kehittyneet siihen
+suuntaan, että ne pystyvät hyödyntämään
+raakadataa ilman annotointeja.
+”Mielestäni kaikkein kiinnostavinta onkin
+se, mitä kaikkea muuta kuvista on irrotettavissa eli ominaisuuksia, mitkä eivät välttämättä
 
-tehdä erottelua ja löytää kudosnäytteestä             ole itsestään selvästi ihmisen havaittavissa.      mi kaikille kudoksille tai geeneille. Kaikkien
-syöpäalueet ennen kuin patologi alkaa tutkia          Ainoa data mitä on nähtävillä, on leikeku-         geenien ekspressoituminen ei johda muu-
-näytettä. Se voi myös ehdottaa luokitusta.            vassa. Jos siinä on joku tilastollinen yhteys      toksiin kudostasolla sillä tavoin, että se on
-Esimerkiksi eturauhasen syöpäkasvaimesta              osoitettavissa, koneoppimisalgoritmi sen löy-      ennustettavissa kudosleikekuvasta.”
-annetaan ns. Gleason-luokitus, joka kertoo            tää – mutta ne yhteydet saattavat olla hyvin
-miten aggressiivinen tai edennyt tauti on.            kompleksisia. Nykyaikaiset neuroverkot ovat
-      ”Tekoälylle on opetettavissa melko tarkas-      erittäin tarkkoja havaitsemaan kompleksisia
-ti siis sellaiset tehtävät mitä patologit tekevät”,   yhteyksiä spatiaalisen datan ja ennustettavan
-Ruusuvuori toteaa.                                    muuttujan välillä. Ne voivat olla hyvin vaikeita
-      ”Perinteisesti koneoppimismenetelmät            hahmottaa meille ihmisille.”
-on rakennettu niin, että meillä on joku kohde-             Ruusuvuori on tutkimusryhmänsä kanssa
-muuttuja ja opetusaineisto, jossa näytetään,          pystynyt koneoppimismallien avulla ennus-
-                                                                                                         Terve kudos: Sidekudoksen joukossa nähdään
-että tässä kohtaa tätä kuvaa on tämä objekti          tamaan geeniekspressiota ja mutaatioita
-                                                                                                         säännöllisiä maitotiehyitä ja lobuluksia (rau-
-ja se kuvaa tätä luokkaa. Sehän on hirveän            suoraan histologisista kuvista. Geenin es-
-                                                                                                         hasliuskoja). Kuva: Fimlab
-työlästä, jos meidän pitäisi merkitä kaikkiin         kpressio eli ilmentyminen tarkoittaa, että
-satoihin tuhansiin kuviin tätä tietoa.”               solu tuottaa DNA:n koodaamaa molekyyliä.
-      Nämä ns. annotaatiotiedot ovat olleet           Geenien ekspressio on erilainen eri kudoksis-
-olennaisia, jotta on voitu opettaa tekoälyä           sa. Tekoäly voi havaita kuvasta ihmissilmälle
-automaattisesti tunnistamaan näytteistä esi-          näkymättömiä pieniä muutoksia.
-merkiksi syöpäsolut. Ruusuvuoren mukaan                    ”Kuvissa koneelle on siis näkyvissä jotain,
-algoritmit ovat kuitenkin kehittyneet siihen          mitä geeniekspressio aiheuttaa soluissa ja
-suuntaan, että ne pystyvät hyödyntämään               kudoksissa. Kone pystyy havaitsemaan erit-
-raakadataa ilman annotointeja.                        täin pienenkin eron muuttuneessa ilmiasus-         Rintasyövän kudos: Kasvain muodostaa juos-
-      ”Mielestäni kaikkein kiinnostavinta onkin       sa. Kone havaitsee sen, mitä ihmissilmä ei         teisia rakenteita ja pieniä saarekkeita, jotka
-se, mitä kaikkea muuta kuvista on irrotettavis-       ole harjaantunut näkemään. Korostan, että          kasvavat epäsäännöllisesti stroomaan (kasvai-
-sa eli ominaisuuksia, mitkä eivät välttämättä         tämä on hyvin suuntaa antavaa ja ei toki toi-      men sidekudosverkko) ja rasvaan. Kuva: Fimlab
-                                                                                                      Pekka Ruusuvuoren tutkimus (Towards
-                                                                                                      AI-enabled computational pathology) on
-                                                                                                      Suomen Akatemian rahoittama ja kuuluu
-                                                                                                      LUMI Extreme scale access-projekteihin, jos-
-                                                                                                      sa pilotoidaan suurteholaskentaa julkisilla
-                                                                                                      datoilla. Ruusuvuorella ja Leena Latosella on
-                                                                                                      lisäksi Suomen Akatemian rahoittama suur-
-                                                                                                      teholaskentaan keskittyvä hanke kudosten
-                                                                                                      virtuaalivärjäykseen liittyen. Suomen Akate-
-                                                                                                      mian rahoituksella vahvistetaan eurooppa-
-                                                                                                      laisen EuroHPC (European High-Performan-
-                                                                                                      ce Computing) -suurteholaskennan resurssi-
-                                                                                                      en ja LUMI-supertietokoneen hyödyntämistä
-                                                                                                      lippulaivojen aihealueiden tieteelliseen tut-
-                                                                                                      kimukseen.
+ole itsestään selvästi ihmisen havaittavissa.
+Ainoa data mitä on nähtävillä, on leikekuvassa. Jos siinä on joku tilastollinen yhteys
+osoitettavissa, koneoppimisalgoritmi sen löytää – mutta ne yhteydet saattavat olla hyvin
+kompleksisia. Nykyaikaiset neuroverkot ovat
+erittäin tarkkoja havaitsemaan kompleksisia
+yhteyksiä spatiaalisen datan ja ennustettavan
+muuttujan välillä. Ne voivat olla hyvin vaikeita
+hahmottaa meille ihmisille.”
+Ruusuvuori on tutkimusryhmänsä kanssa
+pystynyt koneoppimismallien avulla ennustamaan geeniekspressiota ja mutaatioita
+suoraan histologisista kuvista. Geenin eskpressio eli ilmentyminen tarkoittaa, että
+solu tuottaa DNA:n koodaamaa molekyyliä.
+Geenien ekspressio on erilainen eri kudoksissa. Tekoäly voi havaita kuvasta ihmissilmälle
+näkymättömiä pieniä muutoksia.
+”Kuvissa koneelle on siis näkyvissä jotain,
+mitä geeniekspressio aiheuttaa soluissa ja
+kudoksissa. Kone pystyy havaitsemaan erittäin pienenkin eron muuttuneessa ilmiasussa. Kone havaitsee sen, mitä ihmissilmä ei
+ole harjaantunut näkemään. Korostan, että
+tämä on hyvin suuntaa antavaa ja ei toki toi-
 
-     ComPatAI-konsortio kehittää suurten           varassa vaan että meillä rakennettaisiin suo-           Digipatologian ja muiden potentiaalistes-
-datamassojen hyödyntämiseen ns. founda-            malaiseen dataan perustuvaa mallia. Meillä         ti sensitiivisten terveysdatan datatyyppien
-tion-mallia. Foundation-malli luo yleiskäyt-       on tässä maassa laadukasta populaatiotason         kuten rekisteri- ja omiikkatietovarantojen
-töisen perustan erilaisille tekoälyratkaisuille    kohorttidataa, jota pitää päästä hyödyntä-         saatavuus tietoturvallisessa CSC:n käyttöym-
-oppien histologiaa suuresta näytemäärästä          mään. Toivon, että se johtaa siihen, että saa-     päristössä kasvaa tulevaisuudessa.
-ilman kohdemuuttujia tai annotointeja.             daan Suomeen yrityksiä, joiden kehittämät               ”Kehitys on vasta alussa”, sanoo Tommi
-     ”Kun tälle mallille aletaan opettaa vaikka-   ratkaisut viedään potilaan hyödyksi rutiini-       Nyrönen, joka on Suomen ELIXIR-toimin-
-pa rintasyövän tai eturauhassyövän tunnistus-      diagnostiikkaan.”                                  tojen johtaja.
-ta, malli alkaa oppimaan pyydettyä tehtävää.           Tärkeä kysymys on, kuinka nopeasti dataa            ”Suomen ELIXIR on edistänyt CompPa-
-Näin pääsemme paljon nopeammin tarkem-             pystytään siirtämään ja hyödyntämään. Las-         tAI-tutkimuksen edellyttämien biolääke-
-piin ratkaisuihin. Pystymme hyödyntämään           kentaa ja datan tallennuskapasiteettia tarvi-      tieteellisten resurssien muuttamista CSC:n
-mittavaa data-aineistoa, vaikka meillä ei olisi    taan koko ajan. Tähän tulevat apuun Suomen         alustapalveluksi. Työn tuloksena syntynyt
-annotointeja. Se on hieno esitysaskel.”            ELIXIR-keskuksen CSC:n tarjoamat palvelut.         CSC Sensitive Data-alusta tukee muitakin
-     ComPatAI-konsortio luo omaa founda-               ”Olemme erittäin tyytyväisiä CSC:ltä saa-      vastaavia hankkeita. Tällainen on esimerkiksi
-tion-tekoälymallia suomalaiseen dataan pe-         maamme tukeen, kun puhutaan näin poikke-           EU:n digipatologian arkiston rakennushanke
-rustuen.                                           uksellisen isosta hankkeesta ja datamäärästä.      bigpicture.eu, joka suunnitelman mukaan al-
-     ”Tämä on perustutkimusta, joka mahdol-        Olemme etuoikeutetussa asemassa, koska             kaa vuonna 2026 tarjota kestävää ratkaisua
-listaa sen, että olemme ensimmäisten joukos-       meillä on apuna CSC:n tapainen toimija, jolta      hallita ja tuoda digipatologian data-aineis-
-sa kehittämässä tähän maahan näitä malle-          voimme saada resursseja tällaiseen tutkimuk-       toja suurteholaskentapalveluihin Euroopan
-ja. Toivon, että emme olisi pelkästään isojen      seen. Se on selvästi kilpailuetu ja sellainen      laajuisesti.”
-ulkomaisten firmojen ja tutkimusryhmien            asia, mistä voi olla valtavan kiitollinen.”                             14.12.2024 | Ari Turunen
+mi kaikille kudoksille tai geeneille. Kaikkien
+geenien ekspressoituminen ei johda muutoksiin kudostasolla sillä tavoin, että se on
+ennustettavissa kudosleikekuvasta.”
 
+Terve kudos: Sidekudoksen joukossa nähdään
+säännöllisiä maitotiehyitä ja lobuluksia (rauhasliuskoja). Kuva: Fimlab
 
-                                                                   LISÄTIETOJA:
+Rintasyövän kudos: Kasvain muodostaa juosteisia rakenteita ja pieniä saarekkeita, jotka
+kasvavat epäsäännöllisesti stroomaan (kasvaimen sidekudosverkko) ja rasvaan. Kuva: Fimlab
 
-Ruusuvuorilab                               CSC – Tieteen tietotekniikan keskus Oy                 ELIXIR
-https://ruusuvuorilab.utu.fi                on valtion omistama, opetus- ja kulttuuriministeriön   rakentaa infrastruktuurin bioalan tutkimuksen
-Fimlab                                      hallinnoima, voittoa tavoittelematon osakeyhtiö.       tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
-https://fimlab.fi                           CSC ylläpitää ja kehittää valtion omistamaa keski-     molekyylibiologian laboratorion EMBL:n johtavat
-                                            tettyä tietotekniikkainfrastruktuuria.                 organisaatiot yhteiseksi biologisen informaation
-Turun yliopisto                                                                                    infrastruktuuriksi. Sen Suomen keskus on CSC
-                                            http://www.csc.fi
-https://www.utu.fi/fi                                                                              Tieteen tietotekniikan keskus Oy.
-                                            https://research.csc.fi/cloud-computing
-                                                                                                   http://www.elixir-finland.org
-                                                                                                   http://www.elixir-europe.org
+Pekka Ruusuvuoren tutkimus (Towards
+AI-enabled computational pathology) on
+Suomen Akatemian rahoittama ja kuuluu
+LUMI Extreme scale access-projekteihin, jossa pilotoidaan suurteholaskentaa julkisilla
+datoilla. Ruusuvuorella ja Leena Latosella on
+lisäksi Suomen Akatemian rahoittama suurteholaskentaan keskittyvä hanke kudosten
+virtuaalivärjäykseen liittyen. Suomen Akatemian rahoituksella vahvistetaan eurooppalaisen EuroHPC (European High-Performance Computing) -suurteholaskennan resurssien ja LUMI-supertietokoneen hyödyntämistä
+lippulaivojen aihealueiden tieteelliseen tutkimukseen.
+ComPatAI-konsortio kehittää suurten
+datamassojen hyödyntämiseen ns. foundation-mallia. Foundation-malli luo yleiskäyttöisen perustan erilaisille tekoälyratkaisuille
+oppien histologiaa suuresta näytemäärästä
+ilman kohdemuuttujia tai annotointeja.
+”Kun tälle mallille aletaan opettaa vaikkapa rintasyövän tai eturauhassyövän tunnistusta, malli alkaa oppimaan pyydettyä tehtävää.
+Näin pääsemme paljon nopeammin tarkempiin ratkaisuihin. Pystymme hyödyntämään
+mittavaa data-aineistoa, vaikka meillä ei olisi
+annotointeja. Se on hieno esitysaskel.”
+ComPatAI-konsortio luo omaa foundation-tekoälymallia suomalaiseen dataan perustuen.
+”Tämä on perustutkimusta, joka mahdollistaa sen, että olemme ensimmäisten joukossa kehittämässä tähän maahan näitä malleja. Toivon, että emme olisi pelkästään isojen
+ulkomaisten firmojen ja tutkimusryhmien
 
+varassa vaan että meillä rakennettaisiin suomalaiseen dataan perustuvaa mallia. Meillä
+on tässä maassa laadukasta populaatiotason
+kohorttidataa, jota pitää päästä hyödyntämään. Toivon, että se johtaa siihen, että saadaan Suomeen yrityksiä, joiden kehittämät
+ratkaisut viedään potilaan hyödyksi rutiinidiagnostiikkaan.”
+Tärkeä kysymys on, kuinka nopeasti dataa
+pystytään siirtämään ja hyödyntämään. Laskentaa ja datan tallennuskapasiteettia tarvitaan koko ajan. Tähän tulevat apuun Suomen
+ELIXIR-keskuksen CSC:n tarjoamat palvelut.
+”Olemme erittäin tyytyväisiä CSC:ltä saamaamme tukeen, kun puhutaan näin poikkeuksellisen isosta hankkeesta ja datamäärästä.
+Olemme etuoikeutetussa asemassa, koska
+meillä on apuna CSC:n tapainen toimija, jolta
+voimme saada resursseja tällaiseen tutkimukseen. Se on selvästi kilpailuetu ja sellainen
+asia, mistä voi olla valtavan kiitollinen.”
 
+Digipatologian ja muiden potentiaalistesti sensitiivisten terveysdatan datatyyppien
+kuten rekisteri- ja omiikkatietovarantojen
+saatavuus tietoturvallisessa CSC:n käyttöympäristössä kasvaa tulevaisuudessa.
+”Kehitys on vasta alussa”, sanoo Tommi
+Nyrönen, joka on Suomen ELIXIR-toimintojen johtaja.
+”Suomen ELIXIR on edistänyt CompPatAI-tutkimuksen edellyttämien biolääketieteellisten resurssien muuttamista CSC:n
+alustapalveluksi. Työn tuloksena syntynyt
+CSC Sensitive Data-alusta tukee muitakin
+vastaavia hankkeita. Tällainen on esimerkiksi
+EU:n digipatologian arkiston rakennushanke
+bigpicture.eu, joka suunnitelman mukaan alkaa vuonna 2026 tarjota kestävää ratkaisua
+hallita ja tuoda digipatologian data-aineistoja suurteholaskentapalveluihin Euroopan
+laajuisesti.”
+14.12.2024 | Ari Turunen
 
+LISÄTIETOJA:
+Ruusuvuorilab
+https://ruusuvuorilab.utu.fi
+Fimlab
+https://fimlab.fi
+Turun yliopisto
+https://www.utu.fi/fi
 
-SUOMEN ELIXIR                                                         ELIXIR PÄÄMAJA
-Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi                       EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland               www.elixir-europe.org
+CSC – Tieteen tietotekniikan keskus Oy
 
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 

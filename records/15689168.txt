@@ -1,191 +1,273 @@
 Vinka-alkaloidit: Madagaskarin lahja syövän torjuntaan
-Ruusukatara (Catharanthus roseus) on kaunis Madagaskarin saarella kasvava kukka. Se on yksi mer-
-kittävimmistä kasvilääkkeistä syövän hoidossa. Kukka on pelastanut tuhansia lymfaattiseen leuke-
-miaan sairastuneita lapsia. Ruusukatara on loistava esimerkki siitä, miksi luonnon monimuotoisuut-
-ta pitää suojella. Saarella eristyksissä kasvaneen ruusukataran genomin mutaatiot ovat antaneet
-kasville sekundaarisia aineenvaihduntatuotteita, jotta tämä selviytyisi Madagaskarin ekosystee-
-missä. Ruusukatarasta löytyy yli 200 alkaloidiyhdistettä, joista vinkristiiniä ja vinblastiinia käyte-
-tään lääkehoidoissa. Vaikka uusia syöpälääkkeitä kehitetään jatkuvasti, vinkristiini ja vinblastiini eli
+Ruusukatara (Catharanthus roseus) on kaunis Madagaskarin saarella kasvava kukka. Se on yksi merkittävimmistä kasvilääkkeistä syövän hoidossa. Kukka on pelastanut tuhansia lymfaattiseen leukemiaan sairastuneita lapsia. Ruusukatara on loistava esimerkki siitä, miksi luonnon monimuotoisuutta pitää suojella. Saarella eristyksissä kasvaneen ruusukataran genomin mutaatiot ovat antaneet
+kasville sekundaarisia aineenvaihduntatuotteita, jotta tämä selviytyisi Madagaskarin ekosysteemissä. Ruusukatarasta löytyy yli 200 alkaloidiyhdistettä, joista vinkristiiniä ja vinblastiinia käytetään lääkehoidoissa. Vaikka uusia syöpälääkkeitä kehitetään jatkuvasti, vinkristiini ja vinblastiini eli
 vinka-alkaloidit ovat edelleen tärkeitä lääketieteessä.
 
+Ruusukataran biosynteesiä, prosessia, jossa
+uusia yhdisteitä syntyy entsyymien nopeuttamina yksinkertaista lähtöaineista, selvitettiin vuosia. Ruusukataran lehtiä on perinteisesti käytetty Madagaskarilla verensokerin
+alentamiseen ja diabeteksen hallintaan sekä
+tulehdusten ja haavojen hoitoon. Kun kanadalaiset tutkijat Robert Noble ja Charles
+Beer alkoivat 1950-luvulla selvittää, miten
+ruusukatara alensi verensokeria, he löysivätkin muuta mielenkiintoista.
+Noble ja Beer antoivat rotille suun kautta kukan uutteita, mutta seerumin glukoositasoissa ei havaittu vaikutusta. Tutkijat kokeilivat toista lähestymistapaa ja antoivat
+rotille uutetta suonensisäisesti toivoen sen
+voimistavan verensokeria alentavaa vaikutus-
 
+ta. Tämä johti odottamattomiin seurauksiin:
+kaikki rotat kuolivat bakteerien aiheuttamiin
+infektioihin. Tutkijat kuitenkin huomasivat,
+että kasvin uutteet vaikuttivat immunosuppressiivisesti eli voimakkaasti valkosoluihin
+ja luuytimeen. Tämä johti tarkemmassa tutkimuksessa syöpää estävien ominaisuuksien
+löytämiseen. Noble ja Beer analysoivat ruusukatarasta saatuja aineita, kunnes tunnistivat
+vaikuttavan yhdisteen, jonka he nimesivät vinkaleukoblastiiniksi (vinblastiini). Vinblastiini
+häiritsee solun sisäistä aineenvaihduntaa ja
+pysäyttää solun jakautumisen – toisin sanoen
+se on solunsalpaaja.
+Charles D. Carmichael ja Harold P. S. Harington eristivät vinkristiinin ruusukatarasta 1950-luvulla. Carmichael ja Harington
 
+työskentelivät Canadian Cancer Research
+Foundationin alaisuudessa, ja heidän tutkimuksensa keskittyivät syöpälääkkeiden etsimiseen luonnonvaraisista kasveista. Vinkristiini oli yksi heidän löytämistään tehokkaista
+aineista, jotka estivät syöpäsolujen jakautumista.
+Samaan aikaan Gordon Svoboda ja Irving
+Johnson Eli Lilly and Company -lääkeyhtiössä
+tutkivat kasvinäytteitä eri puolilta maailmaa
+toivoen löytävänsä kasviuutteita, joista voitaisiin kehittää syöpälääkkeitä. He osallistuivat konferenssiin, jossa kanadalaiset tutkijat
+esittelivät tutkimuksiaan.
+He huomasivat jakavansa yhteisen kiinnostuksen ruusukataraan. Tämä johti yhteistyöhön.
 
-Ruusukataran biosynteesiä, prosessia, jossa      ta. Tämä johti odottamattomiin seurauksiin:        työskentelivät Canadian Cancer Research
-uusia yhdisteitä syntyy entsyymien nopeut-       kaikki rotat kuolivat bakteerien aiheuttamiin      Foundationin alaisuudessa, ja heidän tutki-
-tamina yksinkertaista lähtöaineista, selvitet-   infektioihin. Tutkijat kuitenkin huomasivat,       muksensa keskittyivät syöpälääkkeiden etsi-
-tiin vuosia. Ruusukataran lehtiä on perintei-    että kasvin uutteet vaikuttivat immunosup-         miseen luonnonvaraisista kasveista. Vinkris-
-sesti käytetty Madagaskarilla verensokerin       pressiivisesti eli voimakkaasti valkosoluihin      tiini oli yksi heidän löytämistään tehokkaista
-alentamiseen ja diabeteksen hallintaan sekä      ja luuytimeen. Tämä johti tarkemmassa tut-         aineista, jotka estivät syöpäsolujen jakau-
-tulehdusten ja haavojen hoitoon. Kun ka-         kimuksessa syöpää estävien ominaisuuksien          tumista.
-nadalaiset tutkijat Robert Noble ja Charles      löytämiseen. Noble ja Beer analysoivat ruusu-           Samaan aikaan Gordon Svoboda ja Irving
-Beer alkoivat 1950-luvulla selvittää, miten      katarasta saatuja aineita, kunnes tunnistivat      Johnson Eli Lilly and Company -lääkeyhtiössä
-ruusukatara alensi verensokeria, he löysi-       vaikuttavan yhdisteen, jonka he nimesivät vin-     tutkivat kasvinäytteitä eri puolilta maailmaa
-vätkin muuta mielenkiintoista.                   kaleukoblastiiniksi (vinblastiini). Vinblastiini   toivoen löytävänsä kasviuutteita, joista voi-
-     Noble ja Beer antoivat rotille suun kaut-   häiritsee solun sisäistä aineenvaihduntaa ja       taisiin kehittää syöpälääkkeitä. He osallistui-
-ta kukan uutteita, mutta seerumin glukoosi-      pysäyttää solun jakautumisen – toisin sanoen       vat konferenssiin, jossa kanadalaiset tutkijat
-tasoissa ei havaittu vaikutusta. Tutkijat ko-    se on solunsalpaaja.                               esittelivät tutkimuksiaan.
-keilivat toista lähestymistapaa ja antoivat           Charles D. Carmichael ja Harold P. S. Har-         He huomasivat jakavansa yhteisen kiin-
-rotille uutetta suonensisäisesti toivoen sen     ington eristivät vinkristiinin ruusukataras-       nostuksen ruusukataraan. Tämä johti yhteis-
-voimistavan verensokeria alentavaa vaikutus-     ta 1950-luvulla. Carmichael ja Harington           työhön.
-                                                                                                Täysin synteettisen reitin vinblastiinin valmis-
-                                                                                                tukseen kehitti Phil Baran tutkimusryhmänsä
-      VINBLASTIINI                                                                              kanssa vasta vuonna 2010. Tämä oli merkittävä
-                                                                                                saavutus, koska vinblastiinin rakenne sisältää kak-
-                                                                                                si monimutkaista indolialkaloidia, vinkaliinin ja
-                                                                                                katarantiinin, jotka piti yhdistää tarkasti oikeassa
-                                                                                                konfiguraatiossa. Tässä yhteydessä konfiguraatio
-            HIILI                                                                               tarkoittaa molekyylin atomien kolmiulotteista
-                                                                                                järjestäytymistä eli sitä, miten atomit ovat ava-
-            HAPPI                                                                               ruudellisesti sijoittuneet toisiinsa nähden. Oikea
-            TYPPI                                                                               kolmiulotteinen rakenne on olennaista, jotta
-                                                                                                vinblastiini voi sitoutua tehokkaasti kohdepro-
-            VETY                                                                                teiineihinsa ja toimia lääkkeenä. Jos synteesissä
-                                                                                                muodostuisi väärä konfiguraatio, lopputuotteella
-                                                                                                ei olisi toivottuja biologisia vaikutuksia tai se voi-
-                                                                                                si jopa olla haitallinen. Vaikka synteettinen reitti
-                                                                                                on olemassa, teollisessa tuotannossa vinblastiinia
-                                                                                                valmistetaan yhä pääasiassa puolisynteettisesti
-      Vinka-alkaloidit ovat ensimmäisiä tunnettuja luonnosta peräisin olevia syö-               ruusukatarasta, koska se on taloudellisesti ja käy-
-      pälääkkeitä. Vinblastiini ja vinkristiini kuuluvat WHO:n olennaisten lääkkei-             tännöllisesti tehokkaampaa. Silti äärimmäisen
-      den listaan. Näiden alkaloidien monimutkainen rakenne on tehnyt syntee-                   suuria määriä kasvimateriaalia tarvitaan. Yhden
-      sistä haastavaa. Vinkristiinin ensimmäisen synteesin suoritti kemisti Robert              gramman vinkristiinin valmistukseen tarvitaan
-      B. Woodward yhdessä tutkimusryhmänsä kanssa Harvardin yliopistossa                        2 000 kg kuivattuja lehtiä, kun gramman vinblas-
-      vuonna 1961. Woodward sai kemian Nobelin palkinnon vuonna 1965.                           tiinin tuottamiseen tarvitaan 500 kg lehtiä.
+VINBLASTIINI
 
+HIILI
+HAPPI
+TYPPI
+VETY
 
+Vinka-alkaloidit ovat ensimmäisiä tunnettuja luonnosta peräisin olevia syöpälääkkeitä. Vinblastiini ja vinkristiini kuuluvat WHO:n olennaisten lääkkeiden listaan. Näiden alkaloidien monimutkainen rakenne on tehnyt synteesistä haastavaa. Vinkristiinin ensimmäisen synteesin suoritti kemisti Robert
+B. Woodward yhdessä tutkimusryhmänsä kanssa Harvardin yliopistossa
+vuonna 1961. Woodward sai kemian Nobelin palkinnon vuonna 1965.
 
-     Svoboda ja Irving tutkivat, miten vinkris-      marjakuusesta (Taxus brevifolia) saadun pakli-       näiden harvinaisten molekyylien uusiokäyttö
-tiini vaikutti mikrotubulusten muodostumi-           takselin vaikutus kohdistuu mikrotubuluksiin         uuteen käyttötarkoitukseen kuten lääkkeeksi
-seen ja solujen jakautumisprosessiin. Mi-            eli solun tukirankaan. Tukiranka rakentuu            vaatii innovaation”, sanoo Suomen ELIXIR-kes-
-krotubulukset ovat tärkeitä monille solun            tubuliini-nimisistä proteiineista, jotka muo-        kuksen johtaja Tommi Nyrönen. Nyrönen on
-toiminnoille, kuten jakautumiselle, aineiden         dostavat pitkiä säikeitä. Vinkristiini ja vinblas-   tutkinut lääkeaineita.
-kuljetukselle ja solun rakenteen ylläpidolle.        tiini sitoutuvat tubuliinin ß-osaan ja estävät            ”Luonnonaineiden rakenteet, jotka voivat
-Soluviljelmät saivat vinkristiiniä, mikä mah-        säikeiden muodostumisen, jolloin solut eivät         olla myrkyllisiä yhdelle lajille voivat oikein an-
-dollisti sen, että tutkijat pystyivät seuraamaan     pysty jakautumaan normaalisti. Kaikki kolme          nosteltuna kuitenkin auttaa toista lajia kuten
-vinkristiinin vaikutuksia mikroskoopilla ja          ainetta vaikuttavat mirotubulusten toimin-           vinka-alkaloiden tapauksessa. Jännittävää
-arvioimaan sen tehokkuutta solujen jakau-            taan mutta eri tavoin. Ne pysäyttävät solun          on se, mitä emme vielä tiedä, koska emme
-tumisen estämisessä.                                 jakautumisen metafaasivaiheeseen. Mikrotu-           vielä tunne kaikkia maapallon mikrobeja tai
-     Vinkristiini ja vinblastiini ovat myrkyllisiä   buluksiin vaikuttaminen estää siis kasvaimen         kasveja. Vastaavia löytöjä on mahdollista teh-
-hyönteisille ja kasvinsyöjille. Ne ovat indolial-    kasvua, mikäli syöpäsolujen rakenne muuttuu          dä jatkossa keräämällä ja analysoimalla tut-
-kaloideja, jotka estävät solunjakautumista           lääkkeen ansiosta epävakaaksi.                       kimuksen tuottamaa molekyylitason dataa
-ja voivat lamauttaa tai tappaa ruusukataran               Vinkristiini on tyypillisesti tehokkaam-        elävästä luonnosta.”
-syöjät. Ihmisessä yhdisteiden vaikutus on            pi verisyövissä, kuten akuutin lymfaattisen
-toinen, niiden on todettu auttavan elimistöä         leukemian hoidossa. Vinblastiini on parempi          Mitä ELIXIR-tietokannoista
-taistelussa syöpäsoluja vastaan.                     kiinteiden kasvainten hoidossa. Sitä käytetään       saadaan selville vinka-
-     Suurin osa kasvipohjaisista syöpälääkkeis-      Hodgkinin lymfooman, non-Hodgkinin lym-              alkaloideista?
-tä kohdistuu tavalla tai toisella solun jakautu-     fooman, rintasyövän ja kivessyövän hoidossa.         Tietoa vinka-alkaloideista löytyy monista
-miseen. Tämä tekee niistä tehokkaita syövän               ”On kiehtovaa, että kasvien ja hyönteisten      tietokannoista. Esimerkiksi ChEMBL, Bio-
-torjunnassa. Koska syöpäsolut jakautuvat             keskinäisen selviytymisen prosessin myötä            Studies, UniProt ja Reactome tarjoavat tietoa
-hallitsemattomasti, monet lääkkeet tähtää-           syntyneet molekyylit voivat vaikuttaa ihmisen        farmakologisista ominaisuuksista, kohdep-
-vät juuri jakaantumisprosessin estämiseen.           biologisiin prosesseihin. Luonnossa kemialli-        roteiineista (kuten tubuliini), mekanismeista
-Vinkristiini ja vinblastiini sekä Tyynenmeren        nen aktiivinen rakenne ei ole sattumaa, mutta        ja solutason vaikutuksista.
-   ”ELIXIR on elävän luonnon tiedon infra-         Haku: Tietokannasta voi etsiä tiettyjä yhdis-
-struktuuri. Nämä tietokannat ovat osa ELIXIRin     teitä ja niiden Bioassay-tuloksia sekä arvioida
-tietovarantoja, jotka ovat vapaassa käytössä       niiden vaikutuksia erityisesti sytotoksisuuteen
-niin tieteelle tutkimukselle, opetukselle kuin     tai reseptorivasteisiin. Tietokanta mainitsee
-teollisuudelle”, sanoo Nyrönen.                    vuorovaikutukset haetun aineen ja eri lää-
-                                                   keyhdisteiden välillä (drug matrix).
+Svoboda ja Irving tutkivat, miten vinkristiini vaikutti mikrotubulusten muodostumiseen ja solujen jakautumisprosessiin. Mikrotubulukset ovat tärkeitä monille solun
+toiminnoille, kuten jakautumiselle, aineiden
+kuljetukselle ja solun rakenteen ylläpidolle.
+Soluviljelmät saivat vinkristiiniä, mikä mahdollisti sen, että tutkijat pystyivät seuraamaan
+vinkristiinin vaikutuksia mikroskoopilla ja
+arvioimaan sen tehokkuutta solujen jakautumisen estämisessä.
+Vinkristiini ja vinblastiini ovat myrkyllisiä
+hyönteisille ja kasvinsyöjille. Ne ovat indolialkaloideja, jotka estävät solunjakautumista
+ja voivat lamauttaa tai tappaa ruusukataran
+syöjät. Ihmisessä yhdisteiden vaikutus on
+toinen, niiden on todettu auttavan elimistöä
+taistelussa syöpäsoluja vastaan.
+Suurin osa kasvipohjaisista syöpälääkkeistä kohdistuu tavalla tai toisella solun jakautumiseen. Tämä tekee niistä tehokkaita syövän
+torjunnassa. Koska syöpäsolut jakautuvat
+hallitsemattomasti, monet lääkkeet tähtäävät juuri jakaantumisprosessin estämiseen.
+Vinkristiini ja vinblastiini sekä Tyynenmeren
 
-                                                   BioStudies:
-                                                   geenin ilmentyminen ja proteiinin
-                                                   vuorovaikutukset
-                                                   BioStudies-tietokanta tarjoaa keskitetyn
-                                                   paikan biologisten tutkimusten kuvausten
-                                                   tallentamiseen. Se sisältää linkkejä näiden
-                                                   tutkimusten dataan muissa tietokannois-                 UniProt (Universal Protein Resource) on
-                                                   sa sekä dataa, joka ei sovi olemassa oleviin       maailman johtava korkealaatuinen, kattava
-                                                   rakenteellisiin arkistoihin. Tämä mahdollis-       ja vapaasti saatavilla oleva proteiinisekvens-
-                                                   taa monenlaisten tutkimustyyppien tallen-          sien ja -toimintojen tietokanta, jota ylläpitää
-                                                                                                      UniProt-konsortio. UniProt tarjoaa laajan ja
-                                                                                                      yksityiskohtaisen tietopaketin proteiinien
-ChEMBL:                                                                                               rakenteesta, toiminnasta, vuorovaikutuk-
-lääkkeen imeytyminen ja vaste                                                                         sista, geneettisistä taustoista ja sairauksista.
-ChEMBL (Chemical Database) on kemikaa-                                                                Tietokanta on erityisen hyödyllinen lääkeke-
-litietokanta, joka keskittyy erityisesti lääk-                                                        hityksessä ja lääkeaineiden vaikutusmeka-
-keiden ja niiden kohdeproteiinien vuorovai-                                                           nismien ymmärtämisessä, koska se auttaa
-kutukseen, ja sen avulla voidaan tarkastella                                                          kartoittamaan, miten lääkkeet vaikuttavat
-lääkkeiden biologisia vaikutuksia ja farmako-                                                         proteiinien toimintaan.
-logisia profiileja. Tietokanta sisältää tietoa                                                             UniProt sisältää proteiinien aminohappo-
-lääkeaineiden tehokkuudesta, turvallisuu-                                                             sekvenssejä (sekvenssejä, jotka määrittävät
-desta ja muista biologisista vasteista.            tamisen yksinkertaisen formaatin avulla.           proteiinien rakenteen). Se voi sisältää tietoa
-     Metabolian avulla keho muuntaa lääkkeen       ArrayExpress toimi yli 20 vuoden ajan funk-        siitä, miten proteiinit ovat kehittyneet ja miten
-aktiivisia yhdisteitä vähemmän aktiivisiksi tai    tionaalisen genomiikan tietokantana. Syys-         ne eroavat toisistaan eri lajeilla. Tietokanta
-helposti poistettaviksi yhdisteiksi. Usein sy-     kuussa 2022 ArrayExpressin käyttöliittymä          linkittyy proteiinien kolmiulotteisten raken-
-tokromi P450 -entsyymit aiheuttavat nämä           poistettiin käytöstä, ja kaikki data siirret-      teiden tietokantaan PDB:hen, joka auttaa
-kemialliset muutokset. Lääkkeen metabolia          tiin BioStudies-tietokantaan. Tämä muutos          ymmärtämään niiden toimintamekanisme-
-vaikuttaa siihen, kuinka pitkään lääke vai-        mahdollistaa datan paremman integroinnin           ja ja vuorovaikutuksia muiden molekyylien
-kuttaa kehossa, kuinka nopeasti se poistuu ja      ja saavutettavuuden tutkimusyhteisölle.            kanssa. UniProt tarjoaa tietoa siitä, mitä ta-
-kuinka tehokas se on. Jos lääkkeen metabolia                                                          pahtuu, jos lääkeaineen tiedetään sitoutuvan
-on hidas, se voi jäädä elimistöön pidemmäksi       Haku: Jos tutkitaan esimerkiksi vinkristiinin      proteiineihin ja vaikuttavan niiden toimin-
-aikaa, kun taas nopea metabolia heikentää          vaikutusta syöpäsolujen kasvuun, BioStudies        taan. Tällöin voidaan löytää tietoa siitä, miten
-lääkkeen vaikutuksen kestoa. Metaboliareitti       voi sisältää koeasetelmia, analyysimenetelmiä      lääkkeet muuttavat proteiinien toiminnan ja
-voi vaihdella eri henkilöillä geneettisten teki-   ja tuloksia, jotka auttavat tulkinnassa.           miten proteiinit voivat muuttaa lääkkeiden
-jöiden, ympäristön ja muiden lääkkeiden mu-                                                           tehokkuutta. UniProt tarjoaa tietoa myös
-kaan. Siksi kahden eri henkilön vaste tiettyyn     UniProt:                                           siitä, mistä geeneistä proteiinit syntyvät, kuin-
-lääkkeeseen voi olla erilainen.                    lääkkeen kohdeproteiinit                           ka geenejä säädellään ja miten geneettiset
-     Bioassay (biologinen koe) tarkoittaa ko-      Lääkkeellä, kuten vinblastiinilla, voi olla        muutokset (esimerkiksi mutaatioiden kaut-
-keellista menetelmää, jossa mitataan bio-          useita kohdeproteiineja, jotka se voi akti-        ta) voivat vaikuttaa proteiinien toimintaan
-logisen vasteen voimakkuus tai tehokkuus           voida, estää tai modifioida sen biologisten        ja aiheuttaa sairauksia.
-tietylle aineelle, kuten lääkkeelle, kemikaa-      vaikutusten saavuttamiseksi. Lääkkeen koh-
-lille tai luonnontuotteelle. Tämä on erityisen     deproteiinit voivat liittyä useisiin biologisiin   Haku: Tietokannan avulla voi tutkia tubulii-
-tärkeää lääkkeiden kehityksessä, koska se          prosesseihin ja solukalvoihin eri elinjärjestel-   niproteiinien vuorovaikutuksia vinkristiinin
-antaa arvokasta tietoa siitä, miten aine vai-      missä, ja niiden määrä voi vaihdella lääkkeen      kanssa ja sen vaikutusta solujen jakautu-
-kuttaa elimistössä.                                rakenteen ja toiminnan mukaan.                     miseen.
-       Ruusukatara on yksi harvoista
-       kasveista, joista on saatu suoraan
-       hyväksyttyjä syöpälääkkeitä. Ni-
-       met vinblastiini ja vinkristiini saa-
-       tiin vinca-kasvisuvusta (talviot),
-       johon ruusukatara kuuluu. Vinca
-       on osa Apocynaceae-heimoa, ku-
-       ten oleanteri (Nerium oleander).
-       Vinca-suvun kasvit ovat moni-
-       vuotisia maanpeitekasveja, joita
-       käytetään usein puutarhoissa ja
-       pihoilla. Niillä on kiiltävät lehdet
-       ja näyttävät kukat.
+Täysin synteettisen reitin vinblastiinin valmistukseen kehitti Phil Baran tutkimusryhmänsä
+kanssa vasta vuonna 2010. Tämä oli merkittävä
+saavutus, koska vinblastiinin rakenne sisältää kaksi monimutkaista indolialkaloidia, vinkaliinin ja
+katarantiinin, jotka piti yhdistää tarkasti oikeassa
+konfiguraatiossa. Tässä yhteydessä konfiguraatio
+tarkoittaa molekyylin atomien kolmiulotteista
+järjestäytymistä eli sitä, miten atomit ovat avaruudellisesti sijoittuneet toisiinsa nähden. Oikea
+kolmiulotteinen rakenne on olennaista, jotta
+vinblastiini voi sitoutua tehokkaasti kohdeproteiineihinsa ja toimia lääkkeenä. Jos synteesissä
+muodostuisi väärä konfiguraatio, lopputuotteella
+ei olisi toivottuja biologisia vaikutuksia tai se voisi jopa olla haitallinen. Vaikka synteettinen reitti
+on olemassa, teollisessa tuotannossa vinblastiinia
+valmistetaan yhä pääasiassa puolisynteettisesti
+ruusukatarasta, koska se on taloudellisesti ja käytännöllisesti tehokkaampaa. Silti äärimmäisen
+suuria määriä kasvimateriaalia tarvitaan. Yhden
+gramman vinkristiinin valmistukseen tarvitaan
+2 000 kg kuivattuja lehtiä, kun gramman vinblastiinin tuottamiseen tarvitaan 500 kg lehtiä.
 
+marjakuusesta (Taxus brevifolia) saadun paklitakselin vaikutus kohdistuu mikrotubuluksiin
+eli solun tukirankaan. Tukiranka rakentuu
+tubuliini-nimisistä proteiineista, jotka muodostavat pitkiä säikeitä. Vinkristiini ja vinblastiini sitoutuvat tubuliinin ß-osaan ja estävät
+säikeiden muodostumisen, jolloin solut eivät
+pysty jakautumaan normaalisti. Kaikki kolme
+ainetta vaikuttavat mirotubulusten toimintaan mutta eri tavoin. Ne pysäyttävät solun
+jakautumisen metafaasivaiheeseen. Mikrotubuluksiin vaikuttaminen estää siis kasvaimen
+kasvua, mikäli syöpäsolujen rakenne muuttuu
+lääkkeen ansiosta epävakaaksi.
+Vinkristiini on tyypillisesti tehokkaampi verisyövissä, kuten akuutin lymfaattisen
+leukemian hoidossa. Vinblastiini on parempi
+kiinteiden kasvainten hoidossa. Sitä käytetään
+Hodgkinin lymfooman, non-Hodgkinin lymfooman, rintasyövän ja kivessyövän hoidossa.
+”On kiehtovaa, että kasvien ja hyönteisten
+keskinäisen selviytymisen prosessin myötä
+syntyneet molekyylit voivat vaikuttaa ihmisen
+biologisiin prosesseihin. Luonnossa kemiallinen aktiivinen rakenne ei ole sattumaa, mutta
 
+näiden harvinaisten molekyylien uusiokäyttö
+uuteen käyttötarkoitukseen kuten lääkkeeksi
+vaatii innovaation”, sanoo Suomen ELIXIR-keskuksen johtaja Tommi Nyrönen. Nyrönen on
+tutkinut lääkeaineita.
+”Luonnonaineiden rakenteet, jotka voivat
+olla myrkyllisiä yhdelle lajille voivat oikein annosteltuna kuitenkin auttaa toista lajia kuten
+vinka-alkaloiden tapauksessa. Jännittävää
+on se, mitä emme vielä tiedä, koska emme
+vielä tunne kaikkia maapallon mikrobeja tai
+kasveja. Vastaavia löytöjä on mahdollista tehdä jatkossa keräämällä ja analysoimalla tutkimuksen tuottamaa molekyylitason dataa
+elävästä luonnosta.”
 
-Reactome:                                            lääkekehityksessä ja biomarkkerien etsinnäs-
-solujen signalointireitit                            sä. Reactome tarjoaa visuaalisia reittikartto-
-Tietokanta sisältää solutason tapahtumia             ja, joissa on kuvattu eri biologisia reittejä ja
-ja signalointireittejä. Se on käsintarkistet-        niiden molekyylitason vuorovaikutukset. Esi-
-tu tietokanta, joka tarjoaa tietoa solujen ja        merkiksi vinkristiinin vaikutus voidaan liittää
-elinten toiminnan biokemiallisista reakti-           tiettyihin reitteihin, kuten solun jakautumisen
-oista. Näihin kuuluvat proteiinien, RNA:n            säätelyyn ja apoptoosiin (solukuolema).
-ja muiden biomolekyylien vuorovaikutuk-
-set, kuten signalointireitit, metaboliareitit        Haku: Tietokannan avulla voidaan selvittää,
-ja geeniekspressio.                                  miten vinkristiini vaikuttaa eri signalointi-
-    Se tarjoaa myös tietoa, miten tiettyjen eli-     reitteihin ja miten sen vaikutus ilmenee koko
-mistön biologisten reaktioiden häiriöt voivat        solussa.
-johtaa sairauksiin. Tämä voi olla hyödyllistä                              18.3.2025 | Ari Turunen
+Mitä ELIXIR-tietokannoista
+saadaan selville vinkaalkaloideista?
+Tietoa vinka-alkaloideista löytyy monista
+tietokannoista. Esimerkiksi ChEMBL, BioStudies, UniProt ja Reactome tarjoavat tietoa
+farmakologisista ominaisuuksista, kohdeproteiineista (kuten tubuliini), mekanismeista
+ja solutason vaikutuksista.
 
+”ELIXIR on elävän luonnon tiedon infrastruktuuri. Nämä tietokannat ovat osa ELIXIRin
+tietovarantoja, jotka ovat vapaassa käytössä
+niin tieteelle tutkimukselle, opetukselle kuin
+teollisuudelle”, sanoo Nyrönen.
 
+Haku: Tietokannasta voi etsiä tiettyjä yhdisteitä ja niiden Bioassay-tuloksia sekä arvioida
+niiden vaikutuksia erityisesti sytotoksisuuteen
+tai reseptorivasteisiin. Tietokanta mainitsee
+vuorovaikutukset haetun aineen ja eri lääkeyhdisteiden välillä (drug matrix).
 
+BioStudies:
+geenin ilmentyminen ja proteiinin
+vuorovaikutukset
+BioStudies-tietokanta tarjoaa keskitetyn
+paikan biologisten tutkimusten kuvausten
+tallentamiseen. Se sisältää linkkejä näiden
+tutkimusten dataan muissa tietokannoissa sekä dataa, joka ei sovi olemassa oleviin
+rakenteellisiin arkistoihin. Tämä mahdollistaa monenlaisten tutkimustyyppien tallen-
 
-                                                                      LISÄTIETOJA:
+ChEMBL:
+lääkkeen imeytyminen ja vaste
+ChEMBL (Chemical Database) on kemikaalitietokanta, joka keskittyy erityisesti lääkkeiden ja niiden kohdeproteiinien vuorovaikutukseen, ja sen avulla voidaan tarkastella
+lääkkeiden biologisia vaikutuksia ja farmakologisia profiileja. Tietokanta sisältää tietoa
+lääkeaineiden tehokkuudesta, turvallisuudesta ja muista biologisista vasteista.
+Metabolian avulla keho muuntaa lääkkeen
+aktiivisia yhdisteitä vähemmän aktiivisiksi tai
+helposti poistettaviksi yhdisteiksi. Usein sytokromi P450 -entsyymit aiheuttavat nämä
+kemialliset muutokset. Lääkkeen metabolia
+vaikuttaa siihen, kuinka pitkään lääke vaikuttaa kehossa, kuinka nopeasti se poistuu ja
+kuinka tehokas se on. Jos lääkkeen metabolia
+on hidas, se voi jäädä elimistöön pidemmäksi
+aikaa, kun taas nopea metabolia heikentää
+lääkkeen vaikutuksen kestoa. Metaboliareitti
+voi vaihdella eri henkilöillä geneettisten tekijöiden, ympäristön ja muiden lääkkeiden mukaan. Siksi kahden eri henkilön vaste tiettyyn
+lääkkeeseen voi olla erilainen.
+Bioassay (biologinen koe) tarkoittaa kokeellista menetelmää, jossa mitataan biologisen vasteen voimakkuus tai tehokkuus
+tietylle aineelle, kuten lääkkeelle, kemikaalille tai luonnontuotteelle. Tämä on erityisen
+tärkeää lääkkeiden kehityksessä, koska se
+antaa arvokasta tietoa siitä, miten aine vaikuttaa elimistössä.
 
-ELIXIR Core Data Resources                     CSC – Tieteen tietotekniikan keskus Oy                 ELIXIR
-https://elixir-europe.org/platforms/data/      on valtion omistama, opetus- ja kulttuuriministeriön   rakentaa infrastruktuurin bioalan tutkimuksen
-core-data-resources                            hallinnoima, voittoa tavoittelematon osakeyhtiö.       tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
-                                               CSC ylläpitää ja kehittää valtion omistamaa keski-     molekyylibiologian laboratorion EMBL:n johtavat
-                                               tettyä tietotekniikkainfrastruktuuria.                 organisaatiot yhteiseksi biologisen informaation
-                                               http://www.csc.fi                                      infrastruktuuriksi. Sen Suomen keskus on CSC
-                                               https://research.csc.fi/cloud-computing                Tieteen tietotekniikan keskus Oy.
-                                                                                                      http://www.elixir-finland.org
-                                                                                                      http://www.elixir-europe.org
+tamisen yksinkertaisen formaatin avulla.
+ArrayExpress toimi yli 20 vuoden ajan funktionaalisen genomiikan tietokantana. Syyskuussa 2022 ArrayExpressin käyttöliittymä
+poistettiin käytöstä, ja kaikki data siirrettiin BioStudies-tietokantaan. Tämä muutos
+mahdollistaa datan paremman integroinnin
+ja saavutettavuuden tutkimusyhteisölle.
+Haku: Jos tutkitaan esimerkiksi vinkristiinin
+vaikutusta syöpäsolujen kasvuun, BioStudies
+voi sisältää koeasetelmia, analyysimenetelmiä
+ja tuloksia, jotka auttavat tulkinnassa.
 
+UniProt:
+lääkkeen kohdeproteiinit
+Lääkkeellä, kuten vinblastiinilla, voi olla
+useita kohdeproteiineja, jotka se voi aktivoida, estää tai modifioida sen biologisten
+vaikutusten saavuttamiseksi. Lääkkeen kohdeproteiinit voivat liittyä useisiin biologisiin
+prosesseihin ja solukalvoihin eri elinjärjestelmissä, ja niiden määrä voi vaihdella lääkkeen
+rakenteen ja toiminnan mukaan.
 
+UniProt (Universal Protein Resource) on
+maailman johtava korkealaatuinen, kattava
+ja vapaasti saatavilla oleva proteiinisekvenssien ja -toimintojen tietokanta, jota ylläpitää
+UniProt-konsortio. UniProt tarjoaa laajan ja
+yksityiskohtaisen tietopaketin proteiinien
+rakenteesta, toiminnasta, vuorovaikutuksista, geneettisistä taustoista ja sairauksista.
+Tietokanta on erityisen hyödyllinen lääkekehityksessä ja lääkeaineiden vaikutusmekanismien ymmärtämisessä, koska se auttaa
+kartoittamaan, miten lääkkeet vaikuttavat
+proteiinien toimintaan.
+UniProt sisältää proteiinien aminohapposekvenssejä (sekvenssejä, jotka määrittävät
+proteiinien rakenteen). Se voi sisältää tietoa
+siitä, miten proteiinit ovat kehittyneet ja miten
+ne eroavat toisistaan eri lajeilla. Tietokanta
+linkittyy proteiinien kolmiulotteisten rakenteiden tietokantaan PDB:hen, joka auttaa
+ymmärtämään niiden toimintamekanismeja ja vuorovaikutuksia muiden molekyylien
+kanssa. UniProt tarjoaa tietoa siitä, mitä tapahtuu, jos lääkeaineen tiedetään sitoutuvan
+proteiineihin ja vaikuttavan niiden toimintaan. Tällöin voidaan löytää tietoa siitä, miten
+lääkkeet muuttavat proteiinien toiminnan ja
+miten proteiinit voivat muuttaa lääkkeiden
+tehokkuutta. UniProt tarjoaa tietoa myös
+siitä, mistä geeneistä proteiinit syntyvät, kuinka geenejä säädellään ja miten geneettiset
+muutokset (esimerkiksi mutaatioiden kautta) voivat vaikuttaa proteiinien toimintaan
+ja aiheuttaa sairauksia.
+Haku: Tietokannan avulla voi tutkia tubuliiniproteiinien vuorovaikutuksia vinkristiinin
+kanssa ja sen vaikutusta solujen jakautumiseen.
 
+Ruusukatara on yksi harvoista
+kasveista, joista on saatu suoraan
+hyväksyttyjä syöpälääkkeitä. Nimet vinblastiini ja vinkristiini saatiin vinca-kasvisuvusta (talviot),
+johon ruusukatara kuuluu. Vinca
+on osa Apocynaceae-heimoa, kuten oleanteri (Nerium oleander).
+Vinca-suvun kasvit ovat monivuotisia maanpeitekasveja, joita
+käytetään usein puutarhoissa ja
+pihoilla. Niillä on kiiltävät lehdet
+ja näyttävät kukat.
 
-SUOMEN ELIXIR                                                            ELIXIR PÄÄMAJA
-Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi                          EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland                  www.elixir-europe.org
+Reactome:
+solujen signalointireitit
+Tietokanta sisältää solutason tapahtumia
+ja signalointireittejä. Se on käsintarkistettu tietokanta, joka tarjoaa tietoa solujen ja
+elinten toiminnan biokemiallisista reaktioista. Näihin kuuluvat proteiinien, RNA:n
+ja muiden biomolekyylien vuorovaikutukset, kuten signalointireitit, metaboliareitit
+ja geeniekspressio.
+Se tarjoaa myös tietoa, miten tiettyjen elimistön biologisten reaktioiden häiriöt voivat
+johtaa sairauksiin. Tämä voi olla hyödyllistä
 
+lääkekehityksessä ja biomarkkerien etsinnässä. Reactome tarjoaa visuaalisia reittikarttoja, joissa on kuvattu eri biologisia reittejä ja
+niiden molekyylitason vuorovaikutukset. Esimerkiksi vinkristiinin vaikutus voidaan liittää
+tiettyihin reitteihin, kuten solun jakautumisen
+säätelyyn ja apoptoosiin (solukuolema).
+Haku: Tietokannan avulla voidaan selvittää,
+miten vinkristiini vaikuttaa eri signalointireitteihin ja miten sen vaikutus ilmenee koko
+solussa.
+18.3.2025 | Ari Turunen
+
+LISÄTIETOJA:
+ELIXIR Core Data Resources
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+https://elixir-europe.org/platforms/data/
+core-data-resources
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 
 
 Vinca alkaloids: Madagascar’s gift to cancer treatment
@@ -194,185 +276,292 @@ Madagascar. It is one of the most important medicinal plants in the treatment of
 thousands of children with lymphatic leukaemia. The Madagascar periwinkle is a great example of
 why biodiversity needs to be protected. It has grown in isolation on the island and developed genome
 mutations, creating secondary metabolic products that help the plant to survive in the Madagascar
-ecosystem. More than 200 alkaloid compounds are found in the Madagascar periwinkle, of which vin-
-cristine and vinblastine are used in medicinal treatments. Although new cancer drugs are constantly
+ecosystem. More than 200 alkaloid compounds are found in the Madagascar periwinkle, of which vincristine and vinblastine are used in medicinal treatments. Although new cancer drugs are constantly
 being developed, vincristine and vinblastine, or vinca alkaloids, are still important in medicine.
 
+The biosynthesis, which is the enzyme-catalysed process in which simple compounds are
+converted into new compounds, of the Madagascar periwinkle was studied for years. The
+plant’s leaves have traditionally been used in
+Madagascar to lower blood sugar levels and
+control diabetes, as well as to treat infections
+and wounds. When Canadian researchers
+Robert Noble and Charles Beer started to
+investigate how the Madagascar periwinkle
+lowers blood sugar in the 1950s, they found
+something else interesting instead.
+Noble and Beer gave rats flower extracts
+orally, but no effect on serum glucose levels was observed. The researchers tried a
+different approach, giving the rats the extract intravenously in the hope that it would
 
+boost the blood sugar lowering effect. This
+led to unexpected consequences: the rats
+died from bacterial infections. However,
+the researchers found that the extracts of
+the plant had an immunosuppressive effect,
+meaning a strong effect on white blood cells
+and bone marrow. This led to the discovery
+of anti-cancer properties in further research.
+Noble and Beer kept analysing Madagascar
+periwinkle substances until they identified
+the active compound, which they named
+vincaleukoblastine (vinblastine). Vinblastine interferes with intracellular metabolism
+and inhibits cell division, which means it is a
+chemotherapeutic agent.
+Charles D. Carmichael and Harold P. S.
+Harington isolated vincristine from the Mad-
 
+agascar periwinkle in the 1950s. Carmichael
+and Harington worked for the Canadian Cancer Research Foundation, and their research
+focused on discovering anti-cancer agents
+in wild plants. Vincristine was one of the
+effective substances they found to prevent
+cancer cells from dividing.
+At the same time, Gordon Svoboda and
+Irving Johnson at Eli Lilly and Company were
+studying plant samples from around the
+world in the hope of finding plant extracts
+that could be used to develop cancer drugs.
+They attended a conference where the Canadian researchers presented their research.
+The researchers found they shared a
+common interest in the Madagascar periwinkle and started cooperation.
 
-The biosynthesis, which is the enzyme-cata-        boost the blood sugar lowering effect. This       agascar periwinkle in the 1950s. Carmichael
-lysed process in which simple compounds are        led to unexpected consequences: the rats          and Harington worked for the Canadian Can-
-converted into new compounds, of the Mad-          died from bacterial infections. However,          cer Research Foundation, and their research
-agascar periwinkle was studied for years. The      the researchers found that the extracts of        focused on discovering anti-cancer agents
-plant’s leaves have traditionally been used in     the plant had an immunosuppressive effect,        in wild plants. Vincristine was one of the
-Madagascar to lower blood sugar levels and         meaning a strong effect on white blood cells      effective substances they found to prevent
-control diabetes, as well as to treat infections   and bone marrow. This led to the discovery        cancer cells from dividing.
-and wounds. When Canadian researchers              of anti-cancer properties in further research.        At the same time, Gordon Svoboda and
-Robert Noble and Charles Beer started to           Noble and Beer kept analysing Madagascar          Irving Johnson at Eli Lilly and Company were
-investigate how the Madagascar periwinkle          periwinkle substances until they identified       studying plant samples from around the
-lowers blood sugar in the 1950s, they found        the active compound, which they named             world in the hope of finding plant extracts
-something else interesting instead.                vincaleukoblastine (vinblastine). Vinblas-        that could be used to develop cancer drugs.
-    Noble and Beer gave rats flower extracts       tine interferes with intracellular metabolism     They attended a conference where the Cana-
-orally, but no effect on serum glucose lev-        and inhibits cell division, which means it is a   dian researchers presented their research.
-els was observed. The researchers tried a          chemotherapeutic agent.                               The researchers found they shared a
-different approach, giving the rats the ex-            Charles D. Carmichael and Harold P. S.        common interest in the Madagascar peri-
-tract intravenously in the hope that it would      Harington isolated vincristine from the Mad-      winkle and started cooperation.
-                                                                                           A fully synthetic route to vinblastine was only
-                                                                                           developed by Phil Baran and his research team
-                                                                                           in 2010. This was a significant achievement be-
-                                                                                           cause the structure of vinblastine contains two
-                                                                                           complex indole alkaloids, vincaline and catha-
-                                                                                           ranthine, which had to be precisely combined in
-                                                                                           the right configuration. In this context, configura-
-                                                                                           tion refers to the three-dimensional arrangement
-                                                                                           of molecule atoms, meaning how the atoms are
-                                                                                           spatially arranged in relation to each other. The
-                                                                                           correct three-dimensional structure is essential
-                                                                                           for vinblastine to bind efficiently to its target pro-
-                                                                                           teins and act as a drug. If the wrong configura-
-                                                                                           tion is formed during synthesis, the final product
-                                                                                           would not have the desired biological effects or
-                                                                                           could even be harmful. Although a synthetic route
-                                                                                           exists, in industrial production, vinblastine is still
-                                                                                           mainly produced semi-synthetically from the Mad-
-      Vinca alkaloids are the first known naturally-derived anti-cancer drugs.             agascar periwinkle, because this is more efficient
-      Vinblastine and vincristine are on the WHO list of essential medicines. The          both economically and practically. However, it re-
-      complex structure of these alkaloids has made synthesis challenging. The first       quires extremely large quantities of plant material.
-      synthesis of vincristine was carried out by chemist Robert B. Woodward and           One gram of vincristine requires 2,000 kg of dried
-      his research team at Harvard University in 1961. Woodward was awarded                leaves, and to produce one gram of vinblastine,
-      the Nobel Prize in chemistry in 1965.                                                500 kg of leaves are needed.
+Vinca alkaloids are the first known naturally-derived anti-cancer drugs.
+Vinblastine and vincristine are on the WHO list of essential medicines. The
+complex structure of these alkaloids has made synthesis challenging. The first
+synthesis of vincristine was carried out by chemist Robert B. Woodward and
+his research team at Harvard University in 1961. Woodward was awarded
+the Nobel Prize in chemistry in 1965.
 
+Svoboda and Irving studied the effect of
+vincristine on microtubule formation and
+cell division. Microtubules are important
+for many cellular functions, such as division,
+transport of materials and maintenance of
+cell structure. Cell cultures were treated
+with vincristine, which allowed the researchers to monitor the effects of vincristine under the microscope and assess its effectiveness in preventing cell division.
+Vincristine and vinblastine are toxic to
+insects and herbivores. They are indole alkaloids that inhibit cell division and can paralyse
+or kill insects and herbivores if they eat the
+Madagascar periwinkle. In humans, the compounds have a different effect and have been
+shown to help the body fight cancer cells.
+Most plant-based anti-cancer drugs target cell division in one way or another. This
+makes them effective in treating cancer.
+Because cancer cells divide uncontrollably,
+many drugs aim to prevent this process. Vincristine and vinblastine, and paclitaxel from
+the Pacific yew (Taxus brevifolia), target microtubules that form a part of the cytoskele-
 
+A fully synthetic route to vinblastine was only
+developed by Phil Baran and his research team
+in 2010. This was a significant achievement because the structure of vinblastine contains two
+complex indole alkaloids, vincaline and catharanthine, which had to be precisely combined in
+the right configuration. In this context, configuration refers to the three-dimensional arrangement
+of molecule atoms, meaning how the atoms are
+spatially arranged in relation to each other. The
+correct three-dimensional structure is essential
+for vinblastine to bind efficiently to its target proteins and act as a drug. If the wrong configuration is formed during synthesis, the final product
+would not have the desired biological effects or
+could even be harmful. Although a synthetic route
+exists, in industrial production, vinblastine is still
+mainly produced semi-synthetically from the Madagascar periwinkle, because this is more efficient
+both economically and practically. However, it requires extremely large quantities of plant material.
+One gram of vincristine requires 2,000 kg of dried
+leaves, and to produce one gram of vinblastine,
+500 kg of leaves are needed.
 
-    Svoboda and Irving studied the effect of        ton. The cytoskeleton is made up of proteins     Nyrönen, director of ELIXIR Node of Finland.
-vincristine on microtubule formation and            called tubulin, which form long strands. Vin-    Nyrönen has studied medicinal substances.
-cell division. Microtubules are important           cristine and vinblastine bind ß-tubulins and         “Natural compounds that may be toxic
-for many cellular functions, such as division,      block the formation of strands, preventing       to one species can, if properly dosed, help
-transport of materials and maintenance of           cells from dividing normally. All three sub-     another species, as in the case of vinca al-
-cell structure. Cell cultures were treated          stances affect microtubule function, but in      kaloids. What’s exciting is what we don’t
-with vincristine, which allowed the research-       different ways. They inhibit the cell from       yet know, because we don’t yet know all
-ers to monitor the effects of vincristine un-       dividing into the metaphase stage. In other      the microbes or plants on Earth yet. Similar
-der the microscope and assess its effective-        words, affecting microtubules prevents tu-       discoveries can be made in the future by col-
-ness in preventing cell division.                   mour growth, if the drug makes the structure     lecting and analysing molecular-level data
-    Vincristine and vinblastine are toxic to        of the cancer cells unstable.                    from research in living nature.”
-insects and herbivores. They are indole alka-            Vincristine is typically more effective
-loids that inhibit cell division and can paralyse   in treating blood cancers such as acute          What do ELIXIR databases tell us
-or kill insects and herbivores if they eat the      lymphoblastic leukaemia. Vinblastine, on         about vinca alkaloids?
-Madagascar periwinkle. In humans, the com-          the other hand, has a better effect on solid     Information on vinca alkaloids can be found
-pounds have a different effect and have been        tumours. It is used to treat Hodgkin lympho-     in many databases. For example, ChEMBL,
-shown to help the body fight cancer cells.          ma, non-Hodgkin lymphoma, breast cancer          BioStudies, UniProt and Reactome provide
-    Most plant-based anti-cancer drugs tar-         and testicular cancer.                           information on pharmacological properties,
-get cell division in one way or another. This            “It is fascinating that molecules created   target proteins (such as tubulin), mecha-
-makes them effective in treating cancer.            by the process of mutual survival between        nisms, and cellular effects.
-Because cancer cells divide uncontrollably,         plants and insects can influence human bio-           “ELIXIR is a data infrastructure on living
-many drugs aim to prevent this process. Vin-        logical processes. In nature, an active chemi-   nature. The databases are part of ELIXIR’s
-cristine and vinblastine, and paclitaxel from       cal structure is no coincidence, but repurpos-   data repositories, which are freely available
-the Pacific yew (Taxus brevifolia), target mi-      ing these rare molecules for new uses such       for scientific research, education and indus-
-crotubules that form a part of the cytoskele-       as medicine requires innovation,” says Tommi     try,” says Nyrönen.
-                                                  sults, particularly assessing their effects on
-                                                  cytotoxicity or receptor responses. It also pro-
-                                                  vides information on interactions between
-                                                  the queried substance and various drug com-
-                                                  pounds (drug matrix).
+ton. The cytoskeleton is made up of proteins
+called tubulin, which form long strands. Vincristine and vinblastine bind ß-tubulins and
+block the formation of strands, preventing
+cells from dividing normally. All three substances affect microtubule function, but in
+different ways. They inhibit the cell from
+dividing into the metaphase stage. In other
+words, affecting microtubules prevents tumour growth, if the drug makes the structure
+of the cancer cells unstable.
+Vincristine is typically more effective
+in treating blood cancers such as acute
+lymphoblastic leukaemia. Vinblastine, on
+the other hand, has a better effect on solid
+tumours. It is used to treat Hodgkin lymphoma, non-Hodgkin lymphoma, breast cancer
+and testicular cancer.
+“It is fascinating that molecules created
+by the process of mutual survival between
+plants and insects can influence human biological processes. In nature, an active chemical structure is no coincidence, but repurposing these rare molecules for new uses such
+as medicine requires innovation,” says Tommi
 
-                                                  BioStudies:
-                                                  Gene Expression and Protein
-                                                  Interactions
-                                                  The BioStudies database serves as a central
-                                                  repository for storing descriptions of bio-
-                                                  logical studies. It contains links to datasets
-                                                  stored in other databases, as well as data
-                                                  that do not fit existing structured archives.
-ChEMBL:                                           This allows for the storage of a wide variety
-Drug Absorption and Response                      of study types in a simple format.                 ous biological processes and cell membranes
-ChEMBL (Chemical Database) is a chemical                                                             across different organ systems, with their
-database that focuses specifically on the                                                            number varying depending on the drug’s
-interaction between drugs and their target                                                           structure and function.
-proteins. It allows for the examination of                                                               UniProt (Universal Protein Resource) is
-drugs’ biological effects and pharmacological                                                        the world’s leading high-quality, comprehen-
-profiles. The database contains information                                                          sive, and freely available database of protein
-on drug efficacy, safety, and other biological                                                       sequences and functions, maintained by the
-responses.                                                                                           UniProt Consortium. It provides extensive
-    Metabolism enables the body to trans-                                                            and detailed information on protein struc-
-form active drug compounds into less ac-                                                             ture, function, interactions, genetic back-
-tive or more easily excretable forms. These                                                          grounds, and diseases.
-chemical changes are often facilitated by                                                                The database is particularly useful in
-cytochrome P450 enzymes. Drug metabo-                                                                drug development and understanding drug
-lism affects how long a drug remains active                                                          mechanisms, as it helps map how drugs affect
-in the body, how quickly it is eliminated, and                                                       protein function. UniProt contains amino
-how effective it is. If metabolism is slow, the                                                      acid sequences of proteins, detailing their
-drug may persist longer in the body, where-           ArrayExpress functioned as a database          structures. It includes evolutionary infor-
-as rapid metabolism shortens its duration         for functional genomics for over 20 years.         mation and species-specific variations. The
-of action. Metabolic pathways can vary be-        In September 2022, its user interface was          database is linked to the Protein Data Bank
-tween individuals due to genetic factors,         discontinued, and all data were transferred        (PDB), which provides three-dimensional
-environmental influences, and interactions        to BioStudies. This transition enhances data       structural insights into protein mechanisms
-with other medications. As a result, two in-      integration and accessibility for the research     and molecular interactions.
-dividuals may have different responses to         community.                                             UniProt also provides data on how drugs
-the same drug.                                                                                       bind to proteins and alter their function,
-    A bioassay is an experimental method          Search: For example, when studying the effect      which helps in understanding how drugs
-used to measure the potency or effective-         of vincristine on cancer cell growth, BioStud-     influence protein activity and vice versa.
-ness of a substance, such as a drug, chemical,    ies may contain experimental setups, analysis      Additionally, it offers insights into the genes
-or natural product, based on its biological       methods, and results that aid in interpretation.   encoding these proteins, how gene regula-
-response. This is particularly important in                                                          tion occurs, and how genetic mutations (e.g.,
-drug development as it provides valuable          UniProt:                                           through mutations) can impact protein func-
-insights into how a substance interacts with-     Drug Target Proteins                               tion and contribute to diseases.
-in the body.                                      A drug, such as vinblastine, can have multi-
-                                                  ple target proteins that it activates, inhibits,   Search: The database can be used to investi-
-Search: The database allows users to search       or modifies to achieve its biological effects.     gate the interactions between tubulin proteins
-for specific compounds and their bioassay re-     Drug target proteins can be involved in vari-      and vincristine and its effects on cell division.
-       The Madagascar periwinkle is one
-       of the few plants that have direct-
-       ly produced approved anticancer
-       drugs. The names vinblastine and
-       vincristine are derived from the
-       genus Vinca, to which the Mada-
-       gascar periwinkle belongs. Vinca
-       is part of the Apocynaceae family,
-       like oleander (Nerium oleander).
-       Vinca species are perennial ground
-       cover plants often used in gardens
-       and yards. They have shiny leaves
-       and showy flowers.
+Nyrönen, director of ELIXIR Node of Finland.
+Nyrönen has studied medicinal substances.
+“Natural compounds that may be toxic
+to one species can, if properly dosed, help
+another species, as in the case of vinca alkaloids. What’s exciting is what we don’t
+yet know, because we don’t yet know all
+the microbes or plants on Earth yet. Similar
+discoveries can be made in the future by collecting and analysing molecular-level data
+from research in living nature.”
 
+What do ELIXIR databases tell us
+about vinca alkaloids?
+Information on vinca alkaloids can be found
+in many databases. For example, ChEMBL,
+BioStudies, UniProt and Reactome provide
+information on pharmacological properties,
+target proteins (such as tubulin), mechanisms, and cellular effects.
+“ELIXIR is a data infrastructure on living
+nature. The databases are part of ELIXIR’s
+data repositories, which are freely available
+for scientific research, education and industry,” says Nyrönen.
 
+sults, particularly assessing their effects on
+cytotoxicity or receptor responses. It also provides information on interactions between
+the queried substance and various drug compounds (drug matrix).
 
-Reactome:                                           development and biomarker discovery. Re-
-Cellular Signalling Pathways                        actome offers visual pathway maps that de-
-The Reactome database focuses on cellu-             pict molecular interactions within biological
-lar processes and signalling pathways. It           pathways. For example, vincristine’s effects
-is a manually curated database providing            can be linked to pathways involved in cell di-
-insights into biochemical reactions within          vision regulation and apoptosis (programmed
-cells and organs, including protein, RNA,           cell death).
-and biomolecular interactions such as sig-
-nalling pathways, metabolic pathways, and           Search: The database enables researchers
-gene expression.                                    to explore how vincristine affects different
-    It also contains information on how dis-        signalling pathways and its overall impact at
-ruptions in specific biological reactions can       the cellular level.
-lead to diseases, making it valuable for drug                           26.3.2025 | Ari Turunen
+BioStudies:
+Gene Expression and Protein
+Interactions
 
+ChEMBL:
+Drug Absorption and Response
+ChEMBL (Chemical Database) is a chemical
+database that focuses specifically on the
+interaction between drugs and their target
+proteins. It allows for the examination of
+drugs’ biological effects and pharmacological
+profiles. The database contains information
+on drug efficacy, safety, and other biological
+responses.
+Metabolism enables the body to transform active drug compounds into less active or more easily excretable forms. These
+chemical changes are often facilitated by
+cytochrome P450 enzymes. Drug metabolism affects how long a drug remains active
+in the body, how quickly it is eliminated, and
+how effective it is. If metabolism is slow, the
+drug may persist longer in the body, whereas rapid metabolism shortens its duration
+of action. Metabolic pathways can vary between individuals due to genetic factors,
+environmental influences, and interactions
+with other medications. As a result, two individuals may have different responses to
+the same drug.
+A bioassay is an experimental method
+used to measure the potency or effectiveness of a substance, such as a drug, chemical,
+or natural product, based on its biological
+response. This is particularly important in
+drug development as it provides valuable
+insights into how a substance interacts within the body.
+Search: The database allows users to search
+for specific compounds and their bioassay re-
 
+The BioStudies database serves as a central
+repository for storing descriptions of biological studies. It contains links to datasets
+stored in other databases, as well as data
+that do not fit existing structured archives.
+This allows for the storage of a wide variety
+of study types in a simple format.
 
+UniProt:
+Drug Target Proteins
 
-                                                              MORE INFORMATION:
+ous biological processes and cell membranes
+across different organ systems, with their
+number varying depending on the drug’s
+structure and function.
+UniProt (Universal Protein Resource) is
+the world’s leading high-quality, comprehensive, and freely available database of protein
+sequences and functions, maintained by the
+UniProt Consortium. It provides extensive
+and detailed information on protein structure, function, interactions, genetic backgrounds, and diseases.
+The database is particularly useful in
+drug development and understanding drug
+mechanisms, as it helps map how drugs affect
+protein function. UniProt contains amino
+acid sequences of proteins, detailing their
+structures. It includes evolutionary information and species-specific variations. The
+database is linked to the Protein Data Bank
+(PDB), which provides three-dimensional
+structural insights into protein mechanisms
+and molecular interactions.
+UniProt also provides data on how drugs
+bind to proteins and alter their function,
+which helps in understanding how drugs
+influence protein activity and vice versa.
+Additionally, it offers insights into the genes
+encoding these proteins, how gene regulation occurs, and how genetic mutations (e.g.,
+through mutations) can impact protein function and contribute to diseases.
 
-ELIXIR Core Data Resources                   CSC – IT Center for Science                         ELIXIR
-https://elixir-europe.org/platforms/data/    is a non-profit, state-owned company administe-     builds infrastructure in support of the biological sector.
-core-data-resources                          red by the Ministry of Education and Culture. CSC   It brings together the leading organisations of 21 Eu-
-                                             maintains and develops the state-owned, centra-     ropean countries and the EMBL European Molecular
-                                             lised IT infrastructure.                            Biology Laboratory to form a common infrastructure
-                                             http://www.csc.fi                                   for biological information. CSC – IT Center for Science
-                                             https://research.csc.fi/cloud-computing             is the Finnish centre within this infrastructure.
-                                                                                                 http://www.elixir-finland.org
-                                                                                                 http://www.elixir-europe.org
+A drug, such as vinblastine, can have multiple target proteins that it activates, inhibits,
+or modifies to achieve its biological effects.
+Drug target proteins can be involved in vari-
 
+Search: The database can be used to investigate the interactions between tubulin proteins
+and vincristine and its effects on cell division.
 
+ArrayExpress functioned as a database
+for functional genomics for over 20 years.
+In September 2022, its user interface was
+discontinued, and all data were transferred
+to BioStudies. This transition enhances data
+integration and accessibility for the research
+community.
+Search: For example, when studying the effect
+of vincristine on cancer cell growth, BioStudies may contain experimental setups, analysis
+methods, and results that aid in interpretation.
 
+The Madagascar periwinkle is one
+of the few plants that have directly produced approved anticancer
+drugs. The names vinblastine and
+vincristine are derived from the
+genus Vinca, to which the Madagascar periwinkle belongs. Vinca
+is part of the Apocynaceae family,
+like oleander (Nerium oleander).
+Vinca species are perennial ground
+cover plants often used in gardens
+and yards. They have shiny leaves
+and showy flowers.
 
-ELIXIR FINLAND                                                        ELIXIR HEAD OFFICE
-Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi                    EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland               www.elixir-europe.org
+Reactome:
+Cellular Signalling Pathways
+The Reactome database focuses on cellular processes and signalling pathways. It
+is a manually curated database providing
+insights into biochemical reactions within
+cells and organs, including protein, RNA,
+and biomolecular interactions such as signalling pathways, metabolic pathways, and
+gene expression.
+It also contains information on how disruptions in specific biological reactions can
+lead to diseases, making it valuable for drug
 
+development and biomarker discovery. Reactome offers visual pathway maps that depict molecular interactions within biological
+pathways. For example, vincristine’s effects
+can be linked to pathways involved in cell division regulation and apoptosis (programmed
+cell death).
+Search: The database enables researchers
+to explore how vincristine affects different
+signalling pathways and its overall impact at
+the cellular level.
+26.3.2025 | Ari Turunen
+
+MORE INFORMATION:
+ELIXIR Core Data Resources
+https://elixir-europe.org/platforms/data/
+core-data-resources
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 

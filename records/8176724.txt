@@ -1,0 +1,677 @@
+Federated user ID management: a single identity
+giving access to numerous bioinformatics services
+Life Science AAI attempts to make logging in and access to available services as simple as possible.
+
+ELIXIR has created easy-to-use and secure
+user ID management, enabling access to
+numerous data collections and services. The
+service is being developed and expanded
+in cooperation with other research infrastructures, so that researchers can also have
+access to biological samples offered by biobanks or compiled from test animals.
+Data resources and research instruments
+needed by researchers are available in numerous research infrastructures. Although
+international cooperation within research
+has intensified during the past decade, researchers must nevertheless deal with various administrational processes during the
+course of their work. Access to material created by research often requires user identification and access permissions. If each
+data collection requires its own password
+
+and user ID, managing them all becomes
+too cumbersome for individual users. There
+must be a way out of the password jungle
+without compromising the data security of
+the service, or the user’s own rights covered
+by the General Data Protection Regulation.
+The ELIXIR research infrastructure has the
+objective of ensuring easy use of data collections without compromising data security.
+ELIXIR’s AAI service (Authentication
+and Authorisation Infrastructure) enables
+electronic user identification and access
+rights management. Access to data is always
+granted by the data owner, but AAI will make
+access to data quicker, since the use policy
+is clear and straightforward.
+The solution is a federated user ID management, which is simple and easy to use.
+A single identification with their home or-
+
+ganisation’s login also provide researchers
+with secure and reliable access to closely
+protected data collections.
+Federations allow researchers to access
+their home organisations’ user IDs. They
+provide them with access to services outside their own organisations. The idea behind federations is to manage how user IDs
+are transferred during login across organisational boundaries. Various user rights
+of different levels can be coupled with the
+identity in question, to ensure that the user
+can access the correct resources for their
+legitimate reasons.
+Federated user ID management is by
+no means a new invention. It has been used
+successfully by organisations such as the Haka identity federation of the Finnish higher
+education institutions. The Haka federation
+
+National Institute of Health and Welfare THL biobank is part of BBMRI and linked to ELIXIR Finland. THL uses ELIXIR AAI REMS to manage
+access application to biobank samples from the Finnish population-level cohorts, and datasets created from the samples. THL was the first
+sensitive data controller in Europe to federate data access authorisations electronically in collaboration with ELIXIR. Electronic data access
+entitlements coupled with the reliable identification of users is part of the national strategy of Finland to comply with the General data protection regulation.. Photo: Shutterstock
+
+consists of more than 300 services and has
+more than 300,000 users.
+The EU-funded eduGAIN service, which
+combines various federations, was established in 2004. In April 2011 it became a
+permanent service that combines research
+and education identity federations around
+the world. eduGAIN brings together more
+than 50 federations, consisting of 5,000 organisations. It is open to all of the world’s
+academic federations, enabling reliable user
+login among federation members.
+
+Service available since 2016
+The ELIXIR AAI was launched in November
+2016. It is part of ELIXIR’s Compute Platform, together with cloud and data transfer services. In late 2018, the ELIXIR AAI
+service had 2,174 users and an average of
+3,200 log-ins a month.
+In late 2018, researchers who had logged
+into the ELIXIR AAI service were able to log
+into another 50 services connected to the
+ELIXIR infrastructure. Another 44 services
+were tested, some of which were offered by
+other major European research infrastruc-
+
+tures. One of these was the EGI (European
+Grid Infrastructure), which was tested to
+see if it could access the fedCloud computing service. The number of services is rising
+all the time.
+
+“In late 2018, the ELIXIR AAI
+service had 2,174 users
+and an average of 3,200
+log-ins a month.”
+The ELIXIR AAI service was developed by
+the Finnish and Czech nodes of the ELIXIR
+infrastructure. The service not only provides
+authentication services, but also permissions
+granted by the material owners. In Finland,
+the National Institute for Health and Welfare (THL) was the first to test the process,
+based on ELIXIR AAI’s federated authentication and permission management, using
+sensitive material from their biobank samples. THL’s biobank is part of the BBMRI
+infrastructure and access to the material
+is an example of cooperation between two
+
+European research infrastructures aimed at
+making researchers’ lives easier.
+The idea is that users register one ELIXIR
+identity and continue to use it throughout
+their careers. All they have to do is update
+their contact and personal details if these
+change. It is not practical to maintain more
+than one ELIXIR identity. An ELIXIR identity does not have a password. During registration, all you need is a connection to an
+academic or commercial user account that
+is used for logging in.
+ELIXIR AAI already accepts Google,
+LinkedIn or Orcid as part of identification.
+Through Orcid, researchers obtain a digital
+identity that enables them to distinguish
+themselves from colleagues by the same
+name. ELIXIR AAI supports also 721 institutional logins via eduGAIN.
+
+Different projects aim
+for common user control
+Administrational burden should be reduced
+whenever possible. That is why ELIXIR uses
+federated user ID management. It is efficient,
+safe, reliable and easy to use.
+
+ELIXIR COMPUTE PLATFORM
+Identity and access management.
+Get ELIXIR ID for software,
+storage and compute.
+
+User
+data
+
+Data transfer
+and availability.
+
+0101010101010101
+0101010101010
+01010101
+
+Data resources from
+ELIXIR Nodes
+
+0101010101010101
+0101010101010
+01010101
+
+Human genome data
+by permission of Data
+Access Committee
+
+Data from ENA, UniProt, TaraOceans,
+Ocean Sampling Day, Biosample DB,
+EURISCO, EGA
+
+Container
+orchestration.
+The execution of
+software workflow
+loads.
+ELIXIR hybrid cloud.
+Data and compute
+services across Europe.
+
+Scientific
+software
+environment.
+
+If an applicant has been accepted, ELIXIR AAI uses the OAuth2 protocol to deliver access rights to other reliable services within ELIXIR. Authorisation is performed with the REMS software. Picture: Shutterstock
+
+The challenge for federations lies in the
+fact that there is no commonly agreed definition for various levels of assurance for identities and authentication. Privacy legislation
+makes some institutions wary of sharing
+their researchers’ personal data with other
+jurisdictions.
+The requirements for user authentication and the management of user authorisation are tighter when dealing with controlled
+and sensitive data collections. Users’ access
+rights may have to be categorised, for example. ELIXIR experts are cooperating with other research infrastructures in the EOSC-Life
+project, which is assessing various user cases
+in the biological sciences sector to create a
+common and extensive federated identity
+management service. This service is called
+Life Science AAI, which utilises the eduGAIN
+federation for identification.
+Due to the increased need for federated
+access between research infrastructures,
+many projects are helping to create common
+user management. The AARC (Authentication
+and Authorisation for Research and Collaboration) project was launched in May 2015. The
+project’s second phase (AARC2) was launched
+in May 2017 and ended in April 2019. The
+project piloted integrated authentication and
+authorisation between organisations.
+
+The objective is that each new user will
+only register a single user ID that follows
+them throughout their career, even if they
+change jobs and connections. Because universities and research institutions have connections to several research infrastructures,
+researchers will have automatic access to
+them via their own organisation’s account.
+The objective is to create a reference model to manage not only identity (registration,
+identity proofing) and authentication (logging in), but also other aspects such as researcher status.
+
+Common standards
+Cooperation with parties such as Federated Identity Management for Research
+Collaboration (FIM4R), on the other hand,
+is aiming for the creation of common standards in order to meet the needs of various
+research communities. Another key partner
+is GA4GH.
+GA4GH (Global Alliance for Genomics and Health) is an international alliance
+founded in 2013 consisting of more than
+500 bioindustry, healthcare and IT organisations, with the objective of creating standards for genomic data distributed for research use. ELIXIR and GA4GH decided to
+start a partnership in November 2017. The
+
+agreement gives the ELIXIR infrastructure
+a chance to contribute to the creation of
+international standards. The agreement is
+related to the project, the purpose of which
+is to make the data standards available for
+clinical patient work by 2022. Now work
+can be done with over 1,000 organisations
+not only on standards, but also common
+principles on how data is processed and
+distributed.
+The challenge is to define the criteria
+that an organisation must fulfil to become
+a reliable partner in a global alliance. Registered access ensures the categorisation of
+various users. It also enables data reuse, but
+naturally only if consent has been obtained
+and users adhere to their ethical commitments.
+The Global Alliance for Genomics and
+Health has created three options for accessing human data. These are:
+No need to control access Registered access based on the user’s role as a researcher
+Controlled access based on the user’s specified access permit.
+“Because data is private, federations are
+controlled by strict data security and regulation, such as the GDPR. ELIXIR’s member
+organisations adhere to European policies in
+terms of data protection. However, because
+
+research is global, the EU wants to share research data with Canada and the US,” says
+Tommi Nyrönen, Head of Node of Finland’s
+ELIXIR Center. Finland’s ELIXIR Center CSC
+has been building the ELIXIR AAI service
+alongside the Czech ELIXIR Centre.
+“This is why we must manage user information within European and, say, alongside
+North American organisations. We must
+have common agreements on how data can
+be transferred for research purposes in accordance with regulations. Parties responsible for data need sufficient information
+on users who are requesting access. Only
+when the user’s identity and potential home
+organisation and status as a researcher have
+been ascertained, can the data access application be processed. We must also have a
+mechanism to stop and cancel access to data
+quickly if it is used for the wrong purposes.
+This can be done, for example, with a policy and technology specified by ELIXIR AAI.
+
+How to access the service
+ELIXIR AAI is a service which researchers
+can use to request access to sensitive data
+collections. Users can substantiate their researcher status. To register your researcher
+status and personal identity in the ELIXIR
+infrastructure, you must first log in to your
+home organisation, which will submit your
+up-to-date user details during the log-in process. The registration may contain additional
+information, such as the category “bioindustry researcher”.
+
+The person in charge of the research project fills in the application form on behalf of
+the other project participants, and accepts
+the data collection licence terms. An electronic application form is sent to the Data
+Access Committee, chosen by the Data Manager, that supervises data access rights. Access is either granted or rejected on the basis
+of the information on the application form.
+If the service requires multi-factor authentication, the user is redirected to a
+speedy and more efficient identification
+service, which performs an extra step-up
+authentication by means of another security
+factor. Step-up authentication is based on a
+Time-based One-Time Password (TOTP) and
+a smartphone application that is registered
+in the ELIXIR AAI service. Once a user has
+registered, the TOTP application provides a
+six-character one-time password, which the
+user must enter in their browser.
+The smartphone application is connected to the correct ELIXIR identity using a text
+message sent to the phone.
+Data owners can cancel or review a user’s
+access rights.Organisations that trust ELIXIR
+can register their own data collections in the
+authorisation infrastructure and specify the
+application forms and the related processes.
+
+ELIXIR Beacon
+Effective data security is based on a risk
+analysis of the requirements of the materials
+and the nature of the service. For example,
+researchers can be provided with access to
+
+data collections, which have a limited impact
+on privacy issues, through a lighter application process. This means that all researchers
+have to do is to prove that they are bona fide
+researchers and adhere to the general commitments concerning registration.
+When they had completed an application,
+researchers could access all data collections
+and services available for bona fide researchers, with no extra effort. The ELIXIR Beacon
+service is an example of such an access process. The Beacon protocol defines an open
+standard. A website that offers such a service is called a beacon. Beacon is a search
+engine for finding the location, anywhere in
+the world, of genome material that contains,
+say, an interesting change in nucleotide such
+as in a gene sequence that codes protein,
+with cytosine (C) changing into guanine (G).
+“This change may alter the structure of
+the protein generated by the gene. Sometimes, such changes are harmless, but they
+may also lead to illness. The connection between genetic modification and rare diseases
+is being actively studied, and results could
+be achieved faster by making material available through Beacon,” says Tommi Nyrönen.
+The standard and technology have been
+developed by GA4GH’s member organisations. Data searches can be performed on
+the same principles in ELIXIR and the Beacon Network. Searches are federated and
+the number of data collections is continuously growing.
+Ari Turunen
+
+MORE INFORMATION:
+Registered access: authorizing data access
+ELIXIR
+CSC – IT Center for Science
+European Journal of Human Genetics (26,2018) is a non-profit, state-owned company adminis- builds infrastructure in support of the biological
+https://www.nature.com/articles/s41431-018- tered by the Ministry of Education and Culture. sector. It brings together the leading organisa0219-y
+CSC maintains and develops the state-owned, tions of 21 European countries and the EMBL
+centralised IT infrastructure.
+Common ELIXIR Service for Researcher Authentihttp://www.csc.fi
+cation and Authorisation
+https://research.csc.fi/cloud-computing
+F1000Reserarch (7, 2018)
+https://f1000research.com/articles/7-1199/v1.
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+European Molecular Biology Laboratory to form
+a common infrastructure for biological information. CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Federoitu käyttäjähallinta: yhdellä tunnistautumisella
+lukuisiin bioinformatiikan palveluihin
+Life Science AAI pyrkii tekemään sisäänkirjautumisen ja pääsyn tarjolla oleviin palveluihin mahdollisimman yksinkertaiseksi.
+
+ELIXIR on luonut helppokäyttöisen ja tietoturvallisen käyttäjäidentiteetin hallinnan,
+jonka avulla pääsee nopeasti lukuisiin datakokoelmiin ja palveluihin. Palvelua kehitetään ja laajennetaan muiden tutkimusinfrastruktuurien kanssa, jotta tutkijat saisivat
+käyttöönsä myös biopankkien tarjoamia tai
+koe-eläimistä kerättyjä aineistopalveluita.
+Tutkijoiden tarvitsemat tietoaineistot
+ja tutkimusinstrumentit ovat saatavilla lukuisissa tutkimusinfrastruktuureissa. Vaikka kansainvälinen yhteistyö tutkimuksessa
+on tehostunut ja nopeutunut huomattavasti
+viimeisen vuosikymmenen aikana, tutkija
+joutuu kuitenkin käytännön työssä selvittämään erilaisia byrokraattisia prosesseja.
+Pääsy tutkimuksen tuottamiin aineistoihin
+
+edellyttää usein käyttäjän tunnistamisen
+sekä käyttöluvan myöntämistä. Jos jokainen
+datakokoelma vaatii oman salasanansa ja
+käyttäjätunnuksensa, niiden hallinnoiminen
+alkaa olla yksittäiselle käyttäjälle liian hankalaa. Salasanaviidakosta täytyy löytyä tie
+ulos vaarantamatta palvelun tietoturvaa tai
+käyttäjän omia oikeuksia, jotka ovat osa EU:n
+tietoturva-asetusta (GDPR). ELIXIR-tutkimusinfrastruktuurissa lähtökohtana on
+mahdollistaa datakokoelmien helppo käyttö
+tinkimättä kuitenkaan tietoturvasta.
+ELIXIRin AAI-palvelu (Authentication
+and Authorisation Infrastructure) mahdollistaa sen, että käyttäjien tunnistaminen ja
+käyttöoikeuksien kommunikointi on sähköistä. Pääsystä dataan päättää aina datan
+
+omistaja, mutta AAI:n avulla pääsy dataan
+nopeutuu ja datan käyttöpolitiikka tehdään
+selkeäksi ja suoraviivaiseksi.
+Yksinkertainen ja hallinnollisesti ketterä
+ratkaisu on federoitu käyttäjäidentiteetin
+hallinta. Tällöin yhdellä tunnistautumisella
+ja oman kotiorganisaation käyttäjätunnuksella tutkijat saavat tietoturvallisen ja luotettavan pääsyn myös tarkoin suojeltuihin
+datakokoelmiin.
+Federaatiot antavat tutkijoille mahdollisuuden käyttää kotiorganisaatioidensa käyttäjätunnuksia. Niillä pääsee palveluihin, jotka
+ovat heidän organisaatioidensa ulkopuolella.
+Federoinnin ideana on hallinnoida, miten
+käyttäjien identiteettejä välitetään organisaatiorajan ylittävässä tunnistuksessa.
+
+THL käyttää ELIXIRin AAI REMS-ohjelmistoa hallinnoidakseen pääsyä biopankkiäytteisiin suomalaisesta populaatiosta ja ikäkohorteista.
+THL oli ensimmäinen Euroopassa joka yteistyössä ELIXIRin kanssa federoi sähköisen pääsyn arkaluontoiseen dataan. Sähköinen valtuutus
+datankäyttöön yhdistettynä luotettavaan tunnistamiseen on osa Suomen kansallista strategiaa, jolla noudatetaan yleisiä datansuojauksen
+säännöksiä.. Kuva: Shutterstock
+
+Tähän identiteettiin voidaan liittää erilaisia
+ja eri tasoisia käyttöoikeuksia, jolloin varmistetaan, että oikea käyttäjä pääsee oikeisiin
+resursseihin oikeasta syystä.
+Federoitu käyttäjähallinta ei ole uusi keksintö. Sitä on käytetty menestyksekkäästi
+esimerkiksi Suomen korkeakoulujen Haka-luottamusverkostossa. Haka-luottamusverkostossa on yli 300 erilaista palvelua ja
+sillä on yli 300 000 käyttäjää.
+Vuonna 2004 eri federaatiot yhdistävä
+eduGAIN-projekti alkoi EU:n rahoittamana.
+Huhtikuussa 2011 siitä tuli pysyvä palvelu, joka yhdistää tutkimuksen identiteettifederaatiot ympäri maailmaa. eduGAIN
+liittää yhteen yli 50 federaatiota, jossa on
+5000 organisaatiota. Se on avoinna kaikille
+akateemisille federaatioille maailmassa ja
+mahdollistaa luotettavan käyttäjän tunnistamisen luottamusverkostojen jäsenten välillä.
+
+Palvelu käytössä vuodesta 2016
+ELIXIR AAI -palvelu otettiin käyttöön marraskuussa 2016. Se kuuluu osana ELIXIRin
+laskenta-alustaan (Compute Platform) yh-
+
+dessä pilvi- ja datan siirtopalveluiden kanssa.
+Vuoden 2018 lopussa ELIXIR AAI-palvelussa
+oli 2174 käyttäjää ja keskimäärin 3200 sisäänkirjautumista kuukaudessa.
+
+“Vuoden 2018 lopussa
+ELIXIR AAI-palvelussa oli
+2174 käyttäjää ja keskimäärin
+3200 sisäänkirjautumista
+kuukaudessa.”
+ELIXIR AAI -palvelussa tunnistautuneet
+tutkijat pääsivät vuoden 2018 lopussa kirjautumaan 50 muuhun ELIXIR-infrastuktuuriin liittyvään palveluun. Lisäksi testattiin
+44 muuta palvelua, joista osaa tarjosivat
+muut merkittävät eurooppalaiset tutkimusinfrastruktuurit. Sellainen on esimerkiksi
+EGI (European Grid Infrastructure), jonka
+fedCloud-laskentapalveluun pääsyä testattiin. Palvelujen määrä on koko ajan kasvussa.
+ELIXIR AAI -palvelua ovat kehittäneet
+ELIXIR-infrastruktuurin Suomen ja Tsekin
+keskukset. Tunnistautumisen lisäksi palvelu
+
+välittää myös käyttölupia aineiston omistajalta. Suomessa Terveyden ja hyvinvoinnin laitos (THL) testasi ensimmäisenä ELIXIR AAI:n
+federoitun tunnistautumiseen ja käyttöluvan
+hallintaan perustuvaa prosessia biopankin
+näytteistä kerätyille sensitiivisille aineistoille. THL:n biopankki on osa BBMRI-infrastruktuuria ja aineistojen pääsynhallinta
+on esimerkki kahden eurooppalaisen tutkimusinfrastruktuurin yhteistyöstä tutkijan
+elämän helpottamiseksi.
+Tarkoituksena on, että henkilö rekisteröi yhden ELIXIR-identiteetin ja käyttää
+tätä identiteettiä koko uransa ajan. Ainoa
+asia, mikä pitää tehdä, on päivittää yhteysja henkilötiedot, jos ne muuttuvat. Ei ole
+tarkoituksenmukaista ylläpitää useita ELIXIR-identiteettejä. ELIXIR-identiteettiin ei
+liity salasanaa. Rekisteröitymisen yhteydessä
+vaaditaan vain yhteys yhteen akateemiseen
+tai kaupalliseen käyttäjätiliin, joita käytetään
+sisäänkirjautumisessa.
+Jo nyt ELIXIR AAI hyväksyy osana tunnistautumista myös Googlen, LinkedInin tai
+Orcidin tilin. Orcidin kautta tutkija saa digi-
+
+ELIXIR COMPUTE PLATFORM
+Identity and access management.
+Get ELIXIR ID for software,
+storage and compute.
+
+User
+data
+
+Data transfer
+and availability.
+
+0101010101010101
+0101010101010
+01010101
+
+Data resources from
+ELIXIR Nodes
+
+0101010101010101
+0101010101010
+01010101
+
+Human genome data
+by permission of Data
+Access Committee
+
+Data from ENA, UniProt, TaraOceans,
+Ocean Sampling Day, Biosample DB,
+EURISCO, EGA
+
+Container
+orchestration.
+The execution of
+software workflow
+loads.
+ELIXIR hybrid cloud.
+Data and compute
+services across Europe.
+
+Scientific
+software
+environment.
+
+Jos hakija on hyväksytty, ELIXIR AAI käyttää OAuth2- protokollaa jolla tuodaan tiettäväksi pääsyoikeudet muihin ELIXIRiin luottaviin palveluihin. Autorisointi tapahtuu käyttämällä REMS 7-ohjelmistoa. Kuva: Shutterstock
+
+taalisen identiteetin, jolla hän pystyy erottautumaan saman nimisistä kollegoistaan.
+ELIXIR AAI tukee myös 721 instituution sisäänkirjautumisia eduGAIN-palvelun kautta.
+
+Eri projektit tähtäävään
+yhteiseen käyttäjähallintaan
+Aina kun mahdollista byrokratiaa pitäisi pystyä vähentämään. Siksi ELIXIR hyödyntää federoitua käyttäjähallintaa. Se on tehokas, turvallinen ja luotettava ja sitä on helppo käyttää.
+Federaatioiden haaste on se, että tällä
+hetkellä ei ole laajasti käytössä määritystä,
+jossa voisi määritellä erilaisia identiteettien
+ja tunnistautumisen varmuuden tasoja. Dataturvalait saavat jotkut instituutiot epäröimään tutkijoidensa henkilökohtaisen datan
+jakamista muille toimivalta-alueille.
+Kun kyse on suojatuista ja sensitiivisistä
+datakokoelmista, käyttäjän tunnistamiselle
+ja käyttövaltuuksien hallinnalle tulee lisää
+vaatimuksia. Käyttäjien pääsyoikeuksia joudutaan esimerkiksi luokittelemaan. ELIXIRin
+asiantuntijat ovat työskennelleet yhdessä
+muiden tutkimusinfrastruktuurien kanssa
+EOSC LIFE-projektissa, joka kartoittaa bioalan eri käyttötapauksia luodakseen yhteisen
+ja laajan federoidun tunnistautumispalvelun.
+Tätä palvelua kutsutaan nimellä Life Science AAI ja se hyödyntää tunnistautumisessa
+eduGAIN-federaatiota.
+Koska on lisääntynyt tarve federoituun
+pääsyyn myös eri tutkimusinfrastruktuurien välillä, monet projektit auttavat luomaan
+yhteisen käyttäjähallinnan. AARC-projekti
+
+(Authentication and Authorisation for Research and Collaboration) aloitettiin toukokuussa 2015. Projektin toinen vaihe (AARC2)
+käynnistyi toukokuussa 2017 ja päättyi huhtikuussa 2019. Projektissa pilotoitiin integroitua eri alojen välistä tunnistautumista
+ja valtuuttamista.
+Tavoitteena on, että jokainen uusi käyttäjä rekisteröisi vain yhden käyttäjätunnuksen,
+joka seuraisi heitä läpi uran, vaikka hän vaihtaisi työpaikkaansa ja kytköksiään. Koska yliopistoilla ja tutkimuslaitoksilla on kytköksiä
+useampaan tutkimusinfrastruktuuriin, tutkijalla olisi niihin automaattinen pääsy oman
+organisaationsa tunnuksilla. Tavoitteena on
+rakentaa tutkijan sähköinen viitekehys niin,
+että voidaan hallinnoida niin identiteettiä
+(rekisteröityminen, ensitunnistus), tunnistautumista (sisäänkirjautuminen) kuin muita
+lisämääreitä, kuten tutkijastatusta.
+
+Yhteiset standardit
+Yhteistyö sellaisten tahojen kanssa kuin Federated Identity Management for Research
+Collaboration (FIM4R) tähtää puolestaan
+yhteisten standardien luomiseen, jotta voitaisiin vastata eri tutkimusyhteisöjen tarpeisiin. Toinen merkittävä yhteistyökumppani
+on GA4GH.
+GA4GH (Global Alliance for Genomics
+and Health) on kansainvälinen vuonna 2013
+perustettu allianssi, jossa on mukana yli 500
+bioalan, terveydenhuollon ja IT-alan organisaatiota tavoitteenaan luoda standardeja
+tutkimuskäyttöön jaettavalle datalle. ELIXIR
+
+ja GA4GH päättivät aloittaa marraskuussa
+2017 yhteistyön. Sopimus antaa ELIXIR-infrastruktuurille mahdollisuuden vaikuttaa
+kansainvälisten standardien luomisessa. Sopimus liittyy projektiin, jonka tarkoituksena
+on saada datastandardit käyttöön kliinisessä
+potilastyössä vuoteen 2022 mennessä. Nyt
+päästään luomaan yli 1000 organisaation
+kanssa standardien ohella yhteisiä periaatteita, miten dataa käsitellään ja jaetaan.
+Haaste on miten määritellä ne vaatimukset, jotka organisaation täytyy täyttää jotta
+se voisi tulla luotettavaksi partneriksi globaaliin allianssiin.
+Rekisteröity pääsy mahdollistaa eri käyttäjien luokittelun. Se myös mahdollistaa datan uudelleenkäytön, mutta luonnollisesti
+vain, jos suostumus on saatu ja käyttäjä noudattaa eettisiä sitoumuksia.
+The Global Alliance for Genomics and
+Health on jaotellut kolme erilaista mahdollisuutta päästä käsiksi ihmisdataan. Sellaisia ovat:
+Ei tarvetta pääsyn kontrolloimiseen rekisteröity pääsy, joka perustuu käyttäjän
+rooliin tutkijana kontrolloitu pääsy, joka perustuu käyttäjän saamaan yksilöityyn käyttölupaan.
+”Koska data on yksityistä, federaatiot
+ovat tarkan tietosuojan ja säätelyn, kuten
+GDPR:n, alaisia. ELIXIRin jäsenorganisaatiot
+noudattavat eurooppalaista politiikka datan
+suojaamisessa. Koska tutkimus on globaalia,
+EU haluaa kuitenkin jakaa tutkimusdataa
+Kanadan ja Yhdysvaltojen kanssa”, sanoo
+
+Suomen ELIXIR-keskuksen johtaja Tommi
+Nyrönen. Suomen ELIXIR-keskus CSC on
+yhdessä Tsekin ELIXIR-keskuksen kanssa
+rakentanut ELIXIR AAI -palvelua.
+”Siksi meidän tulee hallinnoida käyttäjäinformaatiota sekä eurooppalaisten että
+esimerkiksi pohjoisamerikkalaisten organisaatioiden välillä. Meillä tulee olla yhteiset sopimukset, miten dataa voidaan siirtää
+tutkimuksen käyttöön säädösten mukaisesti. Datasta vastuullistet tahot tarvitsevat
+riittävästi informaatiota käyttäjistä, jotka
+pyytävät pääsyä. Vasta, kun käyttäjä identiteetistä, ja mahdollisesti kotiorganisaatiosta ja statuksesta tutkijana on varmuus,
+lupahakemus voidaan käsitellä ja myöntää.
+Meillä pitää olla myös mekanismi lopettaa
+tai kumota pääsy dataan nopeasti, jos sitä
+käytetään vääriin tarkoituksiin. Asian voi
+hoitaa esimerkiksi ELIXIR AAI:n määrittelemällä politiikalla ja tekniikalla. ”
+
+Miten päästä palveluun?
+ELIXIR AAI:ssa on palvelu, jota tutkijat voivat
+käyttää hakeakseen pääsyoikeutta sensitiivisiin datakokoelmiin. Käyttäjä voi osoittaa
+tutkijastatuksensa. ELIXIR-infrastruktuurissa tutkijastatuksen rekisteröimiseksi ja
+henkilön identiteetin varmentamiseksi tutkijan pitää ensin kirjautua sisään kotiorganisaatioonsa, joka sitten toimittaa edelleen
+ajantasaiset käyttäjätiedot sisäänkirjautumisprosessissa. Rekisteröimisessä voi olla
+lisätietoja, kuten kategoria ”bioalan tutkija”.
+Tutkimusprojektin vastuuhenkilö täyttää hakemuskaavakkeen muiden projektiin
+
+osallistuvien tutkijoiden puolesta ja hyväksyy datakokoelman lisenssiehdot. Sähköinen
+hakemuskaavake lähetetään sitten datan
+pääsyoikeuksia valvovalle elimelle, jonka
+datanhallinnoija on nimennyt (Data Access
+Committee). Pääsyoikeus joko hyväksytään
+tai hylätään hakulomakkeen tietojen perusteella.
+Jos palvelu edellyttää monivaiheista tunnistautumista, käyttäjä uudelleenohjataan
+nopeutettuun ja tehostettiin tunnistuspalveluun joka suorittaa ylimääräisen peräkkäisen
+tunnistuksen käyttämällä toista turvatekijää.
+Peräkkäinen tunnistus nojautuu aikariippuvaiseen ja kertakäyttöiseen salasanastandardiin (Time-based One-Time Password
+(TOTP) sekä älypuhelinsovellukseen, joka
+rekisteröidään ELIXIR AAI -palveluun. Kun
+käyttäjä on rekisteröitynyt, TOTP-sovellus
+antaa 6-merkkisen kertakäyttöisen salasanan, joka käyttäjän tulee kirjoittaa www-selaimeensa.
+Älypuhelinsovellus kytketään oikeaan
+ELIXIR-identiteettiin puhelimeen lähetettävän tekstiviestin avulla. Datan omistajat
+voivat perua tai katselmoida käyttäjän pääsyoikeuksia.ELIXIRiin luottavat organisaatiot
+voivat rekisteröidä omat datakokoelmansa
+valtuutuspalveluun ja määritellä hakukaavakkeet ja hakemiseen liittyvät prosessit.
+
+ELIXIR Beacon
+Tehokas tietoturva perustuu riskianalyysiin
+aineistojen sekä palvelun luonteen asettamista vaatimuksista. Esimerkiksi tutkijoiden pääsy datakokoelmien, joiden vaikutus
+
+yksityisyyteen on rajallinen, on mahdollista
+toteuttaa kevyemmän hakuprosessin avulla.
+Tällöin tutkijan ei tarvitse tehdä muuta kuin
+osoittaa olevansa varteenotettava tutkija
+ja sitoutua yleisiin rekisteröidyn pääsyn sitoumuksiin.
+Hakemuksen kertaalleen tehtyään tutkijat voisivat saada pääsyn kaikkiin rekisteröitymistä edellyttäviin datakokoelmiin ja palveluihin ilman lisätyötä. Esimerkki tällaisesta
+pääsyprosessista on ELIXIR Beacon -palvelu. Beacon-protokolla määrittelee avoimen
+standardin. Sivustoa, joka tarjoaa tällaista
+palvelua kutsutaan ”majakaksi” (beacon).
+Beacon on hakukone tiedolle, mistä päin
+maailmaa löytyy genomiaineistoja, joissa
+esimerkiksi on kiinnostuksen alla olevan
+nukleotidin muutos, esimerkiksi proteiinia
+koodaavassa geenisekvenssissä muutos,
+jossa sytosiini (C) muuttuu guaniiniksi (G).
+”Tämä muutos voi muuttaa geenistä syntyvän proteiinin rakennetta. Joskus nämä
+muutokset ovat vaarattomia, mutta joskus
+voivat myös johtaa sairauteen. Geneettisten
+muutosten ja harvinaisten tautien yhteyttä
+tutkitaan aktiivisesti, ja tuloksia voidaan
+saavuttaa nopeammin tekemällä aineistot
+löydettäväksi Beacon palvelun avulla,” sanoo
+Tommi Nyrönen.
+Standardin ja teknologian ovat kehittäneet GA4GH:n jäsenorganisaatiot. Dataa
+voidaan etsiä samanlaisilla periaatteilla ELIXIRin ja Beacon-organisaatioiden verkostoista (Beacon Network). Haku on federoitu
+ja datakokoelmien määrä kasvaa koko ajan.
+Ari Turunen
+
+LISÄTIETOJA:
+Registered access: authorizing data access
+European Journal of Human Genetics (26,2018)
+https://www.nature.com/articles/s41431-0180219-y
+Common ELIXIR Service for Researcher Authentication and Authorisation
+F1000Reserarch (7, 2018)
+https://f1000research.com/articles/7-1199/v1.
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää
+valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus
+on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

@@ -1,0 +1,381 @@
+Syöpää vastaan matematiikalla
+Syövän tutkimuksessa käytetään entistä enemmän laajoja data-aineistoja ja tietokantoja. Helsingin yliopiston lääketieteellisen tiedekunnan systeemibiologian professorin Sampsa Hautaniemen
+tutkimusryhmässä kehitetään menetelmiä, joiden avulla voidaan integroida dataa eri lähteistä, kuten DNA:sta, geenien ilmentymisestä ja proteiinien toiminnasta. Kun analyysien tulokset yhdistetään biolääketieteellisiin tietokantoihin, voidaan tehdä kokeellisesti testattavia ennusteita. Tästä
+on hyötyä esimerkiksi diagnostiikassa ja hoitomenetelmien suunnittelussa.
+
+Sampsa Hautaniemi työskenteli Massachusetts Institute of Technologyssa (MIT)
+ennen kuin perusti oman tutkimusryhmän
+Helsingin yliopistoon vuonna 2006. Hautaniemen laboratoriossa analysoidaan monimutkaisia, sairauksiin liittyviä biologisia
+järjestelmiä matemaattisin menetelmin.
+Ilman laskennallista apua tietomassojen
+analysointi ei onnistu.
+”Biolääketieteellisessä tutkimuksessa,
+etenkin tulosten tulkintavaiheessa, tarvitaan tietokantoja ja laskennallisia menetelmiä”, toteaa Hautaniemi.
+
+Biomedicumissa toimivan systeemibiologian ryhmän tavoitteena on soveltaa
+laskennallisia menetelmiä lääketieteellisiin
+tutkimuskysymyksiin. Esimerkiksi mitkä
+geneettiset profiilit vaikuttavat syövän riskiin tai millainen ennuste potilaalla on, jos
+hänellä on tietty geneettinen profiili? Tarkoituksena on löytää potilaalle yksilöllinen,
+genomisen profiilin mukainen hoitokeino.
+”Meidän tavoitteemme on ymmärtää
+syö päsolun käyttäytymistä ja etsiä kohteita, joiden aktiivisuutta muokkaamalla
+syöpäsolut saadaan kuolemaan mahdolli-
+
+simman pienillä sivuvaikutuksilla. Kun syöpäpotilasta halutaan hoitaa, niin pitää ymmärtää ensin, miten kasvaimen solut tekevät päätöksiä siitä, miten ne kasvavat,
+lisääntyvät ja liikkuvat. Pyrimme tähän
+genominlaajuisten mittausmenetelmien ja
+matemaattisten menetelmien avulla.”
+Esimerkiksi rintasyövän hoidossa on
+tärkeää pystyä ennakoimaan etäpesäkkeiden syntymi sen todennäköisyys. Vaikka
+hoitoennuste rintasyövälle paranee koko
+ajan, etäpesäkkeet lisäävät huomattavasti
+sairastumisriskiä.
+
+”Ongelma on, että ei tiedetä miten ja
+mitkä solut kasvaimesta irtoavat, minne ne
+menevät ja kuinka ne siellä toimivat.”
+Tutkimalla geenien aktiivisuutta ja yhdistelemällä tietoa pyritään päättelemään,
+kenellä on suuri todennäköisyys saada etäpesäkkeitä. Nykyiset mittausmenetelmät,
+kuten mikrosirut ja uuden sukupolven sekvenaattorit, tuottavat valtavat määrät dataa.
+”Emme tällä hetkellä vielä tiedä solun
+sisäisiä päätekijöitä, jotka vaikuttavat syövän hoitovasteeseen. Siksi tutkimuksessa
+käytämme koko genomin mittaavia menetelmiä eri tasoilta.”
+Tällaisia menetelmiä ovat DNA:n ja
+RNA:n sekvensointien lisäksi mm. epigenetiikka, jossa analysoidaan elintapojen
+vaikutusta geenien toimintaan. Tärkeää on
+myös proteomiikka, joka selvittää proteiinien ja niiden rakenteen toimintaa.
+
+Sopiva lääke datan perusteella
+Yhdestä syöpäkasvaimesta voidaan mitata yli neljä miljardia havaintopistettä. Tästä
+havaintomassasta pitäisi pystyä löytämään
+syövän kehitykselle ja lääkevasteelle ominaisimmat tekijät. Hautaniemen mukaan
+muutos on melkoinen, kun sitä verrataan tilanteeseen 10–20 vuotta sitten, jolloin tavallisesti puhuttiin muutamien kymmenien
+tai satojen havaintojen käsittelystä.
+”Lisäksi tietokannoista löytyy genominlaajuista tietoa tuhansista syöpäpotilaista.
+
+Näiden hyödyntäminen suomalaisen aineiston rinnalla on tärkeää, mutta haastavaa.”
+Ennusteen lisäksi Hautaniemen ryhmä
+etsii laskennallisen analyysin perusteella
+myös sopivia hoitomenetelmiä. Hautaniemen ryhmä kartoittaa esimerkiksi geenimuunnosten vaikutusta lääkevasteeseen.
+Syövän hoidossa käytetään solunsalpaajia
+eli sytostaatteja, jotka tuhoavat syöpäsoluja. Tärkeää on löytää sopiva sytostaatti,
+sillä potilas ei aina reagoi hyvin annettuun
+lääkeaineeseen.
+Hautaniemen laboratorio on yhteistyössä professori Olli Carpénin ryhmän
+kanssa käyttänyt tutkimuksessaan genominlaajuista tietoa sadoista munasarjasyöpäpotilaista. Tutkijat ovat etsineet potilaitten joukosta sellaisia alaryhmiä, jotka
+ovat kehittäneet resistanssin tavanomaiselle kemoterapiahoidolle, jossa käytetään solunsalpaajina platinajohdoksia ja taksoideja.
+Tutkimushanke käyttää satojatuhansia
+prosessoritunteja supertietokoneen laskenta-aikaa sekä kymmeniä teratavuja tallennuskapasiteettia.
+”Tietynlaisen geneettisen profiilin omistavalle henkilölle jotkin lääkkeet voivat olla
+jopa haitallisia, toisesta taas on optimaalinen hyöty.”
+
+Miten data muutetaan tiedoksi?
+Hautaniemi ryhmineen on kehittänyt menetelmiä käyttämällä lymfoomaan liittyvää
+
+dataa yhdessä professori Sirpa Lepän ryhmän kanssa. Haasteena on, miten geeneistä ja proteiineista kerätty data muutetaan
+tiedoksi.
+“Kliinisistä näytteistä tehdyt havainnot ovat aina melkoisen kohinaisia ja
+moniulotteisia, eli geenejä, proteiineja tai
+potentiaalisesti kiinnostavia DNA-alueita
+on tuhansia. Siksi on olennaista vastata oikeisiin ja tarpeellisiin lääketieteellisiin kysymyksiin niin, että tulokset ovat hyödyllisiä. Tämän jälkeen tutkimuskysymykset
+pitäisi voida ratkaista matemaattisilla menetelmillä.”
+Lymfooma- ja munasarjasyöpädataa
+analysoidessaan Hautaniemen ryhmä
+käytti niin sanottua syväsekvensointimenetelmää. Menetelmässä DNA tai RNA
+pilkotaan ja sekvensoidaan, minkä jälkeen
+molekyylien emäsjärjestys muutetaan tietokoneen ymmärtämään muotoon. Tietokonemuotoon muutettuja lyhyitä sekvenssipätkiä voi olla satoja miljoonia.
+Hautaniemen mukaan suurin pullonkaula lääketieteellisen datan muuttamisessa tiedoksi on ehkä lääketieteellisten kysymysten ymmärtäminen niin, että ne voidaan muokata laskennallisiksi ongelmiksi.
+Tämän ongelman ratkaisemiseksi Hautaniemi ryhmineen on kehittänyt tietokoneohjelmiston nimeltä GROK (Genomic
+Region Operation Kit). Sen avulla kysymykset saadaan käännettyä laskennallisiksi ongelmiksi ja pystytään ratkaisemaan
+datan perusteella. GROK-työkalu on yleiskäyttöinen ja sitä on käytetty eturauhassyövän etenemisen ymmärtämiseen. Tutkimus tehtiin yhteistyössä professori Olli Jänteen laboratorion kanssa. Yhteistyön
+tuloksena FoxA1proteiinin toimintaa yhdessä AR-proteiinin kanssa, joka on keskeisin eturauhasssyövässä vaikuttava proteiini, ymmärretään paremmin. Lisäksi tutkimuksessa huomattiin, että suuri määrä
+FoxA1proteiinia antaa huonon ennusteen,
+pieni määrä hyvän. Tulevaisuudessa tuloksia voidaan käyttää hoitoennusteen tekemisessä ja hoidon suunnittelussa. Hautaniemen mukaan kehitettyjä menetelmiä voidaan soveltaa mihin tahansa syöpään.
+”Olemme esimerkiksi tutkineet rinta-,
+etu rauhas- ja munasarja syöpiä kehittämillämme menetelmillä. Vaikka kasvaimet
+löytyvät eri elimistä, niin niillä on huomattavan paljon samankaltaisuuksia molekyy-
+
+kin pysyvä, tutkimusryhmät voivat rakentaa omaa toimintaansa sen varaan. ELIXIR
+infrastruktuuri tarjoaa myös järjestelmän
+ja rahoitusväylän Suomessa kehitetyille,
+koko Euroopassa merkittäville palveluille.
+Kaikkien ei tarvitse tehdä samaa tietokantaa itse, vaan kertaalleen luotua dataa voidaan käyttää tehokkaasti useammassa paikassa ja tehtäviä voidaan jakaa.
+”Bioinformatiikan ala on niin laaja, ettei yksikään laboratorio pysty tarjoamaan
+kaikkia palveluita laidasta laitaan. Se, mitä
+Suomen ja ESFRI-hankkeiden infrastruktuurit tuovat tullessaan on tietty selkeys ja
+tiedonkulun parantuminen. Tiedämme, mitä muualla tehdään ja suunnitellaan”, Hautaniemi huomauttaa.
+Ari Turunen
+
+FURTHER INFORMATION:
+Genomic region operation kit
+http://csbi.ltdk.helsinki.fi/grok/
+
+litasolla. Siten tulevaisuudessa voisi olla
+mahdollista käyttää rinta syöpälääkettä
+esimerkiksi joissain munasarjansyöpien
+alatyypeissä. Tätä ennen pitää pystyä karakterisoimaan kunkin syövän alatyypit. Tämä tarkoittaa sitä, että pystymme
+tulevaisuudessa sekä löytämään luotettavasti samankaltaiset syövät riippumatta
+niiden sijainnista ja suosittelemaan niille
+sopivaa tehokasta lääkitystä.”
+Hautaniemi uskoo, että tulevaisuudessa syöpäsolun sekvensointi on osa rutiinisyöpädiagnostiikkaa.
+“Pyrimme löytämään tekijät kullekin
+kasvaintyypille ja yksittäiselle kasvaimelle,
+ja on vain ajan kysymys, kun ymmärrämme kasvaimien biologiaa niin hyvin, että
+pystymme laskemaan nopeasti ennusteen
+ja todennäköisesti toimivien lääkkeiden
+kombinaatiot niiden genomin perusteella. Tähän pääsemisessä ja teknologian hyödyntämisessä laskennalliset tieteet ovat
+avainasemassa.”
+
+ELIXIR: eurooppalaista
+helpotusta biolääketieteellisen
+datan käsittelyyn
+Biotieteellisten kokeiden tuottama data kak sinkertaistuu nykyään muutaman
+kuukauden välein, ja määrä on edelleen
+kasvussa. Lisäksi kokeet tuottavat aivan
+uudenlaista dataa. Tutkimusten tuottamien valtavien datamäärien kertyminen on
+synnyttänyt tarpeen hallita kaikkea tuota
+informaatiota systemaattisesti. ELIXIRin
+tavoitteena on harmonisoida datan tallennus, käsittely ja analysointi.
+Tietokannat alkavat monessa suhteessa olla elintärkeitä biotieteiden tutkimukselle, mutta niitä on usein ylläpidetty
+ikään kuin muun tutkimustoiminnan ohella ja määräaikaisen tutkimusrahoituksen
+varassa. Yksi ELIXIRin merkittävimmistä
+tavoitteis ta onkin tärkeimpien biologista
+tutkimustietoa sisältävien tietokantojen
+rahoituksen turvaaminen. Kun tietoa kokoava ja jakeleva järjestelmä on kuiten-
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+Ovaska, Lyly, Sahu, Jänne, Hautaniemi (2013):
+Genomic region operation kit for flexible processing of deep sequencing data
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja
+kehittää valtion omistamaa keskitettyä
+tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen
+keskus on CSC – Tieteen tietotekniikan
+keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Fighting Cancer with Mathematics
+Extensive data sets and databases are increasingly being used in cancer research. The research group
+of Sampsa Hautaniemi, Professor of Systems Biology at the Faculty of Medicine of the University of
+Helsinki, develops methods that can be used to integrate data from various sources, such as DNA,
+gene expression and protein function. When the analysis results are combined with biomedical databases, it becomes possible to generate experimentally testable predictions. This is useful in the
+diagnostics and design of treatment methods, for example.
+
+Sampsa Hautaniemi worked at the Massachusetts Institute of Technology (MIT)
+before setting up his own research group
+at the University of Helsinki in 2006. Hautaniemi’s laboratory analyses complex,
+disease-related biological systems using
+mathematical methods. The analysis of data masses is not possible without computational assistance.
+“Biomedical research requires databases and computational methods, especially
+in the interpretation phase of the results”,
+says Hautaniemi.
+
+The objective of the systems biology
+group, which operates at Biomedicum, is
+to apply computational methods to medical research questions. For example, which
+genetic profiles affect cancer risk or what is
+the prognosis of a patient with a particular
+genetic profile? The aim is to find a unique
+treatment in accordance with the genomic
+profile for the patient.
+“Our goal is to understand the behaviour of the cancer cell and look for targets
+that, when their activity is modified, allow
+cancer cells to be destroyed with minimal
+
+side effects. When wanting to treat a cancer patient, you must first understand how
+the tumour cells make decisions on how
+they grow, multiply and move. We pursue
+this through genome-wide measurement
+and mathematical methods.”
+In the treatment of breast cancer, for
+example, it is important to be able to predict the probability of metastases emerging. Even though the treatment prognosis
+for breast cancer is improving all the time,
+metastases greatly increase the risk of disease.
+
+How data becomes knowledge
+
+“The problem is that we do not know
+how and which cells detach from the tumour, where they go and how they function
+there.”
+The aim is to deduce who has a high
+probability of forming metastases by studying gene activity and combining data. Current measurement methods, such as microchips and new generation sequencers, generate enormous amounts of data.
+“At this time, we do not yet know the
+main internal cell factors that affect the
+treatment response of cancer. That is why
+we use methods from different levels that
+measure the whole genome in research.”
+In addition to DNA and RNA sequencing, such methods include, for example, epigenetics, or analysing the impact of lifestyle
+on gene function. Proteomics, which determines the function of proteins and their
+structure, is also important.
+
+Suitable medication
+based on data
+More than four billion observation points
+can be measured from one cancer tumour. From this mass of observations, you
+should be able to identify the most characteristic factors for cancer development
+and drug response.
+According to Hautaniemi, there has
+been quite a change compared to the situation 10–20 years ago when the usual num-
+
+ber of observations to be processed was a
+few dozen or hundred.
+“In addition, databases have genomewide data available on thousands of cancer
+patients. Utilising this data alongside Finnish material is important, but challenging.”
+In addition to prognosis, Hautaniemi’s
+group also looks for suitable treatment
+methods based on computational analysis.
+Hautaniemi’s group is mapping, for example, the impact of genetic modifications on
+drug response. Cytostatics, which destroy
+cancer cells, are used in the treatment of
+cancer. It is important to find a suitable cytostatic because the patient does not always respond well to the given drug.
+In cooperation with the group of Professor Olli Carpén, Hautaniemi’s laboratory
+has used genome-wide data on hundreds of
+ovarian cancer patients in their research.
+The researchers have been looking for subgroups of patients that have developed a
+resistance to conventional chemotherapy
+in which platinum derivatives and taxoids
+are used as cytostatics.
+The research project uses hundreds of
+thousands of processor hours of supercomputer computing time and dozens of terabytes of storage capacity.
+“For a person with a certain type of genetic profile, some medications may even
+be harmful, while others provide the optimal benefit.”
+
+Hautaniemi and his group have developed
+methods by using data related to lymphoma together with the group of Professor
+Sirpa Leppä. The challenge is how to convert the data collected from genes and
+proteins into knowledge. Observations
+from clinical samples are always rather
+noisy and multidimensional, meaning that
+there are thousands of genes, proteins
+and potentially interesting areas of DNA.
+Therefore, it is essential to answer the correct and necessary medical questions so
+that the results are useful. The research
+questions can then be solved by mathematical methods.
+When analysing lymphoma and ovarian cancer data, Hautaniemi’s group used
+the so-called deep sequencing method. The
+method involves DNA or RNA being divided and sequenced, after which the base sequence of the molecules is converted into
+a format understood by a computer. There
+may be hundreds of millions of short sequences converted into a computer format.
+According to Hautaniemi, when converting
+medical data into knowledge, the most significant bottleneck that is faced is the comprehension of medical questions so that
+they can be modified into computational
+problems.
+To solve this problem, Hautaniemi and
+his group have developed a software program called GROK (Genomic Region Operation Kit). It allows questions to be converted into computational problems and solved
+based on the data. GROK is a universal tool
+and it has been used to understand the progression of prostate cancer. The study was
+conducted in cooperation with the laboratory of Professor Olli Jänne. The cooperation resulted in a better understanding of
+the function of the FoxA1 protein with the
+AR protein, which is the main protein affecting prostate cancer. Furthermore, the
+study found that a large number of FoxA1
+proteins provide a poor prognosis and a
+small number provides a good prognosis. In
+future, the results can be used to prepare a
+treatment prognosis and for planning treatment. According to Hautaniemi, the methods developed can be applied to any kind
+of cancer.
+“We have used the methods we have
+developed to study, for example, breast,
+
+the system compiling and distributing information is permanent, research groups can
+build their own operations on it. The ELIXIR
+infrastructure also provides a system and
+funding pathway for services developed in
+Finland that are significant for the whole of
+Europe. Everyone does not have to produce
+the same database on their own; instead,
+data that has been created once can be
+used effectively in multiple locations, and
+tasks can be shared.
+“The field of bioinformatics is so vast
+that no single laboratory can provide all
+services. What the Finnish and ESFRI project infrastructures bring with them are a
+certain clarity and an improved flow of information. We know what is being done
+and planned elsewhere”, Hautaniemi says.
+Ari Turunen
+
+FURTHER INFORMATION:
+prostate and ovarian cancers. Although
+the tumours are found in different organs,
+they have a significant number of similarities at the molecular level. Therefore, in
+future, it might be possible to use a breast
+cancer drug for certain subtypes of ovarian cancer, for example. Prior to this, it
+must be possible to characterise the subtypes of each cancer. This means that, in
+future, we will be able to reliably find similar cancers regardless of their location
+and then recommend effective medication
+suitable for them.”
+Hautaniemi believes that cancer cell sequencing will be part of routine cancer diagnostics in future.
+“We are striving to find the factors for
+each tumour type and individual tumour,
+and it is only a matter of time before we
+understand the biology of tumours so well
+that we can quickly calculate a prognosis
+and combinations of drugs that are likely to be effective based on their genome.
+
+Computational sciences play a key role in
+achieving this and utilising technology.”
+
+ELIXIR: European assistance for
+the processing of biomedical data
+These days, the amount of data produced
+by life science experiments doubles every
+few months, and the amount is still growing. The experiments also produce a completely new kind of data. The accumulation
+of huge amounts of data from research has
+created a need to systematically manage
+all that information. The objective of ELIXIR is to harmonise data storage, processing
+and analysis.
+In many respects, databases are starting to be vital for life science research, but
+they have often been maintained alongside
+other research activities and dependent
+on fixed-term research funding. One of the
+main objectives of ELIXIR is to secure the
+funding of the most important databases
+containing biological research data. When
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+Genomic region operation kit
+http://csbi.ltdk.helsinki.fi/grok/
+Ovaska, Lyly, Sahu, Jänne, Hautaniemi (2013):
+Genomic region operation kit for flexible processing of deep sequencing data
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the biological sector. It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common
+infrastructure for biological information.
+CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

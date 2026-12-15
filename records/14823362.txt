@@ -3,145 +3,247 @@ Mikael Niku’s team studies foetuses and how the body’s microbiota develops a
 especially interested in how the mother’s microbiota affects the foetal development and immune
 system in different mammals.
 
+It is a long-established fact that after birth,
+microbes in the mothers’ body are passed
+on to the offspring. This prepares the child
+for life outside the womb.
+“The mother’s microbiota also affects
+immune system development. The immune
+system learns to accept beneficial gut microbes and to fight pathogens. A diverse microbiota will naturally ward off pathogens,”
+says Mikael Niku, Associate Professor at
+the Developmental Interaction Lab at the
+University of Helsinki.
+Niku’s aim is to determine the kinds of
+mechanisms the maternal microbes use to
+modulate the development of the immune
+system of the offspring. His research group
+carries out data analyses using the equipment of the CSC – IT Center for Science,
+the Finnish ELIXIR node.
+The research involves analysing microbiomes using amplicon sequencing, targeting
+the 16S ribosomal RNA (rRNA) gene region.
+This makes it possible to study the microbiota composition. The 16S gene regions are
 
+sequenced and identified through publicly
+accessible databases.
+A large proportion of the immune system’s cells are in the intestines. They develop from blood stem cells, taking the form
 
+of different types of white blood cells. Diet,
+lifestyle and the medicines a person takes
+and the chemicals in their environment all
+affect the intestinal microbiota. The microbes process the substances our bodies
+absorb, turning them into metabolites.
+“In the past, our group – like many other
+research groups – focused on investigating whether maternal bacteria are trans-
 
-It is a long-established fact that after birth,   sequenced and identified through publicly        ferred from the mother to the foetus. After
-microbes in the mothers’ body are passed          accessible databases.                            all, almost no living bacteria is present in a
-on to the offspring. This prepares the child          A large proportion of the immune sys-        healthy foetus. However, we now know that
-for life outside the womb.                        tem’s cells are in the intestines. They devel-   microbes produce small-molecule metabo-
-     “The mother’s microbiota also affects        op from blood stem cells, taking the form        lites that are then transferred to the foetus.”
-immune system development. The immune                                                                   Niku is interested in finding out what
-system learns to accept beneficial gut mi-                                                         sort of metabolites are transferred to foe-
-crobes and to fight pathogens. A diverse mi-                                                       tuses and how these metabolites affect the
-crobiota will naturally ward off pathogens,”                                                       foetal development.
-says Mikael Niku, Associate Professor at                                                                “The metabolites are absorbed from
-the Developmental Interaction Lab at the                                                           the gut into the bloodstream, from where
-University of Helsinki.                                                                            they’re transferred to placenta and to the
-     Niku’s aim is to determine the kinds of                                                       foetus. We found that the concentrations
-mechanisms the maternal microbes use to                                                            of some metabolites are associated to the
-modulate the development of the immune                                                             functioning of genes in the foetus. These
-system of the offspring. His research group       of different types of white blood cells. Diet,   genes are often linked to the immune sys-
-carries out data analyses using the equip-        lifestyle and the medicines a person takes       tem and its development.”
-ment of the CSC – IT Center for Science,          and the chemicals in their environment all
-the Finnish ELIXIR node.                          affect the intestinal microbiota. The mi-        Vesicles affect the foetal
-     The research involves analysing microbi-     crobes process the substances our bodies         development
-omes using amplicon sequencing, targeting         absorb, turning them into metabolites.           One thing that Niku’s research group is
-the 16S ribosomal RNA (rRNA) gene region.             “In the past, our group – like many other    currently studying is extracellular vesicles
-This makes it possible to study the microbi-      research groups – focused on investigat-         that are produced by bacteria. Vesicles are
-ota composition. The 16S gene regions are         ing whether maternal bacteria are trans-         small, liquid-filled sacs of membrane that are
-                                                                                              Kuva: Mikael Niku; metaboliittien rakennekuvat: QuteMol (Tarini & Montani 2006).---
+ferred from the mother to the foetus. After
+all, almost no living bacteria is present in a
+healthy foetus. However, we now know that
+microbes produce small-molecule metabolites that are then transferred to the foetus.”
+Niku is interested in finding out what
+sort of metabolites are transferred to foetuses and how these metabolites affect the
+foetal development.
+“The metabolites are absorbed from
+the gut into the bloodstream, from where
+they’re transferred to placenta and to the
+foetus. We found that the concentrations
+of some metabolites are associated to the
+functioning of genes in the foetus. These
+genes are often linked to the immune system and its development.”
 
+Vesicles affect the foetal
+development
+One thing that Niku’s research group is
+currently studying is extracellular vesicles
+that are produced by bacteria. Vesicles are
+small, liquid-filled sacs of membrane that are
 
-          produced by both animal and bacterial cells.      to the foetus. They discovered a previously            the gut microbes of their mother or their
-          They are found in all bodily fluids. Although     unknown interaction mechanism between                  species prior to birth.”
-          vesicles were discovered as early as 1946,        the maternal microbiota and the develop-                   The team’s next focus is on how vesicles
-          research on them took off in earnest only         ing foetus.                                            present in foetal tissues, how they are able
-          in the 2000s. Vesicles contain various cel-            Niku and his team is further investigat-          to pass through the placenta and how they
-          lular products.                                   ing how the foetal immune system devel-                affect the foetus.
-              “Vesicles may play an important role          ops before birth. Is recognising the good                  According to Niku, this will allow re-
-          in things such as recycling materials in the      bacteria that the body should not attack               searchers to determine what kind of bacte-
-          body, cell-to-cell communication, immune          something that the foetus’ immune system               ria and bacterial products the foetus needs
-          regulation and various diseases, among            learns already at this stage?                          to develop an optimal immune system.
-          other things.”                                         “It’s possible that vesicles carry bacte-             “For example, it could allow us to devel-
-              Researchers at the University of Ou-          rial macromolecules, such as proteins, into            op probiotic products that contain neces-
-          lu were the first team in the world to pub-       the foetus, thus training its immune system            sary microbes or microbial products that
-          lish a study that showed that vesicles are        to discern good bacteria from pathogens.               are currently unavailable.”
-          transferred from the maternal microbiota          This would allow the offspring to recognise                               18.11.2024 | Ari Turunen
+Kuva: Mikael Niku; metaboliittien rakennekuvat: QuteMol (Tarini & Montani 2006).---
 
+produced by both animal and bacterial cells.
+They are found in all bodily fluids. Although
+vesicles were discovered as early as 1946,
+research on them took off in earnest only
+in the 2000s. Vesicles contain various cellular products.
+“Vesicles may play an important role
+in things such as recycling materials in the
+body, cell-to-cell communication, immune
+regulation and various diseases, among
+other things.”
+Researchers at the University of Oulu were the first team in the world to publish a study that showed that vesicles are
+transferred from the maternal microbiota
 
-                                                                            LISÄTIETOJA:
+to the foetus. They discovered a previously
+unknown interaction mechanism between
+the maternal microbiota and the developing foetus.
+Niku and his team is further investigating how the foetal immune system develops before birth. Is recognising the good
+bacteria that the body should not attack
+something that the foetus’ immune system
+learns already at this stage?
+“It’s possible that vesicles carry bacterial macromolecules, such as proteins, into
+the foetus, thus training its immune system
+to discern good bacteria from pathogens.
+This would allow the offspring to recognise
 
-          Developmental Interaction Lab at the       CSC – IT Center for Science                             ELIXIR
-          University of Helsinki                     is a non-profit, state-owned company administe-         builds infrastructure in support of the biological sector.
-          https://www.helsinki.fi/en/researchgroups/ red by the Ministry of Education and Culture. CSC       It brings together the leading organisations of 21 Eu-
-          developmental-interactions                 maintains and develops the state-owned, centra-         ropean countries and the EMBL European Molecular
-                                                     lised IT infrastructure.                                Biology Laboratory to form a common infrastructure
-                                                     http://www.csc.fi                                       for biological information. CSC – IT Center for Science
-                                                     https://research.csc.fi/cloud-computing                 is the Finnish centre within this infrastructure.
-                                                                                                             http://www.elixir-finland.org
-                                                                                                             http://www.elixir-europe.org
+the gut microbes of their mother or their
+species prior to birth.”
+The team’s next focus is on how vesicles
+present in foetal tissues, how they are able
+to pass through the placenta and how they
+affect the foetus.
+According to Niku, this will allow researchers to determine what kind of bacteria and bacterial products the foetus needs
+to develop an optimal immune system.
+“For example, it could allow us to develop probiotic products that contain necessary microbes or microbial products that
+are currently unavailable.”
+18.11.2024 | Ari Turunen
+
+LISÄTIETOJA:
+Developmental Interaction Lab at the
+University of Helsinki
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administehttps://www.helsinki.fi/en/researchgroups/ red by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centradevelopmental-interactions
+lised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
 SUOMEN ELIXIR
+
 +358 9 457 2821
 helpdesk@csc.fi
-          ELIXIR FINLAND                                                       ELIXIR HEAD OFFICE
+ELIXIR FINLAND
 cloud-admin@csc.fi
-          Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
-www.elixir-europe.org/about-                                                   EMBL-European Bioinformatics Institute
-          www.elixir-europe.org/about-us/who-we-are/nodes/finland              www.elixir-europe.org
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/aboutwww.elixir-europe.org/about-us/who-we-are/nodes/finland
 us/who-we-are/nodes/finland
 
-          www.elixir-finland.org
+www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 
 
 Mikrobisto vaikuttaa immuunijärjestelmään
-Mikael Niku tutkii sikiöitä ja minkälaiseksi bakteeristo muodostuu syntymän jälkeen. Häntä kiin-
-nostaa, miten äidin tai emon mikrobisto eri nisäkkäillä vaikuttaa sikiön kehittymiseen ja immuu-
-nijärjestelmään.
+Mikael Niku tutkii sikiöitä ja minkälaiseksi bakteeristo muodostuu syntymän jälkeen. Häntä kiinnostaa, miten äidin tai emon mikrobisto eri nisäkkäillä vaikuttaa sikiön kehittymiseen ja immuunijärjestelmään.
 
+Pitkään on tiedetty, että syntymän jälkeen
+äidin mikrobit siirtyvät jälkeläiseen. Tämä
+siirtyminen valmistaa lasta syntymänjälkeiseen elämään.
+”Emon mikrobisto vaikuttaa myös immuunijärjestelmän kehitykseen. Immuunijärjestelmä oppii hyväksymään hyödylliset suolistomikrobit ja toisaalta torjumaan
+taudinaiheuttajat. Monimuotoinen mikrobisto estää itsessäänkin taudinaiheuttajia
+asettumaan taloksi,” sanoo dosentti Mikael
+Niku, joka työskentelee Helsingin yliopiston Vuorovaikutukset yksilönkehityksessä
+(Developmental Interaction Lab)-tutkimusryhmässä.
+Niku haluaa selvittää, millaisilla mekanismeilla äidin tai emän mikrobit ohjaavat
+immuunijärjestelmän kehitystä. Data-analyysejä tehdään Suomen ELIXIR-keskuksen
+CSC:n koneilla.
+Niku analysoi mikrobistoja amplikonisekvensoinnilla, joka kohdentaa analyysin
+16S-ribosomaalisen RNA:n (rRNA) geenialueelle. Näin voidaan tutkia mikrobiston
 
+koostumusta. 16S-geenialueet sekvensoidaan ja tunnistetaan julkisten tietokantojen kautta.
+Suolistossa on iso osa kehon immuunisoluista. Ne kehittyvät verikantasoluista ja
 
+muuttuvat erilaisiksi valkosoluiksi. Ruokavalio, elämäntyyli, lääkkeet ja ympäristön
+kemikaalit vaikuttavat suoliston mikrobistoon. Mikrobit hajottavat elimistöön imeytyneet aineet aineenvaihduntatuotteiksi,
+metaboliiteiksi.
 
-Pitkään on tiedetty, että syntymän jälkeen      koostumusta. 16S-geenialueet sekvensoi-            ”Aikaisemmin me muiden tutkimus-
-äidin mikrobit siirtyvät jälkeläiseen. Tämä     daan ja tunnistetaan julkisten tietokanto-    ryh-mien tavoin selvitimme, meneekö si-
-siirtyminen valmistaa lasta syntymänjälkei-     jen kautta.                                   kiöön äidin bakteereita. Terveessä sikiössä
-seen elämään.                                       Suolistossa on iso osa kehon immuuniso-   ei juurikaan ole eläviä bakteereita. Tiedetään
-     ”Emon mikrobisto vaikuttaa myös im-        luista. Ne kehittyvät verikantasoluista ja    kuitenkin, että sikiöön kulkeutuu mikrobien
-muunijärjestelmän kehitykseen. Immuu-                                                         tuottamia pienimolekyylisiä metaboliitteja.”
-nijärjestelmä oppii hyväksymään hyödylli-                                                          Nikua kiinnostaa, minkälaisia metaboliit-
-set suolistomikrobit ja toisaalta torjumaan                                                   teja sikiöön kulkeutuu ja miten ne vaikutta-
-taudinaiheuttajat. Monimuotoinen mikro-                                                       vat kehitykseen.
-bisto estää itsessäänkin taudinaiheuttajia                                                         ”Mikrobien tuottamat metaboliitit imey-
-asettumaan taloksi,” sanoo dosentti Mikael                                                    tyvät suolistosta vereen ja veren kautta is-
-Niku, joka työskentelee Helsingin yliopis-                                                    tukkaan ja sieltä sikiöön. Havaitsimme, että
-ton Vuorovaikutukset yksilönkehityksessä                                                      joidenkin metaboliittien pitoisuudet ovat
-(Developmental Interaction Lab)-tutkimus-                                                     yhteydessä sikiön geenien toimintaan. Nämä
-ryhmässä.                                                                                     geenit usein liittyvät immuunijärjestelmään
-     Niku haluaa selvittää, millaisilla meka-                                                 ja sen kehittymiseen.”
-nismeilla äidin tai emän mikrobit ohjaavat
-immuunijärjestelmän kehitystä. Data-ana-                                                      Vesikkelit vaikuttavat sikiön
-lyysejä tehdään Suomen ELIXIR-keskuksen         muuttuvat erilaisiksi valkosoluiksi. Ruoka-   kehitykseen
-CSC:n koneilla.                                 valio, elämäntyyli, lääkkeet ja ympäristön    Yhtenä mielenkiinnon kohteena ovat bak-
-     Niku analysoi mikrobistoja amplikoni-      kemikaalit vaikuttavat suoliston mikrobis-    teerien tuottamat solunulkoiset vesikkelit.
-sekvensoinnilla, joka kohdentaa analyysin       toon. Mikrobit hajottavat elimistöön imey-    Vesikkelit ovat solujen tuottamia kalvo-
-16S-ribosomaalisen RNA:n (rRNA) geeni-          tyneet aineet aineenvaihduntatuotteiksi,      rakkuloita, joita tuottavat sekä eläin- että
-alueelle. Näin voidaan tutkia mikrobiston       metaboliiteiksi.                              bakteerisolut. Niitä löytyy kaikista kehon
-                                                                                       Kuva: Mikael Niku; metaboliittien rakennekuvat: QuteMol (Tarini & Montani 2006).---
+”Aikaisemmin me muiden tutkimusryh-mien tavoin selvitimme, meneekö sikiöön äidin bakteereita. Terveessä sikiössä
+ei juurikaan ole eläviä bakteereita. Tiedetään
+kuitenkin, että sikiöön kulkeutuu mikrobien
+tuottamia pienimolekyylisiä metaboliitteja.”
+Nikua kiinnostaa, minkälaisia metaboliitteja sikiöön kulkeutuu ja miten ne vaikuttavat kehitykseen.
+”Mikrobien tuottamat metaboliitit imeytyvät suolistosta vereen ja veren kautta istukkaan ja sieltä sikiöön. Havaitsimme, että
+joidenkin metaboliittien pitoisuudet ovat
+yhteydessä sikiön geenien toimintaan. Nämä
+geenit usein liittyvät immuunijärjestelmään
+ja sen kehittymiseen.”
 
-nesteistä. Vesikkelit löydettiin jo 1946, mut-     kanismi äidin mikrobiston ja kehittyvän                      Seuraavaksi Niku selvittää, millä tavoin
-ta vasta 2000-luvulla tutkimus lisääntyi.          sikiön välillä.                                          vesikkeleitä esiintyy sikiön kudoksissa ja
-Vesikkelit sisältävät monenlaisia solujen              Nikua kiinnostaa sikiön immuunijärjes-               miten ne pääsevät istukasta läpi ja miten ne
-tuotteita.                                         telmän kehitys ennen syntymää. Oppiiko si-               vaikuttavat sikiössä.
-    ”Vesikkelit ovat mahdollisesti tärkeitä        kiön immuunijärjestelmä jo silloin tunnista-                 Nikun mukaan voidaan ennen pitkää sit-
-mm. materiaalien kierrätyksessä, solujen           maan hyviä bakteereita, joita vastaan ei pidä            ten sanoa, minkälaisia bakteereja ja baktee-
-välisessä viestinnässä, immuunijärjestelmän        hyökätä?                                                 rien tuotteita sikiö tarvitsee, jotta immuu-
-säätelyssä ja erilaisissa sairauksissa.”               ”Vesikkeleiden mukana sikiöön pääsisi                nijärjestelmä kehittyisi optimaalisesti.
-    Oulun yliopiston tutkijat julkaisivat en-      bakteerien makromolekyylejä, esimerkiksi                     ”Voitaisiin ehkä kehittää esimerkiksi
-simmäisen tutkimuksen maailmassa, jossa            proteiineja, jotka mahdollisesti kouluttaisivat          sellaisia probioottivalmisteita, joissa on eli-
-osoitettiin, että äidin tai emon mikrobis-         sikiön immuunijärjestelmää. Näin jälkeläinen,            mistölle tarpeellisia mikrobeja tai mikrobien
-ton vesikkeleitä menee sikiöön. Löydettiin         jo ennen syntymäänsä, voisi oppia tuntemaan              tuottamia aineita, joita ei nyt ole saatavilla.”
-aiemmin tuntematon vuorovaikutusme-                äitinsä tai lajinsa suolistomikrobit.”                                       13.11.2024 | Ari Turunen
+Vesikkelit vaikuttavat sikiön
+kehitykseen
+Yhtenä mielenkiinnon kohteena ovat bakteerien tuottamat solunulkoiset vesikkelit.
+Vesikkelit ovat solujen tuottamia kalvorakkuloita, joita tuottavat sekä eläin- että
+bakteerisolut. Niitä löytyy kaikista kehon
 
+Kuva: Mikael Niku; metaboliittien rakennekuvat: QuteMol (Tarini & Montani 2006).---
 
-                                                                    LISÄTIETOJA:
+nesteistä. Vesikkelit löydettiin jo 1946, mutta vasta 2000-luvulla tutkimus lisääntyi.
+Vesikkelit sisältävät monenlaisia solujen
+tuotteita.
+”Vesikkelit ovat mahdollisesti tärkeitä
+mm. materiaalien kierrätyksessä, solujen
+välisessä viestinnässä, immuunijärjestelmän
+säätelyssä ja erilaisissa sairauksissa.”
+Oulun yliopiston tutkijat julkaisivat ensimmäisen tutkimuksen maailmassa, jossa
+osoitettiin, että äidin tai emon mikrobiston vesikkeleitä menee sikiöön. Löydettiin
+aiemmin tuntematon vuorovaikutusme-
 
-Helsingin yliopisto. Vuorovaikutukset        CSC – Tieteen tietotekniikan keskus Oy                    ELIXIR
-yksilönkehityksessä-tutkimusryhmä            on valtion omistama, opetus- ja kulttuuriministeriön      rakentaa infrastruktuurin bioalan tutkimuksen
-https://www.helsinki.fi/en/researchgroups/   hallinnoima, voittoa tavoittelematon osakeyhtiö.          tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
-developmental-interactions                   CSC ylläpitää ja kehittää valtion omistamaa keski-        molekyylibiologian laboratorion EMBL:n johtavat
-                                             tettyä tietotekniikkainfrastruktuuria.                    organisaatiot yhteiseksi biologisen informaation
-                                             http://www.csc.fi                                         infrastruktuuriksi. Sen Suomen keskus on CSC
-                                             https://research.csc.fi/cloud-computing                   – Tieteen tietotekniikan keskus Oy.
-                                                                                                       http://www.elixir-finland.org
-                                                                                                       http://www.elixir-europe.org
+kanismi äidin mikrobiston ja kehittyvän
+sikiön välillä.
+Nikua kiinnostaa sikiön immuunijärjestelmän kehitys ennen syntymää. Oppiiko sikiön immuunijärjestelmä jo silloin tunnistamaan hyviä bakteereita, joita vastaan ei pidä
+hyökätä?
+”Vesikkeleiden mukana sikiöön pääsisi
+bakteerien makromolekyylejä, esimerkiksi
+proteiineja, jotka mahdollisesti kouluttaisivat
+sikiön immuunijärjestelmää. Näin jälkeläinen,
+jo ennen syntymäänsä, voisi oppia tuntemaan
+äitinsä tai lajinsa suolistomikrobit.”
 
+Seuraavaksi Niku selvittää, millä tavoin
+vesikkeleitä esiintyy sikiön kudoksissa ja
+miten ne pääsevät istukasta läpi ja miten ne
+vaikuttavat sikiössä.
+Nikun mukaan voidaan ennen pitkää sitten sanoa, minkälaisia bakteereja ja bakteerien tuotteita sikiö tarvitsee, jotta immuunijärjestelmä kehittyisi optimaalisesti.
+”Voitaisiin ehkä kehittää esimerkiksi
+sellaisia probioottivalmisteita, joissa on elimistölle tarpeellisia mikrobeja tai mikrobien
+tuottamia aineita, joita ei nyt ole saatavilla.”
+13.11.2024 | Ari Turunen
 
+LISÄTIETOJA:
+Helsingin yliopisto. Vuorovaikutukset
+yksilönkehityksessä-tutkimusryhmä
+https://www.helsinki.fi/en/researchgroups/
+developmental-interactions
 
+CSC – Tieteen tietotekniikan keskus Oy
 
-SUOMEN ELIXIR                                                          ELIXIR PÄÄMAJA
-Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi                        EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland                www.elixir-europe.org
+ELIXIR
 
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+– Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 

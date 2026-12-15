@@ -1,0 +1,470 @@
+Mustit ja Murret ihmissairauksien geenilöytöjen takana:
+
+Koirageenitutkimus hyötyy
+ELIXIRin tietokannoista
+
+Olisitko uskonut, että sohvallasi lepäävä rakas karvaturrisi voisi toimia
+ihmisen geenilöytöjen lähteenä? Harva tietää tai tulisi edes ajatelleeksi, että koirilla on 95 prosenttisesti sama perimä ja sairaudet kuin
+ihmisillä. Professori Hannes Lohen tekemä geenitutkimus Helsingin
+yliopistossa tuo merkittävää tietoa niin koirien kuin ihmisten silmä-,
+luusto- ja neurologisiin sairauksiin. Lohen edustamaa tutkimusalaa
+edistetään Euroopan laajuisella bio- ja lääketieteen tutkimusinfrastruktuurilla (ELIXIR), jota Suomi on mukana perustamassa.
+Tiina Autio
+
+Ahaa-elämys tapahtui noin kymmenen
+vuotta sitten tutkijatohtori Hannes Lohen
+paikannettua tutkimusryhmässään Torontossa kääpiomäyräkoirien epilepsiageenin.
+Samaan aikoihin toisaalla geeni löydettiin
+myös ihmisestä. Tästä yhteensattumasta
+
+alkoi professorin johtama poikkitieteellinen koirageenitutkimus Helsingin yliopiston eläinlääketieteellisessä ja lääketieteellisessä tiedekunnassa sekä Folkhälsanin
+tutkimuskeskuksessa. Lohen perustamaan dna-pankkiin on kerätty vuodesta
+
+2006 lähtien jo liki 50 000 suomalaiskoiran
+dna-näytettä.
+”Koirarodut antavat geneettisesti loistavan rakenteen erityisesti käyttäytymistutkimuksiin ja koirien ja ihmisten sairauksien tutkimiseen yleisesti. Mikä muu eläinlaji on sosiaalisesti lahjakas, jakaa saman ympäristön
+ja altistuu samoille taudinaiheuttajille kuin
+ihmisen paras ystävä”, Lohi tajusi tuolloin.
+Lohi totesi erityisesti koirarotujen sisäsiittoisuuden auttavan sairausgeenien tunnistamista.
+”Sukulinjoista on helpompi tunnistaa
+geenejä pienemmillä otannoilla. Verrattuna tutkimuksissa tyypillisesti käytettäviin
+hiiriin ja rottiin, koirat ovat kokonsa puolesta myös elintoiminnoiltaan lähempänä
+ihmistä”, Lohi sanoo.
+
+Elixir Finland Node
+
+1
+
+Lääkeaihioita
+jatkokehittelyyn
+Lohen johtaman koirien geenitutkimuksen
+kirjo on laaja. Kohteina ovat niin silmäsairaudet, autoimmuunisairaudet, neurologiset
+sairaudet kuin luusto- lihassairaudet. Ryhmä
+on tunnistanut koirista useita uusia tautigeenejä mm. epilepsiaa, kääpiökasvuisuutta ja
+ahdistuneisuushäiriöitä aiheuttavista tekijöistä. Löydettyjen geenialueiden myötä esimerkiksi ahdistuneisuushäiriöt, joista noin
+viisi prosenttia ihmisväestöstä kärsii jossain
+vaiheessa elämänsä aikana, saavat uuden
+tutkimuspohjan mm. pakko-oireisuuden
+geenitaustan ja ympäristötekijöiden tutkimiseen.
+”Koirarodusta etsitään sairautta aiheuttavaa geeniä, ja samalla rodusta saadaan
+koiramalli ihmisen sairauksien tautimekanismin selvittämiseen”, Lohi kuvaa tutkimuksen hyötyjä. Ryhmä tunnisti hiljattain
+CNGB1-geenin, joka aiheuttaa verkkokalvon
+rappeumaa ja pahimmillaan sokeutta perhoskoirissa. Sama geeni on löydetty ihmispotilaissa. Joka kymmenes yli 65-vuotiaista
+kärsii eläkevuosinaan kyseisestä sairaudesta, jossa sokeat pisteet rajoittavat tarkan
+näön aluetta estäen esimerkiksi ajokortin
+uusimisen.
+
+”Lääkeaihioiden jatkokehityksen myötä ihmisen verkkokalvon rappeumaa voisi
+hoitaa geeniterapian avulla ulkoisesti esimerkiksi levittämällä verkkokalvolle rasvan
+mukana normaalia geenikopiota kantavia viruksia, jotka korjaisivat solujen toimintaa ja
+saattaisivat korjata näkökykyä”, Lohi kuvaa
+mahdollisuuksia.
+”Geenin tunnistamisen jälkeen päästään
+tutkimaan tautimekanismia ja vertaamaan
+sitä ihmisen ja koiran välillä. Ihmisellä geeni
+ei välttämättä ole aina sama ja mutaatio voi
+olla toisessa paikassa, solureitin muussa geenissä. Geenin toiminnan ja tautimekanismin
+ymmärtäminen on edellytys, että sairaudelle
+voidaan keksiä hoitomuotoja. Toisaalta, kun
+mutaatio löydetään, voidaan koirille kehittää
+geenitesti ja katsoa, ketkä koirista kantavat
+kantavat tautia. Tätä kautta koirankasvattajat ja jalostajat hyötyvät tutkimuksesta
+nopeasti”, Lohi sanoo.
+Hän on mukana Genoscoper Laboratories Oy yrityksessä, joka on hänen johdollaan
+rakentanut koirille ainutlaatuisen ja edullisen
+perimänlaajuisen geenitestin, MyDogDNA,
+joka testaa kerralla yli 100 sairauden ja ominaisuuden kantajuudet sekä perimän monimuotoisuutta ja rakennetta.
+”Koirien geneettinen monimuotoisuus
+on heikentynyt jalostuksen myötä. Tautigee-
+
+Jos ei geeneissä ole tarpeeksi haastetta,
+professori Hannes Lohi etsii sitä myös kiinnostuksestaan koirien käyttäytymistä koskevaan, epigeneettiseen tutkimukseen. Hänen
+tutkimusryhmänsä tunnisti hiljattain lagottokoirissa ohimenevää epilepsiaa kuvaavan
+LGI2-geenin, josta myös ihmisen lapsuusiän
+epilepsiatutkimus saa uuden merkittävän
+näkökulman.
+niä kantavien koirien määrä on kasvanut, ja
+koska monet sairaudet puhkeavat aikuisiässä, on sairaita koiria jo ehditty käyttää siitokseen. Nurjan puolen vastakohtana sairautta
+aiheuttava geenimuoto voi yleistyä jalostuksen myötä tiettyyn koirarotuun. Kandidaattigeeni tunnistetaan helpommin ja vähemmillä näytteillä koirista kuin ihmisistä.”
+
+Tavoitteena oma tietokanta
+koirille ja kissoille
+Suuri määrä eläinlääkäreitä ja suomalaisia koiraharrastajia ympäri Suomen ei ole
+innostunut ohimenevän projektin vuoksi
+dna-näytteenottotalkoisiin. Tutkimusryhmän päämääränä on rakentaa suomalaiskoirille ja -kissoille vastaavanlainen oma,
+laaja sekvenssi- ja varianttitietokanta kuin
+ihmisistä jo on (1000 Genomes).
+
+Elixir Finland Node
+
+2
+
+Jatkossa sekvensoidaan
+koiraperhe
+Lohi uskoo, että ison sekvenssitietokannan
+etuna on eräänlainen konsensus. Tämä saavutetaan, kun sadat tai tuhannet perimät on
+sekvensoitu ja suuri varianttimäärä voidaan
+kartoittaa tarkasti. Samassa rodussa voi olla
+monta eri sairautta.
+”Jos tietokantaan on sekvensoitu esimerkiksi 1000 koiran perimät 50 rodusta, on siellä
+arviolta 25 miljoonaa varianttia eri roduista.
+Tietokanta auttaa tulevissa projekteissa niin,
+että tutkimuksen kohteeksi voidaan ottaa
+pieni koira tai kissaperhe ja sekvensoida niistä vain muutama yksilö antamaan riittävän
+varman tuloksen oikeasta tautivariantista.
+Koirapotilaan variantteja verrataan tietokannan tuhannen näytteen variantteihin,
+ja jos jokin tietty variantti löytyy potilaasta,
+mutta ei tietokannan referenssinäytteistä,
+voi sen päätellä olevan tautia aiheuttava. Tämän jälkeen asia varmistettaan isommassa
+aineistossa.”
+”Tehokas ja kansallisesti merkittävä
+tietokanta auttaa pääsemään nopeammin
+kiinni tautigeeneihin. Nykyisellään tutkimuksessa joudutaan tekemään paljon
+työtä, jotta variantin sijainnista kromosomistossa saadaan riittävä kuva. Jatkossa
+otetaan näyte, sekvensoidaan koko perimä ja verrataan sitä suoraan tietokannan
+variantteihin.”
+
+että niiden manuaalinen hallinta on täysin
+mahdotonta. Jos tutkimuksen kohteena on
+200 koiraa ja jokaiselta koiralta luetaan kokonainen perimä eli 39 kromosomiparia, kestää
+analysointi perinteisellä menetelmällä useita
+kuukausia. Yhdestä perimästä tulee satoja
+gigoja raakadataa.”
+”Kun on siirrytty perinteisestä, Sanger-menetelmän sekvensoinnista uuden
+sukupolven eli koko perimän sekvensointiin
+(NGS), data analysoidaan valtavia määriä
+
+uusilla menetelmillä. Puhutaan kollauksesta, jossa perimä ensin pilkotaan palasiksi
+tietokantaan, sekvensoidaan ja kasataan.
+Perimää läpiluettaessa käsittelyyn tulee ihmisen osalta kolme miljardia ja koiran osalta
+2,5 miljardia geeniparia sekä erilaisia variantteja ja insertioita, jotka monimutkaistavat
+sekvenssin tulkintaa,” Lohi kuvaa tutkimusdatan haasteita.
+”Varianttien selvittämisen jälkeen
+tutkitaan, onko variantti patogeeninen.
+
+”Suomalaisen tieteen lippulaiva on aina ollut geenitutkimus.
+Meillä on ainutlaatuisen tarkat terveystiedot potilaista sukutauluineen. Koirista ja pian kissoistakin löytyy vastaavat sukutaulutietokannat ja terveystietoa. Harvassa maassa on näin keskitetty, hyvä systeemi.”
+
+© Helsingin yliopisto ja Folkälsanin tutkimuskeskus
+
+”Suomalaisen tieteen lippulaiva on aina
+ollut geenitutkimus. Meillä on ainutlaatuisen tarkat terveystiedot potilaista sukutauluineen. Koirista ja pian kissoistakin löytyy
+vastaavat sukutaulutietokannat ja terveystietoa. Harvassa maassa on näin keskitetty,
+hyvä systeemi”, Lohi sanoo.
+”Koirissa on 400 rotua. Tällä hetkellä
+koirasta on kuvattu kaikkiaan 700 sairautta
+ja koko ajan löytyy lisää. Tavoitteena on tietokanta, jossa on sekvensoitu joka rodusta
+koko perimä. Tämä nopeuttaa geenilöytöjä”,
+Lohi kertoo.
+
+Laskentaresursseja
+sekvenssikuvausmenetelmiin
+ja -työkaluihin
+Arvion mukaan uudet bioteknologiset menetelmät tuottavat vuoteen 2020 mennessä miljoonakertaisesti dataa nykyhetkeen
+verrattuna. Lohi kertoo, että suuria määriä
+laskentaresursseja tarvitaan niin tutkimuksessa käytettäviin työmenetelmiin kuin työkaluihin.
+”Ennen sekvensoitiin pieniä pätkiä perimästä. Nyt perimälistat ovat niin pitkiä,
+
+Professori Hannes Lohen johtama geenitutkimusryhmä on tutkinut mm. brasilianterrieripentujen
+hengenvaarallisen luustosairauden tekijöitä. Ryhmä selvitti yhteistyössä dosentti Kirsi Sainion
+ryhmän kanssa, että sairauden aiheuttaa geenivirhe GUSB-geenissä. GUSBin toimintahäiriöt
+on aiemmin liitetty ihmisen vakavia luustomuutoksia aiheuttavaan kertymäsairauteen (tyypin
+VII mukopolysakkaridoosi, MPS VII).
+MPS VII:ää sairastavalla brasilianterrierin pennulla (A ja C) on yliliikkuvat nivelet, luustomuutoksia raajoissa sekä tyypillinen pyöreä kallo ja lyhyt kuono. Terve pentuesisar kuvissa B ja
+D. Sairaat pennut jäävät kasvussa selkeästi jälkeen ollen n. 35% pienempiä kuin terveet pentuesisaruksensa 3-viikon iässä.
+
+Elixir Finland Node
+
+3
+
+Tässäkin vaiheessa tarvitaan laskentaresursseja. Bioinformatiikan työkaluilla voidaan
+ennustaa, minkä aminohappomuutoksen
+variantti aiheuttaa perimässä. Tämän jälkeen
+ryhdytään tutkimaan tarkemmin aminohappomuutoksen vaikutuksia ja siirrytään käyttämään proteiinitason työkaluja ja erilaisia
+algoritmeja.”
+Verkkokalvon rappeumaa aiheuttavan
+geenin tutkimusryhmä paikansi perhoskoirissa kuuden sairaan ja 14 verrokin avulla.
+Geenivirhe tunnistettiin eksomi-sekvensointiteknologialla, jossa analysoitiin kerralla koko proteiinia koodaavat alueet. Monet
+sairautta aiheuttavista mutaatioista sijaitsevat eksomeissa, vaikkakin se on vain
+puolitoista prosenttia perimästä. Tämän
+teknologian avulla, jota käytetään erityisesti tietokannassa olevien tautimuotojen
+etsimiseen, selvitettiin mutaatio, jota lähes joka viides perhoskoira kantaa perimässään.
+LisäTieToA:
+http://www.koirangeenit.fi/
+http://www.mydogdna.com
+
+ELIXIR-infrastruktuuri bio- ja lääketieteellisen
+tutkimuksen tueksi
+Lohen tutkimusryhmä on osallistunut
+pilottiorganisaationa Tieteen tietotekniikankeskus CSC:n projektiin, jossa kartoitetaan, millaisia aineistoja tutkijoille
+syntyy mittavan laskentakapasiteetin ja
+muistitilan myötä. Projektin tavoitteena
+on pilotoida malleja ja ratkaisuja siihen,
+millaisia resursseja tutkijat tulevat tarvitsemaan vuoteen 2016 mennessä perustettavassa bioinformatiikan ELIXIR-tutkimusinfrastruktuurissa (European life
+science infrastructure for biological information).
+ELIXIR on Euroopan laajuinen infrastruktuuri, joka perustetaan tukemaan
+bio- ja lääketieteellistä tutkimusta. Sen
+tavoitteena on kerätä koko Euroopan
+biologisen tiedeyhteisön tuottamaa tietoa, integroida se loogisesti ja ylläpitää
+
+tietoteknisiä palveluita, joilla tieto saadaan globaalisti uudelleenkäytettäväksi.
+Tarkoituksena on vakauttaa bioteknologian tarvitsemat tietolähteet kuten
+lääkeaineiden ja proteiinien rakenteet
+ja biologinen toiminta sekä eliöstöjen
+molekyyligeneettiset lähtökohdat. Suomesta yhteistyötä ovat toteuttamassa
+Terveyden ja hyvinvoinnin laitos (THL),
+Suomen molekyylilääketieteen instituuti
+(FIMM) ja CSC – Tieteen tietotekniikan
+keskus.
+
+LisäTieToA:
+http://www.elixir-europe.org
+http://www.csc.fi/csc/julkaisut/
+tieteentietotekniikka/2011/3/elixir
+
+contact@csc.fi
+
+
+
+Pups and Pooches Behind Genetic Discoveries
+in Human Diseases Canine Genetic Research
+Benefits from ELIXIR Databases
+
+Would you have thought that the beloved tail-wagging pet resting on your couch could serve as a
+source for human genetic discoveries? Few people know or even come to think that the genome and
+diseases of dogs are 95% the same as those of humans. The genetic research conducted by Professor
+Hannes Lohi at the University of Helsinki brings forwards significant information regarding the eye,
+bone and neurological diseases of both dogs and humans. The field of study represented by Lohi is
+promoted by a Europe-wide bio and medical research infrastructure (ELIXIR) for which Finland is a
+co-founder.
+The “Eureka!” moment occurred about ten
+years ago when research fellow Hannes
+Lohi pinpointed the epilepsy gene of miniature dachshunds with his research group
+in Toronto. At the same time elsewhere,
+the gene was also found in humans. This
+coincidence was the starting point of the
+cross-disciplinary canine genetic research
+led by the professor at the Faculty of Veterinary Medicine and Medicine of the Uni-
+
+versity and Helsinki and the Folkhälsan Research Center. Since 2006, DNA samples
+from almost 50,000 Finnish dogs have been
+collected in the DNA bank established by
+Lohi.
+“Dog breeds provide a genetically excellent structure especially for behavioural studies and research into canine and human diseases in general. What animal species is socially gifted, shares the same envi-
+
+ronment and is exposed to the same pathogens other than man’s best friend?”, Lohi
+realised at the time.
+Lohi noted that inbreeding within dog
+breeds, in particular, facilitates the identification of disease genes.
+“It is easier to discover genes from
+bloodlines using smaller study cohorts.
+Compared with the mice and rats typically
+used in studies, dogs are closer to humans
+
+also in terms of vital functions due to their
+size”, Lohi says.
+If genes do not provide enough challenges, Professor Hannes Lohi also looks for
+them in his interest in epigenetic research
+on dog behaviour. His research group identified the LGI2 gene depicting transient epilepsy in Lagotto dogs, providing a significant new perspective also for human childhood epilepsy research.
+
+Partially developed drugs
+for further development
+The spectrum of the canine genetic research led by Lohi is extensive. The subjects
+include eye diseases, autoimmune diseases, neurological diseases as well as skeletal
+muscle diseases. The group has identified
+several new disease genes in dogs from factors causing, for example, epilepsy, dwarfism and anxiety disorders. With the genetic
+areas found, conditions such as anxiety disorders, from which about 5% of the human
+population will suffer at some point during their life, gain a new research basis for
+the study of, for example, the genetic back-
+
+ground and environmental factors in obsessive-compulsive behaviours.
+“We look for the gene causing a disease
+in a dog breed and, at the same time, the
+breed provides a canine model for identifying the disease mechanism of human diseases”, Lohi says, describing the benefits of
+the research.
+The group identified the CNGB1 gene
+that causes retinal degeneration and, at
+worst, blindness in Papillon dogs. The same
+gene has been found in human patients.
+One in ten people over the age of 65 suffers
+from this disease during retirement. The
+condition involves blind spots that limit the
+area of sharp vision, preventing the renewal
+of a driving licence, for example.
+“With the further development of partially developed drugs, the degeneration of
+the human retina could be treated externally with gene therapy, for example, by applying to the retina a cream containing viruses carrying normal gene copies that would
+correct the functioning of the cells and may
+correct vision”, Lohi describes the possibilities.
+
+“After identifying the gene, it becomes
+possible to study the disease mechanism
+and make comparisons between humans
+and dogs. The gene may not always be
+the same in humans and the mutation can
+be located elsewhere, in another gene of
+the cell pathway. Understanding the gene
+function and disease mechanism are prerequisites for inventing treatments for the
+disease. On the other hand, when a mutation is found, it is possible to develop a
+genetic test for dogs and see which dogs
+are carriers of the disease. This allows dog
+breeders to quickly benefit from the research”, Lohi says.
+He is involved in Genoscoper Laboratories Oy, a company that, under his leadership, has built a unique and affordable genome-wide genetic test for dogs, MyDogDNA, which tests the dog’s carrier status for
+over 100 diseases and traits in one go, as
+well as genomic diversity and structure.
+“The genetic diversity of dogs has been
+weakened by breeding. The number of dogs
+carrying disease genes has increased, and
+because many diseases arise in adulthood,
+
+© Helsingin yliopisto ja Folkälsanin tutkimuskeskus
+
+The genetic research group led by Professor
+Hannes Lohi has studied, for example, the
+factors of a life-threatening bone disease in
+Brazilian Terrier puppies. In collaboration with
+the group of Docent Kirsi Sainio, the group
+figured out that the disease is caused by a genetic defect in the GUSB gene. Dysfunctional
+behaviour in the GUSB gene has previously
+been linked to an accumulation disease causing severe bone changes in humans (mucopolysaccharidosis type VII, MPS VII). A Brazilian
+Terrier puppy with MPS VII (A and C) has hypermobile joints, bone changes in the limbs
+and the typical round skull and short muzzle.
+A healthy litter sibling in images B and D. Sick
+puppies lag clearly behind in terms of growth,
+being approx. 35% smaller than their healthy
+litter siblings at the age of three weeks.
+
+sick dogs will have already been used for
+breeding. To counter the negatives, breeding may lead to the gene causing the disease becoming more common in a particular dog breed. The candidate gene is more
+easily identified in dogs than in humans and
+with fewer samples.”
+
+Goal: separate databases
+for dogs and cats
+A large number of veterinarians and dog
+lovers around Finland have not been enthusiastic about participating in a DNA
+sampling effort for the benefit of a passing
+project. The aim of the research group is to
+build a separate, extensive sequence and
+variant database for Finnish dogs and cats,
+similar to the one that already exists for humans (1000 Genomes).
+
+“Genetic research has always been
+the flagship of Finnish science. We have
+uniquely accurate health information on
+patients, including family trees. Equivalent
+pedigree databases and health data are
+available on dogs, and soon also on cats.
+Few countries have such a good, centralised
+system”, Lohi says.
+“There are 400 breeds of dogs. At present, a total of 700 diseases have been depicted in dogs and more are found all the time.
+The aim is to have a database with the entire
+genome of each breed sequenced. This will
+speed up genetic discoveries”, Lohi says.
+
+This is achieved once hundreds or thousands of genomes have been sequenced
+and the large number of variants can be accurately mapped. There may be many diseases in the same breed.
+“For example, if the genomes of 1,000
+dogs from 50 breeds have been sequenced
+into the database, it will include an estimated 25 million variants from the different
+breeds. The database will facilitate future
+projects in that a small family of dogs or cats
+can be studied with just a few of the individual animals sequenced to provide a sufficiently reliable result on the correct disease
+variant. The variants of a dog patient are
+compared with the variants of the thousand
+samples in the database and, if a particular
+variant is found in the patient but not in the
+reference samples in the database, it can be
+inferred to be disease-causing. After this, the
+matter is confirmed using a larger file.”
+“An efficient and nationally significant
+database will help us catch disease genes
+faster. As things are now, you have to do a
+lot work in research to obtain a sufficient
+picture of the location of a variant in the
+chromosomes. Going forward, a sample will
+be taken, the entire genome sequenced and
+compared directly with the variants in the
+database.”
+
+Dog families to be
+sequenced in the future
+
+Computing resources for sequence
+description methods and tools
+
+Lohi believes that the benefit of a large sequence database is a kind of consensus.
+
+It is estimated that new biotechnical methods will produce a million times the amount
+
+The research group pinpointed the gene
+causing retinal degeneration in Papillon
+dogs with six sick and 14 control animals.
+The genetic defect was identified using exome sequencing technology, analysing all
+of the protein-coding areas at once. Many
+disease-causing mutations are located in
+the exome, even though it only accounts for
+1.5% of the genome. This technology, which
+is used especially to find disease forms
+present in the database, led to the identification of a mutation carried by almost one
+in five Papillon dogs in their genome.
+Lohi’s research group participated as a
+pilot organisation in a project of CSC – IT
+Center for Science exploring what kinds of
+materials are created for researchers with
+extensive computing capacity and memory space. The aim of the project was to pilot models and solutions for the kinds of resources needed by researchers in the ELIXIR research infrastructure.
+Tiina Autio
+
+FURTHER INFORMATION:
+http://www.koirangeenit.fi/
+http://www.mydogdna.com
+
+of data produced today by 2020. Lohi states
+that large amounts of computing resources
+are needed for both the methods and tools
+used in research.
+“Before, short sections of the genome
+were sequenced. Now, genome lists are so
+long that managing them manually is completely impossible. If 200 dogs are studied
+and the entire genome, i.e. 39 pairs of chromosomes, is sequenced from each dog, the
+analysis would take several months with
+the traditional method. A single genome affords hundreds of gigabytes of raw data.”
+“As we have shifted from the traditional
+Sanger method of sequencing to Next-Generation Sequencing (NGS) of the entire genome, huge quantities of data are being analysed using new methods. The genome is
+
+first split into sections in the database, sequenced and assembled. The sequencing of
+a genome involves the processing of three
+billion pairs of genes for humans and 2.5 billion pairs for dogs as well as different variants and insertions that complicate the interpretation of the sequence”, Lohi says, describing the challenges of the research data.
+“After the variants have been identified, it is examined whether the variant is
+pathogenic. Computing resources are required at this stage, too. Bioinformatics
+tools can be used to predict which amino
+acid change the variant causes in the genome. After that, the effects of the amino acid change are studied more closely,
+switching to use protein-level tools and
+various algorithms.”
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the biological sector. It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common
+infrastructure for biological information.
+CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

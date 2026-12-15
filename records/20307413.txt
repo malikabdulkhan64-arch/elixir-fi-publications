@@ -3,141 +3,404 @@ Solujen liikettä ja kiinnittymistä ymmärretään vielä heikosti, vaikka ilmi
 esimerkiksi syöpien leviämisessä. Sitä tutkiakseen Guillaume Jacquemetin tutkimusryhmä on
 joutunut jopa kehittämään omia ohjelmistoja.
 
-
-
-
 Kiharaa kollageenia (vihreä ja magenta) rintakasvaimen läheisyydessä.
-
-
 Moni 1980-luvulla lapsuuttaan elänyt saat-
-                                                  Miten syöpäsolu liikkuu?
-taa muistaa animaatiosarjan Olipa kerran          Jacquemet on tutkinut solujen liikettä jo pit-
-elämä. Siinä ihmisen elimistö näyttäytyi          kään, Manchesterin yliopistossa tekemäs-
-kuhisevana yhdyskuntana, jossa verisuonia         tään väitöskirjatyöstä alkaen. Turkuun hän
-pitkin vaelsivat niin uutterat, happea kanta-     saapui väitöksensä jälkeen tekemään post
-vat punasolut kuin pikkuiset verihiutaleet.       doc -tutkimusta ja asettui aloilleen. Oman
-  Tarinan sankareita olivat kuitenkin val-        Cell Migration -tutkimusryhmän Jacquemet
-kosolut, jotka valppaina saapuivat paikalle       perusti vuonna 2019. Nykyisellään ryhmäs-
-aina, kun elimistöön pääsi bakteerien, virus-     sä on 13 tutkijaa.
-ten tai syöpäsolujen kaltaisia tunkeilijoita.       Suurin osa elimistömme soluista ei liiku
-  Mutta miten valkosolut oikeastaan löytä-        minnekään. Poikkeuksia ovat alkionkehi-
-vät sinne, missä niitä tarvitaan?                 tyksessä tapahtuva liike sekä immuunijär-
-  Animaatiossa asia ohitetaan itsestään sel-      jestelmän solut – ja yksi sen vihollisista,
-vyytenä – tiedämmehän, että immuunijär-           syöpäsolut. Juuri syöpäsolujen vaeltaminen
-jestelmämme osaa reagoida uhkiin. Mutta           elimistössä on Jacquemetin ryhmän pääasi-
-siihen varma tietomme loppuukin, kertoo           allinen tutkimuskohde.
-biokuvantamisen apulaisprofessori Guil-             ”Syövät kehittyvät eri tavoin”, Jacquemet
-laume Jacquemet Åbo Akademista.                   kertoo.
-  ”Tiedämme, että valkosolut reagoivat              Osa muodostaa selkeän kasvaimen, joka
-ympäristöönsä, etsiytyvät sinne, missä niitä      voidaan usein leikata pois, jos se havaitaan
-                                                                                                   Åbo Akademin biokuvantamisen
-tarvitaan, ja kiinnittyvät paikoilleen proteii-   ajoissa. Ikävämpiä ovat syövät, jotka alkavat    apulaisprofessori Guillaume Jacquemet on
-nien avulla. Mutta se, miten ne oikeastaan        nopeasti lähettää soluja muualle elimistöön      johtanut Cell Migration -tutkimusryhmää
-tekevät tämän kaiken, on vielä monella ta-        muodostamaan etäpesäkkeitä. Näin levin-          vuodesta 2019.
+
+Miten syöpäsolu liikkuu?
+
+taa muistaa animaatiosarjan Olipa kerran
+
+Jacquemet on tutkinut solujen liikettä jo pit-
+
+elämä. Siinä ihmisen elimistö näyttäytyi
+
+kään, Manchesterin yliopistossa tekemäs-
+
+kuhisevana yhdyskuntana, jossa verisuonia
+
+tään väitöskirjatyöstä alkaen. Turkuun hän
+
+pitkin vaelsivat niin uutterat, happea kanta-
+
+saapui väitöksensä jälkeen tekemään post
+
+vat punasolut kuin pikkuiset verihiutaleet.
+
+doc -tutkimusta ja asettui aloilleen. Oman
+
+Tarinan sankareita olivat kuitenkin val-
+
+Cell Migration -tutkimusryhmän Jacquemet
+
+kosolut, jotka valppaina saapuivat paikalle
+
+perusti vuonna 2019. Nykyisellään ryhmäs-
+
+aina, kun elimistöön pääsi bakteerien, virus-
+
+sä on 13 tutkijaa.
+
+ten tai syöpäsolujen kaltaisia tunkeilijoita.
+
+Suurin osa elimistömme soluista ei liiku
+
+Mutta miten valkosolut oikeastaan löytä-
+
+minnekään. Poikkeuksia ovat alkionkehi-
+
+vät sinne, missä niitä tarvitaan?
+
+tyksessä tapahtuva liike sekä immuunijär-
+
+Animaatiossa asia ohitetaan itsestään sel-
+
+jestelmän solut – ja yksi sen vihollisista,
+
+vyytenä – tiedämmehän, että immuunijär-
+
+syöpäsolut. Juuri syöpäsolujen vaeltaminen
+
+jestelmämme osaa reagoida uhkiin. Mutta
+
+elimistössä on Jacquemetin ryhmän pääasi-
+
+siihen varma tietomme loppuukin, kertoo
+
+allinen tutkimuskohde.
+
+biokuvantamisen apulaisprofessori Guillaume Jacquemet Åbo Akademista.
+
+”Syövät kehittyvät eri tavoin”, Jacquemet
+kertoo.
+
+”Tiedämme, että valkosolut reagoivat
+
+Osa muodostaa selkeän kasvaimen, joka
+
+ympäristöönsä, etsiytyvät sinne, missä niitä
+
+voidaan usein leikata pois, jos se havaitaan
+
+tarvitaan, ja kiinnittyvät paikoilleen proteii-
+
+ajoissa. Ikävämpiä ovat syövät, jotka alkavat
+
+nien avulla. Mutta se, miten ne oikeastaan
+
+nopeasti lähettää soluja muualle elimistöön
+
+tekevät tämän kaiken, on vielä monella ta-
+
+muodostamaan etäpesäkkeitä. Näin levin-
+
 paa auki.”
-neestä syövästä on usein vaikea päästä                  ”Jos ajatellaan vaikka lääkettä, joka es-
-eroon.                                                täisi valkosolun käyttämän proteiinin toi-
-  Jacquemetin ryhmän erityinen kiinnos-               minnan mutta ei vaikuttaisikaan syöpäso-
-tuksen kohde on haimasyöpä. Haimasyöpä                luun, sellaisesta olisi enemmän haittaa kuin
-on usein vaikea havaita, sillä sen alkuvai-           hyötyä.”
+
+Åbo Akademin biokuvantamisen
+apulaisprofessori Guillaume Jacquemet on
+johtanut Cell Migration -tutkimusryhmää
+vuodesta 2019.
+
+neestä syövästä on usein vaikea päästä
+eroon.
+
+”Jos ajatellaan vaikka lääkettä, joka estäisi valkosolun käyttämän proteiinin toi-
+
+Jacquemetin ryhmän erityinen kiinnos-
+
+minnan mutta ei vaikuttaisikaan syöpäso-
+
+tuksen kohde on haimasyöpä. Haimasyöpä
+
+luun, sellaisesta olisi enemmän haittaa kuin
+
+on usein vaikea havaita, sillä sen alkuvai-
+
+hyötyä.”
+
 heen oireet ovat epämääräisiä. Lisäksi se
-leviää usein aggressiivisesti. Niinpä ennuste         Yksin ja ryhmässä
-on usein huono: alle 10 prosenttia potilaista         Lääkehoidot ovat kuitenkin kaukana Jac-
-selviää.                                              quemetin tutkimuksesta. Cell Migration
-  Jacquemet ryhmineen pyrkiikin ymmär-                -ryhmä tekee ennen muuta perustutkimus-
-tämään paremmin tapaa, jolla syöpäsolut               ta, jossa pyritään ymmärtämään solujen bio-
-valikoivat, minne kiinnittyä.                         logisia toimintoja.
-  Oleellista roolia tässä näyttelevät filopo-           Peruskysymyksiä riittää. Kaikki solut
-dit, jotka ovat solujen seinämistä sojottavia         eivät esimerkiksi liiku yksin vaan ryppäi-
-karvamaisia ulokkeita. Filopodien avulla              nä. Tällaista liikettä ymmärretään vielä
-solut havainnoivat ympäristöään ja etsivät            huonommin.
-sopivia paikkoja.                                       ”Yksittäinen solu joutuu reagoimaan itse
-  ”On selvää, että solujen filopodit käyttä-          ympäristöönsä, mutta ryhmässä liikkumi-
-vät erilaisia proteiineja, joilla ne kiinnittyvät,    nen vaatii soluja ottamaan eri rooleja. Emme       Solujen liikettä seurataan mikroskooppi-
-                                                                                                         kuvantamisen ja ohjelmistojen avulla.
-mutta emme vielä ymmärrä koko kuviota.”               kuitenkaan vielä ymmärrä, miten ryppään
-  Havainnoista on silti hyötyä. Pitkään esi-          solut viestivät keskenään – tai edes sitä,
-                                                                                                         Työkaluja kehittämässä
-merkiksi ajateltiin, että haimasyövän solut           millainen rooli keskustan soluilla kokonai-
-kiinnittyisivät solun seinämään samalla me-           suudessa on.”                                      Aloittaessaan tutkijana Jacquemet teki run-
-kanismilla kuin valkosolutkin. Tarkempi ana-            Terveessä ihmisessä solut liikkuvat jouk-        saasti tutkimusta mikroskoopeilla. Nykyai-
-lyysi kuitenkin osoitti, että mekanismit ovat         koina lähinnä osana alkionkehitystä. Syö-          kaiset mikroskoopit ottavat runsaasti kuvia.
-samankaltaisia mutta erilaisia. Syöpä käyt-           päsolut saattavat kuitenkin liikkua myös           Seurattaessa solujen liikettä mikroneste-
-tää hieman eri proteiineja kuin valkosolut.           ryppäinä.                                          laitteessa tyypillinen kuvaustiheys muis-
-  Pienellä havainnolla voi olla iso merkitys            ”Tätä ymmärrämme vielä kovin huonosti.”          tuttaa usein elokuvaa eli on noin 24 kuvaa
-esimerkiksi hoitojen kehittämiseen.                                                                      sekunnissa. Näin saadaan sulavaa liikettä.
-                                                                                                           Suuret kuvamäärät yhdistettyinä so-
-                                                                                                         lujen virtaan tekevät yksittäisten solujen
-                                                                                                         havainnoinnista työlästä. Tietotekniikasta
-                                                                                                         voisi olla apua seulonnassa, mutta valitetta-
-                                                                                                         vasti sopivia ilmaisia työkaluja oli huonosti
-                                                                                                         saatavilla.
-                                                                                                           Kun koronapandemia sulki laboratoriot,
-                                                                                                         Jacquemet päätti käyttää aikansa omien
-                                                                                                         analyysityökalujen rakentamiseen. Hän
-                                                                                                         opetteli koodaamaan ja rakensi yhdessä
-                                                                                                         kollegojensa kanssa ZeroCostDL4Mic-työ-
-                                                                                                         kalun, joka auttaa tunnistamaan kiinnosta-
-                                                                                                         via tapahtumia solujen liikkeestä.
-                                                                                                           Vapaana lähdekoodina julkaistu työkalu
-Rintasyöpäsoluja tunkeutumassa kollageenin läpi. Aktiinin solutukiranka (vihreä) ja tumat (sininen) on   oli menestys, ja sitä on sittemmin käytetty
-merkitty.                                                                                                tuhansissa tutkimuksissa ympäri maailmaa.
-   Ohjelmistot osana tutkimusta
-                                                     taivaankappaleiden liikkeiden seurantaan.        mutta projektin päätyttyä moni ohjelmis-
-   Nykyään Jacquemetin ryhmä kehittää oh-            Sama logiikka toimii kuitenkin niin planeet-     to uhkaa jäädä tyhjän päälle”, Jacquemet
-   jelmistoja rutiininomaisesti osana tutkimus-      toihin kuin soluihin.”                           huomauttaa.
-   taan. Tutkimusryhmästä kolme henkilöä               Avoimista tietokannoistakin on apua              ”Jotta ohjelmisto pysyy käyttökelpoise-
-   koodaa lähes päätoimisesti.                       myös kotiinpäin. Tutkijoiden ympäri maail-       na, sitä pitää myös ylläpitää. Minusta tähän
-      ”Kaikki tekemämme koodi lähtee tutki-          maa keräämää avointa dataa käytetään tes-        pitäisi voida hakea helpommin rahoitusta.
-   muksemme tarpeista. Tämä mahdollistaa             timateriaalina uusia työkaluja kehitettäessä.    Nyt riskinä on, että hyvin toimiva ja käytet-
-   hyvin luontevan kehitystyön: mietimme,                                                             ty ohjelmisto jää oman onnensa nojaan, kun
-   mitä tarvitsemme, ja sitten teemme sen.”          Ohjelmistot jäävät heitteille                    kukaan ei ota vastuuta jatkuvuudesta.”
-      Ryhmä tarjoaa kaikki työkalut avoimes-         Viime vuosina ohjelmistojen kehityksessä
-   ti saataville, samoin kuin aineistonsa, jotka     on korostunut tekoälyn merkitys. Oppiva
-   se tallentaa julkisiin tietokantoihin, kuten      tekoäly voi analysoida kuvista valtavia da-
-   Zenodoon, PRIDEen ja BioImage Archiveen.          tamassoja ja tunnistaa niistä kiinnostavia
-   Näistä PRIDE ja BioImage Archive kuulu-           tapahtumia.
-   vat ELIXIR-verkoston Core Data Resource             Tämä helpottaa tutkijan työtä mutta vaa-
-   -resursseihin.                                    tii toisaalta laskentatehoa.
-      ”Minusta työkalujen tarjoamista käyt-            ”Vaikka suurin osa ohjelmistoistamme
-   töön ei oikeastaan voi erottaa datan avoi-        pyörii tavallisilla tietokoneilla, aika ajoin
-   muudesta. Ilman ohjelmistoa muut eivät voi        tarvitsemme myös supertietokoneita”, Jac-
-   itse vahvistaa, miten dataa on analysoitu ja      quemet kertoo.
-   miten ohjelmisto vaikuttaa lopputulokseen.”         Sen suhteen kaikki sujuu kuitenkin mut-
-      Vapaa lähdekoodi on myös ideologinen           kattomasti. Yhteistyö Tieteen tietoteknii-
-   ratkaisu.                                         kan keskus CSC:n kanssa on ollut aina jous-
-      ”Kun ohjelmisto syntyy osana julkisesti        tavaa, ja harvinaisempaakin asiakasta on
-   rahoitettua tutkimusta, sen tarjoaminen il-       palveltu hyvin.
-   maiseksi on minusta oikea ratkaisu.”                Se, missä parantamisen varaa kuitenkin
-      Sitä paitsi avoimelle koodille voi tulla so-   olisi, on ohjelmistotyön rahoitus – etenkin
-   velluksia, joita ei arvaisi ennalta.              ylläpidossa.
-      ”Olemme itsekin käyttäneet kehitystyön           ”Käytännössä kaikki ohjelmistomme syn-
-   ohjana tähtitieteilijöiden kehittämiä oh-         tyvät tutkimushankkeiden oheistuotteina.
-   jelmistoja, jotka on alun perin suunniteltu       Tämä malli toimii hyvin projektin aikana,
+leviää usein aggressiivisesti. Niinpä ennuste
 
+Yksin ja ryhmässä
 
+on usein huono: alle 10 prosenttia potilaista
 
-                                                                     LISÄTIETOJA
+Lääkehoidot ovat kuitenkin kaukana Jac-
 
-   Teksti, Jacquemetin valokuvat ja video:           CSC – Tieteen tietotekniikan keskus Oy           ELIXIR
-   Juha Merimaa 20.5.2026                            on valtion omistama, opetus- ja kulttuurimi-     on hajautettu eurooppalainen bioalan tutki-
-                                                     nisteriön hallinnoima, voittoa tavoittelematon   musta palveleva infrastruktuuri. Se tarjoaa
-   Solukuvat:                                        osakeyhtiö. CSC ylläpitää ja kehittää valtion    yhdistetysti 23 maan ja Euroopan molekyyli-
-   CellMig Gallery, cellmig.org/gallery/             omistamaa keskitettyä tietotekniikkainfra-       biologian laboratorion EMBL:n dataresursseja,
-                                                     struktuuria.                                     ohjelmistotyökaluja, koulutusta, pilvipalveluita
-                                                                                                      ja suurteholaskentaresursseja. Sen Suomen kes-
-                                                     http://www.csc.fi/                               kus on CSC – Tieteen tietotekniikan keskus Oy.
-                                                     https://research.csc.fi/cloud-computing
-                                                                                                      https://www.elixir-finland.org/
-                                                                                                      http://www.elixir-europe.org/
+selviää.
 
+quemetin tutkimuksesta. Cell Migration
 
+Jacquemet ryhmineen pyrkiikin ymmär-
 
-SUOMEN ELIXIR                                                            ELIXIR PÄÄMAJA
-Puh. +358 9 457 28 21 | e-email: servicedesk@csc.fi                      EMBL-Eupean Bioinformatics Institute
-www.elixir-europe-org/about-us/who-we-are/nodes/finland                  www.elixir-europe.org
+-ryhmä tekee ennen muuta perustutkimus-
+
+tämään paremmin tapaa, jolla syöpäsolut
+
+ta, jossa pyritään ymmärtämään solujen bio-
+
+valikoivat, minne kiinnittyä.
+
+logisia toimintoja.
+
+Oleellista roolia tässä näyttelevät filopo-
+
+Peruskysymyksiä riittää. Kaikki solut
+
+dit, jotka ovat solujen seinämistä sojottavia
+
+eivät esimerkiksi liiku yksin vaan ryppäi-
+
+karvamaisia ulokkeita. Filopodien avulla
+
+nä. Tällaista liikettä ymmärretään vielä
+
+solut havainnoivat ympäristöään ja etsivät
+
+huonommin.
+
+sopivia paikkoja.
+
+”Yksittäinen solu joutuu reagoimaan itse
+
+”On selvää, että solujen filopodit käyttä-
+
+ympäristöönsä, mutta ryhmässä liikkumi-
+
+vät erilaisia proteiineja, joilla ne kiinnittyvät,
+
+nen vaatii soluja ottamaan eri rooleja. Emme
+
+mutta emme vielä ymmärrä koko kuviota.”
+
+kuitenkaan vielä ymmärrä, miten ryppään
+
+Havainnoista on silti hyötyä. Pitkään esi-
+
+solut viestivät keskenään – tai edes sitä,
+
+merkiksi ajateltiin, että haimasyövän solut
+
+millainen rooli keskustan soluilla kokonai-
+
+kiinnittyisivät solun seinämään samalla me-
+
+suudessa on.”
+
+Solujen liikettä seurataan mikroskooppikuvantamisen ja ohjelmistojen avulla.
+
+Työkaluja kehittämässä
+Aloittaessaan tutkijana Jacquemet teki run-
+
+kanismilla kuin valkosolutkin. Tarkempi ana-
+
+Terveessä ihmisessä solut liikkuvat jouk-
+
+saasti tutkimusta mikroskoopeilla. Nykyai-
+
+lyysi kuitenkin osoitti, että mekanismit ovat
+
+koina lähinnä osana alkionkehitystä. Syö-
+
+kaiset mikroskoopit ottavat runsaasti kuvia.
+
+samankaltaisia mutta erilaisia. Syöpä käyt-
+
+päsolut saattavat kuitenkin liikkua myös
+
+Seurattaessa solujen liikettä mikroneste-
+
+tää hieman eri proteiineja kuin valkosolut.
+
+ryppäinä.
+
+laitteessa tyypillinen kuvaustiheys muis-
+
+Pienellä havainnolla voi olla iso merkitys
+
+”Tätä ymmärrämme vielä kovin huonosti.”
+
+esimerkiksi hoitojen kehittämiseen.
+
+tuttaa usein elokuvaa eli on noin 24 kuvaa
+sekunnissa. Näin saadaan sulavaa liikettä.
+Suuret kuvamäärät yhdistettyinä solujen virtaan tekevät yksittäisten solujen
+havainnoinnista työlästä. Tietotekniikasta
+voisi olla apua seulonnassa, mutta valitettavasti sopivia ilmaisia työkaluja oli huonosti
+saatavilla.
+Kun koronapandemia sulki laboratoriot,
+Jacquemet päätti käyttää aikansa omien
+analyysityökalujen rakentamiseen. Hän
+opetteli koodaamaan ja rakensi yhdessä
+kollegojensa kanssa ZeroCostDL4Mic-työkalun, joka auttaa tunnistamaan kiinnostavia tapahtumia solujen liikkeestä.
+Vapaana lähdekoodina julkaistu työkalu
+
+Rintasyöpäsoluja tunkeutumassa kollageenin läpi. Aktiinin solutukiranka (vihreä) ja tumat (sininen) on
+merkitty.
+
+oli menestys, ja sitä on sittemmin käytetty
+tuhansissa tutkimuksissa ympäri maailmaa.
+
+Ohjelmistot osana tutkimusta
+
+taivaankappaleiden liikkeiden seurantaan.
+
+mutta projektin päätyttyä moni ohjelmis-
+
+Nykyään Jacquemetin ryhmä kehittää oh-
+
+Sama logiikka toimii kuitenkin niin planeet-
+
+to uhkaa jäädä tyhjän päälle”, Jacquemet
+
+jelmistoja rutiininomaisesti osana tutkimus-
+
+toihin kuin soluihin.”
+
+huomauttaa.
+
+Avoimista tietokannoistakin on apua
+
+”Jotta ohjelmisto pysyy käyttökelpoise-
+
+myös kotiinpäin. Tutkijoiden ympäri maail-
+
+na, sitä pitää myös ylläpitää. Minusta tähän
+
+”Kaikki tekemämme koodi lähtee tutki-
+
+maa keräämää avointa dataa käytetään tes-
+
+pitäisi voida hakea helpommin rahoitusta.
+
+muksemme tarpeista. Tämä mahdollistaa
+
+timateriaalina uusia työkaluja kehitettäessä.
+
+Nyt riskinä on, että hyvin toimiva ja käytet-
+
+taan. Tutkimusryhmästä kolme henkilöä
+koodaa lähes päätoimisesti.
+
+hyvin luontevan kehitystyön: mietimme,
+mitä tarvitsemme, ja sitten teemme sen.”
+
+Ohjelmistot jäävät heitteille
+
+Ryhmä tarjoaa kaikki työkalut avoimes-
+
+Viime vuosina ohjelmistojen kehityksessä
+
+ti saataville, samoin kuin aineistonsa, jotka
+
+on korostunut tekoälyn merkitys. Oppiva
+
+se tallentaa julkisiin tietokantoihin, kuten
+
+tekoäly voi analysoida kuvista valtavia da-
+
+Zenodoon, PRIDEen ja BioImage Archiveen.
+
+tamassoja ja tunnistaa niistä kiinnostavia
+
+Näistä PRIDE ja BioImage Archive kuulu-
+
+tapahtumia.
+
+vat ELIXIR-verkoston Core Data Resource
+-resursseihin.
+
+tii toisaalta laskentatehoa.
+”Vaikka suurin osa ohjelmistoistamme
+
+töön ei oikeastaan voi erottaa datan avoi-
+
+pyörii tavallisilla tietokoneilla, aika ajoin
+
+muudesta. Ilman ohjelmistoa muut eivät voi
+
+tarvitsemme myös supertietokoneita”, Jac-
+
+itse vahvistaa, miten dataa on analysoitu ja
+
+quemet kertoo.
+
+miten ohjelmisto vaikuttaa lopputulokseen.”
+
+Sen suhteen kaikki sujuu kuitenkin mut-
+
+Vapaa lähdekoodi on myös ideologinen
+
+kattomasti. Yhteistyö Tieteen tietoteknii-
+
+”Kun ohjelmisto syntyy osana julkisesti
+rahoitettua tutkimusta, sen tarjoaminen ilmaiseksi on minusta oikea ratkaisu.”
+Sitä paitsi avoimelle koodille voi tulla sovelluksia, joita ei arvaisi ennalta.
+
+kukaan ei ota vastuuta jatkuvuudesta.”
+
+Tämä helpottaa tutkijan työtä mutta vaa-
+
+”Minusta työkalujen tarjoamista käyt-
+
+ratkaisu.
+
+ty ohjelmisto jää oman onnensa nojaan, kun
+
+kan keskus CSC:n kanssa on ollut aina joustavaa, ja harvinaisempaakin asiakasta on
+palveltu hyvin.
+Se, missä parantamisen varaa kuitenkin
+olisi, on ohjelmistotyön rahoitus – etenkin
+ylläpidossa.
+
+”Olemme itsekin käyttäneet kehitystyön
+
+”Käytännössä kaikki ohjelmistomme syn-
+
+ohjana tähtitieteilijöiden kehittämiä oh-
+
+tyvät tutkimushankkeiden oheistuotteina.
+
+jelmistoja, jotka on alun perin suunniteltu
+
+Tämä malli toimii hyvin projektin aikana,
+
+LISÄTIETOJA
+Teksti, Jacquemetin valokuvat ja video:
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+Juha Merimaa 20.5.2026
+
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon
+osakeyhtiö. CSC ylläpitää ja kehittää valtion
+omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+on hajautettu eurooppalainen bioalan tutkimusta palveleva infrastruktuuri. Se tarjoaa
+yhdistetysti 23 maan ja Euroopan molekyylibiologian laboratorion EMBL:n dataresursseja,
+ohjelmistotyökaluja, koulutusta, pilvipalveluita
+ja suurteholaskentaresursseja. Sen Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+
+Solukuvat:
+CellMig Gallery, cellmig.org/gallery/
+
+http://www.csc.fi/
+https://research.csc.fi/cloud-computing
+
+https://www.elixir-finland.org/
+http://www.elixir-europe.org/
+
+SUOMEN ELIXIR
+Puh. +358 9 457 28 21 | e-email: servicedesk@csc.fi
+www.elixir-europe-org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-Eupean Bioinformatics Institute
+www.elixir-europe.org
+
 
 
 A cell researcher’s new tools
@@ -145,138 +408,392 @@ The movement and adhesion of cells is still poorly understood, even though the p
 great significance in, for example, the spread of cancers. To study it, Guillaume Jacquemet’s group
 has even had to develop their own software.
 
-
-
-
 Curly collagen (green and magenta) found in the proximity of a breast tumour.
-
-
 Many who lived their childhood in the
-                                                   How does a cancer cell move?
-1980s may remember the animated series             Jacquemet has studied cell movement for a
-Il était une fois... la Vie (Once Upon a Time...   long time, beginning with his doctoral thesis
-Life). In it, the human body appeared as a         work at the University of Manchester. He
-bustling community, where industrious, ox-         arrived in Turku after his doctoral defence
-ygen-carrying red blood cells and tiny plate-      to do postdoc research and settled in. Jac-
-lets wandered along blood vessels.                 quemet founded his own Cell Migration re-
-  The heroes of the story, however, were the       search group in 2019. Currently, the group
-white blood cells, which alertly arrived on the    has 13 researchers.
-scene whenever intruders such as bacteria,           The majority of the cells in our body do not
-viruses or cancer cells entered the body.          move anywhere. Exceptions include move-
-  But how do white blood cells actually find       ment during embryonic development, as well
-where they are needed?                             as cells of the immune system – and one of its
-  In the animation, the matter is passed over      enemies, cancer cells. It is precisely the mi-
-as self-evident – after all, we know that our      gration of cancer cells in the body that is the
-immune system can respond to threats. But          main research subject of Jacquemet’s group.
-that is where our certain knowledge ends,            “Cancers develop in different ways,” Jac-
-says Guillaume Jacquemet, associate pro-           quemet says.
-fessor of bioimaging at Åbo Akademi.                 Some form a clear tumour, which can often
-  “We know that white blood cells respond          be surgically removed if it is detected in time.
-                                                                                                      Guillaume Jacquemet, assistant
-to their environment, seek out where they          More unpleasant are cancers that quickly           professor of bioimaging at Åbo Akademi,
-are needed, and attach themselves in place         begin to send cells elsewhere in the body to       has led the Cell Migration research group
-with proteins. But how they actually do all of     form metastases. Cancer that has spread in         since 2019.
-this is still in many ways open.”                  this way is often difficult to treat.
-  The particular focus of interest of Jac-                “If one thinks of, say, a drug that would
-quemet’s group is pancreatic cancer. Pancre-           block the function of a protein used by white
-atic cancer is often difficult to detect, as its       blood cells but would not after all affect can-
-early-stage symptoms are vague. In addition,           cer cells, such a drug would cause more harm
-it often spreads aggressively. Therefore, the          than benefit.”
+
+How does a cancer cell move?
+
+1980s may remember the animated series
+
+Jacquemet has studied cell movement for a
+
+Il était une fois... la Vie (Once Upon a Time...
+
+long time, beginning with his doctoral thesis
+
+Life). In it, the human body appeared as a
+
+work at the University of Manchester. He
+
+bustling community, where industrious, ox-
+
+arrived in Turku after his doctoral defence
+
+ygen-carrying red blood cells and tiny plate-
+
+to do postdoc research and settled in. Jac-
+
+lets wandered along blood vessels.
+
+quemet founded his own Cell Migration re-
+
+The heroes of the story, however, were the
+white blood cells, which alertly arrived on the
+scene whenever intruders such as bacteria,
+viruses or cancer cells entered the body.
+But how do white blood cells actually find
+where they are needed?
+
+search group in 2019. Currently, the group
+has 13 researchers.
+The majority of the cells in our body do not
+move anywhere. Exceptions include movement during embryonic development, as well
+as cells of the immune system – and one of its
+
+In the animation, the matter is passed over
+
+enemies, cancer cells. It is precisely the mi-
+
+as self-evident – after all, we know that our
+
+gration of cancer cells in the body that is the
+
+immune system can respond to threats. But
+
+main research subject of Jacquemet’s group.
+
+that is where our certain knowledge ends,
+
+“Cancers develop in different ways,” Jac-
+
+says Guillaume Jacquemet, associate professor of bioimaging at Åbo Akademi.
+
+quemet says.
+Some form a clear tumour, which can often
+
+“We know that white blood cells respond
+
+be surgically removed if it is detected in time.
+
+to their environment, seek out where they
+
+More unpleasant are cancers that quickly
+
+are needed, and attach themselves in place
+
+begin to send cells elsewhere in the body to
+
+with proteins. But how they actually do all of
+
+form metastases. Cancer that has spread in
+
+this is still in many ways open.”
+
+this way is often difficult to treat.
+
+Guillaume Jacquemet, assistant
+professor of bioimaging at Åbo Akademi,
+has led the Cell Migration research group
+since 2019.
+
+The particular focus of interest of Jac-
+
+“If one thinks of, say, a drug that would
+
+quemet’s group is pancreatic cancer. Pancre-
+
+block the function of a protein used by white
+
+atic cancer is often difficult to detect, as its
+
+blood cells but would not after all affect can-
+
+early-stage symptoms are vague. In addition,
+
+cer cells, such a drug would cause more harm
+
+it often spreads aggressively. Therefore, the
+
+than benefit.”
+
 prognosis is often poor: fewer than ten per
-cent of patients survive.                              Alone and in groups
-  Jacquemet and his group therefore strive             Drug treatments are, however, far from
-to better understand the way in which can-             Jacquemet’s research. The Cell Migration
-cer cells select where to attach.                      group conducts above all basic research, in
-  An essential role in this is played by filopo-       which the aim is to understand the biologi-
-dia, which are hair-like protrusions project-          cal functions of cells.
-ing from cell walls. With the help of filopodia,          There is no shortage of basic questions.
-cells observe their environment and search             Not all cells, for example, move alone but
-for suitable places.                                   in clusters. This kind of movement is under-
-  “It is clear that the filopodia of cells use         stood even more poorly.
-various proteins with which they attach, but              “An individual cell has to respond to its en-
-we do not yet understand the whole picture.”           vironment by itself, but moving in a group re-
-  The observations are nevertheless useful.            quires cells to take on different roles. We do     Cell movement is tracked with the help of
-                                                                                                          microscopy and software tools.
-For a long time it was thought, for example,           not yet understand, however, how the cells in
-that pancreatic cancer cells would attach to           a cluster communicate with each other – or
-                                                                                                          Developing tools
-the cell wall by the same mechanism as white           even what role the cells in the centre have
-blood cells. More detailed analysis, however,          in the whole.”                                     When starting out as a researcher, Jac-
-showed that the mechanisms are similar but                In a healthy human, cells move in groups        quemet did a great deal of research with
-different. Cancer uses slightly different pro-         mainly as part of embryonic development.           microscopes.
-teins than white blood cells.                          Cancer cells, however, may also move in              Modern microscopes take a large number
-  A small observation can be of great signif-          clusters.                                          of images. When following cell movement in
-icance in, for example, the development of                “This we still understand very poorly.”         microfluidic devices, the typical imaging fre-
-treatments.                                                                                               quency often resembles film, that is, approx-
-                                                                                                          imately 24 images per second. This produces
-                                                                                                          smooth movement.
-                                                                                                            Large numbers of images combined with
-                                                                                                          the flow of cells make the observation of
-                                                                                                          individual cells laborious. Information tech-
-                                                                                                          nology could be of help in screening, but un-
-                                                                                                          fortunately suitable free tools were poorly
-                                                                                                          available.
-                                                                                                            When the coronavirus pandemic closed
-                                                                                                          the laboratories, Jacquemet decided to use
-                                                                                                          his time to build his own analysis tools. He
-                                                                                                          taught himself to code and worked together
-                                                                                                          with his colleagues to develop the ZeroCost-
-                                                                                                          DL4Mic tool, which helps identify interesting
-Breast cancer cells invading through collagen. The actin cytoskeleton (green) and the nuclei (blue) are   events in cell movement.
+cent of patients survive.
+
+Alone and in groups
+
+Jacquemet and his group therefore strive
+
+Drug treatments are, however, far from
+
+to better understand the way in which can-
+
+Jacquemet’s research. The Cell Migration
+
+cer cells select where to attach.
+
+group conducts above all basic research, in
+
+An essential role in this is played by filopodia, which are hair-like protrusions project-
+
+which the aim is to understand the biological functions of cells.
+
+ing from cell walls. With the help of filopodia,
+
+There is no shortage of basic questions.
+
+cells observe their environment and search
+
+Not all cells, for example, move alone but
+
+for suitable places.
+
+in clusters. This kind of movement is under-
+
+“It is clear that the filopodia of cells use
+
+stood even more poorly.
+
+various proteins with which they attach, but
+
+“An individual cell has to respond to its en-
+
+we do not yet understand the whole picture.”
+
+vironment by itself, but moving in a group re-
+
+The observations are nevertheless useful.
+
+quires cells to take on different roles. We do
+
+For a long time it was thought, for example,
+
+not yet understand, however, how the cells in
+
+that pancreatic cancer cells would attach to
+
+a cluster communicate with each other – or
+
+the cell wall by the same mechanism as white
+
+even what role the cells in the centre have
+
+blood cells. More detailed analysis, however,
+
+in the whole.”
+
+showed that the mechanisms are similar but
+
+In a healthy human, cells move in groups
+
+different. Cancer uses slightly different pro-
+
+mainly as part of embryonic development.
+
+teins than white blood cells.
+
+Cancer cells, however, may also move in
+
+A small observation can be of great significance in, for example, the development of
+
+clusters.
+“This we still understand very poorly.”
+
+treatments.
+
+Cell movement is tracked with the help of
+microscopy and software tools.
+
+Developing tools
+When starting out as a researcher, Jacquemet did a great deal of research with
+microscopes.
+Modern microscopes take a large number
+of images. When following cell movement in
+microfluidic devices, the typical imaging frequency often resembles film, that is, approximately 24 images per second. This produces
+smooth movement.
+Large numbers of images combined with
+the flow of cells make the observation of
+individual cells laborious. Information technology could be of help in screening, but unfortunately suitable free tools were poorly
+available.
+When the coronavirus pandemic closed
+the laboratories, Jacquemet decided to use
+his time to build his own analysis tools. He
+taught himself to code and worked together
+with his colleagues to develop the ZeroCostDL4Mic tool, which helps identify interesting
+
+Breast cancer cells invading through collagen. The actin cytoskeleton (green) and the nuclei (blue) are
 labelled.
-      The tool, published as open source code,           “We have ourselves also used software             work – especially in maintenance.
-   was a success, and it has since been used in        developed by astronomers as a guide for our           “In practice, all our software is created as
-   thousands of studies around the world.              development work, software that was origi-          by-products of research projects. This model
-                                                       nally designed for tracking the movements of        works well during the project, but after the
-   Software as part of research                        celestial bodies. The same logic works, how-        project ends, many software tools are at risk
-      Nowadays Jacquemet’s group develops              ever, for both planets and cells.”                  of being left unsupported,” Jacquemet notes.
-   software routinely as part of their research.         Open databases help in this too. Open-              “In order for software to remain usable, it
-   Three people from the research group code           ly available data collected by researchers          must also be maintained. In my view, it should
-   almost full-time.                                   around the world is used as test material           be possible to apply for funding for this more
-      “All the code we make originates from the        when developing new tools.                          easily. Now the risk is that well-functioning
-   needs of our research. This enables very nat-                                                           and widely used software is left to fend for
-   ural development work: we think about what          Software is left abandoned                          itself, when no one takes responsibility for
-   we need, and then we make it.”                        In recent years, the significance of artificial   continuity.”
-      The group makes all tools openly available,      intelligence has become prominent in soft-
-   as well as their datasets, which they deposit       ware development. Learning artificial intelli-
-   in public databases such as Zenodo, PRIDE           gence can analyse vast data masses from im-
-   and BioImage Archive, both of which are             ages and identify interesting events in them.
-   ELIXIR Core Data Resources.                           This makes the researcher’s work easier
-      “In my view, offering tools for use cannot       but on the other hand requires computing
-   really be separated from the openness of            power.
-   data. Without the software, others cannot             “Although the majority of our software
-   themselves verify how the data has been             runs on ordinary computers, from time to
-   analysed and how the software affects the           time we also need supercomputers,” Jac-
-   end result.”                                        quemet says.
-      Open source code is also an ideological            In that regard, everything runs smoothly,
-   solution.                                           however. Collaboration with CSC – IT Center
-      “When software is created as part of pub-        for Science has always been flexible, and
-   licly funded research, offering it for free is in   even the more unusual customer has been
-   my view the right solution.”                        served well.
-      Besides, open code may find applications           Where there would be room for improve-
-   that one would not guess in advance.                ment, however, is the funding of software
 
+events in cell movement.
 
+work – especially in maintenance.
 
-                                                                 MORE INFORMATION
+The tool, published as open source code,
 
-   Text, Jacquemet’s photos and video:                 CSC – IT Center for Science Ltd                     ELIXIR
-   Juha Merimaa 20.5.2026                              is a non-profit limited company owned by the        is a distributed European infrastructure serving
-                                                       state and administered by the Ministry of           life science research. It offers, in a combined
-   Cell images:                                        Education and Culture. CSC maintains and de-        way, data resources, software tools, training,
-   CellMig Gallery, cellmig.org/gallery/               velops the state-owned centralised information      cloud services and high-performance compu-
-                                                       technology infrastructure.                          ting resources from 23 countries and the Euro-
-                                                                                                           pean Molecular Biology Laboratory EMBL. Its
-                                                       http://www.csc.fi/                                  Finnish node is CSC – IT Center for Science Ltd.
-                                                       https://research.csc.fi/cloud-computing
-                                                                                                           https://www.elixir-finland.org/
-                                                                                                           http://www.elixir-europe.org/
+“We have ourselves also used software
 
+was a success, and it has since been used in
 
+developed by astronomers as a guide for our
 
-ELIXIR FINLAND                                                             ELIXIR HEAD OFFICE
-Tel. +358 9 457 28 21 | e-email: servicedesk@csc.fi                        EMBL-European Bioinformatics Institute
-www.elixir-europe-org/about-us/who-we-are/nodes/finland                    www.elixir-europe.org
+“In practice, all our software is created as
+
+thousands of studies around the world.
+
+development work, software that was origi-
+
+by-products of research projects. This model
+
+nally designed for tracking the movements of
+
+works well during the project, but after the
+
+celestial bodies. The same logic works, how-
+
+project ends, many software tools are at risk
+
+ever, for both planets and cells.”
+
+of being left unsupported,” Jacquemet notes.
+
+Software as part of research
+Nowadays Jacquemet’s group develops
+software routinely as part of their research.
+
+Open databases help in this too. Open-
+
+“In order for software to remain usable, it
+
+Three people from the research group code
+
+ly available data collected by researchers
+
+must also be maintained. In my view, it should
+
+almost full-time.
+
+around the world is used as test material
+
+be possible to apply for funding for this more
+
+when developing new tools.
+
+easily. Now the risk is that well-functioning
+
+“All the code we make originates from the
+needs of our research. This enables very natural development work: we think about what
+we need, and then we make it.”
+
+Software is left abandoned
+In recent years, the significance of artificial
+
+The group makes all tools openly available,
+
+intelligence has become prominent in soft-
+
+as well as their datasets, which they deposit
+
+ware development. Learning artificial intelli-
+
+in public databases such as Zenodo, PRIDE
+
+gence can analyse vast data masses from im-
+
+and BioImage Archive, both of which are
+
+ages and identify interesting events in them.
+
+ELIXIR Core Data Resources.
+“In my view, offering tools for use cannot
+really be separated from the openness of
+
+power.
+
+themselves verify how the data has been
+
+runs on ordinary computers, from time to
+
+analysed and how the software affects the
+
+time we also need supercomputers,” Jac-
+
+end result.”
+
+quemet says.
+In that regard, everything runs smoothly,
+however. Collaboration with CSC – IT Center
+
+“When software is created as part of pub-
+
+for Science has always been flexible, and
+
+licly funded research, offering it for free is in
+
+even the more unusual customer has been
+
+my view the right solution.”
+
+served well.
+
+Besides, open code may find applications
+that one would not guess in advance.
+
+continuity.”
+
+This makes the researcher’s work easier
+
+“Although the majority of our software
+
+solution.
+
+itself, when no one takes responsibility for
+
+but on the other hand requires computing
+
+data. Without the software, others cannot
+
+Open source code is also an ideological
+
+and widely used software is left to fend for
+
+Where there would be room for improvement, however, is the funding of software
+
+MORE INFORMATION
+Text, Jacquemet’s photos and video:
+
+CSC – IT Center for Science Ltd
+
+ELIXIR
+
+Juha Merimaa 20.5.2026
+
+is a non-profit limited company owned by the
+state and administered by the Ministry of
+Education and Culture. CSC maintains and develops the state-owned centralised information
+technology infrastructure.
+
+is a distributed European infrastructure serving
+life science research. It offers, in a combined
+way, data resources, software tools, training,
+cloud services and high-performance computing resources from 23 countries and the European Molecular Biology Laboratory EMBL. Its
+Finnish node is CSC – IT Center for Science Ltd.
+
+Cell images:
+CellMig Gallery, cellmig.org/gallery/
+
+http://www.csc.fi/
+https://research.csc.fi/cloud-computing
+
+https://www.elixir-finland.org/
+http://www.elixir-europe.org/
+
+ELIXIR FINLAND
+Tel. +358 9 457 28 21 | e-email: servicedesk@csc.fi
+www.elixir-europe-org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 

@@ -1,0 +1,510 @@
+Reusable, accurately described and high-quality data
+Tools created by the research community for agile data management
+Proper data management enables high-quality research. Data management is now guided by the FAIR
+principles, which have been put in place to ensure that data is findable, accessible, interoperable (capable of being integrated with other data) and reusable. Under these principles, the ELIXIR infrastructure
+offers useful data management tools that support researchers at various stages of the process.
+
+“Good scientific practice involves making
+sure that data is well documented and remains usable throughout the research process, and in such a way that results can be
+verified later. It is important that researchers
+and information systems are able to find and
+access compatible and reusable research
+outputs. To ensure this, the FAIR principles
+were set out by a consortium of scientists
+and organisations in 2016,” explains CSC’s
+data management specialist Minna Ahokas.
+“With instructions and tools provided
+by ELIXIR, it is easier for researchers to
+make their data findable, accessible, interoperable and reusable, and at the same time
+comply with the FAIR principles in the data
+management.”
+The RDMkit website, created in cooperation with the ELIXIR nodes of the member
+
+countries, aims to support and harmonise
+data management practices in Europe. RDMkit includes instructions and tips concerning the entire life cycle of data – from data
+management planning and data analyses
+right up to publication and reuse.
+“RDMkit has been implemented in a way
+that anyone dealing with data is able to access the tools. It offers not only instructions
+but also links to services that researchers
+and any support personnel may need at various stages of data management.”
+Finland’s ELIXIR node, CSC, is one of the
+parties producing content and maintaining
+the toolkit.
+Ahokas stresses that the site was designed right from the start transparently
+in collaboration with researchers and data
+management experts. Anyone belonging to
+
+the ELIXIR infrastructure can participate in
+the development. Everything has been documented in the GitHub portal designed for
+software development projects.
+“Data can be viewed in RDMkit throughout its life cycle. There are instructions
+for data collection, description and publication.”
+RDMkit was developed in the ELIXIRCONVERGE project, the aim of which is
+to help harmonise life science data management across Europe. There was a clear
+demand for unifying data management, as
+research projects are as a rule international,
+with data being transferred across national borders.
+“RDMkit is the first major international
+attempt to unify data management practices and instructions to enable reusable
+
+DATA LIFE CYCLE
+Overview of research
+data management
+according to the stages
+of the data life cycle.
+
+YOUR ROLE
+Identify your role in
+research data management
+and find relevant data
+management
+resources.
+
+ALL TRAINING
+RESOURCES
+Training resources
+mentioned in
+RDMkit pages.
+
+ALL TOOLS
+AND RESOURCES
+RDMkit’s tools
+and resources for
+research data
+management.
+
+YOUR DOMAIN
+Solutions to address
+the data management
+tasks that affect your
+domain or research
+community.
+
+YOUR
+TASKS
+Guidelines and solutions
+for common data
+management tasks.
+
+TOOL
+ASSEMBLY
+Combinations of tools
+and resources in the
+ecosystem of research
+data management.
+
+data that is also sufficient in quantity and
+quality and described in a uniform way.
+Data management entails the planning of
+data collection, processing and description: how and where it is stored and how
+version management is handled. Whether
+some data should be stored for the long
+term also needs to be considered. And decisions must also be made about what data
+can be deleted.”
+Ahokas emphasises the importance
+of offering researchers services that help
+them comply with good data management
+practices.
+“We are trying to avoid such situations
+as researchers being presented with some
+new lists of data management requirements every time they apply for funding,
+without being offered the services needed
+to ensure that they can comply with these.
+If we demand that research project data
+management follows the FAIR principles,
+then we must offer sufficient support and
+services to produce FAIR data.”
+
+Expert support for data
+management
+CSC, Finnish research organisations and universities have created a national data support
+network. It supports cooperation between
+CSC and the organisations, and provides a
+forum for open discussion, questions and
+peer support. And at Aalto University, for
+example, each discipline is assigned a data
+agent – that is, data management experts
+with experience in research. They will collaborate with researchers to manage data.
+At the time RDMkit was launched, data management came under a new kind
+of pressure owing to the COVID-19 pandemic.“When RDMkit was almost ready,
+the world was hit by the pandemic.
+It was then that we realised in the ELIXIRCONVERGE project that data related to
+COVID and its requirements also had to be
+taken into account. That is why instructions
+were added in RDMkit specifically related
+to the processing of COVID-19 data, and the
+COVID-19 Data Portal was set up.”
+
+NATIONAL
+RESOURCES
+Country specific
+information resources
+and research data
+management
+practices.
+
+RDMkit and ELIXIR’s data management
+instructions have also been adopted as part
+of the data management of EU’s Horizon
+Europe financial instruments. The RDMkit toolkit is recommended for use in the
+biosciences, and has also attracted interest worldwide. There are a considerable
+number of US users, and that country’s
+primary federal agency for conducting and
+supporting medical research, the National Institutes of Health, is interested in
+collaborating with the ELIXIR infrastructure.
+
+IceBear – an application for data
+management in structural biology
+RDMkit is a general collection of data management instructions with links to research
+data management tools such as IceBear.
+“IceBear was originally designed for
+data management in crystallography and
+structural biology,” says Lari Lehtiö, Professor of Structural Biology at the Faculty
+of Biochemistry and Molecular Medicine.
+
+Protein crystals photographed by a
+microscope. The scattering data from
+crystals is used to determine the structure of a molecule, such as a protein.
+Picture: Sven Sowa, Biokemian ja molekyylilääketieteteen tiedekunta, Oulun yliopisto.
+
+Lehtiö is also the head of the Oulu unit
+of Instruct, a research infrastructure for
+structural biology. Structural biology unit
+of Biocenter Oulu, especially through efforts of Professor Rik Wierenga and the
+developer Ed Daniel, designed IceBear, a
+data management application for structural
+biology. The application has also been developed in the EOSC-Life network coordinated
+by ELIXIR. Instruct is part of this network.
+With the support of the EOSC-Life project,
+IceBear was transferred to the cPouta cloud
+service maintained by CSC.
+Biocenter Oulu crystallises proteins
+and other macromolecules. The amino acid chain of proteins is folded in a 3D helical
+structure that is unique to each protein. As
+there is a huge number of ways in which
+the folding can occur, researchers need to
+study protein structures in laboratory conditions through experimentation, by crystallising. The three-dimensional structure
+of a protein can be determined on the basis
+of how X-ray radiation scatters from the
+
+protein crystal. Using the scattering data,
+mathematical transformation can be used
+to calculate the protein’s electron density
+map, indicating the location of atoms in the
+protein. These days structural research also
+makes use of cryogenic electron microscopy. This involves a frozen sample made of
+proteins being bombarded with electrons,
+with millions of individual 2D images of the
+proteins subsequently being combined into
+a 3D structure.
+Automatic imaging equipment is used in
+the crystallisation of proteins. Proteins are
+crystallised in various solutions, with crystals being formed under certain conditions.
+“A protein is crystallised in a droplet that
+is followed by imaging. Plates may contain
+up to 300 droplets, and the plates can number several hundred. With pictures of these
+being taken every day accumulating a lot of
+data. Crystallisation is usually carried out
+by robots,” says Lehtiö.
+The crystal samples are picked manually from the microscope and placed in liq-
+
+uid nitrogen tanks. With the IceBear software, it is now possible to automate entries
+made of the samples and the data they
+contain.
+“Often samples are sent to another infrastructure, to other synchrotrons [cyclic
+particle accelerators] in Europe. Thanks to
+IceBear, we can find out that eventually happened to the sample elsewhere. Metadata
+is transferred between databases used by
+European synchrotron and IceBear. Samples
+contain a fair amount of metadata, such as
+which protein the sample contains how it
+was crystallised and what the conditions
+were during crystallisation.”
+IceBear does away with manual logs.
+Data can be transferred without the use
+of forms, and the links are created securely in the barcodes for each of the samples.
+“You only need to do it once. The value
+of this application is that researchers’ time
+is saved even years from now,” says Lehtiö.
+Ari Turunen
+
+MORE INFORMATION:
+RDMkit
+https://rdmkit.elixir-europe.org/covid19_data_portal
+
+ELIXIR CONVERGE
+https://elixir-europe.org/about-us/how-funded/eu-projects/converge
+
+COVID-19 dataportaali
+https://www.covid19dataportal.org
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and
+Culture. CSC maintains and develops the
+state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+EOSC-Life
+https://elixir-europe.org/news/eosc-life-start
+
+IcebBear
+
+ELIXIR
+builds infrastructure in support of the biological
+sector. It brings together the leading organisations
+of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form a common
+infrastructure for biological information. CSC – IT
+Center for Science is the Finnish centre within this
+infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+https://icebear.fi/
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Uudelleenkäytettävää, oikein kuvattua ja laadukasta dataa
+Tutkijayhteisön luomia työkaluja ketterään datanhallintaan
+Huolellinen datanhallinta mahdollistaa laadukkaan tutkimuksen nyt ja tulevaisuudessa. Sen hallinnalle on luotu ns. FAIR-periaatteet eli data on löydettävissä, se on saatavissa, se on yhdistettävissä muihin vastaaviin datakokonaisuuksiin ja sitä voidaan käyttää uudestaan. Näiden periaatteiden pohjalta
+ELIXIR-infrastruktuuri tarjoaa käyttöön hyviä datanhallintatyökaluja, jotka tukevat tutkijaa datanhallinnan eri vaiheissa.
+
+“Hyvään tieteelliseen käytäntöön kuuluu
+varmistaa datan säilyminen käyttökuntoisena ja hyvin dokumentoituna koko tutkimusprosessin ajan ja siten, että tutkimustulokset ovat todennettavissa tutkimusprosessin
+jälkeenkin. On tärkeää, että tutkijat ja tietojärjestelmät voivat löytää ja saada käyttöönsä yhteen toimivia ja uudelleenkäytettäviä
+tutkimusaineistoja. Tämän edistämiseksi
+vuonna 2016 julkaistiin FAIR-periaatteet”,
+sanoo CSC:n datanhallinnan asiantuntija
+Minna Ahokas.
+”ELIXIRin tarjoamien ohjeiden ja työkalujen avulla tutkijan on helpompi tehdä
+datansa löydettäväksi, saavutettavaksi, yhteentoimivaksi ja uudelleenkäytettäväksi
+ja samalla noudattaa datanhallinnassaan
+FAIR-periaatteita.”
+
+Yhteistyössä eri jäsenmaiden ELIXIR-keskusten kanssa luotu RDMkit-sivusto pyrkii
+tukemaan ja yhtenäistämään datanhallinnan
+käytäntöjä Euroopassa.
+RDMkit sisältää ohjeita ja vinkkejä aineiston koko elinkaaren ajalle: datanhallinnan suunnittelusta ja data-analyyseistä
+aina datan julkaisemiseen ja uudelleenkäyttöön.
+”RDMkit on toteutettu niin, että jokainen
+joka on tekemisissä datan kanssa voi ottaa
+sen työkalupakikseen. Se tarjoaa ohjeistuksen lisäksi linkit palveluihin, joita tutkija tai
+tutkimuksen tukipalveluissa työskentelevä
+tarvitsee datanhallinnan eri vaiheissa”.
+Suomen ELIXIR-keskus eli CSC on yksi
+niistä, joka tuottaa sisältöä ja ylläpitää työkalupakettia.
+
+Ahokas korostaa, että sivustoa on suunniteltu alusta lähtien läpinäkyvästi yhteistyössä
+tutkijoiden ja datanhallinnan asiantuntijoiden
+kanssa. Kuka tahansa ELIXIR-infrastruktuuriin kuuluvista voi osallistua kehitystyöhön.
+Kaikki on dokumentoitu ohjelmakehitys-projekteille tarkoitettuun GitHub-portaaliin.
+”RDMkitissä dataa tarkastellaan sen elinkaaren vaiheiden kautta. Datan keräämiseen,
+kuvailuun tai julkaisemiseen on tarjolla omat
+ohjeensa.”
+RDMkit kehitettiin ELIXIR-CONVERGE
+-hankkeessa. Datanhallinnan yhtenäistämiseen oli tarvetta, koska tutkimushankkeet
+ovat pääasiassa kansainvälisiä ja dataa liikutellaan kansallisten rajojen yli.
+”RDMKit on ensimmäinen iso kansainvälinen yritys yhtenäistää datanhallinnan
+
+DATAN
+ELINKAARI
+Yleiskatsaus datan
+elinkaaren mukaiseen
+tutkimusdatan
+hallintaan.
+
+SINUN ROOLISI
+Tunnista roolisi
+tutkimusdatan hallinnassa
+ja löydä relevantit
+datanhallinnan
+resurssit.
+
+KOULUTUSRESURSSIT
+Koulutusresurssit,
+jotka on mainittu
+RDMkit-sivuilla.
+
+KAIKKI
+TYÖKALUT JA
+RESURSSIT
+RDMkitin työkalut
+ja resurssit
+tutkimusdatan
+hallintaan.
+ERIKOISALASI
+TUTKIJAYHTEISÖSSÄ
+Ohjeita ja ratkaisuja,
+jotka auttavat oman
+erikoisalasi tutkimusdatan hallinnassa.
+
+DATANHALLINNAN
+TEHTÄVÄT
+Ohjeistukset ja ratkaisut
+järjesteltyinä datanhallinnan tehtävien
+mukaisesti.
+TYÖKALUT
+Työkalujen ja
+resurssien yhdistelmiä
+eri tutkimusdatanhallinnan
+ekosysteemeissä.
+
+käytäntöjä ja ohjeistuksia, jotta saadaan uudelleenkäytettävää, sekä riittävästi, yhtenäisillä standardeilla kuvailtua ja laadukasta
+dataa. Datanhallinnassa on kyse siitä, että
+datan keruu, käsittely ja kuvailu suunnitellaan ajoissa: miten ja missä dataa säilytetään
+ja miten eri versioita hallitaan. Sitten on vielä
+mietittävä, onko datassa jotakin sellaista, mikä pitäisi säilyttää pitkäaikaisesti. Toisaalta
+pitäisi myös päättää, mikä osa datasta voidaan hävittää.”
+Minna Ahokkaan mielestä on tärkeää
+tarjota tutkijoille palveluja, jotka auttavat
+heitä noudattamaan datanhallinnan hyviä
+käytäntöjä.
+”Yritämme välttää tilannetta, että tutkijoille esitetään esimerkiksi rahoitushakujen
+yhteydessä aina uusia listoja datanhallinnan
+vaatimuksista, mutta ei osoiteta niihin sopivia palveluita. Jos vaadimme, että tutkimushankkeiden datanhallinnassa noudatetaan FAIR-periaatteita, meidän pitää tarjota
+riittävästi tukea ja palveluita FAIR-datan
+tuottamiseen.”
+
+Asiantuntijatukea datanhallintaan
+CSC, suomalaiset tutkimusorganisaatiot ja
+yliopistot ovat luoneet kansallisen datatuki-verkoston. Verkosto toimii CSC:n ja organisaatioiden datatukihenkilöstön yhteistyön tukena. Se tarjoaa foorumin avoimelle
+keskustelulle, kysymysten esittämiselle ja
+vertaistuelle.
+Esimerkiksi Aalto-yliopistossa on lanseerattu tieteenalakohtaiset ”data-agentit”,
+jotka ovat datanhallinnan asiantuntijoita ja
+heillä on tutkijatausta. He huolehtivat yhdessä tutkijoiden kanssa datasta.
+RDMkitin julkaisuvaiheessa datanhallintaan kohdistui COVID 19 -pandemian vuoksi
+aivan uudenlaisia paineita.
+”Kun RDMkit oli saatu lähes valmiiksi,
+maailmaan iski COVID. Silloin totesimme
+ELIXIR-CONVERGE -hankkeessa, että myös
+COVID-virukseen liittyvä data ja sen vaatimukset pitää huomioida. Siksi RDMkitiin
+toteutettiin nimenomaan COVID 19 -datan
+käsittelyyn liittyvää ohjeistusta sekä Euroopan COVID 19 -dataportaalia koskeva sivu.”
+
+KANSALLISET
+RESURSSIT
+Maakohtaiset
+tietovarannot ja
+datanhallinnan
+käytännöt.
+
+RDMkit ja ELIXIRin datanhallinnan ohjeistukset ovat päätyneet myös osaksi EU:n
+Horizon Europe rahoitusinstrumentin datanhallinnan ohjeita.
+Biotietieteissä suositellaan RDMKit-työkalupakin hyödyntämistä. Se on herättänyt myös maailmanlaajuista kiinnostusta.
+Yhdysvaltalaisia käyttäjiä on huomattava
+määrä ja NIH (National Institutes of Health)
+on kiinnostunut yhteistyöstä ELIXIR-infrastruktuurin kanssa.
+
+IceBear – sovellus rakennebiologian
+datanhallintaan
+RDMkit on yleinen datanhallinnan ohjekokoelma, josta linkataan eteenpäin esimerkiksi
+IceBearin kaltaisiin työkaluihin.
+”IceBear on tehty alun perin kristallografiaa ja rakennebiologian tiedonhallintaa
+varten”, sanoo rakennebiologian professori
+Lari Lehtiö Oulun yliopiston biokemian ja
+molekyylilääketieteen tiedekunnasta.
+Lehtiö on myös rakennebiologian tutkimusinfrastruktuurin Instructin Oulun yksi-
+
+Proteiinikiteitä kuvattuna mikroskoopilla. Kiteistä saatua sirontadataa käytetään molekyylin, kuten proteiinin,
+rakenteen määrittämisessä.
+Kuva: Sven Sowa, Biokemian ja molekyylilääketieteteen tiedekunta, Oulun yliopisto.
+
+kön johtaja. Biocenter Oulun rakennebiologian yksikössä suunniteltiin professori Rik
+Wierengan ja sovelluskehittäjä Ed Danielin
+avulla rakennebiologian datanhallintaohjelma IceBear. Sovelluksen kehitystyötä
+on tehty myös ELIXIRin koordinoimassa
+EOSC-Life verkostossa, johon myös Instruct
+kuuluu. EOSC-Life projektin tuella IceBear
+siirrettiin CSC:n ylläpitämään cPouta-pilvipalveluun.
+Biocenter Oulussa kiteytetään proteiineja ja muita makromolekyylejä. Proteiinien aminohappoketju on laskostunut kolmiulotteiseksi rakenteeksi, joka on kullekin
+proteiinille tyypillinen. Koska mahdollisia
+erilaisia laskostumisen tapoja on valtavasti,
+proteiinirakenteita on jouduttu selvittämään
+laboratorioissa kokeellisesti, kiteyttämällä.
+Proteiinin kolmiulotteinen rakenne pystytään
+selvittämään sen perusteella miten röntgensäde siroaa proteiinikiteestä. Kerätystä sirontadatasta voidaan matemaattisella
+
+muunnoksella laskea proteiinin elektronitiheyskartta, joka kertoo atomien paikat proteiinissa. Nykyään käytetään rakennetutkimuksessa paljon myös kryoelektronimikroskopiaa, jossa proteiineista valmistettua jäädytettyä näytettä pommitetaan elektroneilla
+ja miljoonat yksittäiset proteiinien 2D-kuvat
+yhdistetään kolmiulotteiseksi rakenteeksi.
+Apuna proteiinien kiteytyksessä on automaattisia kuvantamislaitteistoja. Proteiinit
+kiteytetään eri liuoksissa, jolloin joissakin
+olosuhteissa tapahtuu kiteiden muodostuminen.
+”Proteiini kiteytetään pisaraan ja tätä
+seurataan kuvantamalla. Levyissä voi olla
+300 pisaraa ja levyjä monta sataa. Kun niitä
+kuvataan joka päivä, kuvia tulee aika paljon. Kiteytys tehdään yleensä roboteilla,”
+sanoo Lehtiö.
+Kidenäytteet poimitaan käsin mikroskoopista ja laitetaan nestetyppitankkeihin.
+Nyt IceBear-ohjelman avulla voidaan samalla
+
+sujuvasti pitää kirjaa automaattisesti näytteistä ja niihin liittyvästä tiedosta.
+”Usein näytteet lähetetään toiseen infrastuktuuriin, eri synkrotroneihin Eurooppaan.
+IceBearin avulla tiedetään, mitä näytteelle
+tapahtui toisessa paikassa. Metadataa liikutellaan eurooppalaisten synkrotronien
+käyttämien tietokantojen ja IceBearin välillä. Näytteessä on metadataa aika paljon,
+kuten mikä proteiini oli kyseessä ja millainen rakenne sillä oli, miten se kiteytettiin ja
+minkälaiset olosuhteet kiteytyksessä olivat.”
+Icebearin avulla päästään eroon käsin
+tehdystä kirjanpidosta. Dataa voidaan lähettää ilman kaavakkeiden täyttöä ja linkit
+ovat tietoturvallisesti luotu näytteiden viivakoodeihin.
+“Kun tämän tekee kerran, se on siinä.
+Tämän sovelluksen arvo esimerkiksi tutkijoiden ajan säästämisessä näkyy myös vuosien
+kuluttua”, sanoo Lehtiö.
+Ari Turunen
+
+LISÄTIETOJA:
+RDMkit
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+https://rdmkit.elixir-europe.org/covid19_data_portal
+
+on valtion omistama, opetus- ja kulttuuriministeELIXIR CONVERGE
+riön hallinnoima, voittoa tavoittelematon osahttps://elixir-europe.org/about-us/how-funded/eu-pro- keyhtiö. CSC ylläpitää ja kehittää valtion omistajects/converge
+maa keskitettyä tietotekniikkainfrastruktuuria.
+COVID-19 dataportaali
+http://www.csc.fi
+https://www.covid19dataportal.org
+
+EOSC-Life
+
+https://research.csc.fi/cloud-computing
+
+https://elixir-europe.org/news/eosc-life-start
+
+IcebBear
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus on CSC Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+https://icebear.fi/
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

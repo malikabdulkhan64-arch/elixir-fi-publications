@@ -1,0 +1,412 @@
+Sensitiivisen datan palvelut tutkimukselle:
+
+muutamalla klikkauksella tutkija voi käynnistää
+turvallisen ja henkilökohtaisen laskentaympäristön
+Francesca Morello työskentelee CSC:n sensitiivisen datan palveluiden yhteyshenkilönä. Morello ja
+hänen kollegansa kehittävät työkaluja ja palveluja sensitiivisen datan analysoimiseen, jakamiseen
+ja julkaisemiseen. CSC myös ylläpitää Suomen osuutta federoidusta EGA:sta (European Genomephenome Archive), joka on hajautettu palvelu arkaluonteisten biolääketieteellisten tietojen tallentamista ja jakamista varten.
+
+SD Connect
+STORE & SHARE
+Federated EGA
+PUBLISH
+
+SD Desktop
+COMPUTE
+
+SD Connect on palvelu, jolla voi kerätä ja
+tallentaa sensitiivistä tutkimusdataa tutkimusprojektin aktiivivaiheessa. SD Desktopin
+käyttäjät pääsevät suoraan hallinnoimaan
+dataansa virtuaalikoneympäristössä. Palveluihin pääsee web-käyttöliittymän kautta
+käyttäjän omalta tietokoneelta.
+”Kun käyttäjä on lähettänyt sensitiivisen
+datansa CSC:hen, data aina salataan, kun se
+tallennetaan, siirretään ja prosessoidaan palveluissamme. Salaus puretaan vain, kun data
+annetaan saataville valtuutetuille käyttäjille
+SD-palvelussa”, Morello sanoo.
+Tätä pilvilaskentaympäristöä on helppo
+käyttää. Morello on hyvin innostunut siitä,
+että pääsy työympäristöön ei edellytä erityistä teknistä osaamista.
+
+”Tutkijat pääsevät työtilaan muutamalla
+klikkauksella. Vaikka SD-palvelut sopivat
+minkä tahansa tutkimusalan sensitiivisen
+datan hallinnoimiseen, työskentelemme
+paraikaa mahdollistaaksemme palveluiden
+jatkokäytön alkaen täysin automatisoidusta
+datan salauksesta aina laskentaympäristön
+kustomoinnin virtaviivaistamiseen.”
+Palvelut ovat käytettävissä tutkijoille ja
+opiskelijoille, jotka ovat kytköksissä suomalaisiin akateemisiin organisaatioihin, tutkimusinstituutteihin ja näiden kansainvälisille
+yhteistyökumppaneille. CSC:n palveluiden
+käyttäminen edellyttää rekisteröitymistä
+CSC:n asiakastilille. Vaikka SD Connect ja
+SD Desktop on suunniteltu mahdollistamaan
+yhteistyö eri organisaatioiden välillä, data
+
+on aina tallennettu CSC:n pilvipalveluihin
+Suomessa.
+
+Ihmisperäinen sensitiivinen data
+ja organoidit
+Oulun yliopiston kehitysbiologian professori
+Seppo Vainio tutkii organoideja. Organoidi
+on yksinkertainen ja pieni versio elimestä,
+jonka on kasvatettu kantasoluista. Organoidien tutkimukseen liittyy paljon sensitiivisen
+datan käsittelyä.
+”Organoidit mallittavat joko normaalia
+tai sairauden elintoimintoihin liittyviä solu
+ja molekyylitason muutoksia. Oleellista on,
+että tutkijat ovat kehittäneet keinoja tuottaa myös ihmisistä monikykyisiä soluja, jota
+voidaan sitten kehitysbiologisin signaalein
+
+Organoidien tutkimus on yksi tieteellinen megatrandi, mutta siihen liittyy paljon sensitiivisen datan käsittelyä.
+ohjata erilaisiin kehityssuuntiin. Meillä on
+siis keinot ja reseptit ohjata solut muodostamaan vaikka munuaisen normaalia syntyä
+mallintavia organoideja. Voimme mallintaa
+elinten kuten munuaisen kehitystä. Niin ikään
+meillä on keinot luoda samanlaisia geneettisiä muutoksia ihmisen alkion kantasoluissa,
+joita havaitaan ihmisen perimässä.”
+Seppo Vainion mukaan organoiditutkimus on yksi tieteellinen megatrendi. Nyt
+on mahdollista mallintaa ihmisen sairauden
+prosesseja uudella tavalla. Kun useita organoideja yhdistetään, voidaan tutkia myös
+kudosten ja elinaiheiden vuorovaikutuksia
+kokeellisesti ihmisessä. Organoidien avulla
+voidaan tutkia ihmisen sairauksia ja kehittää
+uusia lääkkeitä ja hoitoja.
+”Meillä on ihmisen kantasolukirjastoja
+Euroopassa. Voimme periaatteessa tehdä
+jokaisesta ihmisestä oman kantasoluvaraston
+biopankkiin. Tästä voisimme tuottaa tarpeen
+mukaan henkilöstä terveyden ja sairauden
+tutkimukseen henkilökohtaisen sairausmallin.”
+Kun tavoite on pyrkiä henkilökohtaiseen
+terveysteknologiaan ja tietoon, niin kantasolu- tai solubiopankki tarjoaa Vainion mukaan
+
+realistiset keinot seurata miten sairaudet
+kehittyvät. Kaikki tämä edellyttää tutkimusinvestointeja. Vainio toivoo, että Suomen
+biopankkijärjestelmää voitaisiin kehittää
+tähän suuntaan.
+Yksi kiinnostava kohde ovat iPS-solut.
+Ihmisen alkion kantasoluja opittiin kasvattamaan 1990-luvun lopulla ja niitä läheisesti muistuttavat indusoidut pluripotentit
+kantasolut eli iPS-solut kuvattiin vuonna
+2007. Näitä iPS-solulinjoja voidaan tuottaa
+muun muassa potilaan iho- tai verisoluista
+ja ne voidaan ohjata erilaistumaan haluttuun suuntaan.
+”Koska iPS-solut ovat peräisin yksilöistä,
+hankkeisiin liittyy myös paljon arkaluontoisen potilasaineiston käsittelyä. Tavoite on
+pyrkiä linkittämään organoideissa tehdyt
+havainnot yhä paremmin potilasrekisteritietoihin. Tässä kokonaisuudessa sosiaali- ja
+terveysalan tietolupaviranomainen Findata
+tarjoaa keinot Suomen runsaslukuisen rekisteritietojärjestelmän hyödyntämiseen. ”
+Esimerkiksi FinnGen-tutkimuksen tavoitteena on sairausmekanismien parempi
+ymmärtäminen ja uusien hoitokeinojen ke-
+
+hittäminen yhdistämällä genomi- ja terveystietoa. Se tarjoaa yli 500 000 suomalaisen
+geneettisen tiedon. Tieto palautuu sopimuksen mukaan suomalaisiin biopankkeihin, josta
+geenitieto on vapaasti tutkijoiden käytössä.
+FinnGen on tunnistanut monia uusia sairauksiin liittyviä geenivariantteja.
+”Tutkijat ovat mallintaneet kokeellisesti organoideissa identifioituja variantteja
+tutkiakseen tarkemmin sairauksiin assosioituneita geenitason muutoksia eli patogeneesiä. Kun tämä tutkimus liitetään sitten
+jatkossa erilaisten ns. kemikaalikirjastojen ja
+biomerkkien avulla tehtävään, automaatioon
+perustuvaan lääkeseulontaan, tämä prosessi
+luo perustan kiihdyttää organoidien avulla
+uusien hoitokeinojen kehittämistä.”
+
+Tutkimusorganisaatiot kontrolloivat dataa
+Sensitiivisen datan piiriin kuuluvat ihmisistä kerätty data, ekologinen data tai luottamuksellinen data. Henkilötietojen käsittelyä
+säätelee Euroopan yleinen tietosuoja-asetus
+EGDPR (European General Data Protection
+Regulation).
+
+Data tallennetaan CSC:n Allas- ja ePouta- alustoille. Metadata voidaan lähettää Suomen ulkopuolelle.
+”Rekisterinpitäjä on organisaatio tai laillinen edustaja, joka vastaa kaikista päätöksistä, miten dataa käytetään. SD-palvelujen
+avulla pyrimme tarjoamaan tutkijoille ja heidän organisaatioilleen kaikki työkalut, joilla
+dataa pääsee hallinnoimaan, kun sitä kerätään, analysoidaan ja käytetään uudelleen,”
+sanoo Francesca Morello.
+Terveys- ja rekisteridatan käsittelyä toisiokäyttöön on tiukasti säädelty kansallisella
+lainsäädännöllä. SD Desktop on sertifioitu
+toisiokäytön ympäristö, jonka Suomen sosiaali- ja terveystietojen lupaviranomainen Findata on tarkastanut sääntelyään vastaavaksi.
+Tässä tapauksessa Findata ja CSC Helpdesk
+hallinnoivat pääsyä tietoihin ja tiedonsiirtoja.
+Morellon mukaan nämä palvelut on suunniteltu siten, että ne tarjoavat tutkijoille ja rekisterinpitäjille kaikki välineet pitää datansa
+
+turvassa, mutta palvelut pysyvät joustavina
+ja helppokäyttöisinä.
+
+Sopiva erityisesti biolääketieteen
+tutkijoille
+Sekvensointi, tallentaminen ja geenisekvenssien käsittely on aikaa vievä prosessi. Ensimmäisessä vaiheessa DNA-sekvenssit voidaan
+lähettää sekvensointilaitteistolta SD Connect-palvelun kautta suoraan tutkijan työtilaan.
+Täällä salattu data voidaan helposti jakaa muille tutkijoille URL-osoitteen avulla. Kun datan
+keräämisen vaihe on ohi, tutkivat voivat luoda
+virtuaalikoneen SD Desktopilla ja analysoida SD Connect-palveluun tallennettua dataa
+striimauksen kautta. He voivat myös, jos esimerkiksi halutaan analysoida dataa yhdessä,
+myöntää pääsyn yhteistyökumppaneille muista
+organisaatoista vain lukuoikeuksilla.
+
+Kun tutkijat ovat laatineet tulokset geenianalyyseistaan, he voivat julkaista datan
+valvottua pääsyä pitkin käyttämällä Suomen federoitua EGA-palvelua. Tällöin data-aineistolle myönnetään pysyvä tunniste
+ja datan uusiokäytön mahdollisuudesta ilmoitetaan kansainvälisesti EGA:ssa. Data
+pysyy Suomessa, kun taas luvan saaneet tutkijat pääsevät dataan SD Desktop-palvelun
+datastriimauksen kautta. Vain yksi kopio
+data-aineistosta lähetetään CSC:hen ja sitä
+käytetään tutkimuksen kaikissa eri vaiheissa.
+Federoitu EGA yhdessä täysin yhteensopivan amerikkalaisen virkaveljensä dbGAP:n
+kanssa ovat ensisijaiset globaalit resurssit,
+jotka mahdollistavat pääsyn sensitiivisen ihmisperäiseen biolääketieteelliseen dataan,
+joka on hyväksytty tutkimuskäyttöön.
+Ari Turunen
+
+LISÄTIETOJA:
+Oulun yliopisto
+www.oulu.fi/
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus on CSC Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Sensitive Data (SD) services for research:
+
+with a few clicks a researcher can launch a personal
+secure computing environment
+Francesca Morello works as Customer Liaison Officer for CSC’s sensitive data services. Morello and
+her colleagues are developing tools and services to analyse, share and publish data. CSC will also host
+the Finnish part of the Federated EGA (European Genome-phenome Archive), a distributed network of
+repositories for sharing human sensitive biomedical data.
+
+SD Connect
+STORE & SHARE
+Federated EGA
+PUBLISH
+
+SD Desktop
+COMPUTE
+
+SD Connect is a service for collecting and
+storing sensitive research data during the
+active phase of a research project while SD
+Desktop users can directly access and manage that data in a virtual computing environment. The services are accessible via a web
+user interface, from the user’s own computer.
+”Once users upload their sensitive data
+to CSC, these data are always kept encrypted
+when stored, transferred or processed within
+our services. Decryption is done only when
+data is made available for authorised users
+within the SD Desktop service”, says Morello.
+This cloud-computing environment is
+easy to use. Morello is very enthusiastic
+about the fact that accessing the workspace
+does not require specific technical expertise.
+”Researchers can access the workspace
+with just a few clicks. While SD services are
+
+suitable for managing sensitive data from
+any research field, we are working on further
+facilitating the use of the services, from fully
+automating data encryption to streamlining
+the computing environment customisation.”
+The services are available to researchers
+and students affiliated with Finnish academic
+organisations, research institutes, and their
+international collaborators. Using CSC services requires to register a CSC account.
+While SD Connect and SD Desktop have
+been designed to facilitate collaboration
+between organisations, the data is always
+stored in CSC’s cloud services in Finland.
+
+Human sensitive data and
+organoids
+Seppo Vainio is Professor in Developmental Biology at the University of Oulu, and
+
+his research area is organoids. An organoid
+is a simple and small version of an organ,
+grown from stem cells. The study of organoids involves the processing of plenty of
+sensitive data.
+“Organoids can be used to model cellular
+and molecular changes that are either normal
+or abnormal in terms of organ functioning.
+The crucial thing is that researchers have developed methods based on the use of human
+cells to create cells capable of multiple tasks.
+These can then be used to channelled in various pathways using developmental biology
+signals. This means we have methods – recipes, if you like – to make cells do different
+hings, such as create organoids that model
+the normal development of a kidney. We are
+able to create development models of these
+and other organs. We also have methods to
+
+The study of organoids is a current scientific megatrend, but it involves the processing of plenty of sensitive data.
+create similar genetic changes in human stem
+cells found in the human genome.”
+According to Seppo Vainio, organoid
+study is a current scientific megatrend. Now
+we are able to model human disease processes in a new way. When organoids are
+combined, we can also experimentally study
+the interaction of tissues and organs during
+their formative phase in humans. Organoids
+are useful in studying human diseases and
+developing new drugs and treatments.
+“We have human stem cell libraries in
+Europe, and in principle, we could create a
+stem cell storage of every human being in a
+biobank. Where necessary, we could then
+draw on this to create a personal disease
+model for the study of the health and disease
+of each person.”
+Vainio says that as the goal is to have personalised health technology and data, both the
+stem cell and cell biobank, we have realistic
+means of finding out how diseases develop.
+However, all this requires investments in research. Vainio hopes that the Finnish biobank
+system could be developed in this direction.
+One interesting area involves a type
+of stem cell called an induced pluripotent
+
+stem cell (iPSC). Human embryonic stem
+cells were first grown in the late 1990s, and
+iPSCs, which are very similar to these, were
+first generated in 2007. These iPSC lines can
+be created from, for example, a patient’s skin
+or blood cells, and they can be programmed
+to differentiate as desired.
+“Because iPSCs originate in individuals,
+the projects also involve a large amount of
+processing of sensitive patient material. Our
+goal is to link observations in organoids better and better into patient records. In this
+context, the Finnish Social and Health Data
+Permit Authority Findata offers ways for
+the utilisation of Finland’s numerous register data system.”
+For example, the goal with the FinnGen research project study is to gain a better understanding of disease mechanisms
+and the development of new treatments
+by combining genomic and health data.
+It contains the genetic data of more than
+500,000 Finns. The data is returned, as
+agreed, into Finnish biobanks, from which it
+is freely available to researchers. FinnGen
+has identified a number of genetic variants
+related to diseases.
+
+“Researchers have modelled variants
+identified in organoids experimentally in
+order to study in more detail genetic changes associated with diseases, or pathogenesis. Once this research is later connected to
+automated drug screening performed with
+various chemical libraries and biomarkers,
+the process will create a foundation to accelerate the development of new treatments
+with organoids.”
+
+Data is controlled by the research
+organisations
+Sensitive data include human personal
+data, ecological data or confidential data.
+Processing of personal data is regulated
+by the European General Data Protection
+Regulation.
+”The data controller is an organisation
+or a legal representative who takes all the
+decisions on how the data is used. With SD
+services, we aim at providing all the tools
+for researchers and their organisations to
+manage the data access during collection,
+analysis and reuse,” says Francesca Morello.
+Processing health or register data for secondary use is strictly regulated by national
+
+Data is stored in CSC:s Allas and ePouta platforms. Metadata can be sent outside Finland.
+laws. SD Desktop is a certified secondary use
+environment that has been audited against
+Findata (the Finnish Social and Health Data
+Permit Authority) regulations. In this case,
+data access and data exports are managed
+by Findata and by CSC’s helpdesk. According to Morello, these services are designed
+so that they provide researchers and data
+controllers all the instruments to keep their
+data safe but the services remain flexible
+and user friendly.
+
+Suitable especially for life science
+researchers
+Sequencing, storing and processing genetic
+sequences is a time consuming process. As a
+
+first step, DNA sequences can be uploaded
+by the sequencing facility directly into researchers’ workspace in SD Connect. The
+encrypted data can be easily shared with
+other researchers, via a URL. When the data collection phase is over, researchers can
+spin up a virtual computer with SD Desktop
+and analyse the data stored in SD Connect
+via data streaming. They can also decide to
+give read only access to their collaborators
+from other organisations, for example, to
+analyse their data together.
+When researchers have created their
+results from their genetic analyses, they can
+publish their data under controlled access
+using the Finnish Federated EGA service.
+
+In this case, the dataset will be assigned
+a permanent identifier and the data will
+be advertised internationally via EGA for
+reuse. The data remains in Finland while
+approved researchers can access the data
+via data streaming using the SD Desktop
+service.
+Only one copy of the same dataset is uploaded to CSC and used during all the different stages of research. The Federated
+EGA (European Genome-phenome Archive)
+together with its fully compatible American
+counterpart dbGAP are the primary global
+resources for access of sensitive human biomedical data consented for research use.
+Ari Turunen
+
+MORE INFORMATION:
+University of Oulu
+www.oulu.fi/en
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

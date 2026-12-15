@@ -1,0 +1,335 @@
+Tavoitteena kansallinen palvelu
+perimästä saadun datan hyödyntämiseen terveydenhuollossa
+
+Ihmisen perimästä eli genomista saatu tieto tulee osaksi terveydenhuollon päätöksentekoa. Potilaan
+genomidatan yhdistäminen hänen nykyisestä terveydentilastaan saatuun tietoon mahdollistaa uusien
+algoritmien kehittämisen, jolloin lääkäri voi nopeasti valita potilaalle parhaimman mahdollisen hoidon
+ja lääkityksen.
+Ihmisen yksilöllisestä perimästä johtuen
+lääkkeet vaikuttavat eri tavoin. Esimerkiksi jotkut antibiootit aiheuttavat lääkeaineallergioita. Elimistö voi esimerkiksi
+pilkkoa lääkkeen nopeammin kuin se ehtii vaikuttaa tai potilas voi saada haitallisia sivuvaikutuksia. Siksi genomitiedon
+hyödyntäminen lääkehoidoissa vähentää
+väärien lääkemääräysten määrää. Toisaalta, jos henkilöllä on tiedossa, että hänellä
+
+on ruoansulatukseen liittyvä geeniominaisuus, tiedolla voi olla myönteisiä vaikutuksia hänen elintapoihinsa. Tulevaisuudessa
+sähköisiin potilaskertomusjärjestelmiin
+liitettyjen geenitietokantojen algoritmit
+voisivat varoittaa automaattisesti mahdollisista lääkehaitoista ja neuvoa tehokkaimmasta vaihtoehdosta.
+Suomessa tieteen tietotekniikan keskuksen CSC:n, Terveyden ja hyvinvoinnin
+
+laitoksen THL:n ja Helsingin yliopiston
+molekyylilääketieteen instituutin suunnitelmissa on luoda tietoturvalliset puitteet
+suomalaisista tuotetun genomitiedon
+tallentamiselle ja tiedon tulkitsemiselle
+terveydenhuollon tarkoituksiin. Yhteistyössä mukana olevan Helsingin yliopistollisen keskussairaalan (HUS) tavoitteena
+on selvittää ihmisistä tuotetun digitaalisen terveysdatan hyötyjä tutkimukselle ja
+
+Elixir Finland Node
+
+1
+
+hoidolle. Puoli vuotta kestävä pilottiprojekti
+kuuluu Suomeen perustettavan Genomikeskuksen saamaan toimeksiantoon, jota
+koordinoi Sosiaali- ja terveysministeriö.
+
+Kardiokompassi:
+työkalu omien terveysriskien
+arvioimiseen
+Vuosi vuodelta datan tallennus halpenee
+ja kapasiteetti kasvaa. Esimerkillinen aineisto suomalaisten terveydestä kerätystä
+datasta on THL:n FINRISKI-kohortti. Suomalaisista vuosikymmeniä kerätyn data-aineiston analyyseja on jatkokehitetty
+GeneRISK-hankkeessa, jossa tutkitaan sydän- ja verisuonitautien perinnöllisiä riskitekijöitä. Samalla testataan algoritmia, joka
+laskee riskipisteet ihmisen sairastumiselle
+sydän-ja verisuonitauteihin. Kardiokompassi-niminen työkalu kertoo ihmiselle
+nykyisen riskitason ja riskin kehittymisen
+lähivuosikymmeninä.
+Kardiokompassia kokeillaan käytännössä rekrytoimalla ja testaamalla 10 000
+
+ihmistä Kotkan seudulla, Mehiläisen
+asiakaskunnasta ja Helsingin verenluovuttajista.
+Hankkeeseen osallistuvat henkilöt saavat genomitiedon yhdistämisen avulla tärkeää palautetta omasta terveydentilastaan
+ja tarkemmin kuin koskaan aikaisemmin.
+Tiedot kerätään Kardiokompassi nimiseen
+työkaluun, joka mahdollistaa vuorovaikutuksen terveydenhuollon ammattiaisten
+kanssa tiedon tulkitsemiseksi.
+
+Algoritmit auttamaan
+lääkkeen valinnassa
+Suomen hallitus päätti huhtikuussa 2106,
+että Suomeen perustetaan Genomikeskus,
+jonka tavoite on tuoda perimästä saatu
+tieto osaksi terveydenhoitoa. Genomikeskuksen toimintojen rakentamiseksi suomalaisista jo kerättyä ja tallennettua dataa
+pyritään hyödyntämään ja yhdistelemään
+tutkimuksessa, joka onnistuessaan parantaa lääkemääräyksien tarkkuutta. Potilaan
+genomidatan perusteella voitaisiin mää-
+
+rittää sopivat tai sulkea ulos huonot lääkitykset. Algoritmeja voidaan kehittää valitsemaan sopiva lääkeaine ja optimoimaan
+lääkityksen määrää standardisoiduilla ohjelmistomenetelmillä. Tätä kutsutaan farmakogenetiikaksi.
+Professori Mikko Niemi Helsingin Biomedicumista sai vuonna 2016 mittavan rahoituksen Euroopan tutkimusneuvostolta
+hankkeeseen, jossa kehitetään algoritmi,
+jolla etsitään potilaalle sopiva kolesterolilääke. Matemaattinen malli ottaa huomioon potilaan perimän, muun lääkityksen,
+sukupuolen, iän ja painon.
+Algoritmien tehokas hyödyntäminen
+edellyttää kuitenkin, että potilaista on saatavilla tarpeeksi erilaista dataa. On tärkeää
+tietää datan laatu ja käyttötarkoitus. Riittävä metadata kuvaa datan laadun, jonka
+pohjalta voidaan tehdä päätökset datan
+hyödyntämisestä. Kun referenssidatalle
+saadaan toimiva tekninen jakelualusta,
+datan tulkitseminen helpottuu. Tällöin voidaan suunnitella parempia tulkinta-algoritmeja datalle.
+
+Potilaan genomidatan perusteella voitaisiin määrittää sopivat tai sulkea ulos huonot lääkitykset. Tätä kutsutaan farmakogenetiikaksi. Tieto tuotaisiin lääkäreille
+päätöksentekoa varten esimerkiksi osana henkilöiden sähköistä terveystietoa.
+
+Geneettisen datan tulkinta-algoritmien laatiminen kliiniseen käyttöön on
+pitkän aikavälin tavoite. Sen lisäksi, että
+algoritmit auttavat lääkäreitä esimerkiksi
+määrittämään sopivaa lääkitystä, ne voivat
+soveltua jopa proteiinien toiminnan muutosten ennustamiseen. Tavoitteena on, että
+kun tulkinta-algoritmit ovat valmiita kliiniseen käyttöön, ne olisivat käytettävissä
+potilastietojärjestelmissä automaattisesti,
+ei erikseen tilattavana tietopyyntönä.
+
+Uutta teknologista
+osaamista Suomeen
+Suuri osa teknologioista on olemassa, mutta ne pitää vain osata liittää yhteen. Osaamista Suomeen saadaan muun muassa
+osana eurooppalaista yhteistyötä. CSC:n
+yhteydessä toimii ELIXIR-infrastruktuurin
+Suomen keskus, joka rakentaa genomitiedon hallinnalle ja tallentamiselle tarvittavan
+tietoturvallisen infrastruktuurin.
+Hankkeessa tietoteknologiaa sovelletaan THL:n biopankin näyte- ja dataaineistoihin. Hankkeen tavoite on muokata genomitieto siten, että se on parhaiten
+suomalaisten lääkäreiden ja tutkijoiden
+hyödynnettävissä. Tähän THL:n ja muiden tärkeiden suomalaisten näytekokoelmien digitalisoinnin avulla on selvitetty
+jo noin 9000 suomalaisen koko genomi
+(www.sisuproject.fi), mutta jopa puolen
+miljoonan suomalaisen genomiaineistosta
+on keskusteltu.
+Hanke yhdistää THL:n, HUS:n ja CSC:n
+teknologisen osaamisen Suomessa. Tulevaisuudessa tavoite on, että tämäntyypistä
+dataa analysoisi suuri joukko suomalaisia
+bioalojen asiantuntijoita yliopistoista,
+julkiselta sektorilta ja bioalan yrityksistä.
+Pelkkä datan tallentaminen ei riitä, vaan
+pitää syntyä kaiken biologisen datan hyödyntämisen kattava palvelu. Tällä hetkellä
+
+Tulevaisuudessa sähköisiin potilaskertomusjärjestelmiin
+liitettyjen geenitietokantojen algoritmit voisivat varoittaa
+automaattisesti mahdollisista lääkehaitoista ja neuvoa
+tehokkaimmasta vaihtoehdosta.
+datan tallettajien ja datan tarjoajien asiantuntemus ei riitä kaikkiin mahdollisiin terveyden sovelluksiin. Pilotin toteuttamisella
+saadaan siten tärkeitä suuntaviivoja, miten
+genomitiedon tehokas tallentaminen ja tietoturvallinen jakelu voidaan toteuttaa organisaatioiden välisessä yhteistyössä, jotta
+dataa voidaan hyödyntää täysimittaisesti
+terveydenhoidossa, tutkimuksessa sekä
+tulevaisuuden innovaatioissa.
+Kyse on pitkälti siitä, halutaanko Suomeen pienen tehtaan kokoinen erikoistunut
+yhteisen genomitiedon hallinnan ja jatkojalostamisen infrastruktuuri ja osaaminen,
+jonka varaan datan tulkintaekosystemi
+rakentuu, vai halutaanko datan infrastruktuurin palveluita ulkoistaa muualle.
+
+Monessa maassa koko maan kattava
+genomitieto on haastava tavoite. Suomen
+Genomikeskuksen palvelut ovat hahmottumassa, ja ne luodaan yhteistyössä datan
+hallinnoijien kuten biopankkien ja lupaviranomaisten kanssa. Genomikeskuksen koordinoimat datavarannot ovat tietoturvallisesti
+saatavilla hyödyntämiselle. Tulevaisuudessa
+jokaisella suomalaisella voisi siten olla oma
+terveys- ja hyvinvointiprofiili, jossa olisi mukana omaan perimään liittyvä tieto.
+Tommi Nyrönen on biokemisti,
+Suomen ELIXIR-keskuksen johtaja.
+Ari Turunen on tietokirjailija ja
+Le monde Diplomatiquen Suomen edition
+päätoimittaja.
+
+LISÄTIETOJA:
+CSC – Tieteen tietotekniikan keskus Oy
+
+CSC – Tieteen tietotekniikan keskus Oy on valtion omistama,
+opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa
+keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR
+
+ELIXIR rakentaa infrastruktuurin bioalan tutkimuksen tueksi.
+Se yhdistää 20 Euroopan maan ja Euroopan molekyylibiologian
+laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus on
+CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+
+
+Striving for a National Service
+to Utilise Genomic Data in Health Care
+The data obtained from the human genome will become part of health care decision-making. Combining a patient’s genomic data with the information available on the current state of the patient’s
+health enables the development of new algorithms, making it possible for a doctor to quickly select
+the best possible treatment and medication for the patient.
+
+Medications have different effects due to
+the individual nature of a person’s genome.
+For example, some antibiotics cause drug
+allergies. The body may break down the
+medication before it has time to take effect,
+or the patient may experience harmful side
+effects. That is why utilising genomic data
+in pharmacotherapy will reduce the number of incorrect prescriptions. On the other hand, if a person knows that he/she has
+
+a digestion-related genetic trait that augments or weakens, for example, the breaking down of caffeine into energy and building materials, that knowledge may have a
+positive effect on his/her lifestyle. In the
+future, the algorithms of genetic databases
+linked to electronic patient record systems
+could automatically warn against possible
+adverse drug reactions and provide advice
+on the most effective alternative.
+
+In Finland, CSC – IT Center for Science,
+the National Institute for Health and Welfare (THL) and the Institute for Molecular
+Medicine of the University of Helsinki are
+creating a secure framework for storing
+the genomic data produced on Finns and
+interpreting the data for health care purposes. The aim of the Helsinki University
+Hospital (HUS), which is involved in the cooperation, is to investigate the benefits of
+
+digital health data on humans for research
+and care. The six-month pilot project is
+part of an assignment given to the Genome
+Center to be established in Finland, coordinated by the Ministry of Social Affairs
+and Health.
+
+Cardio Compass: a tool for
+assessing your health risks
+Storing data becomes cheaper and capacity grows year after year. An exemplary file
+on the data collected on the health of Finnish people is the FINRISK cohort of THL.
+The analyses of the data collected for decades on Finns have been developed further in the GeneRISK project studying the
+hereditary risk factors for cardiovascular
+diseases. An algorithm that calculates the
+risk points for an individual to suffer from
+cardiovascular diseases is tested at the
+same time. A tool called Cardio Compass
+provides people with their current risk level and the development of the risk over
+the next few decades.
+Cardio Compass is tested in practice
+by recruiting and testing 10,000 people
+from the Kotka region, the customer base
+
+of Mehiläinen and blood donors in Helsinki. The people participating in the project
+receive important feedback on their own
+health, more accurately than ever before,
+through the combination of genomic data. The information is collected in Cardio
+Compass. The participants may also talk
+directly with experts on the interpretations made based on the data.
+
+Algorithms help with
+medication selection
+In April 2016, the Finnish Government decided to establish a Genome Center in Finland with the aim of introducing genomic
+data as part of health care. In order to
+build the functions of the Genome Center,
+the data already collected and stored from
+the Finnish population will be utilised and
+combined in research which, if successful,
+will improve the accuracy of prescriptions.
+It would be possible to determine suitable medications or rule out the poor ones
+based on the patient’s genomic data. Algorithms can be developed to select a suitable drug ingredient and to optimise the
+amount of medication with standardised
+
+software methods. This is called pharmacogenetics.
+In 2016, Professor Mikko Niemi from
+Biomedicum Helsinki was granted substantial funding by the European Research
+Council for a project to develop an algorithm for finding a suitable cholesterol
+drug for a patient. The mathematical model takes into account the patient’s genome,
+other medication, gender, age and weight.
+However, effective utilisation of algorithms requires that there is enough different data available on patients. It is important to know the quality and purpose
+of the data. Sufficient metadata describes
+the quality of the data, based on which decisions on the utilisation of the data can be
+made. The interpretation of the data will
+become easier once a functional technical
+distribution platform is provided for reference data, making it possible to design better interpretation algorithms for the data.
+Creating interpretation algorithms for
+genetic data for clinical use is the longterm goal. In addition to algorithms helping doctors to, for example, determine the
+appropriate medication, they can even be
+
+data can be fully utilised in health care, research and future innovations.
+The question is largely whether Finland wants a specialised infrastructure the
+size of a small factory and expertise on the
+management and further processing of
+common genomic data based on which the
+data interpretation system would be built
+or if we want to outsource the data infrastructure services elsewhere.
+In many countries, genomic data covering the entire country is a challenging
+goal. The services of the Finnish Genome
+Center are taking shape, and they will be
+created in cooperation with the parties
+managing the data, such as biobanks and
+licensing authorities. The data resources
+coordinated by the Genome Center are
+securely available for utilisation. In the future, all Finns could thus have their own
+health and welfare profiles that would include the data on their own genome.
+Tommi Nyrönen
+Ari Turunen
+suitable for predicting changes in the function of proteins. The goal is that once the
+interpretation algorithms are ready for
+clinical use, they would be available in patient information systems automatically
+instead of as a request for information to
+be ordered separately.
+
+New technological
+expertise to Finland
+Most of the technologies exist; we just have to be able to connect them. Expertise is
+attracted to Finland, for example, as part
+of European cooperation. The Finnish node of the ELIXIR infrastructure, which operates in connection with CSC, is building
+the secure infrastructure necessary for
+the management and storage of genomic
+data.
+In the project, information technology is applied to the sample and data files
+of THL’s biobank. The aim of the project
+is to adapt genomic data so that it can be
+used by Finnish doctors and researchers
+
+in the best way possible. The full genome
+of about 9,000 Finns (www.sisuproject.fi)
+has already been determined through the
+digitalisation of this THL resource and other important Finnish sample collections,
+but the genomic data of up to half a million
+Finns has been discussed.
+The project brings together the technological expertise of THL, HUS and CSC
+in Finland. The future goal is that this type
+of data would be analysed by a large group
+of Finnish bio-industry experts from universities, the public sector and companies
+in the bio-industry. Just storing the data is
+not enough; a service that covers the utilisation of all biological data must be created. At present, the expertise of the parties
+storing and providing the data is not sufficient for all possible health applications.
+Thus, the implementation of the pilot will
+provide important guidelines on how the
+efficient storage and secure distribution of
+genomic data can be carried out in cooperation between organisations so that the
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+FURTHER INFORMATION:
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the
+biological sector. It brings together the
+leading organisations of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form
+a common infrastructure for biological
+information. CSC – IT Center for Science is the Finnish centre within this
+infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

@@ -1,0 +1,457 @@
+Saimaa Ringed Seal Aids
+the Study of Population Genomes
+
+Foto: Suomen luonnonsuojeluliitto/Juha Taskinen
+
+The research groups of Jukka Jernvall and Petri Auvinen at the Institute of Biotechnology are investigating the genomes of different species and the structures of populations. The objective is to
+understand when the species arose and diverged from one another. The groups are particularly interested in the Saimaa ringed seal, whose full genome will be determined.
+
+The Saimaa ringed seal is an excellent research subject for the study of genetic diversity, isolation and inbreeding. The
+Saimaa ringed seal has not been in contact
+with other seal species in more than ten
+thousand years. Its eyes, brain and skull
+are different from those of other types of
+ringed seal. The Saimaa ringed seal developed from a seal population that probably
+came from the Baltic Sea to Lake Ladoga
+before moving to the Saimaa archipelago.
+“If a Ladoga ringed seal was transferred
+to Lake Saimaa, it might not survive. The
+Saimaa ringed seal has adapted to the murky
+waters containing humus and the maze-like
+
+archipelago”, says Petri Auvinen, Laboratory
+Director of the Institute of Biotechnology.
+The DNA Sequencing and Genomics
+Laboratory of the Institute of Biotechnology specialises in gene sequencing, or determining the order of base pairs in DNA.
+The laboratory has sequenced the entire genome of several organisms, starting from the Lactococcus piscium bacteria that spoil cold food. Gene expression
+is also studied at the laboratory through
+sequencing. Key events in the evolution of
+organisms include cellular division and differentiation, which are highly temporally
+and spatially regulated.
+
+Cellular differentiation takes place in
+stages. Sometimes a gene is switched on
+and sometimes it stops functioning. This
+active functioning is called gene expression. When gene expression can be measured, it is possible, for example, to monitor
+which genes start to function when a tree
+prepares for winter. The EST (Expressed
+Sequence Tag) technology provides information on the location and function
+of a gene. By identifying the base pair sequence of genes, a tag can be provided for
+each expressed gene. Currently, the RNASeq method is mainly used to study gene
+function.
+
+Reference genome for
+population research
+The aim of the researchers of the Institute of Biotechnology at the University of
+Helsinki is to obtain a reference genome
+of the highest quality possible from the
+Saimaa ringed seal. A reference genome
+is a digital sequence database on the full
+base pair sequence of a single species,
+compiled from one individual in the case of
+the Saimaa ringed seal and from numerous
+genomes in the case of humans. Collecting
+a good reference genome requires the use
+of various advanced technologies.
+The reference genome and deviations
+in individual genomes enable the efficient
+study of the population. In the STR (Short
+Tandem Repeat) method, a specific locus
+on DNA where a few base pairs in a row
+are always repeated is compared with two
+or more DNA samples. The DNAs of individuals are clearly distinguished with STR.
+Mitochondrial DNA, in turn, can be used
+to trace the maternal lineage of individuals
+back thousands of years. The rapid development of DNA sequencing technologies
+has enabled the identification of single-nucleotide polymorphisms (SNP), providing
+a very accurate estimate on the differences between individuals. This method is also used in the Saimaa ringed seal genome
+project. The data collection requires a lot
+of storage space and computing power,
+provided by CSC – IT Center for Science
+via the ELIXIR infrastructure.
+The genome of the Saimaa ringed seal
+is 2.5 billion base pairs in length, the same
+as the canine genome. In determining the
+genome of the Saimaa ringed seal, the
+group of Academy Professor Jukka Jernvall focuses on studying the teeth of seals
+while the group of Petri Auvinen focuses
+on population history and genome structure. Once the genome has been determined, the genome of the Saimaa ringed
+seal will be compared with the genomes of
+the ringed seals in Lake Ladoga, the Baltic
+Sea and the Arctic Ocean.
+The researchers are collecting data on
+the connections between the genotype
+(genetic factors) and phenotype (environmental factors) together with researchers
+from the universities of Oulu and Eastern Finland. A lot of data on developmental biology is obtained by analysing teeth.
+
+Once a tooth erupts, it will no longer develop or change due to the environment.
+However, there is huge variation in teeth.
+That is why it is studied as to which genes
+have affected unusual teeth. The teeth of
+the crabeater seal, for example, have become very polymorphic due to evolution
+and function like the baleen of whales because the seals eat krill.
+“We have computer models of all
+ringed seal skulls. We can create accurate phenotypes and look for the probable
+genes that caused a particular tooth. Gene
+function can be modelled on a computer
+and analyse which areas of the genome
+could affect the tooth.”
+A different skull or teeth indicate adaptation or specification, adjustment to
+different conditions. Because the orbits of
+the Saimaa ringed seal are different from
+those of other, even closely related ringed
+seals, it can be concluded that, for example, it has adapted to murky and maze-like
+waters.
+The groups of Auvinen and Jernvall
+have access to the DNA of the only known
+hybrid between a ringed seal and a grey
+seal in the world. In 1929, Skansen Zoo was
+the birthplace of a cub from whose tooth
+Auvinen managed to isolate DNA. The offspring of a huge grey seal and a small ringed
+seal only lived for a short time. The teeth
+and skull of the hybrid indicate an intermediate form. According to Auvinen, it would
+probably be the equivalent of a hybrid between a chimpanzee and a human. It is now
+
+possible to compare why a specific kind of
+tooth or skull develops.
+Auvinen considers this significant research also for human evolution because
+it is not known when modern humans differentiated into their own species. Hybrids
+have also occurred during human evolution. There have been findings of human
+skull fragments that are a cross between
+Cro-Magnon and Neanderthal. 2–5% of
+Europeans carry genes passed down from
+Neanderthals. Furthermore, the skeleton of a human subspecies named the
+Denisovan was found in the Denisova
+Cave in Siberia. It became extinct 40,000
+years ago, earlier than its cousin, the Neanderthal. When DNA was isolated from
+the finger of the Denisovan’s skeleton, it
+was found that Tibetans have Denisovan
+genes. One hereditary gene helps Tibetans
+survive in a high altitude climate.
+
+Bottlenecks relate an
+interesting genetic history
+The researchers of the Institute of Biotechnology want to find out whether the
+Saimaa ringed seal is its own species or a
+subspecies. The researchers know exactly
+for how many generations the ringed seal
+has been isolated in Lake Saimaa. The population of the Saimaa ringed seal is small.
+There were only 140 individuals left in the
+1980s, now the number is 320. By comparing the samples from Lake Saimaa, the Baltic Sea and Lake Ladoga to the reference
+genome of the Saimaa ringed seal, it is pos-
+
+The birch reference genome project was
+also followed by industry representatives.
+Thanks to genetic data, birch properties can
+be refined and the forest industry can use
+the wood for purposes other than timber.
+New applications include nanomaterials, wood processing industry side streams
+and, for example, hemicellulose. Auvinen also mentions the betulin in birch bark
+that has been reported to have anti-cancer and even antiviral effects. Betulin has
+already been used to create medicinal
+creams. Striving to produce birches with
+more betulinic acid using conventional
+breeding methods is also a possibility.
+Ari Turunen
+sible to study what kind of a population
+has passed through a so-called bottleneck.
+Nowadays, there are also computational methods that make it possible to determine reasonably accurately, even from
+a single genome, the kind of a population
+its ancestors have lived in. The bottleneck
+phenomenon faced by a population refers
+to an event where a large part of the population is destroyed or only a small number
+of individuals establish a new group, such
+as the people who once arrived in Finland.
+The reason behind the destruction may be
+changes in the environment or a transition
+to a new environment, which can prevent
+reproduction.
+Studying the genetic history of the
+Saimaa ringed seal is also helpful for human
+genome research. Bottlenecks can increase
+inbreeding and thus also affect the disease
+heritage. In Finland, bottlenecks have given rise to about forty hereditary diseases
+in the population that are much common
+here than anywhere else. Finnish genetic
+bottlenecks have included the adoption of
+agriculture 4,000 years ago and the spread
+of settlements to the northern and eastern
+Finland in the 16th century.
+“It is now possible to examine the impact of disease genes on population structure and the bottlenecks caused by nature
+
+and humans. The Finnish disease heritage
+is interesting in this respect. It can be determined what the disease heritage carried by Finns was like when they went
+through a bottleneck”, says Auvinen.
+
+Data can be reused
+Creating a reference genome comes with
+many benefits. The reference genome data
+can always be reused. The better the reference genome is, the easier it is to analyse
+new data that can be compared to the data
+of the reference genome.
+For example, analysing the reference
+genome of birch accelerates and enhances wood research for the needs of industry and medicine. New properties that affect the quality and quantity of wood can
+be looked for in the birch genome. This data can also be utilised in research on other
+wood species.
+“Unlike birch, it will take 10 years to determine the properties of, for example, poplar and eucalyptus. Birch can be genetically
+modified. Since birch can be made to bloom
+up to three times a year, new properties can
+be introduced to birch in one to two years.
+These techniques can also be applied to
+other wood species. The genetic model of
+birch can be used, for example, in the study
+of eucalyptus”, says Petri Auvinen.
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+FURTHER INFORMATION:
+Institute of Biotechnology
+is an independent research unit belonging to the Helsinki Institute of Life Science
+(HiLIFE) at the University of Helsinki
+http://www.biocenter.helsinki.fi/bi/
+dnagen/index.htm
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the biological sector. It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common
+infrastructure for biological information.
+CSC – IT Center for Science is the Finnish
+centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Kuva: Suomen luonnonsuojeluliitto/JuhaTaskinen
+
+Saimaannorppa apuna
+populaatioiden perimän
+tutkimisessa
+
+Biotekniikan instituutissa Jukka
+Jernvallin ja Petri Auvisen tutkimusryhmissä selvitetään eri lajien
+perimää ja populaatioiden rakenteita. Tavoitteena on ymmärtää,
+milloin lajit syntyivät ja eriytyivät
+toisistaan. Erityisen kiinnostuksen kohteena on saimaannorppa,
+jonka koko perimä eli genomi
+selvitetään.
+Saimaannorppa on erinomainen tutkimuskohde, kun halutaan tutkia perimän monimuotoisuutta, eristäytymistä ja sisäsiittoisuutta. Saimaannorpalla ei ole ollut yli
+
+kymmeneentuhanteen vuoteen kosketusta
+muihin hyljelajeihin. Sen silmät, aivot ja kallo
+ovat erilaiset muihin norppalajeihin verrattuna. Saimaannorppa kehittyi hyljekannasta,
+joka todennnäköisesti tuli Itämerestä Laatokkaan ja siirtyi sieltä Saimaan saaristoon.
+”Jos laatokannorppa siirrettäisiin
+Saimaaseen, se ei välttämättä pärjäisi.
+Saimaannorppa on sopeutunut humuspitoiseen sameaan veteen ja sokkeloiseen
+saaristoon.”, Biotekniikan instituutin laboratorion johtaja Petri Auvinen kertoo.
+Biotekniikan instituutin DNA-sekvensointi ja genomikka -laboratorio on erikoistunut geenien sekvensointiin eli emäsjärjestyksen selvittämiseen. Laboratoriossa on
+sekvensoitu useiden eliöiden kokonainen
+
+genomi alkaen kylmäruokaa pilaavasta
+Lactococcus piscium-bakteerista alkaen.
+Lisäksi laboratoriossa tutkitaan sekvensoimalla myös geenien ilmentymistä. Keskeisinä tapahtumina eliöiden kehityksessä ovat
+solujen jakautuminen ja erilaistuminen, mikä
+on ajallisesti ja paikallisesti tarkasti säädeltyä. Solujen erilaistuminen tapahtuu vaiheittain. Joskus geeni kytkeytyy päälle ja joskus
+lakkaa toimimasta. Tätä aktiivista toimintaa kutsutaan geenin ilmentymiseksi. Kun
+geenien ilmentyminen saadaan mitattua,
+voidaan esimerkiksi voidaan seurata sitä,
+mitkä geenit alkavat toimia vaikkapa puun
+valmistautuessa talveen. EST (expressed sequence tag)-tekniikka antaa tietoa geenin
+sijainnista ja toiminnasta. Selvittämällä
+
+Elixir Finland Node
+
+1
+
+Helsingin yliopistossa toimivan Biotekniikan instituutin tutkijoiden tavoitteena on
+saada mahdollisimman korkealaatuinen
+referenssigenomi saimaannorpasta. Referenssigenomi on digitaalinen sekvenssitietokanta yhden lajin koko emäsjärjestyksestä, joka on saimaannorpan tapauksessa
+koottu yhdestä yksilöstä ja ihmisen tapauksessa lukuisista genomeista. Hyvän referenssigenomin kerääminen edellyttää erilaisten, kehittyneiden tekniikoiden käyttöä.
+
+jektissa. Datan kerääminen edellyttää paljon
+tallennustilaa ja laskentatehoa, jota tieteen
+tietotekniikan keskus CSC tarjoaa ELIXIR-infrastruktuurin kautta.
+Saimaannorpan genomi on 2,5 miljardin emäsparin pituinen, saman kokoinen
+kuin koiran genomi. Saimaannorpan perimän selvittämisessä akatemiaprofessori
+Jukka Jernvallin ryhmä keskittyy hylkeiden
+hampaiden tutkimiseen, Petri Auvisen
+ryhmä populaatiohistoriaan ja genomin rakenteeseen. Kun genomi on selvitetty, saimaannorpan genomia verrataan Laatokan,
+Itämeren ja Jäämeren norppien perimään.
+Tutkijat yhdessä Oulun ja Itä-Suomen
+yliopistojen tutkijoiden kanssa keräävät
+dataa genotyypin (geneettiset tekijät) ja
+fenotyypin (ympäristötekijät) yhteyksistä.
+Paljon kehitysbiologista tietoa saadaan
+
+Populaatiota voidaan tutkia tehokkaasti
+referenssigenomin ja yksilöiden genomeissa
+esiintyvien poikkeamien avulla. STR-menetelmässä (short tandem repeat) verrataan
+DNA:n yhtä tiettyä kohtaa, jossa toistuu
+aina muutaman emäsparin toisto, kahteen
+tai useampaan DNA-näytteeseen. STR:n
+avulla yksilöiden DNA:t erottuvat selvästi.
+Mitokondrio-DNA:n avulla voidaan puolestaan selvittää yksilöiden äiti-linjaa tuhansien
+vuosien taakse. DNA- sekvensointitekniikoiden nopea kehittäminen on mahdollistanut
+yhden nukleotidin polymorfismien (SNP)
+selvittämisen joka antaa hyvin tarkan arvion
+yksilöiden välisistä eroista. Tätä menetelmää
+käytetään myös saimaanorpan genomipro-
+
+analysoimalla hampaita. Kun hammas
+puhkeaa, se ei enää kehity eikä se muutu
+ympäristön vaikutuksesta. Hampaissa on
+kuitenkin valtava variaatio. Siksi tutkitaan,
+mitkä geenit ovat vaikuttaneet erikoisiin
+hampaisiin. Esimerkiksi grillihylkeen hampaat ovat evoluution myötä tulleet hyvin
+monimuotoisiksi ja toimivat valaiden hetuloiden tapaan, koska hylkeet syövät grilliä.
+”Meillä on tietokonemallit kaikista norpan kalloista. Voimme laatia tarkkoja fenotyyppejä ja etsiä todennäköisiä geenejä,
+jotka aiheuttivat tietyn hampaan. Geenin
+toimintaa voidaan mallintaa tietokoneella
+ja analysoida, mitkä alueet genomista voisivat vaikuttaa hampaaseen.”
+
+geenien emäsjärjestys saadaan kullekin ilmenevälle geenille tunnistin (tag). Nykyisin
+geenien toiminnan tutkimiseen käytetään
+lähinnä RNA-seq menetelmää.
+
+Referenssigenomi
+populaatioiden tutkimiseen
+
+Erilainen kallo ja hampaat kertovat
+adaptaatiosta tai lajiutumisesta, sopeutumisesta erilaisiin olosuhteisiin. Koska
+saimaannorpan silmäkuopat ovat erilaiset
+muihin läheisiinkin norppiin verrattuna,
+voidaan esimerkiksi päätellä, että se on
+sopeutunut sameisiin ja sokkeloisiin vesiin.
+Auvisen ja Jernvallin ryhmillä on käytössä maailman ainoa tunnettu norpan ja
+harmaahylkeen risteymän DNA. Vuonna
+1929 Skansenin eläintarhassa syntyi kuolleena poikanen, jonka hampaasta Auvisen
+onnistui eristämään DNA:n. Valtavan harmaahylkeen ja pienen norpan jälkeläinen
+eli vain lyhyen aikaa. Risteymän hampaat
+ja kallo kertovat välimuodosta. Auvisen mukaan se vastaisi ehkä simpanssin ja ihmisen
+risteymää. Nyt pystytään vertaamaan, miksi tietynlainen hammas tai kallo kehittyy.
+Auvisen mielestä tämä on myös ihmisen evoluutiolle merkittävää tutkimusta, koska ei tiedetä, milloin nykyihmisen
+eriytyi omaksi lajikseen. Risteytymiä on
+tapahtunut myös ihmisen evoluutiossa.
+On löydetty ihmisen kallonpalasia, jotka
+ovat Cro-Magnonin ihmisen ja Neanderthalin ihmisen väliltä. Eurooppalaisista 2-5%
+kantaa Neanderthalin ihmisiltä periytyviä
+geenejä. Denisovan luolasta Siperiasta
+puolestaan löytyi ihmislajin luuranko, joka
+nimettiin Denisovan ihmiseksi. Se kuoli sukupuuttoon 40 000 vuotta sitten, aiemmin
+kuin serkkunsa Neanderthalin ihminen. Kun
+Denisovan ihmisen luurangon sormesta
+eristettiin DNA, havaittiin, että tiibetiläisillä
+on Denisovan ihmisen geenejä. Yksi periytyvä geeni auttaa tiibetiläisiä selviytymään
+korkeassa ilmanalassa.
+
+Pullonkaulat kertovat
+mielenkiintoisen
+geneettisen historian
+Biotekniikan instituutin tutkijat haluavat
+selvittää onko saimaannorppa oma lajinsa
+vai alalaji. Tutkijat tietävät tarkasti, kuinka
+monta sukupolvea norppa on ollut eristyksissä Saimaalla. Saimaannorpan populaatio on
+pieni. 1980-luvulla jäljellä oli vain 140 yksilöä,
+nyt 320. Kun vanhoja näytteitä Saimaalta,
+Itämerestä ja Laatokasta verrataan saimaannorpan referenssigenomiin, voidaan tutkia
+minkälainen populaatio on mennyt ns. pullonkaulan läpi. Nykyisin on olemassa myös
+
+laskennallisia menetelmiä joilla voidaa jopa
+yhdestä genomista kohtuullisen tarkasti
+päätellä millaisessa populaatiossa sen esiisät ja -äidit ovat eläneet. Populaation kohtaama pullonkaulailmiö tarkoittaa tapahtumaa, jossa suurikin osa populaatiosta tuhoutuu tai vain pieni joukko yksilöitä perustaa
+uuden joukon kuten esimerkiksi Suomeen
+aikanaan saapuneet ihmiset. Tuhoutumisen
+syynä voivat olla ympäristön muutokset tai
+siirtyminen uuden ympäristöön, joka voi aiheuttaa lisääntymisen estymisen.
+Saimaannorpan geneettisen historian
+tutkimisesta on apua myös ihmisen perimän tutkimiseen. Pullonkaulat voivat lisätä sisäsiittoisuutta ja siten vaikuttaa myös
+tautiperimään. Suomessa pullonkaulat ovat
+synnyttäneet väestöön noin neljäkymmentä perinnöllistä sairautta, jotka ovat täällä
+huomattavasti yleisempiä kuin muualla.
+Suomalaisia geneettisiä pullonkauloja ovat
+olleet maanviljelyn omaksuminen 4000
+vuotta sitten ja asutuksen leviäminen Pohjoiseen ja itäiseen Suomeen 1500-luvulla.
+”Nyt pystytään tutkimaan tautigeenien vaikutusta populaation rakenteeseen
+ja luonnon ja ihmisten aiheuttamia pullonkauloja. Suomalainen tautiperimä on tässä
+suhteessa mielenkiintoinen. Voidaan saada
+selville, minkälainen on ollut suomalaisten
+kantama tautiperimä, kun on menty pullonkaulan läpi.”, Auvinen toteaa.
+
+Dataa voidaan käyttää
+uudestaan
+
+Referenssigenomin luomisesta on paljon
+hyötyä. Referenssigenomin dataa voidaan
+käyttää aina uudestaan. Mitä parempi referenssigenomi, sitä helpompi on analysoida
+uutta dataa, jota voidaan verrata referenssigenomin dataan.
+Esimerkiksi koivun referenssigenomin
+analysoiminen nopeuttaa ja tehostaa puun
+tutkimusta teollisuuden ja lääketieteen
+tarpeisiin. Koivun genomista voidaan etsiä uusia ominaisuuksia, jotka vaikuttavat
+puun laatuun ja määrään. Lisäksi tätä dataa voidaan hyödyntää muiden puulajien
+tutkimisessa.
+”Toisin kuin koivulla, esimerkiksi poppelilla ja eukalyptuksella kestää ominaisuuksien selvittäminen 10 vuotta. Koivua voidaan geneettisesti modifioida. Koska koivu
+saadaan jopa 3 kertaa vuodessa kukkimaan,
+
+uusia ominaisuuksia saadaan koivulle yhdessä, kahdessa vuodessa. Näitä tekniikoita
+voidaan soveltaa myös muihin puulajeihin.
+Koivun geneettistä mallia voidaan käyttää
+hyväksi esimerkiksi eukalyptuksen tutkimisessa.”, toteaa Petri Auvinen.
+Koivun referenssigenomin projektia oli
+seuraamassa myös teollisuuden edustajia.
+Geenitiedon ansiosta koivun ominaisuuksia
+voidaan jalostaa ja metsäteollisuus voi käyttää puuta muuhun kuin laudan tekemiseen.
+
+Uusia sovelluskohteita ovat nanomateriaalit, puunjalostusteollisuuden sivuvirrat sekä
+esimerkiksi hemiselluloosa.
+Auvinen mainitsee myös koivun kaarnassa olevan betuliinin, jolla on raportoitu
+olevan syöpää torjuvia ja antiviraalisiakin
+vaikutuksia. Betuliinista on jo tehty emulsiolääkevoiteita. Voidaan myös pyrkiä
+tavanomaisin jalostusmenetelmin aikaan
+saada sellaisia koivuja, joissa on enemmän
+betuliinihappoa.
+
+Lisätietoja:
+
+Biotekniikan instituutti
+Biotekniikan instituutti on Helsingin
+yliopiston erillinen tutkimus- ja koulutuslaitos, joka edistää korkeatasoista
+tutkimusta ja koulutusta biotekniikan
+ja molekyylibiologian alalla.
+http://www.biocenter.helsinki.fi/bi/dnagen/index.htm
+
+CsC – tieteen tietotekniikan
+keskus oy
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja
+
+kehittää valtion omistamaa keskitettyä
+tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+eLiXiR
+ELIXIR rakentaa Eurooppaan biologisen informaation infrastruktuurin bioalan tutkimuksen tueksi. Sen Suomen
+keskus on CSC – Tieteen tietotekniikan
+keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+Katso video ▶
+
+

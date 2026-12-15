@@ -1,0 +1,399 @@
+Mikrobit ja ilmastonmuutos
+
+Geenitutkimus on paljastanut, että mikrobeja on huomattavan paljon enemmän ja niiden yhteisöt ovat
+monimuotoisempia kuin tiedämmekään. Mikrobiyhteisöjen genetiikan tutkiminen synnytti uuden biotieteen alan, metagenomiikan. Jenni Hultman tutkii, mikä merkitys arktisten alueiden mikrobistolla on
+ilmastonmuutoksessa.
+Mikrobit tai mikro-organismit ovat yksisoluisten tai muutamasta solusta muodostuneiden eliöiden yleisnimitys. Niitä ovat bakteerit, alkueläimet, virukset ja yksisoluiset
+levät. Vaikka mikrobeja esiintyy kaikkialla
+elinympäristössämme ja myös ääriolosuhteissa, niiden geneettistä alkuperää ja toimintaa tunnetaan edelleenkin huonosti.
+Suurinta osaa mikrobeista ei tunneta.
+Termillä metagenomi tarkoitetaan sitä,
+että joukko ympäristöstä noukittuja ja sekvensoituja geenejä voidaan analysoida samalla tavoin kuin yksittäisen lajin genomia
+eli perimää. Metagenomiikan avulla voidaan selvittää mikrobiston muutoksia eri
+
+sairauksien aikana ja hoidon jälkeen, löytää
+uusia taudinaiheuttajia ja saada tietoa niiden toiminnasta esimerkiksi lääkityksen aikana. Metagenomiikan avulla voidaan tutkia myös, miten mikrobit vaikuttavat elinympäristöömme.
+
+Arktinen mikrobiologia
+Metagenomiikassa DNA eristetään mikrobiyhteisöstä.
+Tämä on ollut suhteellisen helppoa,
+kun mikrobeja on tutkittu esimerkiksi suolistossa ja vesistöissä. Maaperän tutkiminen on huomattavasti haasteellisempaa
+
+johtuen mikrobien suuresta määrästä yksittäisessä näytteessä. Yhdessä näytteessä
+voi olla jopa 10 000 eri lajia.
+Koska eri mikrobien DNA:ta voidaan
+uusien tekniikoiden avulla eristää maaperästä, mikrobien tutkimus elää jatkuvaa
+murrosta. Koko ajan saadaan uutta tietoa
+eliöistä ja myös itse elämän synnystä Maapallolla. Mikrobiyhteisöt ovat kuitenkin
+haasteellisia tutkittavia. Mikrobien monimuotoisuus on valtava ja ne myös vaikuttavat toisiinsa tavalla, joita ei kunnolla vielä tunneta.
+”Perinteisesti mikrobeja on kasvatetty petrimaljoissa. Mutta nyt kyseessä on
+
+Elixir Finland Node
+
+1
+
+”Koska DNA:n sekvensoiminen halpenee
+koko ajan, metagenomiikka mahdollistaa
+mikrobeiden tutkimuksen paljon suuremmalla skaalalla ja yksityiskohtaisemmin
+kuin aiemmin.”
+
+ELIXIR osallistuu Tara Ocean-projektiin, jossa tutkitaan valtamerien mikrobeja. Vedestä voi filtteröidä helposti mikrobeja ja saada
+kattavan näytteen. Mutta kun kerää maaperästä näyteittä, pitää tehdä rinnakkaisia eristyksiä maaperän heterogeenisuuden vuoksi,
+jotta saadaan riittävä määrä kunnollisia näytteitä.
+valtava määrä tutkittavaa, koska kohteena ovat mikrobiyhteisöt, joissa eri mikrobit ovat riippuvaisia muista mikrobeista tai
+ravinteista. Tällaisia yhteisöjä ei voida kasvattaa maljoilla. Nyt tarkoitus on sekvensoida valtaosa maaperänäytteessä olevat
+geenit. Vaikka saataisiin selville, mikä laji
+on kyseessä, tärkeää on myös tietää, mitä sen geenit tekevät. Koska mikrobiyhteisöstä sekvensoidaan jopa miljoonia geenejä, tähän tarvitaan laskentatehoa”, sanoo akatemiatutkija Jenni Hultman.
+Hultman on kiinnostunut erityisesti arktisten alueiden mikrobistosta. Koska mikrobit toimivat hajottajina luonnossa, niillä
+voi olla merkittävä rooli kasvihuonekaasujen, kuten hiilidioksidin ja metaanin muodostumisessa. Metaanin vaikutus kasvihuoneilmiöön on lyhyellä aikavälillä monikymmenkertainen hiilidioksidiin verrattuna.
+”Arktisten ympäristön mikrobeja ei
+tunneta hyvin. Ne voivat vaikuttaa siihen
+miten ilmasto ja olosuhteet muuttuvat.
+Kysymyksiä on paljon. Miten luonto sopeutuu ilmastonmuutokseen? Mitä lajit
+tekevät kun ilmasto muuttuu?”
+Kun ikiroudan alla olevat turvesuot
+alkavat sulaa, syntyy erityisesti metaa-
+
+nipäästöjä. Mutta minkälainen merkitys
+mikrobeilla on tässä prosessissa? Tämän
+Hultman haluaa selvittää.
+Helsingin yliopiston Elintarvike- ja ympäristötieteiden laitoksella työskentelevä
+Hultman kerää tutkimusaineistoa mikrobeista eri puolilla pohjoista pallonpuoliskoa. Tutkimuksessaan Hultman analysoi
+maaperänäytteitä Kilpisjärvellä, Alaskassa
+ja Grönlannissa. Nyt hän etsii mittauspaikkaa Siperiasta, jolloin hänen keräämänsä
+näytteet edustaisivat hyvin koko pohjoista
+pallonpuoliskoa.
+”20% Maapallon maapinta-alasta on
+ikiroudan peitossa. Ikiroudan sisällä ovat
+valtavat hiilivarastot. Ikiroudan sulaessa
+voi ilmakehään voi vapautua suurimmat
+hiiidioksidimäärät, mitä on ikinä mitattu.
+Tämä prosessi on riippuvainen mikrobisesta vasteesta, mutta tällä hetkellä tiedämme vähän mikrobien aktiivisuudesta ikiroudan alla.”
+
+Ilmastomalleihin dataa
+Hultman on kiinnostunut mikrobiyhteisöjen aktiivisuudesta ja erityisesti siitä, mitä
+mikrobiyhteisöjen geenit tekevät (meta-
+
+genomiikka) ja kuinka aktiivisia yhteisöjen
+geenit tietyllä hetkellä ovat (metatranskriptomiikka).
+Hultman eristää Kilpisjärven kenttäalan maaperänäytteistä kokonais-DNA:n
+ja RNA:n, pilkkoo ne pienemmiksi paloiksi ja sekvensoi ne. Hän eristää DNA:n ja
+RNA:n 0,5 gramman näytteistä. Näytepisteiden määrä on yli sata. Alueella on
+mikroilmasto, jolloin Hultman voi ottaa
+huomioon eri tekijöitä, kuten kosteuden,
+pH-arvon ja lämpötilan. Näin voidaan tutkia mikrobiyhteisöjen aktiivisuuden merkitystä ilmastonmuutoksessa ”mini-ilmastonmuutos”-skaalalla.
+”Rinnakkaisia puolen gramman näytteitä tarvitaan paljon koska maaperän mikrobisto on monimuotoista ja koska maaperä itsessään vaihtelee paljon. Mikrobit
+voivat esiintyä kivessä, kuolleessa madossa, kasvin juuressa tai vain kosteammassa
+paikassa kuin joku toinen. Eli paljon on kaivettavaa ja eristettävää.”
+Olennaista on tietää, mitä mikrobien
+geenit aktiivisesti tekevät ja miten ne vaikuttavat ilmastonmuutokseen.
+”Tutkin mitä maanäytteessä tapahtuu
+tällä hetkellä. Mitkä ovat aktiivisia geenejä?
+
+Elixir Finland Node
+
+2
+
+Kiihdyttääkö osa mikrobeista ilmastonmuutosta ja osa jarruttaa? Tuottavatko
+mikrobit pelkästään metaania vai hyödyntävätkö ne sitä?”
+Hultmanin tutkimuksen yhtenä tärkeänä tavoitteena on tuottaa metagenomiikasta saatua dataa myös ilmastomalleihin. Näin voidaan mahdollisesti parantaa ilmastomallien luotettavuutta.
+
+Vain prosentti saadaan
+kasvamaan laboratoriossa
+Yhdessä grammassa maaperää voi olla jopa kymmenen miljardia erilaista mikrobia.
+Kun mikrobiekologian tutkimus kunnolla
+alkoi 1970-luvun lopulla ja ympäristöstä
+otettuja mikrobinäytteitä verrattiin viljeltyihin mikrobinäytteisiin, havaittiin, että
+ympäristöstä saaduissa näytteissä oli jopa 99% enemmän uusia ja tuntemattomia
+mikrobeja kuin viljelynäytteessä.
+Perinteisesti geenien sekvensointi alkaa kasvattamalla soluja petrimaljassa.
+Kun DNA-sekvensseriin laitetaan soluista saatua DNA:ta, sekvensseri selvittää
+DNA-emäsparien eli adeniinin, guaniinin,
+sytosiinin ja tymiinin järjestyksen. Varhaiset metagenomiset tutkimukset paljastivat kuitenkin, että on isoja mikro-organismien ryhmiä, joita ei voi kasvattaa
+laboratorioissa ja niitä ei voida siten sekvensoida.
+Varhaiset tutkimukset keskittyivät
+16S rRNA-geenin tuottamiin sekvensseihin. Kaikissa elollisissa olennoissa tavatun
+16S rRNA:n tehtävänä on tuottaa ribosomeja, jossa proteiinisynteesi tapahtuu.
+Vuonna 1977 mikrobiologi Carl Woese
+aloitti tämän geenin sekvensoinnin tutkiessaan mikrobeja. Koska geeni on aina
+hieman erilainen eri mikrobeilla, Woese
+huomasi, että sitä voi käyttää näytteiden
+mikrobiston kehityshistorian tutkimisessa. Woese ja hänen kollegansa George E.
+Fox kuitenkin yllättyivät, kun monet eristetyt 16S rRNA-sekvensseistä eivät kuuluneet mihinkään tunnettuun eliölajiin.
+16S rRNA-geenin avulla tehdyt löydöt
+mullistivat mikrobien tutkimuksen.
+Woese ja Fox havaitsivat että näytteistä löytyi myös yksisoluisia, mutta tumattomia mikro-organismeja, jotka muistuttivat ulkoisesti bakteereja, mutta eivät olleet niitä. He kutsuivat tätä ryhmää arkeoneiksi. Arkeonit osallistuvat aineenvaih-
+
+Jenni Hultman pitää kädessään näytettä, joka sisältää kymmeniä tuhansia eri mikrobeja.
+
+duntaan ja vaikuttavat entsyymien toimintaan. Aluksi arkeoneja havaittiin vain
+äärimmäisissä olosuhteissa, kuten kuumissa lähteissä ja suolajärvissä, mutta sittemmin niitä on löydetty esimerkiksi myös
+eri maalajeista, marskimailta, valtameristä
+ja jopa ihmisen suolistosta.
+Näin eliöt voitiin jakaa kolmeen luokkaan. Eukaryootit eli monisoluiset kasvit,
+sienet ja eläimet kuuluvat aitotumaisiin.
+Bakteerit ja arkeonit taas ovat tumattomia mikrobeja, joista suurin osa maailman
+biodiversiteetistä koostuu.
+”Koska DNA:n sekvensoiminen halpenee koko ajan, metagenomiikka mahdollistaa mikrobeiden tutkimuksen paljon
+
+suuremmalla skaalalla ja yksityiskohtaisemmin kuin aiemmin”, Jenni Hultman
+toteaa.
+Salaperäisillä arkeoneilla voi olla suurempi rooli metaanin muodostumisessa
+kuin aiemmin on tiedetty. Osa arkeoneista hajottaa orgaanisen hiilen metaaniksi.
+Mutta kuinka paljon tällaisia arkeoneja on
+ja kuinka tehokkaita hajottajia ne ovat?
+Jenni Hultmanin ja muiden tutkijoiden
+keräämä data mikrobiomin salaisuuksista
+tallennetaan julkisiin tietoresursseihin, joita ylläpitää ELIXIR, Euroopan bioinformatiikan infrastruktuuri.
+Ari Turunen
+
+LISÄTIETOJA:
+CSC – Tieteen tietotekniikan keskus Oy
+
+CSC – Tieteen tietotekniikan keskus Oy on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR
+
+ELIXIR rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21
+Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen
+keskus on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+Elintarvike- ja ympäristötieteiden laitos, Helsingin yliopisto
+http://www.helsinki.fi/elintarvike-ja-ymparisto/
+
+Elixir Finland Node
+
+3
+
+
+
+Microbes and Climate Change
+Genetic research has revealed that there are a lot more microbes with much more diverse communities than we even knew about. Studying the genetics of microbial communities gave rise to a new
+branch of life sciences, metagenomics. Jenni Hultman studies the significance of the microflora in
+Arctic regions on climate change.
+
+Microbes, or microorganisms, are what
+single-celled organisms or life forms consisting of a few cells are commonly referred to as. These include bacteria, protozoa, viruses and unicellular algae. Although microbes exist everywhere in our
+environment and even in extreme conditions, their genetic origin and function remain poorly understood. The vast majority
+of microbes are unknown.
+The term metagenome references
+the idea that a collection of genes picked
+up and sequenced from the environment
+could be analysed in a way analogous to
+the study of the genome of a single species. With metagenomics, it is possible to
+investigate changes in microflora during
+the course of various diseases and, after
+
+treatment, find new pathogens and obtain
+information about their function during
+medication, for example. Metagenomics
+can also be used to study how microbes affect our environment.
+
+Arctic microbiology
+Jenni Hultman is holding a sample that
+contains tens of thousands of different microbes.
+In metagenomics, DNA is isolated from
+the microbial community. This has been
+relatively easy when microbes have been
+studied in the intestines and bodies of water, for example.
+The examination of soil is considerably
+more challenging due to the large number
+of microbes in a single sample. One sample
+
+may include up to 10,000 different species.
+Since new technologies allow the DNA of
+different microbes to be isolated from the
+soil, microbial research is under constant
+change. New information about organisms as well as the origin of life on Earth is
+obtained all the time. However, microbial
+communities are challenging as research
+subjects. Microbial diversity is very high
+and microbes also affect each other in ways
+that are not well known yet.
+“Microbes have traditionally been
+grown in petri dishes. But we are now talking about a huge number to be studied because the research subjects are microbial
+communities where the different microbes
+are dependent on other microbes or nutrients. Such communities cannot be grown in
+
+dishes. Now, the aim is to sequence the majority of the genes in the soil sample. Even
+if you find out what the species is, it is also
+important to know what the genes do. Since
+up to millions of genes are sequenced from
+a microbial community, this requires computing capacity”, says Academy Research
+Fellow Jenni Hultman.
+Hultman is particularly interested in the
+microflora of Arctic regions. As microbes
+act as decomposers in nature, they may
+play a significant role in the formation of
+greenhouse gases, such as carbon dioxide
+and methane. In the short term, the impact
+of methane on the greenhouse effect is several dozen times that of carbon dioxide.
+“The microbes in the Arctic environment are not well known. They can have an
+effect on how the climate and conditions
+change. There are many questions. How is
+nature adapting to climate change? What
+do species do when the climate changes?”
+The melting of peat bogs under the
+permafrost especially generates methane
+emissions. But what is the significance of
+microbes in this process? That is what Hultman wants to find out.
+Hultman, who works at the Department
+of Food and Environmental Sciences of the
+University of Helsinki, collects research
+data on microbes in different parts of the
+Northern hemisphere. In her research,
+Hultman analyses soil samples in Kilpisjärvi,
+Alaska and Greenland. She is now looking
+for a survey site in Siberia, after which the
+samples she has collected would well represent the entire Northern hemisphere.
+“20% of the Earth’s land surface is
+covered by permafrost. Within the permafrost are huge stores of carbon diox-
+
+Jenni Hultman is holding a sample that contains tens of thousands of different microbes.
+ide. The melting of permafrost may release the highest amounts of carbon dioxide ever measured into the atmosphere.
+This process is dependent on a microbial
+response but, at present, we know rather
+little about the activity of microbes under
+permafrost.”
+
+Data for climate models
+ELIXIR is participating in the Tara Oceans
+project studying oceanic microbes. It is easy
+to filter microbes from water and obtain
+a comprehensive sample. However, when
+collecting soil samples, it is necessary to
+perform parallel isolations due to the heterogeneity of the soil in order to obtain a sufficient number of decent samples.
+Hultman is interested in the activity of
+microbial communities and especially in
+what the genes of the microbial communi-
+
+ties do (metagenomics) and how active the
+genes of the communities are at a given
+time (metatranscriptomics).
+Hultman isolates the total DNA and
+RNA from the soil samples of the field area in Kilpisjärvi, divides them into smaller pieces and sequences them. She isolates the DNA and RNA from samples of
+0.5 grams. The number of sampling points
+is over a hundred. The area has a microclimate, allowing Hultman to take into account various factors, such as humidity, pH
+and temperature. This makes it possible to
+study the significance of the activity of microbial communities on climate change on
+the scale of “mini climate change.”
+“A high number of parallel samples
+weighing half a gram are needed because
+the microflora of the soil is diverse and because the soil itself varies greatly. Microbes
+can be present in stone, a dead worm, the
+root of a plant or just in a place that is more
+humid than another. So there is a lot to dig
+up and isolate.”
+The essential thing is to know what the
+genes of the microbes are actively doing
+and how they affect climate change.
+“I am studying what is happening in the
+soil sample at this moment. Which genes
+are active? Are some microbes accelerating
+climate change and some slowing it down?
+Do microbes just produce methane or do
+they utilise it?”
+One important goal of Hultman’s research is to produce data obtained from
+metagenomics also for climate models. This
+
+ELIXIR is participating in the Tara Oceans project studying oceanic microbes. It is easy to filter
+microbes from water and obtain a comprehensive sample. However, when collecting soil samples,
+it is necessary to perform parallel isolations due to the heterogeneity of the soil in order to obtain
+a sufficient number of decent samples.
+may potentially improve the reliability of
+climate models.
+
+Only 1% can be made
+to grow in laboratories
+One gram of soil may contain up to ten billion different microbes. When microbial
+ecology research truly started in the late
+1970s and microbial samples from the environment were compared with cultured
+microbial samples, it was found that the
+samples from the environment contained
+up to 99% more new and unknown microbes than the cultured samples.
+Traditionally, the sequencing of genes
+is started by growing cells in a Petri dish.
+When DNA from the cells is placed in a
+DNA sequencer, it determines the order of
+the DNA base pairs: adenine, guanine, cytosine and thymine. However, early metagenomic studies revealed that there are large
+groups of microorganisms that cannot be
+grown in laboratories and that, therefore,
+cannot be sequenced.
+The early studies focused on the sequences produced by the 16S rRNA gene.
+The function of the 16S rRNA gene, which
+is found in all living creatures, is to pro-
+
+duce the ribosomes in which protein synthesis occurs. In 1977, microbiologist Carl
+Woese started the sequencing of this gene
+when studying microbes. Because the
+gene is always slightly different in different microbes, Woese noticed that it can
+be used to study the development history
+of the microflora in the samples. However, Woese and his colleague George E. Fox
+were surprised when many of the isolated
+16S rRNA sequences did not belong to any
+known species. The discoveries made with
+the 16S rRNA gene revolutionised microbial research.
+Woese and Fox observed that the samples also contained unicellular, but anucleate microorganisms that externally resembled bacteria but were not. They called this
+group the archaea.
+Archaea are involved in metabolism and
+affect the functioning of enzymes. Archaea
+were initially observed only in extreme conditions, such as hot springs and salt lakes,
+but have since also been found in different
+soil types, marshlands, oceans and even human intestines, for example.
+Organisms could thus be divided into
+three categories. Eukaryota, i.e. multicel-
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+lular plants, fungi and animals, have nuclei.
+Bacteria and archaea, in turn, are anucleate
+microbes that make up most of the world’s
+biodiversity.
+“As the sequencing of DNA is becoming
+cheaper all the time, metagenomics allows
+microbes to be studied on a much larger
+scale and in more detail than before”, Jenni
+Hultman says.
+The mysterious archaea may play a
+greater role in the formation of methane
+than has previously been known. Some archaea break down organic carbon into
+methane. But how many of such archaea
+are there and how effective are they as decomposers?
+The data on the secrets of the microbiome collected by Jenni Hultman and other
+researchers is stored in the public information resources maintained by ELIXIR, the
+European life sciences infrastructure for bioinformatics.
+Ari Turunen
+
+FURTHER INFORMATION:
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the
+biological sector. It brings together the
+leading organisations of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form
+a common infrastructure for biological
+information. CSC – IT Center for Science is the Finnish centre within this
+infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

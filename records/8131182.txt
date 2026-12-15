@@ -1,0 +1,510 @@
+ELIXIR Compute Platform for life and health sciences
+ELIXIR has built researchers a versatile computing platform that includes a number of important
+services. Once authorised to use the platform, a researcher can make use not only of the computing features, but also various data sources, in addition to storing, transferring and analysing data.
+All services are combined into a seamless workflow.
+
+1010101
+010101010101
+01010101
+
+101010101
+010101010101
+01010101
+
+Integrated
+Solutions
+for ELIXIR
+Communities
+
+Identity and Access
+
+The ELIXIR Compute Platform (ECP) was
+built for biomedical needs between 2015
+and 2019. ECP is a geographically distributed platform in which ELIXIR centres act in
+concert to provide services for the management of biological data. The centres operate
+independently, but are brought together by
+the Authentication and Authorisation Infrastructure (AAI) with which cloud services, and
+computing, storage and data transfer services
+can be coordinated. Researchers log into the
+system, which checks their electronic identity
+and allows the appropriate level of access to
+biomedical data. Researchers can then create a secure analysis environment for their
+software. Data is stored on the European
+compute cloud platform. The operating environment also helps groups of researchers
+to create scalable services.
+Thousands of research laboratories create massive amounts of data. This data is
+
+Data to Compute
+
+also becoming more complex, which poses
+a major challenge. Data must be managed
+so that all users understand and handle it in
+the same way. Effective data management
+requires a federation that manages the infrastructure within which the user can transfer,
+exchange, process and analyse data. This is
+why the ECP was developed in cooperation
+with ELIXIR centres and European research
+infrastructures. Services designed for ECP
+researchers were jointly built by four scientific user communities studying marine microbes; cultivated and forest plants; human
+genes; and rare diseases.
+Services within the ECP are offered by
+various ELIXIR centres. ELIXIR’s AAI service
+(Authentication and Authorisation Infrastructure) enables electronic user identification and the granting of access rights.
+Access to data is always decided by the
+owner of the data or computing service, but
+
+Container Orchestration
+
+Hybrid Cloud Capacities
+
+AAI will make access to data faster, and the
+data use policy and analysis are clear and
+straightforward.
+A high-capacity network is used for data
+transfer, and software is used to build interfaces on top of it, like data pipelines. These
+handle data transfer, processing and analysis. The data flows are divided into smaller
+parts and are processed in parallel to increase computing power, enabling the transfer to occur without bottlenecks and delays.
+Analyses can be performed in a distributed
+manner. If the data is sensitive, data security
+federation is required.
+In 2019, the ECP had a storage capacity of 50,000 terabytes. It provided 80,000
+separate computing cores, that is, processing
+units. Between 2017 and 2019, its storage
+capacity doubled and the distributed computing resources increased by 33%. In 2019,
+the ECP had 3,100 users.
+
+Controlled cross-border
+transfer of human data
+
+Marine metagenomics
+Microbe communities affect the lives of humans and animals and play an important role
+in various ecosystems. However, only a small
+proportion of microbes have been categorised and analysed. Study of the genetics
+of microbe communities has created a new
+field in biosciences, metagenomics. A group
+of genes collected from the environment and
+then sequenced can be analysed in the same
+way as the genome of an individual species.
+The oceans are the world’s largest single
+ecosystem. Plankton is at least as important to the world’s climate as the rainforests are. However, only a small number of
+the organisms that create this ecosystem
+have been categorised and analysed. Ecosystems formed by plankton contain a huge
+amount of life: there are more than 10 billion organisms in each litre of ocean water,
+consisting of viruses, procaryotes, single-cell
+eucaryotes and cnidarians. These unique organisms contain bioactive compounds that
+are useful in the pharmaceutical industry, as
+food, in cosmetics, and in bioenergy and nanotechnology. Between 2009 and 2013, an
+international research expedition called Tara
+Oceans collected 35,000 biological samples
+from 210 locations in the world’s oceans. It is
+the largest plankton collection in existence.
+ELIXIR built a permanent, public data
+resource to identify and chart metagenomics samples obtained from the sea. The tools
+needed for identification and the pipelines
+for data processing were made available for
+transfer to different platforms. This could
+result in the introduction of new biochemical materials, such as enzymes and medicinal molecules. The tools and data pipelines
+can be used through various ELIXIR centres
+(Norway, EMBL-EBI, Finland, Czech Republic and France).
+
+The European Genome-phenome Archive
+(EGA) is one of the world’s most extensive
+public data resources and holds patient
+data gathered from biomedical projects.
+The archive contains various data resources from different data producers. The EGA
+collects human genome and phenome data
+on the basis of the consent of the persons
+involved. ELIXIR Compute Platform enables
+the transfer of confidential human data via
+the EGA to individual users authorised to
+access such data.
+Through the ECP, researchers can access
+the EGA’s sensitive data collections. First the
+user is identified electronically, and access is
+either granted or rejected on the basis of the
+
+information on the application form. If the
+service requires multi-factor authentication,
+the user is redirected to an identification
+service, which performs an extra authentication by means of another security feature.
+After this, researchers have access to
+EGA data resources and can process sensitive data. Through the ECP, researchers can
+also store data in the EGA archive. The ECP
+can ensure data description, access to data
+and compatibility. In order to transfer data
+securely, an architecture was created that
+uses two protocols. Oauth.2.0 and OpenID
+Connect (OIDC) are user identification protocols used in the industry.
+
+Data integration of genome and
+phenome data of cultivated and
+forest plants
+According to the FAO, plant diseases cause
+an annual loss of 20–40% in global food production. Massive sequencing of cultivated
+
+and forest plants enables the causes of plant
+diseases to be studied. Plant sequencing
+and genotyping, including pathogens and
+diseases, generate large amounts of genetic
+variation data. EURISCO (European Search
+
+Catalogue for Plant Genetic Resources) contains information about 1.9 million cultivated plants and their wild relatives. The
+samples have been collected by almost 400
+organisations.
+The ECP enables genotype-phenotype
+analysis of cultivated plants, based on the
+widest available public data resources. This
+data has been assembled from geographically separate research institutions. The
+key function is a search robot that receives
+searches from users, to whom it transfers
+integrated search results obtained from various data sources. Users can transfer the
+selected data into the cloud infrastructure
+for analysis.
+
+Integration of ELIXIR
+infrastructure for the study
+of rare diseases
+The European Organisation of Rare Diseases (EURORDIS) estimates that some 30
+million people in 25 EU countries have a rare
+disease. This translates into 6–8% of all
+
+Identity and access management.
+Get ELIXIR ID for software,
+storage and compute.
+
+Transfer of data files between locations is one
+of the key functions of the ECP. There are currently 1,800 different biological databases
+that store data in various formats and standards, and describe and categorise stored data
+in various ways. Data obtained from various
+sources is presented in the ECP accordingly.
+A high-capacity network is used for data transfer, and software is used to build interfaces
+(data pipelines) on top of this. These handle
+data transfer, processing and analysis.
+
+10101010101010
+010101010101
+
+User
+data
+
+Data transfer
+and availability.
+
+Data resources from
+ELIXIR Nodes
+
+10101010101010
+1010101010101
+
+Human genome data
+by permission of Data
+Access Committee
+
+people in the EU. The International Rare
+Diseases Research Consortium has set itself
+the target of developing 200 new forms of
+treatment for rare diseases by 2020.
+ELIXIR has published a customised collection of tools and services to help in the
+development of new treatments. The collection is available through the ELIXIR biotools
+service (bio.tools), which is part of the ECP
+platform. Researchers of rare diseases can
+deposit raw data, run a gene mapping and
+pick gvcf files (genomic variant call format)
+for analysis. This defines the text file used
+in bioinformatics when gene sequence variations are stored.
+The patient’s metadata (illness, treatment, treatment results), patient samples
+in biobanks and all EGA can be obtained
+through the ECP.
+Ari Turunen
+
+Data from ENA, UniProt, TaraOceans, Ocean Sampling Day,
+Biosample DB, EURISCO, EGA
+
+Container orchestration.
+The execution of software
+workflow loads.
+
+Data to compute
+services across Europe.
+
+ELIXIR COMPUTE
+PLATFORM
+
+Hybrid cloud
+capasities.
+
+ADDITIONAL INFORMATION:
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry
+of Education and Culture. CSC maintains and develops the stateowned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR
+builds infrastructure in support of the biological sector. It brings
+together the leading organisations of 21 European countries and
+the EMBL European Molecular Biology Laboratory to form a common
+infrastructure for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+ELIXIR Compute Platform
+– laskentaympäristö bio-ja terveystieteille
+ELIXIR on rakentanut tutkijoille monipuolisen laskenta-alustan, jossa on useita tutkijoille tärkeitä
+palveluja. Käyttöluvan saatuaan tutkija voi alustalla hyödyntää laskennan lisäksi useita datalähteitä sekä tallentaa, siirtää ja analysoida dataa. Kaikki palvelut yhdistyvät saumattomaksi työnkuluksi.
+
+1010101
+010101010101
+01010101
+
+101010101
+010101010101
+01010101
+
+Integrated
+Solutions
+for ELIXIR
+Communities
+
+Identity and Access
+
+ELIXIR Compute Platform (ECP) rakennettiin
+vuosien 2015-2019 aikana biolääketieteiden
+tarpeisiin. ECP on maantieteellisesti hajautettu alusta, jossa ELIXIR keskukset toimivat
+yhdessä biologisen tiedon hallinnan palveluiden tuottamiseksi. Keskukset toimivat
+itsenäisesti, mutta niitä yhdistää käyttäjien
+tunnistaminen ja valtuutus (AAI), jolla pilvipalvelut ja laskenta sekä tallennus- ja tiedostonsiirtopalvelut voidaan koordinoida. Tutkija kirjautuu järjestelmään, joka tunnistaa
+tutkijan sähköisen identiteetin ja samalla
+antaa eri tasoisia käyttöoikeuksia biolääketieteelliseen dataan. Tutkijat voivat tämän
+jälkeen luoda tietoturvallisen analyysiympäristön käyttämilleen ohjelmistoille. Data
+on eurooppalaisella pilvilaskenta-alustalla.
+Käyttöympäristö myös auttaa tutkijaryhmiä
+luomaan skaalautuvia palveluja.
+Tuhannet tutkimuslaboratoriot tuottavat massiivisia määriä dataa. Datan monimutkaisuus myös kasvaa, mikä on suuri
+haaste. Dataa pitää hallinnoida siten, että
+kaikki käyttäjät ymmärtävät ja käsittelevät
+sen samalla tavalla. Tehokas datanhallinta
+
+Data to Compute
+
+edellyttää federaatiota, jolla on hallussaan
+infrastruktuuri, jossa käyttäjä pääsee siirtämään, vaihtamaan, käsittelemään ja analysoimaan dataa. Siksi ECP kehitettiin yhteistyössä eri ELIXIR-keskusten ja eurooppalaisten
+tutkimusinfrastruktuurien kanssa. ECP:n
+tutkijoille tarkoitetut palvelut rakennettiin
+
+“Dataa pitää hallinnoida
+siten, että kaikki käyttäjät
+ymmärtävät ja käsittelevät
+sen samalla tavalla.”
+yhteistyössä neljän eri tieteellisen käyttäjäyhteisön kanssa. Näitä olivat merien mikrobien, viljely- ja metsäkasvien, ihmisten
+geenien ja harvinaisten sairauksien tutkijat.
+ECP:ssä olevia palveluja tarjoavat eri
+ELIXIR-keskukset. ELIXIRin AAI-palvelu
+(Authentication and Authorisation Infrastructure) mahdollistaa sen, että käyttäjien
+tunnistaminen ja käyttöoikeuksien myöntä-
+
+Container Orchestration
+
+Hybrid Cloud Capacities
+
+minen on sähköistä. Pääsystä dataan päättää
+aina datan tai laskentapalvelun omistaja,
+mutta AAI:n avulla pääsy dataan nopeutuu
+ja datan käyttöpolitiikka ja analysointi on
+selkeää ja suoraviivaista käyttäjälle.
+Datan siirtoon käytetään suuritehoista
+verkkoa ja ohjelmistojen avulla sen päälle
+rakennettuja rajapintoja, eräänlaisia dataputkilinjoja (data pipeline). Niillä hoidetaan
+datan siirto paikasta toiseen sekä datan prosessointi ja analysointi. Datavirrat jaetaan
+pienempiin osiin ja niitä prosessoidaan rinnakkain, jolloin saadaan lisää laskentatehoa
+ja siirto tapahtuu ilman pullonkauloja ja viiveitä. Analyysejä voidaan suorittaa hajautetusti. Jos data on sensitiivistä tarvitaan
+tietoturvafederaatiota.
+ECP:ssä oli vuonna 2019 käytössä
+50 000 teratavua tallennuskapasiteettia.
+Se tarjosi 80 000 erillistä laskentaydintä,
+prosessointia tekevää yksikköä. Vuodesta
+2017 vuoteen 2019 tallennuskapasiteetti
+kaksinkertaistui ja hajautetun laskennan
+resurssit lisääntyivät 33%. Vuonna 2019
+ECP:llä oli 3100 käyttäjää.
+
+Ihmisdatan kontrolloitu
+siirtäminen yli rajojen
+
+Merien metagenomiikka
+Mikrobiyhteisöt vaikuttavat ihmisten ja
+eläinten elämään ja ovat tärkeitä eri ekosysteemeille. Kuitenkin vain pieni osa mikrobeista on luokiteltu ja analysoitu. Mikrobiyhteisöjen genetiikan tutkiminen on
+synnyttänyt uuden biotieteen alan, metagenomiikan. Joukko ympäristöstä noukittuja
+ja sekvensoituja geenejä voidaan analysoida
+samalla tavoin kuin yksittäisen lajin genomia
+eli perimää.
+Valtameret ovat maailman suurin yhtenäinen ekosysteemi. Planktonin merkitys maailman ilmastolle on vähintään yhtä
+merkittävä kuin sademetsien. Kuitenkin vain
+pieni osa niistä organismeista, jotka luovat
+tämän ekosysteemin, on luokiteltu ja analysoitu. Planktoneiden muodostamat ekosysteemit sisältävät valtavasti elämää: yli 10
+miljardia organismia on jokaisessa litrassa
+valtameren vettä sisältäen viruksia, prokaryootteja, yksisoluisia eukaryootteja ja polttiaiseläimiä. Nämä ainutlaatuiset organismit
+sisältävät bioaktiivisia yhdisteitä, joille on
+käyttöä lääketeollisuudessa, elintarvikkeina,
+kosmetiikassa, bioenergiassa ja nanoteknologiassa. Vuosina 2009-2013 kansainvälinen
+tutkimusmatka Tara Oceans keräsi 210 mittauspaikasta maailman valtameristä 35 000
+biologista näytettä. Se on laajin planktonista
+kerätty kokoelma.
+ELIXIR rakensi pysyvän julkisen datavarannon, jotta voitaisiin parantaa merestä
+saatujen metagenomiikkanäytteiden tunnustamista ja kartoitusta. Tunnistamiseen
+tarvittavat työkalut ja datan prosessoinnin
+dataputket tehtiin mahdollisiksi siirtää eri
+alustoille. Näin voidaan saada käyttöön uusia
+biokemiallisia materiaaleja, kuten entsyymejä ja lääkeainemolekyylejä. Työkaluja ja
+dataputkia voidaan käyttää eri ELIXIR-keskusten (Norja, EMBL-EBI, Suomi, Tsekki,
+Ranska) kautta.
+
+Euroopan genomiarkisto EGA on yksi maailman laajimmista julkisista datavarastosta,
+joihin on tallennettu potilasdataa biolääketieteellisistä projekteista. Arkistoon on tallennettu erilaisia tietoaineistoja eri datan
+tuottajilta. EGA tallentaa ihmisistä kerättyä
+geno- ja fenotyyppidataa erikseen kysyttävällä suostumuksella. ELIXIR Compute
+Platform mahdollistaa EGA:ssa olevan luottamuksellisen ihmisdatan siirtämisen luvan
+saaneille yksittäisille käyttäjille.
+ECP:n kautta tutkijat voivat hakea pääsyoikeutta EGA:n sensitiivisiin datakokoelmiin. Ensin käyttäjä tunnistetetaan ssähköisesti, ja pääsyoikeus joko hyväksytään tai hylätään hakulomakkeen tietojen perusteella.
+Jos palvelu edellyttää monivaiheista tunnistautumista, käyttäjä uudelleenohjataan tunnistuspalveluun, joka suorittaa ylimääräisen
+tunnistuksen käyttämällä toista turvatekijää.
+Tutkijoilla on sen jälkeen pääsy EGA:n
+datavarastoihin ja he voivat prosessoida sensitiivistä dataa,. ECP:n kautta tutkijat voivat
+myös tallentaa dataa EGA:n arkistoon. ECP:n
+
+sekvensointi ja genotyypitys mukaan lukien
+patogeenit ja taudit tuottavat laajoja määriä perinnöllistä vaihteludataa. EURISCO
+(European Search Catalogue for Plant Genetic Resources ) sisältää informaatiota 1,9
+miljoonasta viljelykasvista ja sen villeistä
+sukulaisista. Näytteet on kerätty lähes 400
+eri organisaatioon.
+
+ECP mahdollistaa genotyyppi-fenotyyppi-analyysin viljelykasveille perustuen laajimpiin saatavilla oleviin julkisiin datavarantoihin. Tämä data on tuotu yhteen maantieteellisesti eri paikoissa sijaitsevista tutkimuslaitoksista. Keskeinen toiminnallisuus
+on hakurobotti, joka vastaanottaa hakuja
+käyttäjiltä ja siirtää integroidut, eri datalähteistä kerätyt hakutulokset takaisin käyttäjälle. Käyttäjät voivat siirtää valitun datan
+pilvi-infrastruktuuriin analyyseja varten.
+
+ELIXIR-infrastruktuurin
+integroiminen harvinaisen
+tautien tutkimiseen
+
+ansiosta voidaan varmistaa datan kuvailu,
+pääsy dataan ja yhteentoimivuus. Jotta data
+siirtyy turvallisesti, luotiin arkkitehtuuri, jossa on käytössä kaksi protokollaa. Oauth.2.0
+ja OpenID Connect (OIDC) ovat teollisuuden
+käyttämiä käyttäjäntunnistusprotokollia.
+
+Viljely- ja metsäkasvien
+genomisen ja fenotyyppisen
+datan integrointi
+FAO:n mukaan kasvitaudit aiheuttavat vuosittain maailman ravinnontuotantoon noin
+20-40% hävikin. Massiivinen viljely- ja metsäkasvien sekvensointi mahdollistaa kasvitautien aiheuttajien tutkimisen. Kasvien
+
+Noin 30 miljoonaa ihmistä 25 EU-maassa
+sairastaa jotakin harvinaista tautia, arvioi EURORDIS (European Organisation of
+Rare Diseases). Se tarkoittaa 6-8% koko EU:n
+asukkaista. Kansainvälinen harvinaisten
+
+Datatiedostojen siirtäminen eri paikkojen
+välillä on ECP:n keskeisiä toiminnallisuuksia.
+Tällä hetkellä on 1800 erilaista biologista
+tietokantaa, jotka tallentavat tiedot erilaisiin
+formaatteihin ja standardeihin sekä kuvaavat ja luokittelevat talletetun datan eri tavoin.
+ECP:ssä eri lähteistä saatu data on kuvailtu
+yhteismitallisesti. Datan siirtoon käytetään
+suurtehoista verkkoa ja ohjelmistojen avulla
+sen päälle rakennettuja rajapintoja, dataputkilinjoja (data pipeline). Niillä hoidetaan datan
+siirto paikasta toiseen sekä datan prosessointi
+ja analysointi.
+
+tautien tutkimuskonsortio on asettanut tavoitteeksi kehittää 200 uutta hoitomuotoa
+harvinaisille taudeille vuoteen 2020 mennessä.
+ELIXIR julkaisi kustomoidun kokoelman
+työkaluja ja palveluja, joiden tarkoitus on
+auttaa uusien hoitomuotojen kehittämisessä. Kokoelma on saatavilla ELIXIR biotools-palvelun kautta (bio.tools), joka on
+osa ECP-alustaa. Harvinaisten tautien tutkijat voivat jättää sisään raakadatan, ajaa
+geenikartoituksen ja noukkia gvcf-tiedostot (genomic variant call format) analyysiä
+varten. Se määrittelee bioinformatiikassa
+käytetyn tekstitiedoston, kun geenisekvenssivariaatioita tallennetaan.
+Potilaaseen liittyvä metadata (sairauden, hoidot, hoitotulokset), potilasnäytteet
+biopankeissa ja kaikki EGA:n data on haettavissa ECP:n kautta.
+Ari Turunen
+
+Identity and access management.
+Get ELIXIR ID for software,
+storage and compute.
+
+10101010101010
+010101010101
+
+User
+data
+
+Data transfer
+and availability.
+
+Data resources from
+ELIXIR Nodes
+
+10101010101010
+1010101010101
+
+Human genome data
+by permission of Data
+Access Committee
+
+Data from ENA, UniProt, TaraOceans, Ocean Sampling Day,
+Biosample DB, EURISCO, EGA
+
+Container orchestration.
+The execution of software
+workflow loads.
+
+Data to compute
+services across Europe.
+
+ELIXIR COMPUTE
+PLATFORM
+
+Hybrid cloud
+capasities.
+
+LISÄTIETOJA:
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima,
+voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion
+omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21
+Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n
+johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

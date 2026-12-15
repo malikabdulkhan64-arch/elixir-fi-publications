@@ -1,0 +1,485 @@
+Algorithm Determines the Appropriate Drug
+The goal of Professor Mikko Niemi is to devise an interpretation algorithm that helps doctors determine the appropriate drug and correct dosage for a patient. Treatments become more effective and
+side effects are reduced, thereby decreasing the costs.
+
+People react differently to medications; the
+efficacy of drug treatment remains insufficient for some, while others suffer from
+adverse effects. The reason for the atypical responses may be our physical characteristics, other medication and each person’s genetic makeup. An algorithm could
+be used to help predict the necessary dose
+or adverse effects of a drug when data on
+the patient’s genome is also available in addition to physiological information from the
+patient. A genetic test can be performed
+through a simple blood sample.
+New information about the human genome is obtained all the time. At the same
+time, the costs of genetic research and bi-
+
+oinformatics have fallen significantly. Data is accumulated and there are many new
+opportunities for utilising it. Pharmacogenetics is the study of the effect of genes on
+
+“A genetic test
+can be performed through
+a simple blood sample.”
+the efficacy and safety of drug ingredients.
+If the data on patient genomes was available to doctors, medication costs and significant adverse effects would often be reduced. The number of days in hospital care
+would also decrease.
+
+“If the genomes of patients were tested systematically, drug treatments could
+be better tailored and their dosages measured more individually”, says Professor of
+Pharmacogenetics and Chief Physician
+Mikko Niemi.
+Niemi is leading a research group at
+the University of Helsinki studying how
+genes affect the concentrations, safety
+and efficacy of drug ingredients. He is also
+investigating when genetic tests should be
+considered in drug selection.
+“The information on the results of the
+genetic test should be available when a
+medication is prescribed, but generally you have to wait a week or two for the
+
+Cytochrome P450 (CYP) enzymes are some of the most important enzymes that break down drug ingredients. Pictured is the
+three-dimensional structure of the CYP2C8 enzyme.
+result. It could, therefore, be sensible to
+proactively test for the most important genetic variants affecting drug treatments.
+Through our research, we seek to identify
+those patients who would benefit the most
+from such proactive testing.”
+Niemi’s research group is also developing decision-making support systems related to pharmacogenetics. The aim is to
+devise an interpretation algorithm for doctors treating patients with cardiovascular disease to help find the most effective
+and safe cholesterol medication for each
+patient. The algorithm uses data on the
+patient’s characteristics, illnesses, other
+medications and genome.
+Statin drugs intended for cardiovascular disease reduce the level of LDL cholesterol and increase the level of good HDL
+cholesterol in the blood. However, they
+cause muscle pain in some patients. The
+predisposition for muscle symptoms is
+partly hereditary.
+
+“The algorithm uses data
+on the patient’s characteristics,
+illnesses, other medications
+and genome.”
+Drug metabolism is individual
+The dosage requirement of individual
+drug ingredients may vary by more than
+tenfold between different individuals.
+This may result from how rapidly or slowly the drug leaves the body. Cytochrome
+enzymes (CYP) are central to the breakdown and removal from the body of many
+foreign substances, such as drugs. CYP enzymes are present especially in the liver.
+When Mikko Niemi was working on his
+doctoral dissertation on the synergistic effects of diabetes drugs, he suspected that
+the variation in drug metabolism in different individuals was hereditary. Of particular interest are the three CYP enzymes
+CYP2D6, CYP2C9 and CYP2C19, as they
+
+affect up to one third of all drug ingredients in clinical use. Genetic variation in the
+activity of the CYP enzymes is high. This
+variation may lead to manifold differences in the concentrations of different drug
+ingredients and the responses to them in
+different individuals.
+Genetic tests allow people to be classified into up to four different groups, depending on the drug, based on how quickly
+the body eliminates certain drug ingredients: very fast, normal, slowed down and
+slow. This so-called metabolic rate can affect the dosage requirement, efficacy and
+adverse effect risk of a drug.
+In very fast metabolisers, the drug ingredient leaves the body faster than normal and its effect can be insufficient. In
+slow metabolisers, the drug exits slower
+than normal and its effects may be intensified. Consequently, the same drug dose
+may be too low for some and too high for
+others.
+
+Genes
+associated with
+pharmacological
+effect
+
+Genes that
+affect drug
+concentrations
+
+Absorbtion
+Distribution into tissues
+Metabolism
+Secretion
+
+DRUG
+RESPONSE
+Other genes that
+predispose you
+to ill effects
+
+TREATMENT
+OUTCOME
+
+(for example.
+HLA-genes)
+
+Target of the drug chain
+of events caused by the
+interaction of the drug
+and the target
+
+Genes associated
+with the risk
+or progression
+of disease
+
+Genes that affect drug treatments.
+
+“Genetic tests allow people
+to be classified into up to four
+different groups, depending on
+the drug, based on how quickly
+the body eliminates certain
+drug ingredients.”
+Some drugs become active by means
+of CYP enzymes. With such drugs, the effect of the hereditary metabolic rate is
+reversed. For example, in one third of
+the population, the effect of clopidogrel,
+a drug that inhibits blood coagulation, is
+weaker than normal due to hereditarily
+slowed down CYP2C19 metabolism. It is,
+therefore, advisable to opt for alternative
+medication with such patients.
+Variation in the CYP2D6 enzyme, in
+turn, has a significant effect on, for example, codeine. Codeine is a common prescription painkiller, part of which usually turns into morphine in the liver via the
+CYP2D6 enzyme. In slow metabolisers,
+the effect of codeine may be inadequate.
+In very fast metabolisers, the amount of
+morphine in the body may run too high.
+
+“Were the doctor to already know at
+the start of treatment that the patient’s
+CYP2D6 metabolism is slow, the patient
+would not need to suffer from inadequate
+pain management.”
+Other enzymes besides CYPs are also
+relevant. TPMT, for example, is an enzyme
+that affects the metabolism of thiopurine
+drugs. Thiopurines are used to treat, for instance, autoimmune diseases, inflammatory bowel diseases and leukaemia.
+“A hereditary TPMT deficiency predisposes you to the severe adverse effects of
+thiopurine drugs on blood cells. A genetic
+test to identify this hereditary deficiency
+has been in clinical use in Finland already
+since 2005”, says Mikko Niemi.
+Around a dozen genetic tests related
+to drug treatments are currently available
+in Finland.
+
+Decision-making support
+algorithm for doctors
+The suitability of a drug ingredient for
+each individual depends on many factors.
+It is not solely affected by enzymes that
+break down drugs. The transport proteins
+
+of the cell membrane affect the delivery of
+drug ingredients to their site of action. In
+the target tissue, the drug ingredient interacts with its target of effect.
+“This results in a chain of events that
+brings about the desired drug effect. There
+are individual, partly hereditary differences in all these factors. It would be important to consider all these individual factors, including the genome, when selecting
+medication.”
+In 2017, Mikko Niemi was granted substantial funding by the European Research
+Council for a project to develop an algorithm facilitating the selection of cholesterol medication. For this purpose, Niemi’s
+research group is building a so-called system pharmacological model.
+“It is a kind of virtual patient that can
+be used to individually predict the effects
+of each alternative cholesterol drug.”
+No similar algorithm has been attempted to date.
+“If the algorithm works in the selection
+of cholesterol medication, a similar way of
+thinking could also be extended to other
+drug treatments.”
+
+Of course, the algorithm cannot be
+built if there is not enough reliable research data available. Niemi’s research
+group has been compiling such data for
+years in their research projects. The biobanks established in Finland and the future genome centre will also speed up
+the collection of data needed for such research.
+Better utilisation of genetic information is also desired by the Finnish state.
+Due to Finland’s exceptional settlement
+history, the genetic structure of the population provides special opportunities to
+combine genomic and health data. Pharmacogenetics is one of the four leading
+projects of the national genome strategy.
+The goal of the strategy is to have genetic
+data in efficient, health-promoting use already in 2020.
+
+Pilot project: utilisation of
+genomic data in health care
+At present, the number of genes with significant effects on the efficacy and safety of drug treatment is relatively low: less
+than 20 of the total of about 20,000 human genes.
+
+Since the group of genes is so small, according to Mikko Niemi, it would be technically possible to test even large numbers
+of patients.
+“The next step is to proactively test for
+all genetic variants affecting drug treatment.”
+The National Institute for Health and
+Welfare (THL), HUSLAB’s Department
+of Clinical Pharmacology and CSC have
+launched a pilot project that will be implemented by combining the genetic data of THL Biobank and the patient document information of HUS. The materials
+will be used to map the prevalence of the
+genetic variants affecting drug treatments
+in Finns. In addition, the project will look at
+how many patients in the sample receive
+drug treatment during or after the treatment period wherein genetic data could
+have affected the selection or dosage.
+For the study, HUS and THL will have
+their own private and secure network connections to CSC’s data centre. This will allow HUS and THL to process data quickly
+and efficiently.
+Sufficient long-term storage and data
+transfer at a speed of at least 10 Gbit/s to
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+the systems of HUS and THL are prepared
+for in the project, and the necessary number of virtual servers for processing information is provided for the pharmacogenetics software environment.
+Ari Turunen
+MORE INFORMATION:
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the
+biological sector. It brings together the
+leading organisations of 21 European
+countries and the EMBL European Molecular Biology Laboratory to form a common infrastructure for biological information. CSC – IT Center for Science is the
+Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Algoritmi määrittää sopivan lääkkeen
+Professori Mikko Niemen tavoitteena on laatia tulkinta-algoritmi, joka auttaa lääkäreitä määrittämään potilaalle sopivan lääkkeen ja oikean annostuksen. Hoidot tehostuvat ja haittavaikutukset
+vähenevät, jolloin myös kustannukset pienenevät.
+
+Ihmiset reagoivat lääkkeisiin eri tavoin,
+osalla lääkehoidon teho jää puutteelliseksi ja osalle se aiheuttaa haittavaikutuksia.
+Syynä poikkeavaan vasteeseen voivat olla
+fyysiset ominaisuutemme, muu lääkitys ja
+geneettinen perimämme. Lääkkeen annostarpeen tai haittavaikutusten ennakoimiseen saataisiin apua algoritmilta, kun käytössä on potilaasta saatujen fysiologisten
+tietojen lisäksi tietoa potilaan perimästä.
+Geenitesti voidaan tehdä yksinkertaisen
+verinäytteen perusteella.
+Ihmisten geeniperimästä saadaan koko ajan uutta tietoa. Samalla geenitutkimusten ja bioinformatiikan kustannukset
+ovat laskeneet tuntuvasti. Dataa kertyy ja
+
+sen hyödyntämiselle on paljon uusia mahdollisuuksia. Farmakogenetiikka tutkii perintötekijöiden vaikutusta lääkeaineiden
+tehoon ja turvallisuuteen. Jos potilaiden
+
+“Geenitesti voidaan
+tehdä yksinkertaisen
+verinäytteen perusteella.”
+perimästä saatu tieto olisi lääkäreiden saatavilla, lääkekulut ja merkittävät haittavaikutukset usein vähentyisivät. Myös sairaalahoitopäivien määrä vähenisi.
+”Jos potilaiden perimä testattaisiin
+systemaattisesti, lääkehoidot voitaisiin pa-
+
+remmin räätälöidä ja annostella yksilöllisemmin”, sanoo farmakogenetikan professori, ylilääkäri Mikko Niemi.
+Niemi johtaa Helsingin yliopistossa
+tutkimusryhmää, joka tutkii miten perintötekijät vaikuttavat lääkeaineiden pitoisuuksiin, turvallisuuteen ja tehoon. Lisäksi hän selvittää, milloin kannattaa lääkeaineen valinnassa harkita geenitestejä.
+”Tieto geenitestin tuloksista tulisi olla
+käytettävissä silloin kun lääkettä määrätään, mutta yleensä tulosta joudutaan odottamaan viikko-pari. Voisi siis olla järkevää
+tutkia tärkeimmät lääkehoitoihin vaikuttavat geenimuunnokset ennakoivasti. Pyrimme tutkimustemme avulla tunnistamaan ne
+
+Sytokromi P450 (CYP) -entsyymit ovat tärkeimpiä lääkeaineita hajottavia entsyymejä. Kuvassa CYP2C8-entsyymin kolmiulotteinen rakenne.
+
+potilaat, jotka eniten hyötyisivät tällaisesta ennakoivasta testaamisesta.”
+Niemen tutkimusryhmä kehittää myös
+farmakogenetiikkaan liittyviä päätöksenteon tukijärjestelmiä. Tavoitteena on laatia
+sydän- ja verisuonitautipotilaita hoitaville
+lääkäreille tulkinta-algoritmi, joka auttaisi
+löytämään kullekin potilaalle mahdollisimman tehokkaan ja turvallisen kolesterolilääkityksen. Algoritmi hyödyntää tietoja potilaan ominaisuuksista, sairauksista,
+muista lääkityksistä ja perimästä.
+Sydän- ja verisuonitauteihin tarkoitetut statiinilääkkeet vähentävät veren
+LDL-kolesterolin ja lisäävät hyvän HDL-kolesterolin pitoisuutta. Ne aiheuttavat kuitenkin joillakin potilailla lihaskipua. Alttius
+lihasoireille on osittain perinnöllinen.
+
+Lääkeaineen aineenvaihdunta
+yksilöllistä
+Yksittäisten lääkeaineiden annostarve saattaa vaihdella eri yksilöillä jopa yli
+
+“Algoritmi hyödyntää
+tietoja potilaan ominaisuuksista,
+sairauksista, muista lääkityksistä ja perimästä..”
+
+telu voi johtaa eri lääkeaineen pitoisuuksien ja vasteiden moninkertaisiin eroihin
+eri yksilöissä.
+
+10-kertaisesti. Se voi johtua siitä, miten
+nopeasti tai hitaasti lääkeaine poistuu elimistöstä. Sytokromi-entsyymit (CYP) ovat
+keskeisiä monien elimistölle vieraiden aineiden, kuten lääkkeiden, pilkkomisessa ja
+poistamisessa elimistöstä. CYP-entsyymejä on erityisesti maksassa.
+Kun Mikko Niemi teki väitöskirjaansa diabeteslääkkeiden yhteisvaikutuksista, hän epäili, että lääkeaineiden aineenvaihdunnan vaihtelu eri yksilöillä oli perinnöllistä. Erityisen kiinnostavia ovat kolme CYP-entsyymiä (CYP2D6, CYP2C9 ja
+CYP2C19), sillä ne vaikuttavat jopa kolmannekseen kaikista kliinisesti käytetyistä
+lääkeaineista. CYP-entsyymien aktiivisuuden geneettinen vaihtelu on suurta. Vaih-
+
+Geenitestien avulla ihmiset voidaan lääkeaineesta riippuen luokitella jopa neljään
+eri ryhmään sillä perusteella, miten nopeasti elimistö poistaa tiettyjä lääkeaineita: erittäin nopea, normaali, hidastunut ja
+hidas. Tämä ns. metabolianopeus voi vaikuttaa lääkkeen annostarpeeseen, tehoon
+ja haittavaikutusriskiin.
+Erittäin nopeilla metaboloijilla lääkeaine poistuu elimistöstä tavallista nopeammin ja sen teho voi jäädä puutteelliseksi.
+Hitailla metaboloijilla lääke poistuu tavallista hitaammin ja sen vaikutukset voivat
+korostua. Sama lääkeannos siis voi olla toisilla liian pieni ja toisilla liian suuri.
+Jotkut lääkkeet muuttuvat aktiiviseen muotoon CYP-entsyymien välityk-
+
+Lääkehoitoihin vaikuttajat
+perintötekijät.
+
+Farmakologiseen
+vaikutukseen
+liittyvät geenit
+
+Lääkeaineen
+pitoisuuksiin
+vaikuttavat geenit
+
+Lääkkeen vaikutuskohde
+Lääkkeen ja vaikutuskohteen vuorovaikutuksen
+aikaansaama
+tapahtumaketju
+
+Imeytyminen
+Jakautuminen kudoksiin
+Aineenvaihdunta
+Erittyminen
+
+LÄÄKEVASTE
+
+Muut, haitoille
+altistavat geenit
+
+HOITOTULOS
+
+(esim. HLA-geenit)
+
+Sairauden riskiin
+tai etenemiseen
+liittyvät geenit
+
+Lääkehoitoihin vaikuttajat perintötekijät.
+
+sellä. Tällaisiin lääkkeisiin perinnöllisen
+metabolianopeuden vaikutus on päinvastainen. Esimerkiksi kolmanneksella väestöstä veren hyytymistä estävä klopidogreeli-lääke tehoaa tavallista heikommin,
+mikä johtuu perinnöllisesti hidastuneesta
+CYP2C19-metaboliasta. Tällaisille potilaille kannattaa siksi yleensä valita vaihtoehtoinen lääkitys.
+
+“Geenitestien avulla ihmiset
+voidaan lääkeaineesta
+riippuen luokitella jopa neljään
+eri ryhmään sillä perusteella,
+miten nopeasti elimistö poistaa
+tiettyjä lääkeaineita”
+CYP2D6-entsyymin vaihtelu vaikuttaa puolestaan hyvin merkittävästi mm.
+kodeiiniin. Kodeiini on yleinen resepti-kipulääke, josta tavallisesti osa muuttuu
+maksassa CYP2D6-entsyymin välityksellä
+morfiiniksi. Hitailla metaboloijilla kodeiinin teho voi jäädä riittämättömäksi. Erittäin nopeilla metaboloijilla morfiinin mää-
+
+rä elimistössä voi nousta liian suureksi.
+”Jos lääkäri tietäisi jo hoidon alussa, että potilaan CYP2D6-aineenvaihdunta on
+hidasta, potilaan ei tarvitsisi kärsiä riittämättömästä kivunhoidosta.”
+Myös muilla kuin CYP-entsyymeillä on
+merkitystä. Esimerkiksi TPMT on entsyymi, joka vaikuttaa tiopuriinilääkkeiden aineenvaihduntaan. Tiopuriineja käytetään
+mm. autoimmuunitautien, tulehduksellisten suolistosairauksien sekä leukemioiden
+hoidossa.
+”TPMT:n perinnöllinen puutos altistaa
+tiopuriinilääkkeiden vakaville verisoluihin
+kohdistuville haittavaikutuksille. Perinnöllisen puutoksen tunnistava eenitesti on ollut kliinisessä käytössä Suomessa jo vuodesta 2005”, sanoo Mikko Niemi.
+Suomessa on tällä hetkellä saatavilla
+kymmenkunta lääkehoitoihin liittyvää geenitestiä.
+
+Päätöksenteon tukialgoritmi
+lääkäreille
+Lääkeaineen sopivuus kullekin yksilölle riippuu hyvin monista tekijöistä. Siihen
+eivät vaikuta pelkästään lääkkeitä hajot-
+
+tavat entsyymit. Solukalvon kuljetusproteiinit vaikuttavat lääkeaineiden kulkeutumiseen vaikutuspaikkaansa. Kohdekudoksessa lääkeaine vuorovaikuttaa vaikutuskohteensa kanssa.
+”Tästä seuraa tapahtumaketju, joka aikaansaa toivotun lääkevaikutuksen. Kaikissa näissä tekijöissä on yksilöiden välisiä,
+osin perinnöllisiä eroja.
+Olisi tärkeää, että kaikki nämä yksilötekijät, perimä mukaan lukien, otettaisiin
+huomioon lääkehoitoa valittaessa.”
+Mikko Niemi sai vuonna 2017 mittavan rahoituksen Euroopan tutkimusneuvostolta hankkeeseen, jossa kehitetään
+kolesterolilääkityksen valintaa helpottava
+algoritmi. Tätä varten Niemen tutkimusryhmä rakentaa niin kutsutun systeemifarmakologisen mallin.
+”Se on tavallaan virtuaalinen potilas,
+jonka avulla voidaan yksilöllisesti ennakoida kunkin vaihtoehtoisen kolesterolilääkityksen vaikutukset.”
+Vastaavanlaista algoritmia ei ole toistaiseksi yritetty kehittää.
+”Mikäli algoritmi toimii kolesterolilääkityksen valinnassa, voisi samanlaista ajat-
+
+telutapaa laajentaa myös muihin lääkehoitoihin.”
+Alogoritmia ei luonnollisesti voida rakentaa, jos käytettävissä ei ole riittävästi
+luotettavaa tutkimustietoa. Tätä Niemen
+tutkimusryhmä on kerännyt jo vuosien
+ajan tutkimushankkeissaan. Suomeen perustetut biopankit ja tuleva genomikeskus
+nopeuttavat myös tällaisessa tutkimuksessa tarvittavan tiedon keräämistä.
+Geenitiedon parempaa hyödyntämistä
+haluaa myös Suomen valtio. Suomen poikkeuksellisen asutushistorian vuoksi väestön geneettinen rakenne antaa erityisiä
+mahdollisuuksia yhdistää genomi- ja terveystietoja. Farmakogenetiikka on yksi
+kansallisen genomistrategian neljästä kärkihankkeesta. Strategian tavoitteena on,
+että geenitieto on tehokkaassa, terveyttä
+edistävässä käytössä jo vuonna 2020.
+
+Pilottiprojekti: genomitiedon
+hyödyntäminen
+terveydenhuollossa
+Tällä hetkellä merkittävästi lääkehoidon
+tehoon ja turvallisuuteen vaikuttavia geenejä on suhteellisen pieni joukko: alle 20
+ihmisen kaikkiaan noin 20 000 geenistä.
+
+Koska kyseessä on näin pieni määrä geenejä, laajojenkin potilasmäärien testaus olisi Mikko Niemen mukaan teknisesti
+mahdollista.
+”Seuraava askel on, että ennakoivasti
+testattaisiin kaikki lääkehoitoihin vaikuttavat geenimuunnokset.”
+Terveyden ja hyvinvoinnin laitos (THL),
+HUSLABin Kliinisen farmakologian yksikkö ja CSC ovat aloittaneet pilottiprojektin,
+joka toteutetaan THL Biopankin geenitietoja ja HUS:n potilasasiakirjatietoja yhdistämällä. Aineistoista kartoitetaan lääkehoitoihin vaikuttavien geenimuunnosten
+yleisyyksiä suomalaisilla. Lisäksi tutkitaan,
+kuinka moni potilasotoksesta sai hoitojakson aikana tai sen jälkeen lääkehoitoa, jonka valintaan tai annosteluun geenitiedolla
+olisi voinut olla vaikutusta.
+Tutkimusta varten HUS ja THL saavat
+omat yksityiset ja tietoturvalliset verkkoyhteytensä CSC:n datakeskukseen. Näin
+HUS ja THL voivat prosessoida dataa nopeasti ja tehokkaasti.
+Projektissa varaudutaan riittävään
+pitkäaikaistallennustilaan, tiedonsiirtoon
+vähintään 10 Gbit/s nopeudella HUS:n ja
+THL:n järjestelmiin, sekä tarjotaan farma-
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+kogenetiikan ohjelmistoympäristölle tiedon prosessointiin tarvittava määrä virtuaalipalvelimia.
+Ari Turunen
+
+LISÄTIETOJA:
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja
+kehittää valtion omistamaa keskitettyä
+tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen
+keskus on CSC – Tieteen tietotekniikan
+keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

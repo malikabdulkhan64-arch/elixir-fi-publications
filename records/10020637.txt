@@ -1,0 +1,416 @@
+Better treatments for leukaemia
+Professor Merja Heinäniemi and her research team at the University of Eastern Finland use
+computational methods to interpret cancer samples in order to determine which cellular processes
+are defective and how cells behave during drug treatments. The aim is to find effective medicinal
+treatments for leukaemia.
+
+Leukaemia, or blood cancer, occurs when
+the precursors of white blood cells in the
+bone marrow turn into cancerous cells. Unlike other cancers, leukaemia is not a single
+tumour but instead consists of cancer cells
+in the bloodstream and bone marrow. In
+children, leukaemia treatments are so effective that the prognosis for recovery is
+as high as 90 per cent. Heinäniemi points
+out that the disease may recur, however.
+“Even if leukaemia is treatable after a
+relapse, it still means that chemotherapy, a
+long course of cytostatic drugs, takes several years. Therefore, more effective treatments are important, and for some patients
+the treatments could be reduced. There
+are patients for whom it is difficult to find
+treatments, but on the other hand, treatments for childhood leukaemias last long.”
+A professor of computational biomedicine, Heinäniemi studies how defects in
+gene regulations influence the development
+of cancer cells.
+
+“Blood cancers include various types of
+leukaemias, acute and chronic leukaemias.
+Of these, myeloid leukaemias are mainly
+adult diseases, whereas lymphoblastic leukaemias are children’s diseases,” Heinäniemi
+explains.
+In acute leukaemia, the blood stem cell
+genome in the bone marrow is altered and
+white blood cell precursors begin to divide
+uncontrollably. In children, the commonest
+form of leukaemia develops from a precursor of B- and T-cells of the immune defence
+system, and is called acute lymphoblastic
+leukaemia.
+
+New drug candidates discovered
+through data analysis
+Heinäniemi’s research group has carried
+out gene expression profiling analyses related to cancer. Gene expression refers to
+a sequence of events in the cell in which
+the code in DNA is copied into RNA and
+then into a protein under the control of
+
+this messenger molecule. The gene that
+promotes cancer development can be activated or inactivated. Regulatory regions
+that affect gene function also play a role in
+the development of DNA damage in childhood leukaemia and more mature cancer
+of the lymphoid tissue.
+In 2019, Heinäniemi and other researchers collected a large dataset of more
+than 10,000 patient samples. This data
+on haematological malignancies (HEMAP)
+will continue to be shared with researchers through the Finnish ELIXIR node CSC
+– IT Center for Science. They were able to
+deduce more than 30 types of cancer from
+this dataset by computational methods. In
+addition, new disease biomarkers and new
+drug candidates were discovered when
+the data was combined with drug target
+databases.
+For example, subtypes of childhood leukaemia were found that behave differently
+at the molecular level.
+
+Leukaemia is caused by the transformation of precursor white blood cells in the bone marrow into malignant cancer cells. Leukaemia does not form
+a single tumour like other cancers – instead, the cancerous cells are found in the circulating blood and bone marrow. Leukaemia is a cancer of the
+bone marrow precursor cells. The image shows human blood cells and lymphocytes, one of the types of white blood cell. They are formed in the bone marrow. In leukaemia, the structure of the lymphocyte is altered and the proportion of diseased lymphocytes to white blood cells has increased.
+“We can already see from the data clustering that even subtypes of the disease
+have unique genetic profiles and can be
+identified from the data. The combined data
+revealed to us, at the molecular level, the
+heterogeneity of the disease, and the similarities between different diseases.”
+Heinäniemi has used the data to look for
+patients for whom treatment could be less
+rigorous. Cytostatic drugs are medicines
+used to destroy cancer cells. However, they
+can cause many side effects. Patients with a
+poor treatment response also tend to have
+an increased risk of relapse.
+
+Single-cell analysis helps find
+effective drug treatment
+Together with Olli Lohi from Tampere University, Heinäniemi’s team mapped the entire human genome to see how different genes could
+act as predictors of childhood leukaemia.
+“Potential biomarker genes for childhood leukaemias were identified in the
+HEMAP data. We initially set out to identify poor drug response, but in the follow-up
+genomic study we discovered the traits of
+leukaemia patients who respond well to
+drug treatments.”
+One such sign of a good response is cells
+in the cell cycle. Cell life usually follows a
+rhythm – the cell cycle – in which cell division, i.e. mitosis, alternates with an in-
+
+termediate phase, or interphase. The goal
+of the cell cycle is usually to produce two
+identical cells by cell division.
+“By mapping individual cells, we determined the number of cells in the cycle. We
+were able to separate the different cells
+into phases, and the number of cells in the
+cycle seemed to be an important marker
+of a good response. Single-cell analysis
+is a good way to study how a cancer cell
+behaves. From there, the rarer surviving
+cells are revealed among the rest of the
+mass. It is important to study how drug
+treatment affects the cancer cell behaviour,” Heinäniemi says.
+Single-cell RNA sequencing (scRNA-seq)
+measures the activities of all genes in each
+cell separately, giving a more accurate view
+of cellular differences. This is important information, because cancer cells try to escape from immune cells by mutating.
+“In cancer research, it is important to
+obtain data at the level of a single cell.
+The fact is that cancer cells change all the
+time, meaning that each cell begins to be
+different.”
+Now, single-cell technology for studying
+leukaemia can measure the profile of up to
+10,000 cells in a single bone marrow sample. As single-cell technology becomes more
+common in cancer research, it will be easy
+to measure even millions of cells.
+
+Preventing cancer cells from
+escaping during treatment
+Heinäniemi’s group in the research project
+found that leukaemia treatment rapidly triggers different kinds of escape pathways in
+cells by altering gene reading. This enables
+the cancer cell to evade the treatment given.
+The RNA molecular profiles that are read affect the construction of the functional part
+of the cell. In a way, this indicates the current
+state of the cell and what it is trying to do.
+“A leukaemia cell is a type of bone marrow stem cell that still has the potential to
+change its phenotype. It can take on different phenotypes to try to hide from the
+treatment. For example, making the cell not
+divide so wildly is one escape route. During
+initial treatments, the cell can also switch
+between differentiation states and find a
+drug-resistant state.”
+In Heinäniemi’s group, a broad molecular profile measured from cells can be
+grouped using computational methods. This
+makes it possible to distinguish normal bone
+marrow cells from leukaemia cell profiles,
+and to identify different leukaemia cell phenotypes based on measurements. Models
+can also be trained to learn the relationship
+between different measurements collected
+from the same sample.
+“The diagnostic stage does not fully
+reveal what kind of escape mechanisms
+
+HEMAP is real-time online interactive software for identifying and characterising different molecular phenotypes in various blood cancers.
+HEMAP contains 10,000 microarray profiles of different blood cancers. Haematopoiesis is a biological process by which the body produces new
+blood and maintains the defence system. Blood cells are formed through haematopoiesis from specialised stem cells in the bone marrow. HEMAP,
+hosted by CSC, now enables target gene analysis of drug molecules. A pilot version with single-cell precision measurement profiles also enables
+cell type identification. The image below shows the expression of the LCK oncogene in HEMAP samples – high level in red and low in blue. Lymphocyte-specific protein tyrosine kinase (LCK) is found at particularly high levels in T-cell acute leukaemia, which develops from T-lymphocytes.
+Mutations and high expression of LCK are associated with a wide range of diseases. Tyrosine kinases are enzymes whose defective regulation can
+contribute to the survival of myeloid leukaemia cells.
+those cancer cells may have. This is where
+single-cell technology has helped, because
+now we can measure those rare, resistant
+cell types during treatment. So we get new
+information, and we can then think about
+how we can prevent the cell from escaping,
+or find out where it is hiding.”
+
+Combining data from multiple
+sources
+Now Heinäniemi’s team has started to use
+the neural network models they have developed. Data is collected from different studies
+for this model.
+“Our leukaemia project focuses on childhood cancers. It’s a very rare type of cancer:
+
+if we don’t get the data combined, the data sets will be very small. The aim is to use
+CSC’s infrastructure for these projects. This
+would allow the data to be processed and
+made available to the scientific community.”
+It is not possible to conduct a study using Finnish data only.
+“We have a long history of Nordic collaboration. Now other European countries
+have also joined in. The aim would be to
+enable data provision for researchers who
+cannot process the data themselves. We
+bring together profiles that have already
+been collected and measured, because
+collecting them from public databases is
+laborious. The aim is to bring the single-cell
+
+data together in one place and in an accessible format. When we can bring the results of different research groups around
+the world together in one place, we can
+quickly compare which drug candidates
+might work.”
+Sharing data requires building trust. In
+practice, this means working with the patients involved in the projects.
+“It’s really important that they are involved and that their data is stored securely, and that researchers are able to do their
+work with the data. This is what CSC is enabling at national and EU level through its
+involvement in the ELIXIR infrastructure.”
+15.8.2023 | Ari Turunen
+
+MORE INFORMATION:
+Bioinformatics Center
+University of Eastern Finland
+https://uefconnect.uef.fi/en/group/
+bioinformatics-center/
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Leukemiaan parempia hoitoja
+Itä-Suomen yliopiston professori Merja Heinäniemi tutkimusryhmineen tulkitsee laskennallisten
+menetelmien avulla syöpänäytteistä, millaiset solun prosessit ovat viallisia ja miten solut käyttäytyvät lääkehoitojen aikana. Tarkoitus on löytää leukemiaan tehokkaita lääkehoitoja.
+
+Leukemia eli verisyöpä johtuu siitä, kun luuytimen valkosolujen esiasteet muuttuvat syöpäsoluiksi. Toisin kuin muissa syövissä leukemiassa ei muodostu yksittäistä kasvainta,
+vaan syöpäsoluja on verenkierrossa ja luuytimessä. Kokonaisuudessaan lasten leukemiahoidot ovat niin tehokkaita, että ennusteet
+paranemisesta ovat jopa 90%. Heinäniemi kuitenkin muistuttaa, että tauti saattaa uusiutua.
+”Vaikka leukemia olisi uusiutuessaan hoidettavissa, se kuitenkin tarkoittaa että kemoterapia, pitkä sytostaattilääkehoito, kestää
+useita vuosia. Siksi nykyistä tehokkaammat
+hoitomuodot ovat tärkeitä ja toisaalta joillakin potilaille hoitoja voisi keventää. On potilaita, joille on vaikea löytää hoitomuotoja,
+mutta toisaalta lasten leukemioiden hoidot
+kestävät pitkään.”
+Laskennallisen biolääketieteen professori Merja Heinäniemi tutkii, miten geenit
+vaikuttavat syöpäsolujen syntyyn.
+”Verisyöpiin kuuluu erilaisia leukemioita, akuutteja ja kroonisia leukemioita. Näis-
+
+tä leukemioista myeloidiset leukemiat ovat
+lähinnä aikuisten tauteja kun taas lymfoblastiset ovat lasten tauteja”, sanoo Heinäniemi.
+Akuutissa leukemiassa luuytimessä veren kantasolun perimä muuttuu ja valkosolujen esiasteet alkavat jakaantua hallitsemattomasti. Tavallisin leukemia on imusolusta (lymfosyytistä) lähtöisin, jolloin sitä
+kutsutaan akuutiksi lymfoblastileukemiaksi.
+
+Data-analyysin avulla löydettiin
+uusia lääkeaihioita
+Heinäniemen tutkimusryhmässä on tehty
+syöpiin liittyviä geeniekspressioprofiilien
+analyyseja. Geeniekspressio tarkoittaa geenien ilmentymistä eli solun tapahtumasarjaa, jossa DNA:n sisältämä koodi kopioidaan
+RNA:ksi ja edelleen tämän viestimolekyylin ohjaamana proteiiniksi. Syövän kehittymistä edistävä geeni voi käynnistyä tai
+vastaavasti hiljentyä. Geenin toimintaan
+vaikuttavilla säätelyalueilla on vaikutus
+
+myös DNA-vaurioiden syntymisessä lasten leukemiassa.
+Vuonna 2019 Heinäniemi yhdessä muiden tutkijoiden kanssa keräsi ison datakokoelman, jossa on yli 10 000 potilasnäytettä.
+Tämä HEMAP-data (hematological malignancies) on edelleen jaettavissa tutkijoille
+Suomen ELIXIR-keskuksen CSC:n kautta.
+Tästä datajoukosta pystyttiin päättelemään
+laskennallisin menetelmin yli 30 syöpätyyppiä. Lisäksi löydettiin tauteja kuvaavia uusia
+biomarkkereita sekä uusia lääkeaihioita kun
+data yhdistettiin lääkekohdetietokantoihin.
+Esimerkiksi lasten leukemiasta löytyi
+molekyylitasoltaan eri tyyppisesti käyttäytyviä alityyppejä.
+”Pystymme huomaamaan jo dataryhmittelystä, että taudin alatyypitkin ovat geeniluennan profiileiltaan ainutlaatuisia ja ne
+voidaan tunnistaa datan perusteella. Yhteen
+koottu data paljasti meille molekyylitasolla
+taudin heterogeenisyyttä ja toisaalta yhteneväisyyksiä eri tautien välillä.”
+
+Leukemia eli verisyöpä johtuu luuytimen valkosolujen esiasteiden muuttumisesta pahanlaatuisiksi syöpäsoluiksi. Leukemiassa ei muodostu yksittäistä kasvainta kuten muissa syöpämuodoissa, vaan syöpäsoluja on kiertävässä veressä ja luuytimessä. Kuvassa ihmisen verisoluja ja lymfosyyttejä, jotka ovat yksi veren valkosolujen lajeista. Niitä muodostuu luuytimessä. Lymfaattisessa leukemiassa lymfosyytin rakenne on muuttunut ja
+sairaiden lymfosyyttien osuus valkosolujen määrästä on lisääntynyt.
+
+Heinäniemi on etsinyt datan perusteella
+sellaisia potilaita, joille hoito voisi olla kevyempää. Solunsalpaajat eli sytostaatit ovat
+syöpäsolujen tuhoamiseen tarkoitettuja lääkkeitä. Ne kuitenkin voivat aiheuttaa paljon
+haittavaikutuksia. Huonon hoitovasteen saavilla potilailla on yleensä myös suurentunut
+riski taudin uusiutumisesta.
+
+Yksisoluanalytiikka auttaa hyvän
+lääkehoidon löytämisessä
+Yhdessä Tampereen yliopiston Olli Lohen
+kanssa Heinäniemen ryhmä kartoitti ihmisen
+koko perimästä, miten eri geenit voisivat toimia ennustavana tekijänä lasten leukemiassa.
+”HEMAP-aineistosta on löydetty mahdollisia biomarkkerigeenejä lasten leukemioihin. Lähdimme aluksi kartoittamaan huonoa
+lääkevastetta, mutta genomitutkimuksessa löydettiinkin, millaisia piirteitä sellaisilla
+leukemiapotilailla on, jotka vastaavat hyvin
+lääkehoitoihin.”
+Yksi tällainen hyvän vasteen merkki ovat
+solusyklissä olevat solut. Solujen elämä noudattaa yleensä tiettyä rytmiä eli solusykliä,
+jossa solunjakautuminen eli mitoosi ja välivaihe eli interfaasi vuorottelevat. Solusyklin
+päämääränä on useimmiten tuottaa solunjakautumisen avulla kaksi identtistä solua.
+
+”Yksittäisten solujen kartoituksessa
+meille selvisi syklissä olevien solujen määrä. Me pystyimme erottamaan eri solut
+vaiheisiin ja syklissä olevien solujen määrä näytti olevan tärkeä hyvään vasteeseen
+liittyvä merkki. Yksisoluanalytiikka on hyvä keino tutkia miten syöpäsolu käyttäytyy. Sieltä paljastuu ne harvinaisemmat
+selviytyvät solut muun massan joukosta.
+Tärkeää on tutkia, miten lääkehoito vaikuttaa syöpäsolun käyttäytymiseen”, Heinäniemi toteaa.
+Yksittäisten solujen RNA-sekvensointi
+(scRNA-seq) mittaa kaikkien geenien aktiivisuudet jokaisessa solussa erikseen, jolloin saadaan aiempaa tarkempi kuva solujen
+eroavaisuuksista. Tämä on tärkeää tietoa,
+koska syöpäsolut yrittävät karata immuunisoluilta muuttumalla.
+”Syöpätutkimuksessa on tärkeää saada
+dataa yhden solun tarkkuudella. Syöpäsolut
+nimittäin muuttuvat koko ajan, jolloin jokainen solu alkaa olla erilainen.”
+Nyt leukemiaa tutkittaessa yksisolutekniikalla saadaan yksittäisestä luuydinnäytteestä mitattua jopa 10 000 solun profiilia.
+Kun yksisolutekniikkaa käyttää muissa syövissä päästään helposti mittaamaan jopa
+miljoonia soluja.
+
+Tarkoitus estää syöpäsolujen
+pakoreitti hoidon aikana
+Heinäniemen ryhmän tutkimuksissa havaittiin, että leukemiahoito käynnistää
+soluissa nopeasti eräänlaisia pakoreittejä
+muuttamalla geenien luentaa. Sen avulla
+syöpäsolu väistää annettua hoitoa. Nämä
+RNA-molekyylien profiilit, jotka luetaan
+vaikuttavat solun toiminnallisen osan rakentamiseen. Näin saadaan tavallaan sen
+hetkinen solun tila selville ja se, mitä solu
+pyrkii tekemään.
+”Leukemiasolu on sellainen luuytimen
+kantasolumainen solu, jolla on vielä mahdollisuuksia vaihtaa ilmiasuaan. Se voi erilaisissa ilmiasuissa yrittää piileksiä hoidoilta.
+Esimerkiksi se, että solu ei jakaannukaan niin
+villisti, on yksi pakokeino. Solu voi alkuhoidoissa myös vaihtaa erilaistumistilojaan ja
+löytää lääkeresistentin tilan.”
+Heinäniemen ryhmässä laaja soluista
+mitattu molekyyliprofiili on laskennallisten
+menetelmien avulla mahdollista ryhmitellä.
+Siten voidaan erotella normaalit luuytimen
+solut leukemiasolujen profiileista ja tunnistaa
+erilaisia leukemiasolujen ilmiasuja mittausten perusteella. Malleja voi myös kouluttaa
+oppimaan samasta näytteestä kerättyjen eri
+mittausten yhteyden.
+
+HEMAP on reaaliaikainen verkossa toimiva interaktiivinen työkalu, jolla voidaan tunnistaa ja kuvailla eri molekyylitason fenotyyppejä eri verisyövistä. HEMAP sisältää 10 000 mikrosiru-profiilia eri verisyövistä. Hematopoieesi eli verenmuodostus on biologinen prosessi, jolla keho tuottaa
+lisää verta sekä ylläpitää puolustusjärjestelmää. Verisolut muodostuvat hematopoieesissa luuytimessä sijaitsevista erikoistuneista kantasoluista.
+Nyt kehitetty uusi CSC:n ylläpitämä HEMAP mahdollistaa lääkeainemolekyylien kohdegeenin analyysin ja pilottiversio, missä mukana on yhden
+solun tarkkuudella tehtyjä mittausprofiileja myös solutyyppien tunnistamisen. Kuvassa alempana LCK-onkogeenin ilmentyminen HEMAP-näytteissä. Korkea taso punaisella, matala sinisellä. LCK ( lymphocyte-specific protein tyrosine kinase) löytyy erityisen korkealla T-lymfosyyteistä
+kehittyvässä T-soluisessa akuutissa leukemiassa. LCK:n mutaatiot ja korkea ilmentyminen liittyvät moniin erilaisiiin sairauksiin. Tyrosiinikinaasit
+ovat entsyymejä, joiden säätelyhäiriöt voivat edistää myeloidisien leukemiasolujen henkiinjäämistä.
+”Diagnoosivaihe ei täysin paljasta, minkälaisia pakokeinoja niillä syöpäsoluilla mahdollisesti on. Tässä yksisoluteknologia on auttanut,
+koska nyt pääsemme mittamaan niitä harvinaisia resistenttejä solumuotoja hoidon aikana. Eli uutta tietoa ja pystymme sitten miettimään, miten voimme ennaltaehkäistä solun
+pakoreittiä tai mihin se on piiloutumassa.”
+
+Dataa yhdistetään useista lähteistä
+Nyt Heinäniemen ryhmä on alkanut käyttää
+kehittämiään neuroverkkomalleja. Dataa
+kerätään eri tutkimuksista tähän malliin.
+”Leukemia-hankkeemme keskittyy lasten syöpiin. Se on hyvin harvinainen syöpätyyppi: jos me emme saa yhdistettyä dataa
+
+niin ne aineistot jäävät todella pieniksi. Tavoitteena on näissä hankkeissa hyödyntää
+CSC:n infrastruktuuria. Näin pystyttäisiin
+prosessoimaan datat valmiiksi ja jakamaan
+ne tiedeyhteisön käyttöön.”
+Tutkimusta ei pysty tekemään pelkästään
+suomalaisilla aineistoilla.
+”Meillä on ollut pitkään pohjoismaista yhteistyötä. Nyt on tullut mukaan myös muita
+Euroopan maita. Tavoitteena olisi mahdollistaa datavaranto niille tutkijoille, jotka eivät
+itse pysty tekemään datan prosessointia.
+Tuomme yhteen jo kerättyjä ja mitattuja
+profiileja, koska niiden kerääminen julkisista
+datatietokannoista on työlästä. Tarkoitus on
+tuoda yksisoludata yhteen paikkaan ja hel-
+
+posti lähestyttävään muotoon. Kun pystymme tuomaan maailman eri tutkimusryhmien
+tuloksia samaan paikkaan, niin pääsemme
+nopeasti vertaamaan mitkä lääkeaihiot voisivat toimia.”
+Datan jakaminen vaatii luottamuksen luomista. Käytännössä se tarkoittaa yhteistyötä
+hankkeissa mukana olevien potilaiden kanssa.
+”On todella tärkeää, että he osallistuvat
+ja että heidän datansa on tietoturvallisesti
+säilytetty ja että tutkijat pystyvät aineistojen kanssa tekemään työtään. Sitähän
+CSC on mahdollistamasssa kansallisesti ja
+EU-tasolla olemalla mukana ELIXIR-infrastruktuurissa.”
+15.8.2023 | Ari Turunen
+
+LISÄTIETOJA:
+Bioinformatiikkakeskus,
+Itä-Suomen yliopisto
+https://uefconnect.uef.fi/tutkimusryhma/bioinformatiikkakeskus/
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

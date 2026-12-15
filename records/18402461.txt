@@ -9,6 +9,7 @@ Ilkka Lappalainen
 The EMBL-European Bioinformatics Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge, CB10
 1SD, United Kingdom
 e-mail: ilkka@ebi.ac.uk
+
 Paper type
 Research paper
 
@@ -52,12 +53,13 @@ study, they could simply download or access the data without any further complic
 Hrynaszkiewicz, 2012). However, there are various examples of ethical, legal, societal and intellectual property
 reasons (Cates, 2012; McGuire, 2011; Ostermann, 2012; Tabor, 2012) for controlling access to the research data.
 The examples below further clarify these reasons (commonly dubbed as ELSI) in the context of the life sciences
- TNC2013 FU LL PA PER            R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 2/12
- 24 April 2013
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 2/12
+24 April 2013
 
 (Knoppers, 2012).
 Ethical. Research data could be used for unethical purposes, such as, for political discrimination. If there is a risk
@@ -110,15 +112,15 @@ are already used by the National Grid Initiatives, a member of the European Grid
 We have found that authorisation is typically granted based on role or group based access management, committing
 to appropriate licence terms or submission of a data access application.
 
-
 3.1. Role or Group Membership
 A researcher is authorised to access the data as a consequence of the assigned role or group membership. For
- TNC2013 FU LL PA PER            R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 3/12
- 24 April 2013
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 3/12
+24 April 2013
 
 example, access to a particular dataset will be granted to any researcher affiliated to a research institution that
 already has access to the dataset. Access may also be limited only to members of the research group within the
@@ -127,6 +129,7 @@ and it can be released as an attribute within the SAML 2.0 web single sign-on sc
 such as eduPersonAffiliation, organisationalUnit, or isMemberOf. For roles and groups managed by the research
 communities themselves, community-maintained attribute authorities can be used like the VOMS, discussed in
 section 2.
+
 3.2. Commitment to the Licence Terms
 Often, the researcher needs to commit to the dataset’s licence terms before access to the data is granted. Depending
 on the discipline, the licence terms can also be dubbed as the Terms of Use, Code of Conduct or Data Access
@@ -139,6 +142,7 @@ handwritten signatures. For instance, if an end user is authenticated reliably b
 federation and the server log files show that he/she has pressed the “I approve these licence terms” button, it can
 be argued that this qualifies as equivalent to a handwritten signature. Ultimately, it is up to a court to evaluate if
 the evidence of the researcher’s commitment to the licence terms is sufficient.
+
 3.3. Submission of a Data Access Application
 A widely adopted approach to grant access rights to a dataset requires a researcher to submit an application form
 that provides justification (e.g. an attached research proposal) for the request to access the dataset. The application
@@ -149,6 +153,7 @@ It may be also an electronic document sent as an e-mail attachment, but often an
 needs to be delivered as well. However, the application can be also converted into a fully electronic form. The
 common enterprise identity management software products already support electronic workflows that could be
 used to process electronic access right applications.
+
 3.4. Discussion
 The previous sections presented three approaches to manage access to research datasets. The approaches are not
 mutually exclusive and, in practice, it is typical that all three of them are used in parallel; the end user must be a
@@ -173,15 +178,17 @@ The Resource Entitlement Management System (REMS) is a generic access management
 designed to support workflows that allow data access decisions to be made based on an electronic application
 process, store data access permissions in a standardized format and provide interfaces to some of the most
 important services such as the SAML 2.0 for authentication or the European Genome-phenome Archive (EGA)
- TNC2013 FU LL PA PER                R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 4/12
- 24 April 2013
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 4/12
+24 April 2013
 
 for research consented data under controlled access management. Here we present the requirements of the REMS
 tool and the benefits it can bring to the access management of the research datasets.
+
 4.1. REMS Concept
 Figure 1 represents the REMS concept. As a leader of a research group, a principal investigator (the applicant)
 identifies those resources to which all research group members needs to apply for access. The applicant then uses
@@ -204,48 +211,75 @@ Once an application has been approved the REMS system signals that the data can 
 for an executable application in a remote server. Therefore, REMS can be used as a Policy Administration Point
 (PAP) for the access control enforcement. In case of the European Genome-phenome Archive (EGA) the approved
 data access permissions are transferred from REMS to the EGA system in a secure manner.
+3. Circulate
+1. Apply
 
-                                                                         3. Circulate
-                                  1. Apply                               to approver
-                                  for access                                                                   DAC 1
-                                                                                             IdP
-    Principal                                                                                                  Approver
- investigator                                                                   4. Approve
-   Applicant                                             SP                                        Dataset 1
-                               IdP                                   REMS
-                                                                                                               DAC 2
-                                                              Workflow
-                                 2. Commit to                                                                  Approver
-             Research group
-                                  licence terms                Reports
-         Members of the application                                                                Dataset 2
+to approver
 
+for access
+Principal
+investigator
+Applicant
 
-                                                                  Entitlements
-                                IdP                                                           Metadata on
-                                                                      5. Access                dataset 1&2
+DAC 1
+Approver
 
+IdP
+4. Approve
 
-    Figure 1. The REMS concept. A principal investigator applies for data access from a resource (1). All
-    research group members must commit to the applicable licence terms (2). The REMS circulates application
-    to the approver(s) (3) to facilitate data access decision making process (4). The REMS also provides an
-    interface for the linked resources to query data access permissions that can be used together with federated
-    identity to arrange access to the data (5). The IdP (identity provider) and SP (service provider) describe
-    how federated identity is used in the REMS authentication process.
+IdP
+
+SP
+
+2. Commit to
+
+Research group
+licence terms
+Members of the application
+
+REMS
+
+Dataset 1
+DAC 2
+Approver
+
+Workflow
+Reports
+
+Dataset 2
+
+Entitlements
+IdP
+
+Metadata on
+5. Access
+
+dataset 1&2
+
+Figure 1. The REMS concept. A principal investigator applies for data access from a resource (1). All
+research group members must commit to the applicable licence terms (2). The REMS circulates application
+to the approver(s) (3) to facilitate data access decision making process (4). The REMS also provides an
+interface for the linked resources to query data access permissions that can be used together with federated
+identity to arrange access to the data (5). The IdP (identity provider) and SP (service provider) describe
+how federated identity is used in the REMS authentication process.
+
 4.2. Requirements for the REMS system
 This section presents the main requirements of the REMS system in detail.
-4.2.1.       The Application Process
+4.2.1.
+
+The Application Process
+
 The resources to which access is applied for can be anything (not just datasets, hence the more general word
- TNC2013 FU LL PA PER             R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 5/12
- 24 April 2013
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 5/12
+24 April 2013
 
 “resource”) identified by a unique identifier (such as a URI or a persistent identifier, PID). The resources must be
-atomic i.e. from the access control perspective; they cannot be further split into smaller parts with more fine-
-grained access rights. The user who introduces a new resource to REMS becomes the owner of the resource.
+atomic i.e. from the access control perspective; they cannot be further split into smaller parts with more finegrained access rights. The user who introduces a new resource to REMS becomes the owner of the resource.
 A resource workflow supports both the application and data access approval process. The resource owner can
 configure one or more workflows for each resource to describe the process in detail. The REMS supports a single
 application process by allowing the same workflow to be configured to a number of resources. If the resources do
@@ -256,12 +290,9 @@ case the applicant just needs to approve the licence terms of the resource. In o
 who approves the licence terms gets access to the resource and the role of REMS is just to register people who
 start to use the resource and store their approval of the licence terms for the audit trail.
 
-
-
-
-       Figure 2. The applicant fills in the details of the application to an electronic form, and commits to the
-       licence terms of the dataset (left). The applicant also invites the application members for whom equal
-                  access rights are applied (right). A screenshot from the REMS implementation.
+Figure 2. The applicant fills in the details of the application to an electronic form, and commits to the
+licence terms of the dataset (left). The applicant also invites the application members for whom equal
+access rights are applied (right). A screenshot from the REMS implementation.
 In several disciplines, research is carried out by research groups and all members require access to the resources.
 A workflow can be configured to allow the applicant to attach a list of research group members to the application
 (see Figure 2). The applicant can either pick them from a list of existing REMS users or invite them by entering
@@ -275,23 +306,25 @@ be approved. For example, the secretary can return an application for amendments
 mandatory information. In the second round, a simple majority of the approvers is required to pass the application.
 At any stage approvers and reviewers (without vote) can register their comments to the application. These
 comments are visible to the approvers and reviewers.
-
-
 During the requirements specification process, it was discussed if REMS should use group management service
 such as the VOOT protocols (GEANT, 2013). This would allow REMS to assign access rights to groups whereas
 the group access management and update processes could be done by an external service. However, this would
 limit the use of REMS for genomic projects where approvers must be able to assess each applicant or member of
 the applicant individually.
- TNC2013 FU LL PA PER             R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 6/12
- 24 April 2013
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 6/12
+24 April 2013
 
-     Figure 3. The application is circulated to the resource owner or a denoted representative for approval. A
-                                    screenshot from the REMS implementation.
-4.2.2.       Application Update Process
+Figure 3. The application is circulated to the resource owner or a denoted representative for approval. A
+screenshot from the REMS implementation.
+4.2.2.
+
+Application Update Process
+
 Once approved, the applicant and the other members of the application can use the authorised resources. However,
 the conditions on active applications may change and these changes must be reflected on granted access rights.
 The REMS includes application update process that allows applicant to update their active applications at any
@@ -310,23 +343,30 @@ For any organisation hosting resources, it is important to be able to demonstrat
 services are actively used by the researcher community. Publications based on a datasets is a good indicator. When
 updating, refreshing or closing an application, REMS will ask the researcher to fill in data on any publications that
 have used the approved resources.
-4.2.3.       Reporting on Access Rights
+4.2.3.
+
+Reporting on Access Rights
+
 When a manual process is converted to an electronic workflow it will also allow automation of report generation.
 The most important report REMS provides is a full audit trail available to the resource owner. The audit trail is a
 chronological record of all committed actions on any of the registered applications. The resource owners may also
 request a report that describes specific access rights, throughput times or publications using the resource. The
 applicant and members of an application can also request reports on their access rights and on the history of the
 application (see Figure 4).
- TNC2013 FU LL PA PER               R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 7/12
- 24 April 2013
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 7/12
+24 April 2013
 
-    Figure 4. An approver can browse the history of an application (left) and have a report on all access rights
-                   granted to a resource (right). A screenshot from the REMS implementation.
-4.2.4.       External Interfaces
+Figure 4. An approver can browse the history of an application (left) and have a report on all access rights
+granted to a resource (right). A screenshot from the REMS implementation.
+4.2.4.
+
+External Interfaces
+
 The REMS has multiple external interfaces. For the authentication of the end users, REMS implements a standard
 SAML 2.0 Service Provider functionality. All end users, including the applicants, other members of an application,
 approvers, reviewers and resource owners are authenticated against a SAML 2.0 Identity Provider. REMS retrieves
@@ -335,26 +375,41 @@ from his/her home organisation. A shared unique identifier (such as eduPersonPri
 to be able to match the user identity between the REMS (PDP) and the external server enforcing the access control
 (PEP).
 
+Identity
 
+attributes
 
-    Identity           attributes       Service                           Identity                     Service
-    Provider                            Provider                          Provider                     Provider
+Provider
 
+Service
 
-                                    entitlements                                                        attributes +
-                                                                           attributes
-                                                                                                        entitlements
-                      REMS
-                                                                                           REMS
-                      Attribute
-                                                                                           IdP proxy
-                      Provider
+Identity
 
+Service
 
-                           (a)                                                               (b)
+Provider
 
+Provider
 
-                        Figure 5. REMS can act as an attribute provider (a) or as an IdP proxy (b).
+Provider
+
+entitlements
+REMS
+Attribute
+Provider
+(a)
+
+attributes +
+
+attributes
+
+entitlements
+REMS
+IdP proxy
+
+(b)
+
+Figure 5. REMS can act as an attribute provider (a) or as an IdP proxy (b).
 The goal is to facilitate a number of different ways that REMS can be integrated with the user attributes required
 by the Service Providers (SP). The relying parties (PEP) can use SAML protocols to rely on REMS (PDP) in
 access control. REMS can act as a SAML Attribute Provider that delivers the user’s access rights in an
@@ -366,6 +421,7 @@ is aware of. However, REMS does not intend to solve the resource discovery probl
 the applicants use some external catalogue service to locate the dataset(s) they want to apply for access to. Instead,
 REMS provides an interface which the external catalogue can use to trigger an application to one or more datasets
 in REMS. REMS then steps in and manages the application process for the end user as usual.
+
 4.3. Benefits of REMS
 The REMS is designed to make the application process easier for the applicants, reviewers and approvers by
 transforming a manual process into an electronic one. The REMS enhanced reporting tools improve application
@@ -384,12 +440,13 @@ Based on the requirements presented in section 4.2, the REMS system have been im
 AAI pilot, a common project for CSC – IT Center for Science, the Institute for Molecular Medicine Finland and
 the European Bioinformatics Institute. The ELIXIR EGA AAI pilot has committed to release of the REMS
 implementation under an open source licence. As the proposed Finnish ELIXIR node, CSC – IT center for science
-    TNC2013 FU LL PA PER         R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
-    Page 8/12
-    24 April 2013
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 8/12
+24 April 2013
 
 is also prepared to host a REMS instance for the ELIXIR community.
 The implementation is done on Java as a portlet compatible with the Liferay version 6.1.0 portal, using the Vaadin
@@ -402,6 +459,7 @@ the humanities and social sciences, have shown interest in the use of the REMS s
 6. Pilot with the European Genome-phenome Archive (EGA)
 A pilot on the REMS system has been carried out together with the life sciences community. This section shortly
 introduces the pilot.
+
 6.1. Description of the EGA and the Nordic Control Database
 The EGA (European Genome-phenome Archive2) is a service of the EBI (European Bioinformatics Institute). The
 EGA provides permanent archive and data dissemination services for all genetic and phenotypic data where the
@@ -426,6 +484,7 @@ The NCDB was chosen to the pilot because the NCDB DAC has a relatively complex s
 of five voting members and a secretary who prepares and presents the applications to the voting members. It was
 believed that a successful pilot with the NCDB DAC would prove the applicability of the REMS tool also in
 smaller setups.
+
 6.2. Description of the Pilot
 In the ELIXIR EGA AAI pilot, the data access application process of the NCDB DAC was described and translated
 into a REMS workflow. Instead of exchanging ink-signed data access agreements an applicant could complete and
@@ -437,20 +496,24 @@ community to use his/her home institution’s credentials to access the REMS sys
 Access control to consented data will be of major importance for the pan-European ELIXIR. The ELIXIR EGA
 AAI pilot is the first ELIXIR pilot focusing on the access management of the bioinformatics information related
 
-
-
 1
-    http://www.youtube.com/watch?v=2pkIRjksH2g
+
+http://www.youtube.com/watch?v=2pkIRjksH2g
+
 2
-    https://www.ebi.ac.uk/ega/
+
+https://www.ebi.ac.uk/ega/
+
 3
-    http://www.nordicdb.org/
-    TNC2013 FU LL PA PER         R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
-    Page 9/12
-    24 April 2013
 
+http://www.nordicdb.org/
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
+
+Page 9/12
+24 April 2013
 
 to sensitive data, but the topic has since received more attention e.g. in the BioMedBridges EU FP7 project4. The
 pilot was also recognised by the EIROforum Federated Identity Management for Research Collaboration group as
@@ -503,114 +566,109 @@ EATRIS ESFRI. The work presented in this paper is partly supported by the EGI-In
 Sustainable Pan-European Infrastructure for Researchers in Europe), co-funded by the European Commission
 (contract number: RI-261323).
 
-
-
-
 4
-    http://www.biomedbridges.org/
- TNC2013 FU LL PA PER             R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 10/12
- 24 April 2013
 
+http://www.biomedbridges.org/
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
+
+Page 10/12
+24 April 2013
 
 References
 Broeder, 2012
-        Broeder, D. Jones, B. Kelsey, D. Kershaw, P. Lüders, S. Lyall, A. Nyrönen, T. Wartel, R. Weyer, H.,
-         2012. Federated Identity Management for Research Collaboration. CERN-OPEN-2012-006.
-         <https://cdsweb.cern.ch/record/1442597>
+Broeder, D. Jones, B. Kelsey, D. Kershaw, P. Lüders, S. Lyall, A. Nyrönen, T. Wartel, R. Weyer, H.,
+2012. Federated Identity Management for Research Collaboration. CERN-OPEN-2012-006.
+<https://cdsweb.cern.ch/record/1442597>
 Cates, 2012
-           Abortion policy and science: can controversy and evidence co-exist? Cates W Jr. J Public Health Policy.
-           2012 Aug;33(3):363-7. PMID: 22622482
+Abortion policy and science: can controversy and evidence co-exist? Cates W Jr. J Public Health Policy.
+2012 Aug;33(3):363-7. PMID: 22622482
 Clarke, 2012
-           Clarke L, Zheng-Bradley X, Smith R, Kulesha E, Xiao C, Toneva I, Vaughan B, Preuss D, Leinonen R,
-           Shumway M, Sherry S, Flicek P; 1000 Genomes Project Consortium. The 1000 Genomes Project: data
-           management and community access. Nat Methods. 2012 Apr 27;9(5):459-62. doi: 10.1038/nmeth.1974.
-           PubMed PMID: 22543379; PubMed Central PMCID: PMC3340611.
+Clarke L, Zheng-Bradley X, Smith R, Kulesha E, Xiao C, Toneva I, Vaughan B, Preuss D, Leinonen R,
+Shumway M, Sherry S, Flicek P; 1000 Genomes Project Consortium. The 1000 Genomes Project: data
+management and community access. Nat Methods. 2012 Apr 27;9(5):459-62. doi: 10.1038/nmeth.1974.
+PubMed PMID: 22543379; PubMed Central PMCID: PMC3340611.
 Church, 2010
-           Church DM, Lappalainen I, Sneddon TP, Hinton J, Maguire M, Lopez J, Garner J, Paschall J, DiCuccio
-           M, Yaschenko E, Scherer SW, Feuk L, Flicek P. Public data archives for genomic structural variation.
-           Nat Genet. 2010 Oct;42(10):813-4. doi: 10.1038/ng1010-813. PubMed PMID: 20877315; PubMed
-           Central PMCID: PMC3169170.
-
-
+Church DM, Lappalainen I, Sneddon TP, Hinton J, Maguire M, Lopez J, Garner J, Paschall J, DiCuccio
+M, Yaschenko E, Scherer SW, Feuk L, Flicek P. Public data archives for genomic structural variation.
+Nat Genet. 2010 Oct;42(10):813-4. doi: 10.1038/ng1010-813. PubMed PMID: 20877315; PubMed
+Central PMCID: PMC3169170.
 Droz, 2001
-        Droz, S. Graf, C. Hassenstein, G. Heim, C. Lenggenhager, T. Meier, D. Monnard, J. Roy, A.
-         Sonderegger, H. Tschudin, C. Concept for an Electronic Academic Community in Switzerland and the
-         creation of a Common Authentication and Authorization Infrastructure (AAI) for the Swiss Higher
-         Education System. Oct, 2001. <https://www.switch.ch/aai/docs/concept.pdf>
+Droz, S. Graf, C. Hassenstein, G. Heim, C. Lenggenhager, T. Meier, D. Monnard, J. Roy, A.
+Sonderegger, H. Tschudin, C. Concept for an Electronic Academic Community in Switzerland and the
+creation of a Common Authentication and Authorization Infrastructure (AAI) for the Swiss Higher
+Education System. Oct, 2001. <https://www.switch.ch/aai/docs/concept.pdf>
 EMI, 2013
-         European Middleware Initiative. Virtual Organisation Membership Service. < http://www.eu-
-         emi.eu/products/> [Accessed 18 April 2013]
+European Middleware Initiative. Virtual Organisation Membership Service. < http://www.euemi.eu/products/> [Accessed 18 April 2013]
 EU, 1999
-         Directive 1999/93/EC of the European Parliament and of the Council of 13 December 1999 on a
-         Community framework for electronic signatures.
+Directive 1999/93/EC of the European Parliament and of the Council of 13 December 1999 on a
+Community framework for electronic signatures.
 Ferraiole, 1992
-         Ferraiole, D. Kuhn, R. Role-Based Access Control. Proceedings of the 19th National Computer Security
-         Conference, 1992
+Ferraiole, D. Kuhn, R. Role-Based Access Control. Proceedings of the 19th National Computer Security
+Conference, 1992
 Ferraiole, 1995
-         Ferraiole, D. Cugini, J., Kuhn, R. Role-Based Access Control: features and Motivations. Proceedings of
-        the 11th Conference in Computer Security Applications, 1995
+Ferraiole, D. Cugini, J., Kuhn, R. Role-Based Access Control: features and Motivations. Proceedings of
+the 11th Conference in Computer Security Applications, 1995
 GEANT, 2013
-        GÉANT. Identity and Trust Technologies for GÉANT services.
-        <http://www.geant.net/Innovation/Research_Programmes/Pages/Identity_and_Trust_Technologies_for_
-        G%C3%89ANT_Services.aspx> [Accessed 7 Apr 2013]
+GÉANT. Identity and Trust Technologies for GÉANT services.
+<http://www.geant.net/Innovation/Research_Programmes/Pages/Identity_and_Trust_Technologies_for_
+G%C3%89ANT_Services.aspx> [Accessed 7 Apr 2013]
 Hrynaszkiewicz, 2012
-           Open by default: a proposed copyright license and waiver agreement for open access research and data
-           in peer-reviewed journals. Hrynaszkiewicz I, Cockerill MJ.BMC Res Notes. 2012 Sep 7;5:494. doi:
-           10.1186/1756-0500-5-494.
+Open by default: a proposed copyright license and waiver agreement for open access research and data
+in peer-reviewed journals. Hrynaszkiewicz I, Cockerill MJ.BMC Res Notes. 2012 Sep 7;5:494. doi:
+10.1186/1756-0500-5-494.
 Internet2, 2013
-         Internet2. COmanage, Collaborative Organization Management, <http://www.internet2.edu/comanage/>
- TNC2013 FU LL PA PER             R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 11/12
- 24 April 2013
+Internet2. COmanage, Collaborative Organization Management, <http://www.internet2.edu/comanage/>
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 11/12
+24 April 2013
 
-       [Accessed 7 April 2013]
+[Accessed 7 April 2013]
 Knoppers, 2012
-           Sampling populations of humans across the world: ELSI issues. Knoppers BM, Zawati MH, Kirby ES.
-           Annu Rev Genomics Hum Genet. 2012;13:395-413. doi: 10.1146/annurev-genom-090711-163834. Epub
-           2012 Mar 8. Review. PMID: 22404491
+Sampling populations of humans across the world: ELSI issues. Knoppers BM, Zawati MH, Kirby ES.
+Annu Rev Genomics Hum Genet. 2012;13:395-413. doi: 10.1146/annurev-genom-090711-163834. Epub
+2012 Mar 8. Review. PMID: 22404491
 McGuire, 2011
-           To share or not to share: a randomized trial of consent for data sharing in genome research. McGuire AL,
-           Oliver JM, Slashinski MJ, Graves JL, Wang T, Kelly PA, Fisher W, Lau CC, Goss J, Okcu M, Treadwell-
-           Deering D, Goldman AM, Noebels JL, Hilsenbeck SG. Genet Med. 2011 Nov;13(11):948-55. doi:
-           10.1097/GIM.0b013e3182227589.
+To share or not to share: a randomized trial of consent for data sharing in genome research. McGuire AL,
+Oliver JM, Slashinski MJ, Graves JL, Wang T, Kelly PA, Fisher W, Lau CC, Goss J, Okcu M, TreadwellDeering D, Goldman AM, Noebels JL, Hilsenbeck SG. Genet Med. 2011 Nov;13(11):948-55. doi:
+10.1097/GIM.0b013e3182227589.
 Nordunet, 2013
-       NORDUnet. SUNET COIP. <https://portal.nordu.net/display/COIP> Accessed 7 April 2013]
+NORDUnet. SUNET COIP. <https://portal.nordu.net/display/COIP> Accessed 7 April 2013]
 OASIS, 2013
-       OASIS. eXtensible Access Control Markup Language (XACML) Version 3.0. January, 2013.
+OASIS. eXtensible Access Control Markup Language (XACML) Version 3.0. January, 2013.
 Ostermann, 2012
-           Efficiency of the Austrian disease management program for diabetes mellitus type 2: a historic cohort
-           study based on health insurance provider's routine data. Ostermann H, Hoess V, Mueller M. BMC Public
-           Health. 2012 Jun 29;12:490. doi: 10.1186/1471-2458-12-490
+Efficiency of the Austrian disease management program for diabetes mellitus type 2: a historic cohort
+study based on health insurance provider's routine data. Ostermann H, Hoess V, Mueller M. BMC Public
+Health. 2012 Jun 29;12:490. doi: 10.1186/1471-2458-12-490
 REFEDS, 2013
-       REFEDS Federation Survey. TERENA. <https://refeds.terena.org/index.php/Federations> [Accessed 3
-       March 2013]
+REFEDS Federation Survey. TERENA. <https://refeds.terena.org/index.php/Federations> [Accessed 3
+March 2013]
 Smedley, 2010
-       Smedley D, Schofield P, Chen CK, Aidinis V, Ainali C, Bard J, Balling R, Birney E, Blake A, Bongcam-
-       Rudloff E, Brookes AJ, Cesareni G, Chandras C, Eppig J, Flicek P, Gkoutos G, Greenaway S,
-       Gruenberger M, Hériché JK, Lyall A, Mallon AM, Muddyman D, Reisinger F, Ringwald M, Rosenthal
-       N, Schughart K, Swertz M, Thorisson GA, Zouberakis M, Hancock JM. Finding and sharing: new
-       approaches to registries of databases and services for the biomedical sciences. Database (Oxford). 2010
-       Jul 6;2010:baq014. doi: 10.1093/database/baq014. PubMed PMID: 20627863; PubMed Central PMCID:
-       PMC2911849.
+Smedley D, Schofield P, Chen CK, Aidinis V, Ainali C, Bard J, Balling R, Birney E, Blake A, BongcamRudloff E, Brookes AJ, Cesareni G, Chandras C, Eppig J, Flicek P, Gkoutos G, Greenaway S,
+Gruenberger M, Hériché JK, Lyall A, Mallon AM, Muddyman D, Reisinger F, Ringwald M, Rosenthal
+N, Schughart K, Swertz M, Thorisson GA, Zouberakis M, Hancock JM. Finding and sharing: new
+approaches to registries of databases and services for the biomedical sciences. Database (Oxford). 2010
+Jul 6;2010:baq014. doi: 10.1093/database/baq014. PubMed PMID: 20627863; PubMed Central PMCID:
+PMC2911849.
 SURFnet, 2013
-       SURFnet . SURFconext. <http://www.surfnet.nl/surfconext_en> [Accessed 7 April 2013]
+SURFnet . SURFconext. <http://www.surfnet.nl/surfconext_en> [Accessed 7 April 2013]
 SWITCH, 2013
-       SWITCH. Group Management Tool. <http://www.switch.ch/aai/support/tools/gmt.html> [Accessed 7
-       April 2013]
+SWITCH. Group Management Tool. <http://www.switch.ch/aai/support/tools/gmt.html> [Accessed 7
+April 2013]
 SWITCH, 2013b
-        SWITCH. Argus Authorisation Service. <http://www.switch.ch/grid/argus/index.html> [Accessed 7
-        April 2013]
+SWITCH. Argus Authorisation Service. <http://www.switch.ch/grid/argus/index.html> [Accessed 7
+April 2013]
 Tabor, 2012
-           Informed consent for whole genome sequencing: a qualitative analysis of participant expectations and
-           perceptions of risks, benefits, and harms. Tabor HK, Stock J, Brazg T, McMillin MJ, Dent KM, Yu JH,
-           Shendure J, Bamshad MJ. Am J Med Genet A. 2012 Jun;158A(6):1310-9. doi: 10.1002/ajmg.a.35328.
-           Epub 2012 Apr 24. PMID: 22532433
+Informed consent for whole genome sequencing: a qualitative analysis of participant expectations and
+perceptions of risks, benefits, and harms. Tabor HK, Stock J, Brazg T, McMillin MJ, Dent KM, Yu JH,
+Shendure J, Bamshad MJ. Am J Med Genet A. 2012 Jun;158A(6):1310-9. doi: 10.1002/ajmg.a.35328.
+Epub 2012 Apr 24. PMID: 22532433
 
 Biographies
 Mr Mikael Linden received his doctoral degree from Tampere University of Technology in information security
@@ -618,12 +676,13 @@ in 2009. He works at CSC – the IT Center for Science Ltd. and has been operati
 Finnish research and higher education since 2005 and has chaired the subtask for the policy development in the
 eduGAIN task (SA3 T3) of the GN3 project. He has consulted several research communities in authentication and
 authorization related issues.
- TNC2013 FU LL PA PER          R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
- Page 12/12
- 24 April 2013
 
+TNC2013 FU LL PA PER
 
+R ESEA R C H E N TITLEMEN T M A N A GEMEN T S Y STEM
 
+Page 12/12
+24 April 2013
 
 Tommi Nyrönen, PhD works at CSC – the IT Center for Science Ltd. and is the head of the Finnish ELIXIR node.
 In Finland ELIXIR is part of the Biomedinfra consortium with BBMRI and EATRIS. After receiving Ph.D. in
@@ -635,4 +694,5 @@ Ilkka Lappalainen, PhD, works at the European Bioinformatics Institute (EBI) as 
 Archives that also includes the European Genome-phenome Archive (EGA). After receiving his PhD in
 biochemistry he has worked as a scientist in Cambridge University and since 2007 as part of the EBI providing IT
 services that support the science.
+
 

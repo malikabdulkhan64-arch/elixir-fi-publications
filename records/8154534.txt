@@ -1,0 +1,421 @@
+Ihmisen mikrobiomin tutkiminen on avain terveyden
+kokonaisvaltaiselle ymmärtämiselle
+Mikrobien ja niiden vuorovaikutusta isännän kanssakutsutaan mikrobiomiksi. Mikrobiomin koostumus
+on jokaisella yksilöllinen. Mikrobiomi auttaa esimerkiksi elimistön puolustusjärjestelmää torjumaan infektioita. Jos mikrobiomi häiriintyy, elimistö voi altistua sairauksille, kuten diabetekselle.
+
+Datatieteen apulaisprofessori Leo Lahti Turun yliopistosta kehittää tutkimusryhmänsä ja yhteistyökumppaneidensa kanssa koneoppimismalleja, jotka seulovat laajoista
+data-kokoelmista mikrobiryhmiä.
+”Sairauksien synnyssä mikrobiomi on
+vain yksi osanen, mutta se on sellainen osanen, jota ei ole aikaisemmin pystytty tutkimaan näin kattavasti koska vasta nyt meillä
+
+on käytössämme tehokkaat mittausmenetelmät,” sanoo Lahti.
+Lahden tutkimusryhmä on kartoittanut
+mikrobeja erilaisista elinympäristöistä ja
+ekosysteemeistä yhdessä kokeellisten tutkijoiden kanssa.
+”Tutkijoilla alkaa olla aika hyvä käsitys
+mikälaisia bakteerilajeja ja ryhmiä löytyy
+eri ympäristöistä. Aika paljon on saatu tie-
+
+toa niiden toiminnasta, tehtävistä ja roolista
+aineenvaihdunnassa sekä siitä, minkälaisia
+kemiallisia yhdisteitä ne tuottavat.”
+Kaikki bakteerit ja yksisoluiset arkeonit
+ovat mikrobeja. Mikrobeihin kuuluvat myös
+levät, alkueläimet, hiivat ja homeet. Mikrobitutkimus on Leo Lahden mukaan kasvanut
+kovaa vauhtia, kun sekvensointitekniikoiden
+hinnat ovat tulleet alas. Mikrobinäytteistä
+
+Mikrobinäytteistä sekvensoidaan DNA:ta ja päätellään mitä mikrobilajeja on näytteessä, jos näytteet on kartoitettu aiemmin. Nämä näytteet voivat
+tulla esimerkiksi ympäristöstä tai ihmisen kehon osista.
+sekvensoidaan DNA:ta ja päätellään mitä
+mikrobilajeja on näytteessä, jos näytteet
+on kartoitettu aiemmin.
+”Nämä näytteet voivat tulla ympäristöstä, ihmisen kehon osista tai ties mistä.
+Me mittaamme DNA:n pätkiä ja yritämme
+laittaa palapeliä kasaan. Sitä kautta voimme
+saada selville minkälainen bakteerikoostumus annetulla näytteellä on. Voimme jopa
+jäljittää kokonaisia uusia bakteerigenomeja ja löytää aiemmin tuntemattomia lajeja,”
+sanoo Leo Lahti.
+
+ko ihminen kasvis- tai lihansyöjä. Leo Lahden
+tutkimusryhmä on ollut mukana tutkimassa
+mikrobikirjoa myös eri väestöissä.
+”Iso työ on ollut kartoittaa, että mitä lajeja ylipäätään ihmisen mikrobistosta löytyy. Tämä voi vaihdella maantieteellisesti eli
+missä päin maailmaa yksilö asuu ja kuuluu-
+
+ko hän alkuperäisväestöön tai asuuko hän
+kaupungissa tai maaseudulla ja minkälainen
+elintaso hänellä on.”
+Kartoitus auttaa hahmottamaan, miten
+mikrobit kytkeytyvät yksilön terveyteen.
+”Tällöin tulee tärkeäksi miten mikrobikirjo pystytään yhdistämään ihmisen tämänKUVA: Agricultural Research
+Service, U.S Department of
+Agriculture
+
+Ihmiskehon mikrobit ennustavat
+sairauksia
+Kaikkein monipuolisin mikrobien ekosysteemi kukoistaa suolistossa. Nykyisen käsityksen mukaan keskikokoisessa ihmisessä on
+keskimäärin 1–2 kg bakteereita, lukumäärällisesti hieman enemmän kuin ihmissoluja.
+Ihmisen mikrobistossa on monia eri tasoja,
+ja ne muodostavat monimuotoisia ekosysteemejä. Mikrobiston koostumukseen vaikuttavat yksilön geeniperimä ja asuinympäristö. Myös elintavoilla kuten ruokavaliolla
+ja ulkoilulla on osoitettu olevan vaikutusta
+mikrobien kirjoon. Mikrobien perusteella
+voidaan nähdä viitteitä esimerkiksi siitä, on-
+
+E.coli-bakteeria 10 000 kertaisesti suurennettuna.
+
+Allas on CSC:n datan tallennusympäristö, jonka kautta tutkimusryhmät voivat myös jakaa dataa.
+hetkiseen ja tulevaan terveydentilaan. Pystytäänkö mikrobiston avulla päättelemään
+jotakin ihmisen terveydentilasta tai jopa
+ennakoimaan terveydentilan kehitystä? Ja
+jos pystytään, niin onko mahdollista muokata mikrobikantoja, jotta ne vaikuttaisivat
+terveyteen, ja minkälaisia riskejä tai eettisiä
+näkökulmia tähän liittyy? Laskennalliset ja
+koneoppimisen menetelmät ovat avainasemassa kun nyt tuotetusta monimutkaisesta
+datasta kaivetaan tietoa.”
+Suomalaiseen THL:n FINRISKI-väestöaineistoon kerättiin vuonna 2002 myös ulostenäytteitä. Nyt voidaan pitkäaikaisseurannan
+ansiosta tarkastella ihmisten terveydentilan
+kehitystä kun heidän mikrobistonsa on mitattu. Lahden mukaan tällainen väestökohortti
+on maailmanlaajuisesti ainutlaatuinen.
+”Nämä aineistot ovat erittäin arvokkaita
+koska tällainen tutkimus on hankala tehdä
+monissa muissa maissa koska niissä ei ole
+saatavissa vastaavia kattavia väestöaineistorekistereitä. Nyt meillä on valtava määrä
+näytteitä ja niihin liittyvää terveystietoa,
+joissa mikrobikoostumus voidaan kytkeä
+terveydentilan kehitykseen väestötasolla.”
+Leo Lahden mukaan joitakin mikrobimittauksia voitaisiin käyttää diagnostiikassa.
+
+Niiden perusteella voidaan tunnistaa jokin
+tietty tauti tai tunnistaa mikrobeja, jotka
+ennustavat tiettyjen syöpien riskiä. Esimerkiksi mahalaukussa elävä helikobakteeri voi
+lisätä mahasyövän riskiä.
+”Suolistossa on tiettyjä bakteeriryhmiä, jotka ovat tilastollisesti yhteydessä
+myöhempään sairastumisriskiin. Olemme
+äskettäin havainneet, että ne voivat ennakoida esimerkiksi kohonnutta kuolleisuusriskiä, maksasairauksia ja tyypin 2 diabetesta. Me emme vielä tunne näiden havaintojen
+syy-seuraussuhteita, mutta voimme nähdä
+
+jo signaaleja vuosia aikaisemmin ennen kuin
+henkilö sairastuu.”
+Tutkimustuloksia on julkaistu kokonaiskuolleisuudesta, maksasairauksista ja tyypin
+2 diabeteksesta.
+”Nämä ovat isoja sairausryhmiä, joita
+tutkitaan tosi paljon muutenkin. Vaikka
+niihin liittyvät pitkät tutkimusperineet, mikrobiomi on tuonut uuden kulman näiden
+sairauksien ymmärtämiseksi. Mikrobeilla
+on rooli aineenvaihdunnassa. Mikrobien
+kehoon tuottamilla yhdisteillä voi olla merkittävä rooli näissä sairauksissa ja immuunijärjestelmissä.”
+”Kun olemme saaneet lisää tietoa siitä
+mitä nämä mikrobit tekevät ja mitä mikrobeja elimistössä on, meillä on paremmat
+mahdollisuudet ymmärtää niitä mekanismeja jotka vaikuttavat sairauksien syntyyn.
+Tämä voi auttaa kehittämään uusia tapoja
+hillitä sairauksien vaikutuksia tai ehkäistä
+riskiä niiden syntymiseen.”
+Lahden mukaan valtava lääketieteellinen kiinnostus kohdistuu tällä hetkellä mikrobiomeihin, koska elintapojen muutosten
+ja monien yleistyneiden tautien on havaittu
+kytkeytyvän mikrobitasapainon vaihteluun.
+Tämän lisäksi esimerkiksi antimikrobiresis-
+
+tenssi on yksi kasvava terveysongelma. Se
+tarkoittaa bakteerien lisääntynyttä vastustuskykyä antibiootteja kohtaan. Se on johtava kuolinsyy lähivuosikymmeninä.
+
+Koneoppimisen mallit
+Leo Lahden tutkimusryhmä seuloo suurista
+datamassoista tietoa ja yhdistää eri lähteistä
+saatavaa tietoa. Koska datamassojen koko
+kasvaa jatkuvasti, ne pitää järjestää ja organisoida, jotta niistä saataisiin ymmärrettäviä.
+Tällaisella analyysilla on monta laskennallista vaihetta. Ensin data pitää esikäsitellä ja
+
+DNA-pätkät yhdistää, jotta nähdään mistä
+lajeista ne ovat peräisin ja missä suhteissa
+niitä esiintyy eri näytteissä. Tämän jälkeen
+voidaan alkaa selvittää tarkemmin mikrobikoostumuksen yhteyksiä esimerkiksi elinympäristöön ja terveydentilaan.
+”Data voi olla monimutkaista. Se voi
+olla hierarkista ja siinä voi olla ajallinen tai
+paikallinen rakenne. Siksi tarvitaan uusia
+laskennallisia menetelmiä. Esimerkiksi koneoppimisen menetelmät ovat hyviä, koska
+ne vähentävät ihmisen intervention tarvetta eli voimme merkittävän osan siitä päät-
+
+telystä automatisoida ja siirtää koneiden
+suoritettavaksi.”
+Leo Lahden mukaan menetelmillä, joilla
+voidaan avustaa ihmisiä kvantitatiivisten
+päätelmien tekemisessä, on iso rooli biolääketieteen tutkimuksessa.
+”Tietoa on koottu tietokantoihin. Ja kun
+me analysoimme uusia näytteitä me haluamme yhdistää tämän mittausten tiedon tietokannoissa jo oleviin tietoihin. Tätä uutta
+tietoa pitää tulkita tämän aiemmin kerätyn
+ja karttuneen tiedon kontekstissa.”
+Kun mikrobilajeja tutkitaan, on Lahden
+mukaan tärkeää ymmärtää, miten ne toimivat yhdessä kokonaisena ekosysteeminä
+ja vuorovaikuttavat ihmiskehon kanssa.
+Mikrobiryhmien perimän sekvensointi ja
+tietojen yhdistäminen vaativat massiivisia
+laskenta- ja tallennusresursseja.
+”Jotta saisimme sekvenssitietomassasta ymmärrettävää aineistoa, jota voidaan
+oikeasti lähteä tilastollisesti analysoimaan,
+se edellyttää CSC:n tarjoamia resursseja.
+Kasvavassa määrin käytämme näitä palveluja
+yhteistyöalustana. Voimme rakentaa yhdessä
+muiden tutkimusryhmien kanssa työvirtoja, jolloin data on CSC:n kautta saatavissa
+ja analyysiympäristö yhdessä paikassa eli
+CSC:n palvelmilla. Tärkeä on myös päästä
+CSC:n kautta ELIXIRin tarjoamiin bioinformatiikan dataresursseihin. Me myös kasvavassa määrin käytämme näitä palveluja laskennallisten menetelmien koulututuksessa.”
+Ari Turunen
+
+LISÄTIETOJA:
+Turun yliopisto
+www.utu.fi
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Studying the human microbiome is a key towards
+holistic understanding of our health
+Together, microbes and their interactions with the host are called a microbiome. Microbiome composition is unique to each person. The microbiome helps the body’s defence system fight infections, for
+instance. If the microbiome is disturbed, the body could be exposed to diseases such as diabetes.
+
+Leo Lahti, Associate Professor of Data Science from the University of Turku, is developing the machine learning models with his
+research group and partners for screening
+microbial signatures from large-scale data
+collections.
+‘The microbiome is just one element in
+development of diseases, but it is an element
+that we haven’t been able to study as exten-
+
+sively before, because the effective data collection methods we have now have become
+available only very recently,” says Lahti.
+Lahti’s research group has characterized
+microbes in different habitats and ecosystems
+together with experimental researchers.
+”Scientists are starting to have a pretty good idea of what kinds of species and
+groups of bacteria can be found in differ-
+
+ent environments. We have learned quite
+a lot about their function, tasks, and role in
+metabolism and the chemical compounds
+they produce.”
+All bacteria and single-celled archaea are
+microbes. Microbes also include algae, protozoa, yeasts and moulds. According to Lahti, microbial research has advanced rapidly
+after the prices of sequencing technologies
+
+The DNA of microbial samples is sequenced and the species of microbes in the sample can be identified if they have been characterized earlier.
+The sample can come for example from the environment, or parts of the human body.
+started coming down. The DNA of microbial samples is sequenced and the species of
+microbes in the sample can be identified if
+they have been characterized earlier.
+‘The sample can come from the environment, parts of the human body, or just about
+anywhere. We study bits of DNA and try to
+put the puzzle together. That way we can
+determine the bacterial composition of the
+given sample. We can even trace completely
+new bacterial genomes and discover previously unknown species,” says Lahti.
+
+is a vegetarian or an omnivore, for example.
+Lahti’s research group has also been involved
+in studying the microbial compositions of different population groups.
+‘Identifying the species in the human
+microbiome in general was a huge task. The
+composition can vary geographically, i.e. ac-
+
+Photo: Agricultural Research
+Service, U.S Department of
+Agriculture
+
+Microbes of the human body
+predict disease
+The most diverse microbial ecosystem in our
+bodies thrives in the gut. According to current
+knowledge, a typical adult carries around 1 to
+2 kg of bacteria on average, which is slightly
+more than the amount of human cells. There
+are many levels in the human microbiome, and
+the levels form diverse ecosystems. The composition of a person’s microbiome is affected by their genome and living environment.
+Habits such as diet and an outdoorsy lifestyle
+have been shown to affect the composition of
+a person’s microbiome. A person’s microbes
+can be used to deduce whether the person
+
+cording to where people live and whether
+they belong to the indigenous population,
+or whether they live in the city or the countryside, or their standard of living.’
+Studying the composition helps with understanding how microbes are connected to
+a person’s health.
+
+E. coli bacteria, magnified 10,000 times.
+
+Allas is CSC’s data management system that research groups can also use to share data.
+‘In this context, linking a person’s current state of health with their future health
+status takes centre stage. Is it possible to
+infer something on a person’s current or
+even future state of health by looking at
+their microbiome? And if it is possible, can
+the person’s health be affected by modifying
+the microbial composition, and what kinds
+of risks or ethical questions are related to
+this? Computational and machine learning
+techniques are in a key role in extracting information from the complex data sets that
+are now being generated.’
+In Finland, stool samples were collected
+in connection with the Finnish Institute for
+Health and Welfare’s (THL) FINRISK population survey in 2002. The many years’ worth
+of follow-up data from these individuals is
+now enabling the study of the links between
+microbiome composition and long-term
+changes in health status. Lahti says the extensive Finnish population cohort collected
+by THL is unique at a global level.
+‘The data is very valuable; carrying out a
+study like this would be hard in many countries because similar comprehensive population register data is often not available.
+We now have a huge number of samples
+
+and associated health information that we
+can use to study the link between microbial
+composition and population health.’
+According to Lahti, some microbial analyses can be used in diagnostics. They could
+be used to identify specific diseases or to
+identify microbes that predispose humans
+to the risk of certain cancers. For example,
+Helicobacter pylori found in the stomach
+may increase the risk of stomach cancer.
+“Certain groups of bacteria are found in
+the gut that are statistically linked to the risk
+of developing a disease later on. We have
+
+recently discovered that they can indicate
+an increased risk of mortality, liver disease,
+and type 2 diabetes, for instance. We do not
+yet understand the causal relationships between these observations, but we can see
+the signals years before a person gets sick.”
+Research results have been published
+on mortality rates, liver diseases, and type
+2 diabetes.
+‘These are significant disease groups that
+are studied frequently anyway. Despite the
+long research traditions associated with
+them, microbiome studies have brought a
+new perspective into understanding these
+diseases. Microbes play a part in our metabolism. The compounds produced by microbes in the body can have a significant role
+in these diseases and in immune systems.’
+“After we learn more about what these
+microbes do and what microbes are found in
+our bodies, we will have a better chance at
+understanding the mechanisms that affect
+the development of diseases. This can help
+with developing new ways to curb the effects
+of diseases or prevent the risk of developing
+them in the first place.”
+According to Lahti, there is currently
+huge medical interest in microbiomes, be-
+
+cause lifestyle changes and many common
+diseases have been found to be linked to
+changes in the microbial balance. In addition to this, antimicrobial resistance is a
+growing health problem, among others. It
+refers to the increased ability of bacteria
+to withstand antibiotics, and it is predicted to be the leading cause of death in the
+coming decades.
+
+Machine learning models
+Lahti’s research group extracts information
+from big data and merges information from
+different sources. The size of datasets is
+constantly increasing, and they need to be
+structured and organized in order to make
+
+them understandable. Such analyses have
+many computational steps. First, the data
+must be pre-processed and the DNA fragments must be combined in order to see
+which species they come from and in which
+proportions they occur in different samples.
+After this, the connections between the microbial composition and the living environment or state of health of the host organism
+can be studied in more detail.
+“Data can be complicated. It can be hierarchical and have temporal or spatial structure. So, we need new computational methods. For example, machine learning methods
+are useful because they reduce the need for
+human intervention, which means we can
+
+automate a significant part of the processing
+and transfer it to machines.”
+According to Lahti, methods that can
+assist people in making quantitative conclusions play a big part in biomedical research.
+“Data is collected in databases. And
+when we analyse new samples, we want
+to combine the sample data with the data already in the databases. The newly observed
+data must be interpreted in the context of
+the previously collected data and accumulated knowledge.
+According to Lahti, when studying species of microbes, it is important to understand how they work together as an ecosystem and interact with the human body.
+Sequencing the genomes of groups of microbes and data integration can require
+massive computing and storage resources.
+“We need the resources provided by
+CSC to obtain comprehensible information from the large-scale sequencing data
+that we can then analyse statistically. We
+increasingly use these services as a platform
+for cooperation. We can build workflows
+with other research groups and make the
+data available through CSC, and the data
+analysis platform is also in one place, on
+the CSC servers. It is also important that
+the bioinformatics data resources provided by ELIXIR can be accessed via CSC. We
+are also increasingly using these services to
+provide training in computational research
+methods.”
+Ari Turunen
+
+MORE INFORMATION:
+University of Turku
+https://www.utu.fi/en
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

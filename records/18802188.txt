@@ -6,161 +6,575 @@ SynGAP1‑proteiinin rakenteeseen ja toimintaan. Tämän proteiinin toimintahäi
 muassa vakavaa älyllistä kehitysvammaisuutta, epilepsiaa ja autismia. Tutkimus vaatii tekijöiltään
 pikkutarkkaa otetta, paljon kärsivällisyyttä ja valtavasti laskentatehoa.
 
-
-
-
 Kuvasarja esittää vasemmalta oikealle, kuinka vaihtomutaatio muuttaa SynGAP1-proteiinin rakennetta.
+Joskus vain yhden ainoan nukleotidin
+muutos perimässä voi johtaa merkittäviin
 
+sen ainoa tai välttämättä edes tärkein teh-
 
-  Joskus vain yhden ainoan nukleotidin         sen ainoa tai välttämättä edes tärkein teh-     tyy vain noin kuudella sadastatuhannesta
-muutos perimässä voi johtaa merkittäviin       tävä ihmiskehon toiminnassa.                    ihmisestä. Tauti havaitaan varhaislapsuu-
-terveysongelmiin ja taudin puhkeamiseen.         ”Viime vuosina SynGAP1:n monimutkai-          dessa, ja se vaikuttaa hermoston kehityk-
-Kun tällainen muutos vaihtaa tärkeän           nen biologia on alkanut lopultakin selvitä”,    seen ratkaisevasti läpi elämän.
-geenin koodaamassa proteiinissa yhden          kertoo erikoistutkija ja dosentti Pekka Pos-      Perimässämme jokaisesta geenistä on
-aminohapon toiseksi, puhutaan vaihtomu-        tila MedChem.fi-laboratoriosta Biolääketie-     kaksi kopiota, toinen äidiltä ja toinen isäl-
-taatiosta. Tällainen muutos voi näyttää mi-    teen laitokselta Turun yliopistolta.            tä. Tämän vuoksi yhden geenikopion virhe
-tättömän pieneltä, mutta vaikutukset voivat      SynGAP1 toimii ikään kuin synapsin            ei aina välttämättä aiheuta merkittäviä on-
-olla hyvin suuria.                             portinvartijana. Kun opimme jotain uutta,       gelmia. SYNGAP1-geenin kohdalla tilanne
-  Yksi erityisen herkkä geeni tällaisille      SynGAP saa kemiallisen merkin ja siirtyy        on kuitenkin toinen: jo yhden geenialleelin
-muutoksille on SYNGAP1 , jonka tuottamaa       hetkeksi syrjään. Silloin kyseiset reseptorit   heikentynyt ilmentyminen riittää aiheutta-
-SynGAP1-proteiinia on runsaasti etuaivojen     pääsevät paikalle, ja hermosolujen välinen      maan vakavan hermostosairauden.
-hermosoluissa. SynGAP1-proteiini osallis-      viestinvälitys vahvistuu.                         Taudinkuva on moninainen: tyypillisiä oi-
-tuu solunsisäisen kasvun säätelyyn ja estää                                                    reita ovat eriasteinen älyllinen kehitysvam-
-näin esimerkiksi kasvainten leviämistä. Ky-    Lasten harvinainen                              maisuus, epilepsia ja autismikirjon piirteet.
-seessä on iso, yli 1300 aminohaposta koos-     hermostosairaus                                 Juuri moninaisuuden vuoksi tautia ei enää
-tuva proteiini, joten tämä ei kuitenkaan ole     SynGAP1-mutaatioiden aiheuttamat her-         kutsutakaan SynGAP-syndroomaksi.
-                                               mosto-oireet ovat harvinaisia: tautia esiin-      SYNGAP1-geenin mutaatiot eivät ole
+tyy vain noin kuudella sadastatuhannesta
+
+tävä ihmiskehon toiminnassa.
+
+ihmisestä. Tauti havaitaan varhaislapsuu-
+
+terveysongelmiin ja taudin puhkeamiseen.
+
+”Viime vuosina SynGAP1:n monimutkai-
+
+Kun tällainen muutos vaihtaa tärkeän
+
+nen biologia on alkanut lopultakin selvitä”,
+
+dessa, ja se vaikuttaa hermoston kehitykseen ratkaisevasti läpi elämän.
+
+geenin koodaamassa proteiinissa yhden
+
+kertoo erikoistutkija ja dosentti Pekka Pos-
+
+Perimässämme jokaisesta geenistä on
+
+aminohapon toiseksi, puhutaan vaihtomu-
+
+tila MedChem.fi-laboratoriosta Biolääketie-
+
+kaksi kopiota, toinen äidiltä ja toinen isäl-
+
+taatiosta. Tällainen muutos voi näyttää mi-
+
+teen laitokselta Turun yliopistolta.
+
+tä. Tämän vuoksi yhden geenikopion virhe
+
+tättömän pieneltä, mutta vaikutukset voivat
+olla hyvin suuria.
+
+SynGAP1 toimii ikään kuin synapsin
+
+ei aina välttämättä aiheuta merkittäviä on-
+
+portinvartijana. Kun opimme jotain uutta,
+
+gelmia. SYNGAP1-geenin kohdalla tilanne
+
+Yksi erityisen herkkä geeni tällaisille
+
+SynGAP saa kemiallisen merkin ja siirtyy
+
+on kuitenkin toinen: jo yhden geenialleelin
+
+muutoksille on SYNGAP1 , jonka tuottamaa
+
+hetkeksi syrjään. Silloin kyseiset reseptorit
+
+heikentynyt ilmentyminen riittää aiheutta-
+
+SynGAP1-proteiinia on runsaasti etuaivojen
+
+pääsevät paikalle, ja hermosolujen välinen
+
+maan vakavan hermostosairauden.
+
+hermosoluissa. SynGAP1-proteiini osallis-
+
+viestinvälitys vahvistuu.
+
+tuu solunsisäisen kasvun säätelyyn ja estää
+näin esimerkiksi kasvainten leviämistä. Kyseessä on iso, yli 1300 aminohaposta koostuva proteiini, joten tämä ei kuitenkaan ole
+
+Lasten harvinainen
+hermostosairaus
+SynGAP1-mutaatioiden aiheuttamat hermosto-oireet ovat harvinaisia: tautia esiin-
+
+Taudinkuva on moninainen: tyypillisiä oireita ovat eriasteinen älyllinen kehitysvammaisuus, epilepsia ja autismikirjon piirteet.
+Juuri moninaisuuden vuoksi tautia ei enää
+kutsutakaan SynGAP-syndroomaksi.
+SYNGAP1-geenin mutaatiot eivät ole
+
 Vasemmalta: tohtori Jukka Lehtonen (Åbo Akademi), tohtorikoulutettava Aliaa Essam Ali (DRD-tutkijakoulu, Turun yliopisto) sekä erikoistutkija,
 dosentti Pekka Postila (InFLAMES-lippulaiva, Turun yliopisto).
+yleensä vanhemmilta perittyjä, vaan ne syn-
 
-yleensä vanhemmilta perittyjä, vaan ne syn-     sien tueksi tarvitaankin tarkkoja lasken-        neja ensimmäistä kertaa kolmiulotteisesti
-tyvät lapsen perimään alkiovaiheessa. Mu-       nallisia menetelmiä, jotka arvioivat muu-        röntgenkristallografialla.
-taatiotyyppejä on useita, mutta ne jaetaan      tosten vaikutuksia proteiinin toimintaan ja        Näky oli yllätys: proteiinit muistuttivat
-yleensä kahteen ryhmään: trunkaatioihin ja      rakenteeseen.                                    sykkyräisiä spagettikasoja tai lankakeriä,
-vaihtomutaatioihin.                               Pekka Postila on saanut tutkimusryh-           täynnä monenlaisia laskoksia, palmikoita ja
-  Trunkaatiot lyhentävät SynGAP1-pro-           mineen yhteensä 230 000 dollarin rahoi-          silmukoita. Muoto ei kuitenkaan ollut satun-
-teiinia tai voivat estää sen syntymisen ko-     tuksen vaihtomutaatioiden tutkimiseen            nainen. Juuri proteiinin kolmiulotteinen ra-
-konaan. Tällaiset suuret muutokset ovat         Kaliforniassa toimivalta Cure SYNGAP1            kenne määrää sen vuorovaikutukset ympä-
-yleensä helppo tunnistaa geenitestien           -säätiöltä. Tutkimuksen tavoitteena on pa-       ristönsä kanssa: sen, mihin proteiini tarttuu,
-avulla. Suurimman osan haitallisista SYN-       rantaa SYNGAP1-vaihtomutaatioiden diag-          mitä se päästää lähelleen ja mitä se hylkii.
-GAP1-mutaatioista arvioidaan kuitenkin          nostiikkaa hyödyntämällä erityisesti lasken-     Kendrew ja Perutz saivat uraauurtavasta
-olevan pieniä vaihtomutaatioita, joissa yksi    nallista rakennetutkimusta.                      työstä Nobelin palkinnon vuonna 1962.
-aminohappo vaihtuu toiseksi.                                                                       Amerikkalaistutkija Christian Anfinsen
-  Yksittäinen aminohappovaihdos pit-            Laskostumisen arvoitus                           osoitti vuonna 1961, että proteiinin muoto
-kässä aminohappoketjussa ei aina aiheuta        Vaihtomutaatioita ja niiden merkitystä pro-      on koodattu suoraan sen aminohappojär-
-merkittäviä toiminnallisia muutoksia. Vai-      teiinirakenteille ymmärtääksemme on hyvä         jestykseen. Identtinen aminohappoketju
-kutus riippuu ratkaisevasti siitä, missä koh-   katsoa hieman taaksepäin. Kaikki proteiinit      tuottaa siis aina saman proteiinirakenteen.
-taa proteiinin kolmiulotteista rakennetta       muodostuvat aminohappoketjusta, jonka            Tämäkin oivallus johti Nobelin palkintoon,
-muutos tapahtuu ja millainen aminohappo         lenkit ovat toisiinsa peptidisidoksilla kiin-    vuonna 1972.
-vaihtuu toiseen. Yhdessä kohdassa muutos        nittyneitä aminohappoja. Näitä proteiinin          Samalla syntyi uusi arvoitus, joka jäi vuo-
-voi olla harmiton mutta toisessa toiminnalle    peruspalikoita on 20 erilaista.                  sikymmeniksi ratkaisematta: vaikka proteii-
-tuhoisa.                                          Proteiinien rakennusosat ja niiden mer-        nien aminohappojärjestyksiä pystyttiin sel-
-  Tämän vuoksi vaihtomutaatiot ovat eri-        kitys elämälle tunnistettiin jo 1800-luvul-      vittämään spektrometrian avulla, kukaan ei
-tyisen haastavia diagnosoida. Ei myöskään       la, mutta proteiinien tarkkaa rakennetta ei      ymmärtänyt, millä mekanismeilla nämä ket-
-ole olemassa kokeellisia menetelmiä, joilla     ymmärretty ennen 1950-lukua. Silloin Cam-        jut laskostuvat monimutkaisiksi kolmiulot-
-SYNGAP1-vaihtomutaatioiden haitallisuus         bridgen yliopiston tutkijat John Kendrew ja      teisiksi kokonaisuuksiksi.
-voitaisiin luotettavasti todentaa. Diagnoo-     Max Perutz onnistuivat kuvaamaan proteii-          Vuonna 1994 käynnistettiin kilpailu,
+sien tueksi tarvitaankin tarkkoja lasken-
+
+neja ensimmäistä kertaa kolmiulotteisesti
+
+tyvät lapsen perimään alkiovaiheessa. Mu-
+
+nallisia menetelmiä, jotka arvioivat muu-
+
+röntgenkristallografialla.
+
+taatiotyyppejä on useita, mutta ne jaetaan
+
+tosten vaikutuksia proteiinin toimintaan ja
+
+yleensä kahteen ryhmään: trunkaatioihin ja
+
+rakenteeseen.
+
+vaihtomutaatioihin.
+
+Pekka Postila on saanut tutkimusryh-
+
+Näky oli yllätys: proteiinit muistuttivat
+sykkyräisiä spagettikasoja tai lankakeriä,
+täynnä monenlaisia laskoksia, palmikoita ja
+
+Trunkaatiot lyhentävät SynGAP1-pro-
+
+mineen yhteensä 230 000 dollarin rahoi-
+
+silmukoita. Muoto ei kuitenkaan ollut satun-
+
+teiinia tai voivat estää sen syntymisen ko-
+
+tuksen vaihtomutaatioiden tutkimiseen
+
+nainen. Juuri proteiinin kolmiulotteinen ra-
+
+konaan. Tällaiset suuret muutokset ovat
+
+Kaliforniassa toimivalta Cure SYNGAP1
+
+kenne määrää sen vuorovaikutukset ympä-
+
+yleensä helppo tunnistaa geenitestien
+
+-säätiöltä. Tutkimuksen tavoitteena on pa-
+
+ristönsä kanssa: sen, mihin proteiini tarttuu,
+
+avulla. Suurimman osan haitallisista SYN-
+
+rantaa SYNGAP1-vaihtomutaatioiden diag-
+
+mitä se päästää lähelleen ja mitä se hylkii.
+
+GAP1-mutaatioista arvioidaan kuitenkin
+
+nostiikkaa hyödyntämällä erityisesti lasken-
+
+Kendrew ja Perutz saivat uraauurtavasta
+
+olevan pieniä vaihtomutaatioita, joissa yksi
+
+nallista rakennetutkimusta.
+
+työstä Nobelin palkinnon vuonna 1962.
+
+aminohappo vaihtuu toiseksi.
+
+Amerikkalaistutkija Christian Anfinsen
+
+Laskostumisen arvoitus
+
+osoitti vuonna 1961, että proteiinin muoto
+
+kässä aminohappoketjussa ei aina aiheuta
+
+Vaihtomutaatioita ja niiden merkitystä pro-
+
+on koodattu suoraan sen aminohappojär-
+
+merkittäviä toiminnallisia muutoksia. Vai-
+
+teiinirakenteille ymmärtääksemme on hyvä
+
+jestykseen. Identtinen aminohappoketju
+
+kutus riippuu ratkaisevasti siitä, missä koh-
+
+katsoa hieman taaksepäin. Kaikki proteiinit
+
+tuottaa siis aina saman proteiinirakenteen.
+
+taa proteiinin kolmiulotteista rakennetta
+
+muodostuvat aminohappoketjusta, jonka
+
+Tämäkin oivallus johti Nobelin palkintoon,
+
+muutos tapahtuu ja millainen aminohappo
+
+lenkit ovat toisiinsa peptidisidoksilla kiin-
+
+vuonna 1972.
+
+Yksittäinen aminohappovaihdos pit-
+
+vaihtuu toiseen. Yhdessä kohdassa muutos
+
+nittyneitä aminohappoja. Näitä proteiinin
+
+voi olla harmiton mutta toisessa toiminnalle
+
+peruspalikoita on 20 erilaista.
+
+tuhoisa.
+Tämän vuoksi vaihtomutaatiot ovat eri-
+
+Samalla syntyi uusi arvoitus, joka jäi vuosikymmeniksi ratkaisematta: vaikka proteii-
+
+Proteiinien rakennusosat ja niiden mer-
+
+nien aminohappojärjestyksiä pystyttiin sel-
+
+kitys elämälle tunnistettiin jo 1800-luvul-
+
+vittämään spektrometrian avulla, kukaan ei
+
+tyisen haastavia diagnosoida. Ei myöskään
+
+la, mutta proteiinien tarkkaa rakennetta ei
+
+ymmärtänyt, millä mekanismeilla nämä ket-
+
+ole olemassa kokeellisia menetelmiä, joilla
+
+ymmärretty ennen 1950-lukua. Silloin Cam-
+
+jut laskostuvat monimutkaisiksi kolmiulot-
+
+SYNGAP1-vaihtomutaatioiden haitallisuus
+
+bridgen yliopiston tutkijat John Kendrew ja
+
+teisiksi kokonaisuuksiksi.
+
+voitaisiin luotettavasti todentaa. Diagnoo-
+
+Max Perutz onnistuivat kuvaamaan proteii-
+
+Vuonna 1994 käynnistettiin kilpailu,
+
 jonka tavoitteena oli ennustaa proteiinien
-kolmiulotteisia muotoja pelkän aminohap-
-pojärjestyksen perusteella. Ensimmäiset
+kolmiulotteisia muotoja pelkän aminohappojärjestyksen perusteella. Ensimmäiset
 tietokonemallit olivat kuitenkin karkeita, ja
-yli kahden vuosikymmenen ajan ennustus-
-ten tarkkuus ei juuri parantunut.
-  Tilanne muuttui vuonna 2018, kun neu-
-roverkkotutkija Demis Hassabis ja bioke-
-misti John Jumper esittelivät uuden työ-
-kalun. Googlen DeepMind-laboratoriossa
-kehitetty AlphaFold hyödynsi oppivia neu-
-roverkkoja, jotka etsivät yhtäläisyyksiä tun-
-nettujen proteiinien rakenteiden ja uuden
-aminohappoketjun välillä.                         Ruutukaappaus SGM-serverin näytöltä. Serverin avulla voidaan arvioida vaikeaselkoisten
-  Yksinkertaistettuna AlphaFold ennus-            vaihtomutaatioiden taudinaiheuttavuutta SynGAP1-proteiiniin sekä rakenne- että
-                                                  sekvenssipohjaisten ennusteiden avulla.
-taa proteiinin muodon yhdistämällä tietoa
-sukulaisproteiinien jo ratkaistuista raken-
-teista perinteisen homologiamallituksen           kimusryhmä on mallintanut kaikki toden-          potilasjärjestön pyynnöstä, se pyrkii vastaa-
-tavoin. AlphaFold2:lla on sittemmin ennus-        näköiset yhden nukleotidin vaihtumisesta         maan todelliseen diagnostiseen tarpeeseen.
-tettu yli 200 miljoonan proteiinin rakenteet.     syntyvät mutaatiot SynGAP1-proteiinin
-Hassabis ja Jumper palkittiin Nobelin pal-        rakenteeseen. Jos luotettavaa rakennetie-        Supertietokoneet apuna
-kinnolla vuonna 2024.                             toa ei ollut saatavilla, ryhmä hyödynsi sek-     kaivamassa totuutta esiin
-                                                  venssipohjaisia ja muita ei-rakenteellisia en-   vaihtomutaatioista
-SynGAP Missense Server:                           nustusmenetelmiä taudinaiheuttavuuden              Kliinisessä ClinVar-tietokannassa listat-
-Vaihtomutaatioiden mallitusta                     arviointiin.                                     tujen SynGAP1-vaihtomutaatioiden koh-
-ja taudinaiheuttavuuden                             Mallituksen tuottamat tulokset on ke-          dalla Postilan ryhmä on vienyt rakenteisiin
-arviointia                                        rätty SGM-serveriin (SynGAP Missense             perustuvan analyysin vielä askelta pidem-
-  AlphaFold2:n tuottamaa SynGAP1-pro-             server), joka tarjoaa kaikille avoimen net-      mälle. Mutaatioita ei ainoastaan mallinnettu
-teiinin rakennetta on käytetty vaihtomu-          tiportaalin SYNGAP1-vaihtomutaatioiden           staattisina kolmiulotteisina rakenteina vaan
-taatioiden mallintamisessa apuna. Menetel-        taudinaiheuttavuuden arviointiin.                niiden aiheuttamia rakennemuutoksia tut-
-mällä on kuitenkin merkittäviä rajoituksia          Rakennetasolla SGM-serveri sisältää            kittiin perusteellisesti myös molekyylidyna-
-mutaatioiden kanssa.                              tällä hetkellä yhteensä 3325 vaihtomutaa-        miikkasimulaatioilla (MD).
-  ”Oppiva neuroverkko ei osaa varautua            tiovarianttia ja sekvenssitasolla jopa 8751        Nämä simulaatiot perustuvat puoliempii-
-mutaatioihin, ja siinä se voi mennä kunnolla      varianttia. Tietokanta esittää parhaiden         riseen voimakenttämalliin, jossa aminohap-
-metsään. Vaikka proteiinin aminohappoket-         menetelmien pohjalta tehdyn konsensu-            pojen atomit esitetään ikään kuin palloina
-juun tulisi mutaatio, joka oikeasti vääristäisi   sennusteen, tekoälyn tuottaman kirjallisen       ja näiden pallojen väliset sidokset toimivat
-koko rakenteen, AlphaFold tekee silti mallis-     ennusteyhteenvedon, linkit kliinisiin tie-       kuin pieninä jousina. Kun malliin lisätään
-ta ehjän ja niin sanotusti terveen version”,      tokantoihin sekä kunkin vaihtomutaation          lämpöä, atomit alkavat liikkua, sidokset
-Postila selittää.                                 kolmiulotteisen mallin että kaksiulotteisen      joustavat ja proteiinin osat vuorovaikut-
-  AlphaFold ei siis yksin riitä arvioimaan        interaktiodiagrammin.                            tavat keskenään. Proteiini alkaa ”elää” tai
-vaihtomutaatioiden vaikutuksia. Tarkem-             SGM-serverin ja tietokannan on koodan-         ”hengittää” samalla tavoin kuin tapahtuu
-man kuvan saaminen edellyttää muita las-          nut ja sitä ylläpitää tutkija Jukka Lehtonen     oikeissa soluissakin.
-kennallisia menetelmiä, ja kokeellisesti rat-     Structural Bioinformatics Laboratory:sta           Näiden tietokonesimulaatioiden avulla
-kaistuja proteiinirakenteita.                     Åbo Akademista. Koska tietokanta on tehty        voidaan tarkasti selvittää, miten vaihtomu-
-  AlphaFold-mallin pohjalta Postilan tut-
-   taatiot muuttavat proteiinin kolmiulotteista     kestää tavallisesti pari päivää, ja lisäksi kaik-   taa kimpun, joka sitoo kolme SynGAP1-pro-
-   rakennetta.                                      ki simulaatiot on toistettava vähintään kol-        teiinia yhteen.
-      Menetelmän näennäisestä yksinkertai-          me kertaa.                                            Itsensä lisäksi SynGAP sitoutuu myös
-   suudesta huolimatta laskennallinen kuorma          ”Malli ei ole täysin deterministinen, ja          Ras- ja Rap-GTPaasien kaltaisiin säätelyp-
-   on valtava, ja jo nanosekuntien mittaiset si-    peräkkäisissä simulaatioissa voi olla pieniä        roteiineihin sekä erilaisiin tukiproteiineihin,
-   mulaatiot edellyttävät supertietokoneiden        eroja. Useampi ajo varmistaa, että olemme           kuten PSD95-proteiiniin, jotka ovat keskei-
-   käyttöä. Tutkimuksessa 211 vaihtomutaa-          ymmärtäneet oikein.”, Postila toteaa.               siä hermosolujen viestinnässä ja synapsien
-   tiovarianttia on MD-simuloitu yhteensä                                                               toiminnassa.
-   noin 100 mikrosekuntia (150 ns × 3 × 211).       Katse kohti tulevaa: SynGAP1‑                         ”Laskentatehon kasvaessa voimme lisätä
-   Lisäksi MD-simulaatioihin pohjautuvia las-       proteiinin vuorovaikutukset                         ymmärrystämme ajamalla yhä pidempiä si-
-   kostumisenergialaskuja on tehty muillekin          Postilan johtama tutkimus pyrkii aktiivi-         mulaatioita ja mallintamalla yhä suurempia
-   rakenneosien varianteille. Laskujen tark-        sesti laajentamaan SGM-serveriä sisältä-            järjestelmiä, joissa on mukana useita vuoro-
-   kuus on käytettävissä olevan tiedon perus-       mään parasta tietoa vaihtomutaatioiden              vaikutuksessa olevia komponentteja”, Pos-
-   teella omaa luokkaansa.                          taudinaiheuttavuudesta. Uusia ennustus-             tila toteaa.
-      Ilman CSC – Tieteen tietotekniikan kes-       menetelmiä kuten AlphaFoldiin perustuva
-   kuksen tarjoamaa suurteholaskentaa näin          AlphaMissense, ilmestyy kiihtyvällä tahdilla.
-   mittava laskenta ei olisi ollut mahdollista.       Rakennetasolla ryhmä selvittää, miten
-   Postila kiittelee yhteistyötä CSC:n kanssa       vaihtomutaatiot vaikuttavat SynGAP1-pro-
-   vuolaasti.                                       teiinin vuorovaikutuksiin muiden proteii-
-      ”Kun aina välillä tuntuu, että kaikista re-   nien tai esimerkiksi solukalvon kanssa.
-   sursseista vain leikataan, on CSC:n kaltai-        Tarkastellessa geenisekvenssejä ja pro-
-   nen keskitetty palveluorganisaatio kaltai-       teiinirakenteita sekä abstrakteja ennustei-
-   sellemme tutkimusryhmälle erinomainen            ta, voi helposti unohtua, että proteiinit eivät
-   järjestely. Toivottavasti tämä asia ei muutu     toimi yksin. Solun sisällä ne ovat jatkuvassa
-   tulevaisuudessakaan.”                            ja dynaamisessa vuorovaikutuksessa tois-
-      Projektin simulaatioita on ajettu pääosin     tensa kanssa.
-   Puhti-supertietokoneen GPU-osiolla. Posti-         SynGAP1 ei ole tässä asiassa poikkeus.
-   lan ryhmä on käyttänyt kuitenkin simulaa-        Sen proteiiniketjuissa oleva CC-domeeni
-   tioissa ja AlphaFold-mallituksessa lisäksi       (engl. coiled-coil, ”kierteinen kierre”) kietou-
-   Mahti-supertietokonetta. Yhden noin 140          tuu viereisten ketjujen ympärille ja muodos-
-   000 atomia kattavan simulaation ajaminen
+yli kahden vuosikymmenen ajan ennustusten tarkkuus ei juuri parantunut.
+Tilanne muuttui vuonna 2018, kun neuroverkkotutkija Demis Hassabis ja biokemisti John Jumper esittelivät uuden työkalun. Googlen DeepMind-laboratoriossa
+kehitetty AlphaFold hyödynsi oppivia neuroverkkoja, jotka etsivät yhtäläisyyksiä tunnettujen proteiinien rakenteiden ja uuden
+aminohappoketjun välillä.
+Yksinkertaistettuna AlphaFold ennustaa proteiinin muodon yhdistämällä tietoa
 
+Ruutukaappaus SGM-serverin näytöltä. Serverin avulla voidaan arvioida vaikeaselkoisten
+vaihtomutaatioiden taudinaiheuttavuutta SynGAP1-proteiiniin sekä rakenne- että
+sekvenssipohjaisten ennusteiden avulla.
 
+sukulaisproteiinien jo ratkaistuista rakenteista perinteisen homologiamallituksen
 
-                                                                    LISÄTIETOJA
+kimusryhmä on mallintanut kaikki toden-
 
-   Teksti, tutkijoiden ryhmäkuva ja video:          CSC – Tieteen tietotekniikan keskus Oy              ELIXIR
-   Juha Merimaa 27.2.2026                           on valtion omistama, opetus- ja kulttuurimi-        on hajautettu eurooppalainen bioalan tutki-
-                                                    nisteriön hallinnoima, voittoa tavoittelematon      musta palveleva infrastruktuuri. Se tarjoaa
-                                                    osakeyhtiö. CSC ylläpitää ja kehittää valtion       yhdistetysti 21 maan ja Euroopan molekyyli-
-                                                    omistamaa keskitettyä tietotekniikkainfra-          biologian laboratorion EMBL:n dataresursseja,
-                                                    struktuuria.                                        ohjelmistotyökaluja, koulutusta, pilvipalveluita
-                                                                                                        ja suurteholaskentaresursseja. Sen Suomen kes-
-                                                    http://www.csc.fi/                                  kus on CSC – Tieteen tietotekniikan keskus Oy.
-                                                    https://research.csc.fi/cloud-computing
-                                                                                                        https://www.elixir-finland.org/
-                                                                                                        http://www.elixir-europe.org/
+potilasjärjestön pyynnöstä, se pyrkii vastaa-
 
+tavoin. AlphaFold2:lla on sittemmin ennus-
 
+näköiset yhden nukleotidin vaihtumisesta
 
-SUOMEN ELIXIR                                                           ELIXIR PÄÄPAJA
-Puh. +358 9 457 28 21 | e-email: servicedesk@csc.fi                     EMBL-Eupean Bioinformatics Institute
-www.elixir-europe-org/about-us/who-we-are/nodes/finland                 www.elixir-europe.org
+maan todelliseen diagnostiseen tarpeeseen.
+
+tettu yli 200 miljoonan proteiinin rakenteet.
+
+syntyvät mutaatiot SynGAP1-proteiinin
+
+Hassabis ja Jumper palkittiin Nobelin pal-
+
+rakenteeseen. Jos luotettavaa rakennetie-
+
+kinnolla vuonna 2024.
+
+toa ei ollut saatavilla, ryhmä hyödynsi sek-
+
+SynGAP Missense Server:
+Vaihtomutaatioiden mallitusta
+ja taudinaiheuttavuuden
+arviointia
+
+venssipohjaisia ja muita ei-rakenteellisia ennustusmenetelmiä taudinaiheuttavuuden
+arviointiin.
+
+Supertietokoneet apuna
+kaivamassa totuutta esiin
+vaihtomutaatioista
+Kliinisessä ClinVar-tietokannassa listattujen SynGAP1-vaihtomutaatioiden koh-
+
+Mallituksen tuottamat tulokset on ke-
+
+dalla Postilan ryhmä on vienyt rakenteisiin
+
+rätty SGM-serveriin (SynGAP Missense
+
+perustuvan analyysin vielä askelta pidem-
+
+AlphaFold2:n tuottamaa SynGAP1-pro-
+
+server), joka tarjoaa kaikille avoimen net-
+
+mälle. Mutaatioita ei ainoastaan mallinnettu
+
+teiinin rakennetta on käytetty vaihtomu-
+
+tiportaalin SYNGAP1-vaihtomutaatioiden
+
+staattisina kolmiulotteisina rakenteina vaan
+
+taatioiden mallintamisessa apuna. Menetel-
+
+taudinaiheuttavuuden arviointiin.
+
+niiden aiheuttamia rakennemuutoksia tut-
+
+mällä on kuitenkin merkittäviä rajoituksia
+mutaatioiden kanssa.
+
+Rakennetasolla SGM-serveri sisältää
+tällä hetkellä yhteensä 3325 vaihtomutaa-
+
+kittiin perusteellisesti myös molekyylidynamiikkasimulaatioilla (MD).
+
+”Oppiva neuroverkko ei osaa varautua
+
+tiovarianttia ja sekvenssitasolla jopa 8751
+
+Nämä simulaatiot perustuvat puoliempii-
+
+mutaatioihin, ja siinä se voi mennä kunnolla
+
+varianttia. Tietokanta esittää parhaiden
+
+riseen voimakenttämalliin, jossa aminohap-
+
+metsään. Vaikka proteiinin aminohappoket-
+
+menetelmien pohjalta tehdyn konsensu-
+
+pojen atomit esitetään ikään kuin palloina
+
+juun tulisi mutaatio, joka oikeasti vääristäisi
+
+sennusteen, tekoälyn tuottaman kirjallisen
+
+ja näiden pallojen väliset sidokset toimivat
+
+koko rakenteen, AlphaFold tekee silti mallis-
+
+ennusteyhteenvedon, linkit kliinisiin tie-
+
+kuin pieninä jousina. Kun malliin lisätään
+
+ta ehjän ja niin sanotusti terveen version”,
+
+tokantoihin sekä kunkin vaihtomutaation
+
+lämpöä, atomit alkavat liikkua, sidokset
+
+Postila selittää.
+
+kolmiulotteisen mallin että kaksiulotteisen
+
+joustavat ja proteiinin osat vuorovaikut-
+
+interaktiodiagrammin.
+
+tavat keskenään. Proteiini alkaa ”elää” tai
+
+AlphaFold ei siis yksin riitä arvioimaan
+vaihtomutaatioiden vaikutuksia. Tarkem-
+
+SGM-serverin ja tietokannan on koodan-
+
+man kuvan saaminen edellyttää muita las-
+
+nut ja sitä ylläpitää tutkija Jukka Lehtonen
+
+kennallisia menetelmiä, ja kokeellisesti rat-
+
+Structural Bioinformatics Laboratory:sta
+
+Näiden tietokonesimulaatioiden avulla
+
+kaistuja proteiinirakenteita.
+
+Åbo Akademista. Koska tietokanta on tehty
+
+voidaan tarkasti selvittää, miten vaihtomu-
+
+AlphaFold-mallin pohjalta Postilan tut-
+
+”hengittää” samalla tavoin kuin tapahtuu
+oikeissa soluissakin.
+
+taatiot muuttavat proteiinin kolmiulotteista
+
+kestää tavallisesti pari päivää, ja lisäksi kaik-
+
+taa kimpun, joka sitoo kolme SynGAP1-pro-
+
+rakennetta.
+
+ki simulaatiot on toistettava vähintään kol-
+
+teiinia yhteen.
+
+Menetelmän näennäisestä yksinkertai-
+
+me kertaa.
+
+Itsensä lisäksi SynGAP sitoutuu myös
+
+suudesta huolimatta laskennallinen kuorma
+
+”Malli ei ole täysin deterministinen, ja
+
+Ras- ja Rap-GTPaasien kaltaisiin säätelyp-
+
+on valtava, ja jo nanosekuntien mittaiset si-
+
+peräkkäisissä simulaatioissa voi olla pieniä
+
+roteiineihin sekä erilaisiin tukiproteiineihin,
+
+mulaatiot edellyttävät supertietokoneiden
+
+eroja. Useampi ajo varmistaa, että olemme
+
+kuten PSD95-proteiiniin, jotka ovat keskei-
+
+käyttöä. Tutkimuksessa 211 vaihtomutaa-
+
+ymmärtäneet oikein.”, Postila toteaa.
+
+siä hermosolujen viestinnässä ja synapsien
+
+tiovarianttia on MD-simuloitu yhteensä
+noin 100 mikrosekuntia (150 ns × 3 × 211).
+Lisäksi MD-simulaatioihin pohjautuvia laskostumisenergialaskuja on tehty muillekin
+
+Katse kohti tulevaa: SynGAP1‑
+proteiinin vuorovaikutukset
+Postilan johtama tutkimus pyrkii aktiivi-
+
+toiminnassa.
+”Laskentatehon kasvaessa voimme lisätä
+ymmärrystämme ajamalla yhä pidempiä simulaatioita ja mallintamalla yhä suurempia
+
+rakenneosien varianteille. Laskujen tark-
+
+sesti laajentamaan SGM-serveriä sisältä-
+
+järjestelmiä, joissa on mukana useita vuoro-
+
+kuus on käytettävissä olevan tiedon perus-
+
+mään parasta tietoa vaihtomutaatioiden
+
+vaikutuksessa olevia komponentteja”, Pos-
+
+taudinaiheuttavuudesta. Uusia ennustus-
+
+tila toteaa.
+
+teella omaa luokkaansa.
+Ilman CSC – Tieteen tietotekniikan kes-
+
+menetelmiä kuten AlphaFoldiin perustuva
+
+kuksen tarjoamaa suurteholaskentaa näin
+
+AlphaMissense, ilmestyy kiihtyvällä tahdilla.
+
+mittava laskenta ei olisi ollut mahdollista.
+
+Rakennetasolla ryhmä selvittää, miten
+
+Postila kiittelee yhteistyötä CSC:n kanssa
+
+vaihtomutaatiot vaikuttavat SynGAP1-pro-
+
+vuolaasti.
+
+teiinin vuorovaikutuksiin muiden proteii-
+
+”Kun aina välillä tuntuu, että kaikista re-
+
+nien tai esimerkiksi solukalvon kanssa.
+
+sursseista vain leikataan, on CSC:n kaltai-
+
+Tarkastellessa geenisekvenssejä ja pro-
+
+nen keskitetty palveluorganisaatio kaltai-
+
+teiinirakenteita sekä abstrakteja ennustei-
+
+sellemme tutkimusryhmälle erinomainen
+
+ta, voi helposti unohtua, että proteiinit eivät
+
+järjestely. Toivottavasti tämä asia ei muutu
+
+toimi yksin. Solun sisällä ne ovat jatkuvassa
+
+tulevaisuudessakaan.”
+
+ja dynaamisessa vuorovaikutuksessa tois-
+
+Projektin simulaatioita on ajettu pääosin
+
+tensa kanssa.
+
+Puhti-supertietokoneen GPU-osiolla. Posti-
+
+SynGAP1 ei ole tässä asiassa poikkeus.
+
+lan ryhmä on käyttänyt kuitenkin simulaa-
+
+Sen proteiiniketjuissa oleva CC-domeeni
+
+tioissa ja AlphaFold-mallituksessa lisäksi
+
+(engl. coiled-coil, ”kierteinen kierre”) kietou-
+
+Mahti-supertietokonetta. Yhden noin 140
+
+tuu viereisten ketjujen ympärille ja muodos-
+
+000 atomia kattavan simulaation ajaminen
+
+LISÄTIETOJA
+Teksti, tutkijoiden ryhmäkuva ja video:
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+Juha Merimaa 27.2.2026
+
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon
+osakeyhtiö. CSC ylläpitää ja kehittää valtion
+omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+on hajautettu eurooppalainen bioalan tutkimusta palveleva infrastruktuuri. Se tarjoaa
+yhdistetysti 21 maan ja Euroopan molekyylibiologian laboratorion EMBL:n dataresursseja,
+ohjelmistotyökaluja, koulutusta, pilvipalveluita
+ja suurteholaskentaresursseja. Sen Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi/
+https://research.csc.fi/cloud-computing
+
+https://www.elixir-finland.org/
+http://www.elixir-europe.org/
+
+SUOMEN ELIXIR
+Puh. +358 9 457 28 21 | e-email: servicedesk@csc.fi
+www.elixir-europe-org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR PÄÄPAJA
+EMBL-Eupean Bioinformatics Institute
+www.elixir-europe.org
+
 
 
 Modelling helps to identify a rare childhood
@@ -171,159 +585,644 @@ and function of the SynGAP1 protein. Malfunction of this protein causes a variet
 such as severe intellectual disability, epilepsy, and autism. The research work demands a meticulous
 approach, a great deal of patience and enormous computational power.
 
-
-
-
 The figure panels show, from left to right, how a pathogenic missense mutation alters the structure of the SynGAP1 protein.
+A research project led by Pekka Postila
 
+One gene that is particularly sensitive to
 
-A research project led by Pekka Postila              One gene that is particularly sensitive to       SynGAP1 acts as a kind of gatekeeper of
-models the effects of missense mutations on        such changes is SYNGAP1, which encodes           the synapse. When we learn something new,
-the structure and function of the SynGAP1          SynGAP1 protein that is abundantly ex-           SynGAP receives a chemical signal and steps
-protein. Malfunction of this protein causes        pressed in neurons of the forebrain. The Syn-    aside for a moment. Then the relevant recep-
-a variety of symptoms such as severe               GAP1 protein participates in the regulation      tors can move into place, and communication
-intellectual disability, epilepsy, and autism.     of intracellular growth and thereby inhibits,    between neurons is strengthened.
-The research work demands a meticulous             for example, tumorigenesis or cancer de-
-approach, a great deal of patience and             velopment. It is a large protein consisting of   Rare neurological disorder in
-enormous computational power.                      more than 1,300 amino acids, so the growth       children
-  Sometimes, a change in just a single nucle-      regulation is not its only or necessarily even   Neurological symptoms caused by SynGAP1
-otide in the genome can lead to significant        its most important function in the human         mutations are rare: the disease occurs in
-health problems and the onset of disease.          body.                                            only about six per 100,000 people. The
-When such a change swaps one amino acid              “In recent years, the complex biology of       disease is detected in early childhood, and
-for another in a protein encoded by an im-         SynGAP1 has finally begun to become clear-       it affects the development of the nervous
-portant gene, it is referred to as a missense      er,” says Pekka Postila, Senior Research Fel-    system decisively throughout life.
-mutation. Such a change may look insignifi-        low and Docent at the MedChem.fi labora-           In our genome, each gene has two copies,
-cantly small, but in reality it can be devastat-   tory, Institute of Biomedicine, University of    one from the mother and one from the father.
-ing to the protein’s vital function.               Turku.                                           For this reason, an error in one gene copy
+SynGAP1 acts as a kind of gatekeeper of
+
+models the effects of missense mutations on
+
+such changes is SYNGAP1, which encodes
+
+the synapse. When we learn something new,
+
+the structure and function of the SynGAP1
+
+SynGAP1 protein that is abundantly ex-
+
+SynGAP receives a chemical signal and steps
+
+protein. Malfunction of this protein causes
+
+pressed in neurons of the forebrain. The Syn-
+
+aside for a moment. Then the relevant recep-
+
+a variety of symptoms such as severe
+
+GAP1 protein participates in the regulation
+
+tors can move into place, and communication
+
+intellectual disability, epilepsy, and autism.
+
+of intracellular growth and thereby inhibits,
+
+between neurons is strengthened.
+
+The research work demands a meticulous
+
+for example, tumorigenesis or cancer de-
+
+approach, a great deal of patience and
+
+velopment. It is a large protein consisting of
+more than 1,300 amino acids, so the growth
+
+Rare neurological disorder in
+children
+
+Sometimes, a change in just a single nucle-
+
+regulation is not its only or necessarily even
+
+Neurological symptoms caused by SynGAP1
+
+otide in the genome can lead to significant
+
+its most important function in the human
+
+mutations are rare: the disease occurs in
+
+health problems and the onset of disease.
+
+body.
+
+only about six per 100,000 people. The
+
+enormous computational power.
+
+When such a change swaps one amino acid
+
+“In recent years, the complex biology of
+
+disease is detected in early childhood, and
+
+for another in a protein encoded by an im-
+
+SynGAP1 has finally begun to become clear-
+
+it affects the development of the nervous
+system decisively throughout life.
+
+portant gene, it is referred to as a missense
+
+er,” says Pekka Postila, Senior Research Fel-
+
+mutation. Such a change may look insignifi-
+
+low and Docent at the MedChem.fi labora-
+
+In our genome, each gene has two copies,
+
+cantly small, but in reality it can be devastat-
+
+tory, Institute of Biomedicine, University of
+
+one from the mother and one from the father.
+
+ing to the protein’s vital function.
+
+Turku.
+
+For this reason, an error in one gene copy
+
 From left: Dr Jukka Lehtonen (Åbo Akademi University), Doctoral Researcher Aliaa Essam Ali (DRD Doctoral Programme, University of Turku),
 and Senior Research Fellow, Docent Pekka Postila (InFLAMES Flagship, University of Turku).
 
-does not always necessarily cause significant      nificant functional changes. The effect de-      The mystery of folding
-problems. In the case of the SYNGAP1 gene,         pends decisively on where in the protein’s
-however, the situation is different: reduced       three-dimensional structure the change oc-       To understand missense mutations and
-expression of just one gene allele is enough       curs, and which amino acid replaces anoth-       their significance for protein structures, it is
-to cause a severe neurological disorder.           er. In one location the change may be harm-      useful to look back in the history of protein
-  The clinical picture is diverse: typical         less, but in another it may be disastrous for    structure determination briefly. All proteins
-symptoms include varying degrees of intel-         function.                                        are formed from an amino acid chain, whose
-lectual disability, epilepsy and features of the     For this reason, missense mutations are        links are amino acids connected to one
-autism spectrum. Precisely because of this         particularly challenging to diagnose. More-      another by peptide bonds. There are 20
-diversity, the disease is no longer referred to    over, there are currently no experimental        different basic building blocks.
-as SynGAP syndrome but simply SynGAP-re-           methods by which the pathogenicity of SYN-         The building blocks of proteins and their
-lated disorder.                                    GAP1 missense mutations could be reliably        significance for life were identified as early
-  Mutations in the SYNGAP1 gene are usu-           verified. Precise computational methods are      as the nineteenth century, but the precise
-ally not inherited from the parents but arise      therefore needed to support diagnosis and        structure of proteins was not understood
-in the child’s genome at the embryonic stage.      assessment of the mutation effects on the        before the 1950s. Then, researchers at the
-There are several types of mutations, but          protein’s function and structure.                University of Cambridge, John Kendrew and
-they are generally divided into two groups:          Pekka Postila and his research group have      Max Perutz, succeeded in depicting proteins
-truncations and missense mutations.                received a total of 230,000 dollars in funding   for the first time three-dimensionally using
-  Truncations shorten the SynGAP1 pro-             to study missense mutations from the Cal-        X-ray crystallography.
-tein or can prevent it from being produced         ifornia-based Cure SYNGAP1 foundation.             The sight was a surprise: proteins resem-
-altogether. Such major changes are usually         The aim of the research is to improve the di-    bled tangled piles of spaghetti or balls of
-easy to identify with genetic tests. However,      agnostics of SYNGAP1 missense mutations          yarn, full of many kinds of folds, braids and
-most of the harmful SYNGAP1 mutations are          by making particular use of computational        loops. The form, however, was not random.
-estimated to be small missense mutations, in       structural research.                             It is precisely the protein’s three-dimension-
-which one amino acid is replaced by another.                                                        al structure that determines its interactions
-  A single amino acid substitution in a long                                                        with its environment: what the protein binds
-amino acid chain does not always cause sig-                                                         to, what it lets come close and what it repels.
+The mystery of folding
+
+does not always necessarily cause significant
+
+nificant functional changes. The effect de-
+
+problems. In the case of the SYNGAP1 gene,
+
+pends decisively on where in the protein’s
+
+however, the situation is different: reduced
+
+three-dimensional structure the change oc-
+
+To understand missense mutations and
+
+expression of just one gene allele is enough
+
+curs, and which amino acid replaces anoth-
+
+their significance for protein structures, it is
+
+to cause a severe neurological disorder.
+
+er. In one location the change may be harm-
+
+useful to look back in the history of protein
+
+less, but in another it may be disastrous for
+
+structure determination briefly. All proteins
+
+function.
+
+are formed from an amino acid chain, whose
+
+The clinical picture is diverse: typical
+symptoms include varying degrees of intellectual disability, epilepsy and features of the
+
+For this reason, missense mutations are
+
+links are amino acids connected to one
+
+autism spectrum. Precisely because of this
+
+particularly challenging to diagnose. More-
+
+another by peptide bonds. There are 20
+
+diversity, the disease is no longer referred to
+
+over, there are currently no experimental
+
+different basic building blocks.
+
+as SynGAP syndrome but simply SynGAP-re-
+
+methods by which the pathogenicity of SYN-
+
+The building blocks of proteins and their
+
+lated disorder.
+
+GAP1 missense mutations could be reliably
+
+significance for life were identified as early
+
+Mutations in the SYNGAP1 gene are usu-
+
+verified. Precise computational methods are
+
+as the nineteenth century, but the precise
+
+ally not inherited from the parents but arise
+
+therefore needed to support diagnosis and
+
+structure of proteins was not understood
+
+in the child’s genome at the embryonic stage.
+
+assessment of the mutation effects on the
+
+before the 1950s. Then, researchers at the
+
+There are several types of mutations, but
+
+protein’s function and structure.
+
+University of Cambridge, John Kendrew and
+
+they are generally divided into two groups:
+truncations and missense mutations.
+Truncations shorten the SynGAP1 pro-
+
+Pekka Postila and his research group have
+
+Max Perutz, succeeded in depicting proteins
+
+received a total of 230,000 dollars in funding
+
+for the first time three-dimensionally using
+
+to study missense mutations from the Cal-
+
+X-ray crystallography.
+
+tein or can prevent it from being produced
+
+ifornia-based Cure SYNGAP1 foundation.
+
+The sight was a surprise: proteins resem-
+
+altogether. Such major changes are usually
+
+The aim of the research is to improve the di-
+
+bled tangled piles of spaghetti or balls of
+
+easy to identify with genetic tests. However,
+
+agnostics of SYNGAP1 missense mutations
+
+yarn, full of many kinds of folds, braids and
+
+most of the harmful SYNGAP1 mutations are
+
+by making particular use of computational
+
+loops. The form, however, was not random.
+
+estimated to be small missense mutations, in
+
+structural research.
+
+It is precisely the protein’s three-dimension-
+
+which one amino acid is replaced by another.
+
+al structure that determines its interactions
+
+A single amino acid substitution in a long
+
+with its environment: what the protein binds
+
+amino acid chain does not always cause sig-
+
+to, what it lets come close and what it repels.
+
 Kendrew and Perutz received the Nobel
 Prize for their pioneering work in 1962.
-  In 1961, the American researcher Chris-
-tian Anfinsen showed that a protein’s
+In 1961, the American researcher Christian Anfinsen showed that a protein’s
 shape is encoded directly in its amino acid
 sequence. An identical amino acid chain
-therefore always produces the same pro-
-tein structure. This insight, too, led to a No-
-bel Prize, in 1972.
-  At the same time, a new mystery was born,
-which remained unsolved for decades: al-
-though protein amino acid sequences could
+therefore always produces the same protein structure. This insight, too, led to a Nobel Prize, in 1972.
+At the same time, a new mystery was born,
+which remained unsolved for decades: although protein amino acid sequences could
 be determined using spectrometry, no one
-understood by what mechanisms these               Screenshot of the SGM server interface. The server can be used to assess the pathogenicity
-chains fold into complex three-dimensional        of complex missense mutations in the SynGAP1 protein using both structure-based and
-                                                  sequence-based predictions.
+understood by what mechanisms these
+chains fold into complex three-dimensional
 entities.
-  In 1994, a competition was launched with
-the aim of predicting the three-dimensional       to help model missense mutations. The              At the structural level, the SGM server
-shapes of proteins from amino acid sequence       method nevertheless has significant              currently contains 3,325 missense variants
-alone. However, the first computer models         limitations regarding mutations.                 and, at the sequence level, as many as 8,751.
-were crude, and for more than two decades           “A learning neural network cannot antic-       Based on the best methods, the database
-the accuracy of the protein structure predic-     ipate mutations, and that’s where it can go      presents a consensus pathogenicity pre-
-tions barely improved.                            well and truly wrong. Even if a mutation was     diction, an AI-generated written prediction
-  The situation changed in 2018, when             known to distort severely the protein struc-     summary, links to clinical databases, and both
-neural network researcher Demis Hassabis          ture, AlphaFold still produces an intact and,    a three-dimensional model and a two-dimen-
-and biochemist John Jumper introduced a           so to speak, healthy model,” Postila explains.   sional interaction diagram for each missense
-new tool. AlphaFold, developed at Google’s          AlphaFold alone therefore is not sufficient    mutation.
-DeepMind laboratory, uses machine-learn-          for assessing the effects of missense muta-        The SGM server and the database have
-ing neural networks to search for similarities    tions. Acquiring a more accurate picture re-     been coded and are maintained by research-
-between the structures of known proteins          quires other computational methods and,          er Jukka Lehtonen from the Structural Bio-
-and a new amino acid sequence.                    hopefully, even new experimentally solved        informatics Laboratory at Åbo Akademi Uni-
-  AlphaFold predicts a protein’s shape by         protein structures.                              versity. Because the database was created at
-combining information from the solved               On the basis of the AlphaFold model, Pos-      the request of a patient organization, it aims
-structures of related proteins, much like         tila’s research group has modelled all likely    to meet a real diagnostic need.
-traditional homology modelling. AlphaFold2        mutations arising from a single nucleotide
-has since been used to predict the structures     substitution into the structure of the Syn-      Supercomputers help to uncover
-of more than 200 million proteins. Hassabis       GAP1 protein. If reliable structural infor-      the truth about missense
-and Jumper were awarded the Nobel Prize           mation was not available, the group used         mutations
-in 2024.                                          sequence-based and other non-structural          For SynGAP1 missense mutations listed in
-                                                  prediction methods to assess pathogenicity.      the clinical ClinVar database, Postila’s group
-SynGAP Missense Server:                             The results produced by the modelling          has taken the structure-based analysis
-modelling missense mutations                      have been compiled in the SynGAP Mis-            one step further. The mutations were not
-and assessing pathogenicity                       sense (SGM) server, which provides an open       only modelled as static three-dimensional
-The structure of the SynGAP1 protein              online portal for assessing the pathogenicity    structures, but the structural changes
-produced by AlphaFold2 has been used              of SYNGAP1 missense mutations.
-   caused by them were also investigated            the accuracy of the calculations is in a class    information on assessing the pathogenicity
-   thoroughly using molecular dynamics (MD)         of its own.                                       of SYNGAP1 missense mutations. New
-   simulations.                                       Without the high-performance comput-            prediction methods such as AlphaMissense,
-      These atomistic simulations are based on      ing provided by CSC – IT Center for Science,      which is based on AlphaFold, are appearing
-   a semi-empirical force field model, in which     such extensive computation would not have         at an accelerating pace.
-   the atoms of amino acids are represented as      been possible. Postila praises the collabora-       At the structural level, the group is in-
-   if they were spheres and the bonds between       tion with CSC profusely.                          vestigating how missense mutations affect
-   these spheres act like small springs. When         “At times when it feels as if everything is     the interactions of the SynGAP1 protein
-   heat is added to the model, the atoms begin      being cut, a centralized service organization     with other proteins or, for example, the cell
-   to move, the bonds flex and parts of the pro-    like CSC is an excellent arrangement for a re-    membrane.
-   tein interact with one another. The protein      search group like ours. Hopefully this will not     When examining gene sequences and
-   begins to “live” or “breathe” in the same way    change in the future either.”                     protein structures as well as abstract patho-
-   as happens in real cells.                          The project’s simulations have been run         genicity predictions, it is easy to forget that
-      These computer simulations make it possi-     mainly on the GPU partition of the Puhti su-      proteins do not function alone. Inside the
-   ble to determine precisely how missense mu-      percomputer. Postila’s group has, however,        cell, they exist in constant, dynamic interac-
-   tations alter the protein’s three-dimensional    also used the Mahti supercomputer in sim-         tion with one another.
-   structure and, importantly, predict which of     ulations and AlphaFold modelling. Running           SynGAP1 is no exception in this regard: its
-   them prompts big enough change to cause          one simulation covering about 140,000 at-         coiled-coil (CC) domain from each protein
-   the neurological disorder.                       oms typically takes a couple of days, and in      chain wraps around the neighboring chains,
-      Despite the apparent simplicity of the        addition all simulations must be repeated at      forming a three-stranded bundle that sta-
-   method, the computational load is enormous,      least three times.                                bilizes the trimeric assembly of SynGAP1.
-   and simulations even on the scale of nano-         “The model is not fully deterministic, and in   In addition to itself, SynGAP1 also binds to
-   seconds require the use of supercomputers.       successive simulations there can be small dif-    regulatory proteins such as Ras and Rap GT-
-   In the research, 211 missense variants have      ferences. Multiple runs ensure that we have       Pases and to various scaffold proteins such
-   been MD-simulated for a total of about 100       understood correctly,” Postila notes.             as PSD95, which are central to neuronal sig-
-   microseconds (150 ns × 3 × 211). In addi-                                                          naling and synapse function.
-   tion, folding stability calculations based on    Looking to the future: the                          “As computational power grows, we can
-   MD simulations have been performed for           interactions of the SynGAP1                       increase our understanding by running ever
-   other variants present at the known struc-       protein                                           longer simulations and modelling ever larger
-   tural parts as well. Based on benchmarking,      The research led by Postila actively aims to      systems that include several interacting com-
-                                                    expand the SGM server to include the best         ponents,” Postila notes.
 
+Screenshot of the SGM server interface. The server can be used to assess the pathogenicity
+of complex missense mutations in the SynGAP1 protein using both structure-based and
+sequence-based predictions.
 
+In 1994, a competition was launched with
+the aim of predicting the three-dimensional
 
-                                                              MORE INFORMATION
+to help model missense mutations. The
 
-   Text, researchers’ group photograph and video:   CSC – IT Center for Science Ltd                   ELIXIR
-   Juha Merimaa 27.2.2026                           is a non-profit limited company owned by the      is a distributed European infrastructure serving
-                                                    state and administered by the Ministry of         life science research. It offers, in a combined
-                                                    Education and Culture. CSC maintains and de-      way, data resources, software tools, training,
-                                                    velops the state-owned centralised information    cloud services and high-performance compu-
-                                                    technology infrastructure.                        ting resources from 21 countries and the Euro-
-                                                                                                      pean Molecular Biology Laboratory EMBL. Its
-                                                    http://www.csc.fi/                                Finnish node is CSC – IT Center for Science Ltd.
-                                                    https://research.csc.fi/cloud-computing
-                                                                                                      https://www.elixir-finland.org/
-                                                                                                      http://www.elixir-europe.org/
+At the structural level, the SGM server
 
+shapes of proteins from amino acid sequence
 
+method nevertheless has significant
 
-ELIXIR FINLAND                                                           ELIXIR HEAD OFFICE
-Tel. +358 9 457 28 21 | e-email: servicedesk@csc.fi                      EMBL-European Bioinformatics Institute
-www.elixir-europe-org/about-us/who-we-are/nodes/finland                  www.elixir-europe.org
+currently contains 3,325 missense variants
+
+alone. However, the first computer models
+
+limitations regarding mutations.
+
+and, at the sequence level, as many as 8,751.
+
+were crude, and for more than two decades
+
+“A learning neural network cannot antic-
+
+Based on the best methods, the database
+
+the accuracy of the protein structure predic-
+
+ipate mutations, and that’s where it can go
+
+presents a consensus pathogenicity pre-
+
+tions barely improved.
+
+well and truly wrong. Even if a mutation was
+
+diction, an AI-generated written prediction
+
+The situation changed in 2018, when
+
+known to distort severely the protein struc-
+
+summary, links to clinical databases, and both
+
+neural network researcher Demis Hassabis
+
+ture, AlphaFold still produces an intact and,
+
+a three-dimensional model and a two-dimen-
+
+and biochemist John Jumper introduced a
+
+so to speak, healthy model,” Postila explains.
+
+sional interaction diagram for each missense
+
+new tool. AlphaFold, developed at Google’s
+
+AlphaFold alone therefore is not sufficient
+
+mutation.
+
+DeepMind laboratory, uses machine-learn-
+
+for assessing the effects of missense muta-
+
+The SGM server and the database have
+
+ing neural networks to search for similarities
+
+tions. Acquiring a more accurate picture re-
+
+been coded and are maintained by research-
+
+between the structures of known proteins
+
+quires other computational methods and,
+
+er Jukka Lehtonen from the Structural Bio-
+
+and a new amino acid sequence.
+
+hopefully, even new experimentally solved
+
+informatics Laboratory at Åbo Akademi Uni-
+
+protein structures.
+
+versity. Because the database was created at
+
+AlphaFold predicts a protein’s shape by
+combining information from the solved
+
+On the basis of the AlphaFold model, Pos-
+
+the request of a patient organization, it aims
+
+structures of related proteins, much like
+
+tila’s research group has modelled all likely
+
+traditional homology modelling. AlphaFold2
+
+mutations arising from a single nucleotide
+
+has since been used to predict the structures
+
+substitution into the structure of the Syn-
+
+of more than 200 million proteins. Hassabis
+
+GAP1 protein. If reliable structural infor-
+
+and Jumper were awarded the Nobel Prize
+
+mation was not available, the group used
+
+Supercomputers help to uncover
+the truth about missense
+mutations
+
+in 2024.
+
+sequence-based and other non-structural
+
+For SynGAP1 missense mutations listed in
+
+to meet a real diagnostic need.
+
+prediction methods to assess pathogenicity.
+
+the clinical ClinVar database, Postila’s group
+
+The results produced by the modelling
+
+has taken the structure-based analysis
+
+have been compiled in the SynGAP Mis-
+
+one step further. The mutations were not
+
+sense (SGM) server, which provides an open
+
+only modelled as static three-dimensional
+
+The structure of the SynGAP1 protein
+
+online portal for assessing the pathogenicity
+
+structures, but the structural changes
+
+produced by AlphaFold2 has been used
+
+of SYNGAP1 missense mutations.
+
+SynGAP Missense Server:
+modelling missense mutations
+and assessing pathogenicity
+
+caused by them were also investigated
+
+the accuracy of the calculations is in a class
+
+information on assessing the pathogenicity
+
+thoroughly using molecular dynamics (MD)
+
+of its own.
+
+of SYNGAP1 missense mutations. New
+
+simulations.
+
+Without the high-performance comput-
+
+prediction methods such as AlphaMissense,
+
+These atomistic simulations are based on
+
+ing provided by CSC – IT Center for Science,
+
+which is based on AlphaFold, are appearing
+
+a semi-empirical force field model, in which
+
+such extensive computation would not have
+
+at an accelerating pace.
+
+the atoms of amino acids are represented as
+
+been possible. Postila praises the collabora-
+
+if they were spheres and the bonds between
+
+tion with CSC profusely.
+
+At the structural level, the group is investigating how missense mutations affect
+
+these spheres act like small springs. When
+
+“At times when it feels as if everything is
+
+the interactions of the SynGAP1 protein
+
+heat is added to the model, the atoms begin
+
+being cut, a centralized service organization
+
+with other proteins or, for example, the cell
+
+to move, the bonds flex and parts of the pro-
+
+like CSC is an excellent arrangement for a re-
+
+membrane.
+
+tein interact with one another. The protein
+
+search group like ours. Hopefully this will not
+
+begins to “live” or “breathe” in the same way
+
+change in the future either.”
+
+as happens in real cells.
+
+When examining gene sequences and
+protein structures as well as abstract patho-
+
+The project’s simulations have been run
+
+genicity predictions, it is easy to forget that
+
+These computer simulations make it possi-
+
+mainly on the GPU partition of the Puhti su-
+
+proteins do not function alone. Inside the
+
+ble to determine precisely how missense mu-
+
+percomputer. Postila’s group has, however,
+
+cell, they exist in constant, dynamic interac-
+
+tations alter the protein’s three-dimensional
+
+also used the Mahti supercomputer in sim-
+
+tion with one another.
+
+structure and, importantly, predict which of
+
+ulations and AlphaFold modelling. Running
+
+SynGAP1 is no exception in this regard: its
+
+them prompts big enough change to cause
+
+one simulation covering about 140,000 at-
+
+coiled-coil (CC) domain from each protein
+
+the neurological disorder.
+
+oms typically takes a couple of days, and in
+
+chain wraps around the neighboring chains,
+
+Despite the apparent simplicity of the
+method, the computational load is enormous,
+
+addition all simulations must be repeated at
+
+forming a three-stranded bundle that sta-
+
+least three times.
+
+bilizes the trimeric assembly of SynGAP1.
+
+and simulations even on the scale of nano-
+
+“The model is not fully deterministic, and in
+
+In addition to itself, SynGAP1 also binds to
+
+seconds require the use of supercomputers.
+
+successive simulations there can be small dif-
+
+regulatory proteins such as Ras and Rap GT-
+
+In the research, 211 missense variants have
+
+ferences. Multiple runs ensure that we have
+
+Pases and to various scaffold proteins such
+
+been MD-simulated for a total of about 100
+
+understood correctly,” Postila notes.
+
+as PSD95, which are central to neuronal sig-
+
+microseconds (150 ns × 3 × 211). In addi-
+
+naling and synapse function.
+
+other variants present at the known struc-
+
+Looking to the future: the
+interactions of the SynGAP1
+protein
+
+tural parts as well. Based on benchmarking,
+
+The research led by Postila actively aims to
+
+systems that include several interacting com-
+
+expand the SGM server to include the best
+
+ponents,” Postila notes.
+
+tion, folding stability calculations based on
+MD simulations have been performed for
+
+“As computational power grows, we can
+increase our understanding by running ever
+longer simulations and modelling ever larger
+
+MORE INFORMATION
+Text, researchers’ group photograph and video:
+
+CSC – IT Center for Science Ltd
+
+ELIXIR
+
+Juha Merimaa 27.2.2026
+
+is a non-profit limited company owned by the
+state and administered by the Ministry of
+Education and Culture. CSC maintains and develops the state-owned centralised information
+technology infrastructure.
+
+is a distributed European infrastructure serving
+life science research. It offers, in a combined
+way, data resources, software tools, training,
+cloud services and high-performance computing resources from 21 countries and the European Molecular Biology Laboratory EMBL. Its
+Finnish node is CSC – IT Center for Science Ltd.
+
+http://www.csc.fi/
+https://research.csc.fi/cloud-computing
+
+https://www.elixir-finland.org/
+http://www.elixir-europe.org/
+
+ELIXIR FINLAND
+Tel. +358 9 457 28 21 | e-email: servicedesk@csc.fi
+www.elixir-europe-org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 

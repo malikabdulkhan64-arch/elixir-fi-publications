@@ -1,0 +1,306 @@
+Web-mikroskooppi tallentaa
+kudosnäytteet pilveen
+
+Suomalaisten lääkärien Johan ja
+Mikael Lundinin keksintö tarjoaa
+tehokkaan ratkaisun kudosleikekuvien analysoimiseen ja
+tallentamiseen.
+Tutkimusdata lisääntyy valtavasti vuosi vuodelta, mikä edellyttää ohjelmistonkehittäjiltä jatkuvaa aktiivisuutta. Isoja datamääriä
+on pystyttävä analysoimaan ohjelmistoilla,
+jotka eivät pistä työasemaa jumiin.
+Suomen molekyylilääketieteen instituutin (FIMM) tutkimusjohtaja Johan Lundin
+tutkii ja kehittää kuvaperustaista diagnostiikkaa konenäköratkaisujen avulla.
+Tulevaisuudessa eri datalähteitä, geneettistä dataa, kudosdataa ja kliinistä
+
+potilasdataa, yhdistämällä voidaan laatia
+persoonakohtaisia tautiennusteita ja hoitomuotoja. Tätä on sovellettu erityisesti rinta- ja eturauhassyövän sekä paksunsuolen
+syövän hoitamisessa.
+Helsingin yliopistollisessa keskussairaalassa 2000-luvun alussa työskennellessään
+Lundin turhautui siihen, miten hankalaa isojen kudosleikekuvien käsittely oli työasemilla. Kudosleikekuvat ovat 1-2 gigan kokoisia,
+joten niiden tallentaminen omalle kovalevylle ei ole järkevää. Kuvien pyörittely on myös
+hidasta. Johan Lundin alkoi miettiä veljensä
+Mikaelin kanssa toimivaa ohjelmistoratkaisua ongelmaan.
+Veljekset kehittivät täysin web-pohjaisen ohjelmiston, jonka olennaisia osia ovat
+tehokas kuvapalvelin sekä web-käyttöliit-
+
+tymä, joka toimii kaikilla selaimilla. Heidän
+käyttämänsä kompressioalgoritmin avulla
+kuvat vievät vähemmän tilaa ja latautuvat
+nopeasti. Kahden gigatavun näytekuva voidaan kompressoida puolen gigan kokoiseksi.
+Kudosnäyte tallennetaan pilveen ja isoa datamäärää voidaan käsitellä omalta työasemalta helposti ja nopeasti.
+Verkossa toimivaa mikroskooppipalvelua voi käyttää kaikilla selaimilla ja
+tableteilla, myös älypuhelimilla. WebMicroscope® on myös yhteensopiva eri
+mikroskooppivalmistajien kuvaformaattien kanssa. Web-mikroskoopilla on mahdollista tutkia erittäin laajoja aineistoja ja
+se sopii hyvin myös yhteistyöprojektien
+yhteiseksi digitoitujen kuvien hallinta- ja
+analysointipaikaksi.
+
+Elixir Finland Node
+
+1
+
+”Palveluun on ollut todella kasvavaa kiinnostusta. Lääkärit, tutkijat ja opettajat ovat
+siirtymässä digitaaliseen mikroskopiaan.
+Verkossa toimiva pilvipohjainen palvelu on
+edistyksellinen ratkaisu digitaalisen mikroskopian käyttäjille kaikkialla maailmassa”,
+toteaa palvelua tarjoavan Fimmicin toimitusjohtaja Kaisa Helminen. Helminen on
+koulutukseltaan biokemisti ja työskennellyt
+aiemmin useissa bioalan firmoissa.
+Fimmic perustettiin vuonna 2013 ja seuraavana vuonna palvelua alettiin kaupallistaa. Fimmicin asiakkaita ovat mm. yliopistot, tutkimuslaitokset, lääkeyritykset sekä
+ulkoista laadunvalvontaa tekevät yritykset.
+Ulkoinen laadunvalvonta tehostuu kun näytteitä voidaan lähettää virtuaalisesti analysoitavaksi sen sijaan, että lasilevyillä olevia
+näytteitä postitettaisiin laboratorioihin.
+WebMicroscope-ohjelmistoa myydään
+pilvipalveluna, tai paikallisesti asennettavana
+ratkaisuna. Asiakkailla on oma käyttäjätunnuksin suojattu WebMicroscope-portaali tai
+tili pilvipalvelussa, jonne kuvat taltioidaan.
+Näiden palvelujen tuottamisen kumppanina Fimmic käyttää CSC:n datakeskuksen cPouta-pilvipalvelua. Se tarjoaa
+web-mikroskoopin käyttäjille oman palvelimen, nopean kaistaleveyden ja valtavasti
+tallennustilaa. Näin taataan, että palvelu toimii mahdollisimman tehokkaasti.
+Web-mikroskooppi soveltuu myös biopankeille kudosnäytteiden hallinnoimiseen.
+Palvelu voidaan räätälöidä yksittäiselle
+biopankille sopivaksi.
+
+Näytteen tallennus suoraan
+asiakkaan tilille
+Mikroskooppiskannerit ovat kalliita laitteita
+– hinta vaihtelee tyypillisesti 150 000 – 300
+000 euron välillä. Skannereiden määrä kuitenkin lisääntyy ja kun kuvia skannataan,
+monelle käyttäjälle kätevin ja edullisin ratkaisu on tallentaa ne suoraan pilveen.
+”Mikäli asiakkaalla ei ole mahdollisuutta
+käyttää skanneria, hän voi lähettää näytteet
+meille skannattavaksi. Me tallennamme digitoidut näytteet suoraan asiakkaan WebMicroscope-tilille”, Helminen kertoo.
+WebMicroscope-portaalin kautta käyttäjä voi jakaa omia mikroskooppikuviaan eri
+tutkimusryhmille ja yhteistyökumppaneille
+
+ympäri maailmaa. Tämä on tärkeä ominaisuus, koska esimerkiksi lääkeainesuunnittelussa testitulosten jakaminen nopeasti
+tutkimusryhmien ja lääkeyhtiöiden kesken
+on edellytys läpimurroille. Lääkekehitykseen liittyvä tutkimus on yksi Fimmicin
+painotuksista.
+Perinteisellä mikroskoopilla voidaan
+tarkastella vain pientä osaa näytteestä kerrallaan. Mikroskooppiskanneri kuvaa koko
+näytteen suurella objektiivilla, jolloin koko
+näyte on yksityiskohtineen digitoitu. Syntynyttä kuvaa voidaan web-mikroskoopin
+avulla katsella helposti ja nopeasti, paikasta
+riippumatta.
+”Tarkasteltavaksi voidaan ottaa osa kudosnäytteestä Google Mapsin tavoin ja katsoa siitä vain osa ja siirtyä nopeasti toiseen
+kohtaan. Kuvaa ei tallenneta työasemille,
+vaan se latautuu verkon yli suoraan kuvapalvelimesta.”
+Kaikissa Suomen lääketiedettä opettavissa yliopistoissa käytetään tänä vuonna
+web-mikroskooppia opetustarkoituksiin
+anatomian ja patologian kursseilla. Webmikroskoopin avulla digitoituja näytteitä
+voidaan helposti jakaa opiskelijoille ja liittää oheen muita dokumentteja ja videoita.
+Omat sivut voidaan suojata salasanalla ja
+ohjelmiston avulla voidaan suorittaa myös
+tenttejä. Virtuaalisia näytteitä voidaan katsoa etäopetuksessa vaikkapa tableteilta tai
+älypuhelimilta ja luokkahuoneessa isolta
+näytöltä. Sovellus sopii erinomaisesti monipistetunnistusta hyödyntäviin Multitouch
+
+–näyttöihin. Massiivisia kudosleikekuvia voidaan tällöin tarkastella helposti ja nopeasti
+suurella kosketusnäytöllä isommankin ryhmän kesken.
+
+Konenäköä kehitetään
+Mikroskooppiskanneri tuottaa paljon dataa. Tarkasteltavana voi olla miljoonia havaintopisteitä, joiden käsittelyyn tarvitaan
+laskentatehoa ja hyviä algoritmeja. Fimmicin suunnitelmissa on kehittää ohjelmistoa eteenpäin ja tuoda siihen kvantitatiivisen kuva-analyysin työkaluja, algoritmeja.
+Kaisa Helmisen mukaan mahdollisia tutkimuskohteita, joihin algoritmeja voidaan
+käyttää, on valtavasti.
+”Konenäköalgoritmit perustuvat signaalin käsittelyyn. Konetta opetetaan kymmenillä ellei sadoilla kuvilla tunnistamaan
+tietty signaali taustasta, esim. värjätyt solut
+muusta kudoksesta. Seulonta on tapauskohtaista ja vaihtelee, miten eri näytteitä on
+käsitelty. Algoritmi on juuri niin hyvä kuin se
+on opetettu.”
+Tähän kaikkeen tarvitaan laskentatehoa,
+jota saadaan mm. CSC – Tieteen tietotekniikan keskuksen supertietokoneista.
+”Laskentatehoa vaaditaan paljon, koska
+tutkittavat kuvat ovat ns. suurkuvia (whole
+slide images). Toki näistä saatetaan rajata
+pienempiä alueita analyysiä varten, mutta
+silti laskentatehoa vaaditaan paljon, jotta
+analyysi ei veisi liikaa aikaa”, Kaisa Helminen
+huomauttaa.
+
+Lisätietoja:
+
+Fimmic oy
+Fimmic kehittää teknologiaa ja palveluja
+liittyen digitaaliseen mikroskooppikuvantamisen, kuva-analyysin ja informatiikan
+teknologiaa ja palveluja.
+http://www.fimmic.com
+
+CsC – tieteen tietotekniikan
+keskus oy
+CSC– Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja
+
+kehittää valtion omistamaa keskitettyä
+tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+eLiXiR
+ELIXIR rakentaa Eurooppaan biologisen
+informaation infrastruktuurin bioalan tutkimuksen tueksi. Sen Suomen keskus on
+CSC – Tieteen tietotekniikan keskus Oy .
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+Katso video ▶
+
+
+
+Webmicroscope Stores Tissue Samples in the Cloud
+An invention of the Finnish doctors Johan and Mikael Lundin provides an effective solution for the
+analysis and storage of tissue section images.
+
+The volume of research data is increasing enormously year after year, requiring a continuously active approach from
+software developers. It must be possible to analyse large amounts of data with
+software that does not jam the workstation. Johan Lundin, Research Director at
+the Institute for Molecular Medicine Finland (FIMM), studies and develops image-based diagnostics using machine vision
+solutions. In future, it will become possible
+to produce individualised disease prognoses and treatments by combining various
+data sources, genetic data, tissue data and
+clinical patient data. This has been applied
+especially in the treatment of breast, prostate and colon cancer.
+When he was working at the Helsinki University Hospital in the early 2000s,
+
+Lundin became frustrated with how difficult it was to process large tissue section
+images at the workstations. The size of tissue section images is 1–2 gigabytes, so storing them on your own hard drives does not
+make sense. Rotating the images is also slow.
+With his brother Mikael, Johan Lundin started thinking about a functional software solution for the problem.
+The brothers developed a fully webbased software program, the essential
+components of which are an efficient image server and a web interface that works
+with all browsers. With their compression
+algorithm, images take up less space and
+load quickly. A two gigabyte sample image can be compressed to the size of half
+a gigabyte. The tissue sample is stored in
+the cloud and large amounts of data can
+
+be processed quickly and easily from your
+own workstation.
+The online microscope service can be
+used with all browsers and tablets, including smartphones. WebMicroscope® is also
+compatible with the image formats of different microscope manufacturers. WebMicroscope enables the study of very extensive
+materials and is also ideal for collaborative
+projects as a joint management and analysis
+space for digitised images.
+“There has been a growing interest in the
+service. Doctors, researchers and teachers
+are shifting to digital microscopy. An online
+cloud-based service is a progressive solution for the users of digital microscopy all
+over the world”, says Kaisa Helminen, CEO
+of the service’s provider, Fimmic. Helminen is a trained biochemist and has previous-
+
+ly worked for several companies in the bioindustry.
+Fimmic was established in 2013 and the
+commercialisation of the service started the
+following year. Fimmic’s customers include
+universities, research institutes, pharmaceutical companies and companies conducting external quality control. External quality control is enhanced when samples can be
+sent for analysis virtually instead of mailing
+samples on glass slides to laboratories.
+Fimmic uses the cPouta cloud service
+of CSC’s data centre as a partner in providing these services. It offers the WebMicroscope users their own server, a high-speed
+bandwidth and a massive amount of storage
+space. This ensures that the service works
+as efficiently as possible. WebMicroscope is
+also suitable for biobanks for tissue sample
+management. The service can be customised
+to suit a particular biobank.
+
+Samples stored directly
+in the customer’s account
+Microscope scanners are expensive devices with the price typically varying
+between 150,000 and 300,000 euros. However, the number of scanners is increasing and, when images are scanned, the
+most convenient and least expensive solution for many users is to store them directly in the cloud.
+“If a customer does not have the opportunity to use a scanner, the samples can be
+sent to us for scanning. We will store the
+digitised samples directly in the customer’s
+WebMicroscope account”, Helminen says.
+Through the WebMicroscope portal, users can share their own microscope images
+with different research groups and partners
+around the world. This is an important feature because in drug design, for example,
+the rapid sharing of test results between research groups and pharmaceutical companies is a prerequisite for breakthroughs. Research related to drug development is one of
+Fimmic’s focuses.
+
+With a traditional microscope, only a
+small portion of a sample can be examined
+at one time. A microscope scanner takes a
+picture of the sample with a large objective,
+digitising the entire sample in detail. With
+WebMicroscope, the resulting image can
+be viewed easily and quickly, regardless of
+location.
+“You can select a section of the tissue
+sample to be examined, similarly to Google Maps, and only look at a part of it, quickly moving to another spot. The image is not
+saved on the workstations, but is rather
+loaded over the network directly from the
+image server.”
+All Finnish universities teaching medicine use WebMicroscope for educational
+purposes at anatomy and pathology courses. WebMicroscope allows digitised samples
+to be easily shared with students along with
+other documents and videos.
+You can secure your own pages with a
+password and the software can also be used
+to complete exams. The virtual samples can
+be viewed using a tablet or a smartphone in
+distance education, or on a large screen in
+the classroom. The application is ideal for
+multi-touch screens that utilise multiple
+points of contact. Massive tissue section images can then be viewed easily and quickly
+on a large touch screen even with a larger
+group.
+
+Machine vision under
+development
+A microscope scanner produces a lot of
+data. There may be millions of observation points to examine, the processing of
+which requires computing power and good
+algorithms. Fimmic plans to further develop the software and introduce quantitative image analysis tools, algorithms. According to Kaisa Helminen, the number of potential research subjects that algorithms
+can be used for is huge.
+“Machine vision algorithms are based
+on signal processing. With dozens or even
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+hundreds of images, the machine is taught
+to identify a particular signal from the background, for example stained cells from other
+tissue. Screening is case-specific and it varies
+how different samples have been processed.
+An algorithm is just as good as it has been
+taught to be.”
+All of this requires computing power obtained, for example, from the supercomputers of CSC – IT Center for Science.
+“A lot of computing power is required because the images being studied are so-called
+whole slide images. Smaller sections of these
+may, of course, be selected for analysis, but
+a lot of computing power is still required so
+that the analysis would not take too much
+time”, Kaisa Helminen notes.
+Ari Turunen
+
+FURTHER INFORMATION:
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the
+biological sector. It brings together the
+leading organisations of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form
+a common infrastructure for biological
+information. CSC – IT Center for Science is the Finnish centre within this
+infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

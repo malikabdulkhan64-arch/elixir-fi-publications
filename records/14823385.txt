@@ -1,0 +1,510 @@
+Geneettinen testaus parantaa lääkehoitoja
+Helsingin yliopiston farmakogenetiikan professori Mikko Niemi tutkii geenien vaikutusta lääkkeiden
+tehoon ja turvallisuuteen. Vastikään julkaistussa tutkimuksessa analysoitiin 1,4 miljoonan suomalaisen potilaan lääkityksiä ja saatiin selville, että neljäsosa potilaista sai lääkehoitoa, jonka tehoa tai
+turvallisuutta olisi voitu parantaa huomioimalla potilaan perimä. Tutkimuksessa hyödynnettiin THL:n
+rekistereitä ja biopankkien dataa.
+
+Ihmiset reagoivat lääkkeisiin eri tavoin, osalle
+lääkehoidon teho jää puutteelliseksi ja osalle
+se aiheuttaa haittavaikutuksia. Syynä poikkeavaan vasteeseen voivat olla fyysiset ominaisuutemme, muu lääkitys ja geneettinen
+perimämme. Jos potilaiden perimästä saatu
+tieto olisi lääkäreiden saatavilla, lääkekulut ja
+merkittävät haittavaikutukset usein vähentyisivät. Myös sairauspäivien määrä vähenisi.
+Viimeisen viiden vuoden aikana geenitestaus terveydenhuollossa on lisääntynyt.
+”Tutkimusnäyttöä alkaa olla paljon. Nyt
+on varmaankin löydetty keskeiset geenit lääkevasteelle. Monet ovat sellaisia, jotka säätelevät lääkkeiden määrää elimistössä. Usein
+yksi geeni vaikuttaa moneen erityyppiseen
+lääkkeeseen,” sanoo Mikko Niemi.
+
+Geenipaneelilla voidaan
+ennakoida lääkkeen sopivuutta
+Viime vuosina on kehitetty erilaisia geenipaneeleja, joilla voi analysoida useita geenejä
+
+samanaikaisesti. Tätä voi pitää terveydenhuollossa läpimurtona. Potilaan verestä, syljestä tai kudoksesta eristetään DNA. Massiivinen rinnakkaissekvensointi mahdollistaa
+monien geenien samanaikaisen kohdennetun
+tutkimisen. Paneeleita voidaan suunnitella
+tunnistamaan geneettisiä variaatioita, jotka
+vaikuttavat esimerkiksi sairastumisriskiin,
+lääkevasteeseen tai tiettyjen perinnöllisten
+sairauksien esiintymiseen.
+Farmakogeneettisten laboratoriotutkimusten käytössä tapahtui edistys vuonna
+2020 Euroopan lääkeviraston (EMA) myötä.
+”Tuolloin virasto antoi fluoropyrimidiinisyöpälääkkeisiin liittyvän suosituksen testata
+perinnöllinen DPYD-puutos ennen lääkityksen aloittamista. Näin voidaan ehkäistä kyseisten syöpälääkkeiden aiheuttamia vakavia
+haittavaikutuksia. Testaus on ollut rutiinia
+viraston suosituksesta lähtien.”
+Farmakogeneettiset paneelit käsittävät
+tavallisesti 10–20 geeniä.
+
+”Ihmisillä on 20 000 geeniä. 10–20 geenin
+vaikutukset lääkehoitoihin tunnetaan hyvin. Ne
+ovat keskeisiä lääkevaikutukselle”, sanoo Niemi.
+HUS:n farmakogeneettinen geenipaneeli
+kattaa 12 yleisintä ja kliinisesti merkittävintä
+lääkehoitoihin vaikuttavaa geeniä. Näiden valinnassa on otettu huomioon kansainväliset
+hoitosuositukset, lääkkeiden valmisteyhteenvedot ja geenimuunnosten esiintyvyydet eri
+väestöissä. Testin tulos näkyy OmaKannassa
+(https://www.kanta.fi/omakanta), nimikkeellä
+B-PGx-D, Farmakogeneettinen paneeli. OmaKanta on kansalaisten verkkopalvelu, jossa
+voit nähdä reseptit, tutkimustulokset sekä
+hoitoon liittyvät kirjaukset.
+”Paneelissa on ideana se, että kun yhden
+lääkkeen sopivuutta testataan, niin potilaalla
+on tulevaisuutta ajatellen myös moniin muihin lääkkeisiin liittyvät geneettiset tekijät jo
+valmiiksi testattuina.”
+Niemen mukaan testauksen parannuttua
+tiedossa on nyt enemmän sellaisia lääkkeitä,
+
+Esimerkkejä
+CYP-entsyymeistä:
+CYP3A4: Yksi yleisimmistä lääkkeitä
+metaboloivista entsyymeistä. Metaboloi esimerkiksi statiineja, bentsodiatsepiineja ja HIV-lääkkeitä. Vastaa
+jopa 50 % lääkkeiden metaboliasta.
+CYP2C9: Metaboloi ei-stereoidisia
+tulehduskipulääkkeitä (kuten ibuprofeenia) ja antikoagulantti varfariinia.
+CYP2D6: Osallistuu monien psyykenlääkkeiden ja opioidien aineenvaihduntaan.
+
+Sytokromi P450 -entsyymit katalysoivat kemiallisia reaktioita, jotka muuntavat lääkeaineita
+helpommin elimistöstä poistettaviksi yhdisteiksi. Lääkkeet voivat estää tai aktivoida sytokromi
+P450 -entsyymejä, mikä voi vaikuttaa muiden samanaikaisesti käytettyjen lääkkeiden metaboliaan. Tämä voi johtaa joko lääkkeen vaikutuksen tehostumiseen tai heikentymiseen ja haittavaikutuksiin. Sytokromi P450 -entsyymien aktiivisuus vaihtelee geneettisesti, mikä vaikuttaa
+siihen, kuinka tehokkaasti eri ihmiset metabolisoivat lääkkeitä.
+joihin geeneillä on merkitystä. Tämän ansiosta
+esimerkiksi syöpäsairauksien lääkehoito on
+parantunut. Myös psykiatriassa geenitiedon
+käyttö on yleistynyt.
+”Meillä alkaa olla hyvää tutkimusnäyttöä
+farmakogenetiikan hyödyistä masennuksen
+hoidossa. Geenitestaus on päätynyt masennuksen Käypä-hoito suositukseen.”
+Käypä hoito -suositus on suomalaisen lääkäriseura Duodecimin julkaisema asiantuntijayhteenveto yksittäisen sairauden diagnostiikasta ja hoidon vaikuttavuudesta.
+
+Neljäsosan lääkitystä voitaisiin
+parantaa geenitiedolla
+Yksittäisten lääkeaineiden annostarve saattaa vaihdella eri yksilöillä jopa yli 10-kertaisesti. Se voi johtua siitä, miten nopeasti
+tai hitaasti lääkeaine poistuu elimistöstä.
+Sytokromi-entsyymit (CYP) ovat keskeisiä
+lääkkeiden pilkkomisessa ja poistamisessa
+elimistöstä. CYP-entsyymien aktiivisuuden
+geneettinen vaihtelu on suurta. Vaihtelu voi
+johtaa eri lääkeaineen pitoisuuksien ja vasteiden moninkertaisiin eroihin eri yksilöissä.
+
+Toistaiseksi on vain vähän tietoa siitä,
+kuinka hyödyllisiä ja kustannustehokkaita
+farmakogeneettiset testit olisivat, jos kaikkien sairaalapotilaiden geneettinen tausta
+selvitettäisiin. Mikko Niemen johtamassa
+tutkimuksessa tehtiin maanlaajuinen analyysi, jossa olivat mukana kaikki sisätautien ja
+kirurgisella osastolla olleet sairaalapotilaat
+Suomessa. Lisäksi mukana oli yliopistosairaalan potilaita, joista oli saatavilla geenitietoa THL:n biopankista. Biopankkiin on
+tallennettu FINRISKI-aineistoa, joka sisältää
+poikkeuksellisen paljon monipuolista dataa
+suomalaisen väestön terveydestä, kuten
+laboratoriomittauksia ja terveysrekisteritietoja.
+Maanlaajuisessa kohortissa oli 1,4 miljoonan suomalaisen tiedot, jotka oli saatu THL:n
+hallinnoimista rekistereistä. Kaksi vuotta sairaalahoidon jälkeen 60% potilaista oli ostanut
+apteekista jotakin sellaista reseptilääkettä,
+johon geenitiedolla on merkitystä.
+”Seurasimme sellaisten lääkkeiden ostoja, joista tiesimme, että genetiikka vaikuttaa
+lääkkeen sopivuuteen. Kun analysoimme gee-
+
+CYP2C19: Vaikuttaa klopidogreeliin
+(veren hyytymistä estävä lääke). Vaikuttaa joidenkin masennuslääkkeiden
+pitoisuuksiin veressä, mikä voi vaikuttaa sekä tehoon että haittavaikutusten
+esiintymiseen.
+
+nimuunnokset, tiedämme nyt varmasti, että
+99 % suomalaisista on johonkin lääkkeeseen
+kliinisesti merkittävästi vaikuttava geneettinen muoto jossakin geenissä.”
+Yliopistosairaalan otoksessa oli 1000 potilasta, joiden geneettinen tieto oli biopankista
+saatavissa. 40% potilaista sai sairaalassa ollessaan jotakin sellaista lääkettä, jonka käytössä
+geenitesteillä voi olla hyötyä. Neljäsosalla oli
+sellainen geenin ja lääkkeen yhdistelmä, joita
+tutkijat eivät suosittele: lääkettä tulisi käyttää
+eri annoksella tai olisi hyvä valita kokonaan
+toinen lääke.
+”Geneettinen vaihtelu on yleistä ja vaikuttaa yleisesti käytettyihin lääkkeisiin”, kiteyttää
+Niemi tutkimuksen tulokset.
+Niemen mukaan geenitiedosta voisi olla
+suurta hyötyä lääkehoidossa.
+”Tutkimusnäytön perusteella moni potilas voisi hyötyä lääkehoidon muuttamisesta
+geenitiedon perusteella.”
+Hyödyt ovat myös yhteiskunnalle suuret.
+Suomessa on hyvä rekistereiden ja genomidatan hallinnointi. Farmakogeneettisten paneelien käytössä Suomi on edelläkävijä.
+
+Farmakogeneettiset paneelitutkimukset
+kattavat 10–20 geeniä, jotka liittyvät lääkeaineenvaihduntaan, lääkevaikutuksiin tai
+haittavaikutusten riskiin. Ne ovat erityisen
+hyödyllisiä syöpien, psykiatristen ja sydän- ja
+verisuonisairauksien hoidossa.
+CYP-geenien avulla tuotetaan sytokromi
+P450 -entsyymejä, jotka ovat tärkeitä monien lääkeaineiden ja elimistön omien yhdisteiden (esim. steroidit ja rasvahapot) aineenvaihdunnassa. Nämä geenit ovat erittäin
+tärkeitä lääkkeiden aineenvaihdunnassa ja
+vaikuttavat siihen, miten yksilö reagoi lääkkeisiin. Geneettiset erot voivat olla ratkaisevassa asemassa lääkehoidon onnistumisessa.
+”Jatkossa on tarkoitus arvioida farmakogeneettisen paneelitutkimuksen taloudellista ja terveydellistä hyötyä. Tarkoitus on
+selvittää farmakogeneettisesti testattujen
+suomalaisten potilaiden hoidon kustannuksia
+ja verrata tätä tilanteeseen missä geenitestejä ei ole käytetty. Jos esimerkiksi voitaisiin
+tunnistaa se kymmenesosa potilaista, jotka
+
+eniten hyötyvät geenitiedosta, säästettäisiin
+terveydenhuollon kustannuksissa, lääkkeissä
+ja sairaspoissaoloissa.”
+Mikko Niemen tutkimusryhmä on käyttänyt Suomen ELIXIR-keskuksen CSC:n laskentapalveluja geenidatan analysoimiseen. Datan
+hallinnassa on käytetty CSC:n sensitiivisen
+datan alustaa.
+Vuonna 2022 käynnistettyä genomidatan
+infrastruktuurin GDI:n (Genomic Data Infrastructure) tarkoituksena on luoda federoitu
+infrastruktuuri, joka mahdollistaa tutkijoille
+pääsyn eurooppalaisista kerättyyn genomidataan sekä kliiniseen dataan.
+Tulevaisuudessa eurooppalaisia odottavat
+entistä nopeammat ja tarkemmat diagnoosit.
+Kerätty ja analysoitu genomidata mahdollistaa paremman lääkeainesuunnittelun ja
+ennaltaehkäisevät lääkehoidot.
+Mikko Niemen mielestä on keskeistä,
+että tutkijoilla on tällainen infrastruktuuri
+käytössä.
+”Laadukkaasti tallennettu genomidata
+on olennainen tulevaisuuden tutkimukselle. Se varmistaa, että pystytään löytämään
+uusia lääkehoidon tehoon ja turvallisuuteen
+vaikuttavia geneettisiä tekijöitä, arvioimaan
+niiden vaikutusta ja merkitystä ja saamaan
+ne lopulta käyttöön.”
+GDI mahdollistaa retrospektiivisen tutkimuksen, kuten kustannus-hyötyanalyysin
+eurooppalaisissa laajoissa väestötutkimuksissa, kuten Niemi on kuvannut.
+”Yhdistämällä geneettisiä tietoja sairausja hoitotietoihin GDI auttaa tutkijoita tunnistamaan erityisiä hoitoja ja geneettisiä variaatioita sisältäviä potilasryhmiä eri puolilta
+
+Eurooppaa. Tämä kasvattaa kohorttien kokoa
+ja tukee uusien geneettisten vaikutusten löytämistä lääkehoitoon”, kertoo CSC:n vanhempi
+koordinaattori Dylan Spalding, joka on GDI:n
+työpaketti 5:n toinen vetäjä.
+”Lääkäreille, joilla on potilas, joka ei reagoi
+lääkitykseen odotetusti, GDI tarjoaa mahdollisuuden löytää kollegoita muista Euroopan
+maista, joilla voi olla samankaltaisia potilaita.
+Näin he voivat hyödyntää toisten kokemuksia
+tehokkaammista hoitomuodoista ja parantaa
+potilaidensa hoitoa.”
+1.2.2025 | Ari Turunen
+Value of Pharmacogenetic Testing
+Assessed with Real-World Drug
+Utilization and Genotype Data
+Kaisa Litonius, Noora Kulla , Petra Falkenbach,
+Kati Kristiansson, Katriina Tarkiainen, Liisa
+Ukkola-Vuoti, Mari Korhonen, Sofia Khan, Johanna Sistonen , Arto Orpana, Mats Lindstedt,
+Tommi Nyrönen, Markus Perola, Miia Turpeinen, Ville Kytö, Aleksi Tornio, Mikko Niemi
+https://ascpt.onlinelibrary.wiley.com/doi/
+full/10.1002/cpt.3458
+
+DOI: 10.1002/cpt.3458
+Tutkimusta oli rahoittamassa Suomen Akatemia
+ja Sosiaali- ja terveysministeriö. Farmakogenetiikan pilottia olivat mukana suunnittelemassa ja toteuttamassa Helsingin yliopiston ja
+HUSin Kaisa Litonius, Mikko Niemi ja Katriina
+Tarkiainen, Turun yliopiston ja TYKSin Noora
+Kulla, Aleksi Tornio, Kristiina Cajanus ja Ville
+Kytö, Oulun yliopiston Petra Falkenbach ja
+Miia Turpeinen, THL:n Markus Perola, Kati
+Kristiansson ja Liisa Ukkola-Vuoti, HUS:n Arto
+Orpana, Mari Korhonen, Johanna Sistonen ja
+Sofia Khan sekä CSC:n Tommi Nyrönen ja Mats
+Lindstedt.
+
+LISÄTIETOJA:
+HUS
+www.hus.fi
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+Genetic testing improves medication safety and effectiveness
+Professor Mikko Niemi, a pharmacogenetics expert at the University of Helsinki, studies the impact of
+genes on the effectiveness and safety of medications. In a recently published study, the medications of
+1.4 million Finnish patients were analysed, revealing that a quarter of patients received medications
+whose efficacy or safety could have been improved by considering the patient’s genome. The study
+used data from registries of the Finnish Institute for Health and Welfare (THL) and biobank data.
+
+People react to medications differently
+– some experience insufficient effectiveness,
+while others may have adverse effects. The
+reason for varying responses may be our
+physical characteristics, other medication,
+or genome. If doctors had access to information about patients’ genetics, medication
+costs and significant adverse effects could
+often be reduced, and the number of days of
+sick leave would also decrease.
+In the past five years, genetic testing in
+healthcare has increased.
+“There’s now a wealth of research evidence. The key genes influencing drug response
+have likely been identified. Many of them
+regulate the amount of a drug in the body.
+Often, one gene affects many different types
+of medications,” Niemi says.
+
+A gene panel can be used to predict
+the suitability of a medication
+In recent years, various gene panels have
+been developed to analyse multiple genes
+
+simultaneously. This can be considered a
+breakthrough in healthcare. DNA is extracted from the patient’s blood, saliva or tissue.
+Massive parallel sequencing allows for the
+targeted study of many genes at once. The
+panels can be designed to identify genetic
+variations that may affect, for example, disease risk, drug response or the occurrence
+of certain hereditary diseases.
+Progress in the use of pharmacogenetic laboratory tests occurred in 2020 with
+the involvement of the European Medicines
+Agency (EMA).
+”At that time, the agency issued a recommendation to test for hereditary DPYD
+deficiency before initiating fluoropyrimidine-based cancer treatment. This helps
+prevent serious adverse effects caused by
+these anticancer drugs. Testing has been
+a routine since the agency’s recommendation.”
+Pharmacogenetic panels typically test
+between 10 and 20 genes.
+
+“Humans have 20,000 genes. We know
+well the effects of 10 to 20 genes on drug
+treatment. These are key to drug response,”
+says Niemi.
+Helsinki University Hospital’s (HUS) pharmacogenetic gene panel covers the 12 most
+common and clinically significant genes affecting drug treatments. The selection of these
+genes took into account international guidelines, drug summaries and the prevalence of
+genetic variations in different populations.
+Test results are available in Finnish under
+the title B -PGx-D, in the MyKanta personal health information online service (https://www.kanta.fi/en/mykanta) MyKanta is
+an online, publicly accessible service where
+people can access prescriptions, laboratory
+test results and healthcare records.
+“The idea of the panel is that when the
+suitability of one medication is tested, the
+patient also has all other relevant genetic
+factors for many future medications already tested.”
+
+Examples of CYP
+enzymes:
+CYP3A4: One of the most common
+enzymes responsible for drug metabolism. Among other things, it metabolises statins, benzodiazepines and HIV
+medications, accounting for up to half
+of drug metabolism.
+CYP2C9: Metabolises non-steroidal
+anti-inflammatory drugs (such as ibuprofen) and the anticoagulant warfarin.
+CYP2D6: Involved in the metabolism
+of many psychiatric medications and
+opioids.
+Cytochrome P450 enzymes catalyse chemical reactions that modify drugs to be more easily
+eliminated from the body. Drugs can inhibit or activate these enzymes, affecting the metabolism
+of other medications taken simultaneously. This can lead to either an enhancement or reduction
+in the effect of the medication, as well as potential adverse effects.
+The activity of cytochrome P450 enzymes varies genetically, which affects how efficiently individuals metabolise drugs.
+According to Niemi, with the improvement of testing, more drugs are now known to be influenced by genetics. As a result,
+drug treatment for cancer, for example, has
+improved. The use of genetic information in
+psychiatry has also become more common.
+”We are starting to have solid research
+evidence on the benefits of pharmacogenetics in the treatment of depression. Genetic
+testing has been included in the Current
+Care Guidelines for the treatment of depression.”
+The Current Care Guidelines (Käypä hoito) are expert summaries published by the
+Finnish Medical Society Duodecim on the
+diagnosis and effectiveness of treatments
+for specific diseases.
+
+Genetic information could
+improve the medication for every
+one in four
+The required dosage of individual medications can vary dramatically between individuals, sometimes by more than tenfold. This
+may depend on how quickly or slowly the
+
+body eliminates the medication. Cytochrome enzymes (CYP) play a key role in breaking
+down and eliminating drugs from the body.
+There is considerable genetic variation in
+the activity of CYP enzymes, which can lead
+to vastly different drug concentrations and
+responses in individuals.
+Currently, there is limited knowledge
+about how beneficial and cost-effective pharmacogenetic tests would be if the genetic
+background of all hospital patients were known. Niemi’s research conducted a nationwide
+analysis that included all internal medicine
+and surgical patients in Finnish hospitals, as
+well as a group of university hospital patients
+for whom genetic data was available from
+the THL biobank. The biobank contains the
+FINRISKI data, which holds an exceptionally
+large amount of diverse health data about
+the Finnish population, including laboratory
+tests and health registry data.
+The nationwide cohort included data
+from 1.4 million people in Finland obtained
+from THL-managed registries. Two years after hospitalisation, 60 per cent of patients
+
+CYP2C19: Affects clopidogrel (an antiplatelet medication). Influences the
+blood concentrations of certain antidepressants, which can impact both
+their efficacy and the occurrence of
+adverse effects.
+
+had purchased a prescription medication for
+which genetic information is relevant.
+“We tracked purchases of medications where we knew genetics influences drug suitability.
+By analysing genetic variations, we now know
+for sure that 99 per cent of people in Finland
+have a clinically significant genetic variant affecting the response to at least one medication.”
+The university hospital sample included
+1,000 patients, whose genetic information
+was available from the biobank. Forty per cent
+of these patients received medications during
+their hospital stay for which genetic testing
+could be beneficial. A quarter of them had a
+gene-drug combination that researchers do
+not recommend: the medication should be
+used at a different dosage, or it would be better to choose an entirely different medication.
+“Genetic variation is common and affects
+widely used medications.”
+According to Niemi, genetic information
+could be highly beneficial in drug treatment.
+“Based on current research, many patients could benefit from adjusting their medication based on genetic information.”
+
+Pharmacogenetic panel tests contain 10–20
+genes associated with drug metabolism, drug
+effects, or the risk of adverse effects. They are
+particularly useful in the treatment of cancers, psychiatric disorders, and cardiovascular diseases.
+Using CYP genes, cytochrome P450 enzymes
+are produced, which play a crucial role in the
+metabolism of many drugs and endogenous
+compounds (e.g., steroids and fatty acids).
+These genes are highly significant in drug
+metabolism and influence how individuals
+respond to medications. Genetic differences
+can play a decisive role in the success of drug
+treatments.
+The benefits are also significant for society. Finland has excellent registry and genomic
+data management, and is a leader in the use
+of pharmacogenetic panels.
+”In the future, the aim is to assess the economic and health benefits of pharmacogenetic panel testing. The goal is to examine the
+treatment costs of Finnish patients who ha-
+
+ve undergone pharmacogenetic testing and
+compare this to a situation where genetic
+testing has not been used. For example, if it
+were possible to identify the ten percent of
+patients who benefit the most from genetic
+information, it could lead to savings in healthcare costs, medications, and sick leave.”
+Niemi’s research group has used the computing services of Finland’s ELIXIR Node at
+CSC – IT Center for Science to analyse genetic data. Data management has made use of
+CSC’s sensitive data platform.
+The Genomic Data Infrastructure (GDI)
+launched in 2022 aims to create a federated
+infrastructure for researchers which enables
+an access to European genomic and clinical
+data. In the future, Europeans will have faster
+and more accurate diagnoses. Collected and
+analysed genomic data will enable better drug
+design and preventive treatments.
+Niemi sees it as essential that researchers
+have access to such infrastructure.
+“High-quality genomic data storage is crucial for future research. It ensures that new
+genetic factors influencing drug efficacy and
+safety can be identified and their impact can
+be assessed, and that they can ultimately be
+put into use.”
+GDI will enable retrospective research,
+including cost benefit analysis on European
+scale cohorts, as described by Niemi.
+“By linking genetic information to disease and treatment information, GDI helps researchers to discover cohorts with specific
+treatments and genetic variants across Europe, increasing the size of these cohorts and
+hence supporting the discovery novel genetic
+
+effects on medication”, says senior coordinator Dylan Spalding from CSC. Spalding is the
+co-lead of GDI Work Package 5.
+“For clinicians who have a patient who is
+not responding to medication as expected,
+GDI will also enable them to find other clinicians across Europe who may have similar
+patients with different and more effective
+treatment regimes, and hence improve the
+treatment of these patients.”
+1.2.2025 | Ari Turunen
+Value of Pharmacogenetic Testing
+Assessed with Real-World Drug
+Utilization and Genotype Data
+Kaisa Litonius, Noora Kulla , Petra Falkenbach,
+Kati Kristiansson, Katriina Tarkiainen, Liisa
+Ukkola-Vuoti, Mari Korhonen, Sofia Khan, Johanna Sistonen , Arto Orpana, Mats Lindstedt,
+Tommi Nyrönen, Markus Perola, Miia Turpeinen, Ville Kytö, Aleksi Tornio, Mikko Niemi
+https://ascpt.onlinelibrary.wiley.com/doi/
+full/10.1002/cpt.3458
+
+DOI: 10.1002/cpt.3458
+The research was funded by the Research
+Council of Finland and the Ministry of Social
+Affairs and Health. The pharmacogenetics pilot was co-designed and implemented by Kaisa Litonius, Mikko Niemi and Katriina Tarkiainen from University of Helsinki and Helsinki
+University Hospital (HUS), Noora Kulla, Aleksi Tornio, Kristiina Cajanus and Ville Kytö, from
+University of Turku and Turku University Hospital, Petra Falkenbach and Miia Turpeinen
+from University of Oulu, Markus Perola, Kati
+Kristiansson and Liisa Ukkola-Vuoti from the
+Finnish Institute for Health and Welfare (THL),
+Arto Orpana, Mari Korhonen, Johanna Sistonen
+and Sofia Khan from HUS and Tommi Nyrönen
+and Mats Lindstedt from CSC.
+
+MORE INFORMATION:
+HUS
+www.hus.fi/en
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education and Culture. CSC
+maintains and develops the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+
++358 9 457 2821
+helpdesk@csc.fi
+ELIXIR FINLAND
+cloud-admin@csc.fi
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/aboutwww.elixir-europe.org/about-us/who-we-are/nodes/finland
+us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

@@ -3,117 +3,416 @@ Eeva Vainio, Research Professor at the Natural Resources Institute Finland, hunt
 infect wood-decay fungi and studies their properties. The goal: to use these diseases to control decay
 fungi and save the forestry industry tens of millions of euros.
 
-
-
-
 Root rot causes annual losses worth tens of millions of euros to the forestry industry.
+If you spot Research Professor Eeva Vain-
 
+researcher are root-rot fungi, honey fun-
 
-If you spot Research Professor Eeva Vain-          researcher are root-rot fungi, honey fun-        a rich variety of specialised viruses. Vainio
-io out picking mushrooms, there’s no point         gus and other wood-decay species. And            hopes that one day these pathogens can be
-trying to spy on her favourite foraging            these are no minor organisms. The root-          turned against the very decay fungi they in-
-spots. In the forests of Espoo, Vainio isn’t       rot fungus Heterobasidion parviporum,            habit.
-looking for porcini or chanterelles. What          for example, causes a disease in which the         Much about fungal viruses remains un-
-interests this Natural Resources Institute         base and root system of a spruce tree can        known. One thing, however, is certain:
-                                                   rot several metres up the trunk.                 there are a great many of them. As detec-
-                                                     Wood-decay fungi rarely top anyone’s           tion techniques have improved, new virus-
-                                                   list of welcome finds. Besides being most-       es keep turning up. According to Vainio, al-
-                                                   ly inedible, they cost Finnish forestry tens     most every fungus examined so far has been
-                                                   of millions of euros a year. A single root-rot   found to carry viruses.
-                                                   individual has been known to infect more           “Not necessarily every single individual,
-                                                   than 50 trees. Honey fungus, meanwhile,          but nearly all the species we’ve studied have
-                                                   sends long root-like threads through the         them,” Vainio says.
-                                                   soil, reaching from one tree to the next.          “And as our knowledge grows, it’s quite
-                                                     “For a researcher, wood-decay fungi are        possible that fungi previously declared vi-
-                                                   far more fascinating than the edible kind,”      rus-free would turn out to harbour viruses
-                                                   Vainio insists.                                  too, if we analysed them again with today’s
-                                                                                                    methods.”
-                                                   Fungi plagued by viruses                           Unlike animal viruses, fungal viruses rare-
-                                                   But fungi, captivating as they are, aren’t       ly cause aggressive, fatal diseases in their
-Research Professor Eeva Vainio at the              actually Vainio’s main focus. Her real in-       hosts. Fungal viruses simply don’t spread
-Natural Resources Institute Finland studies        terest lies inside them. Wild fungi harbour      very efficiently: transmission from one fun-
+a rich variety of specialised viruses. Vainio
+
+io out picking mushrooms, there’s no point
+
+gus and other wood-decay species. And
+
+hopes that one day these pathogens can be
+
+trying to spy on her favourite foraging
+
+these are no minor organisms. The root-
+
+turned against the very decay fungi they in-
+
+spots. In the forests of Espoo, Vainio isn’t
+
+rot fungus Heterobasidion parviporum,
+
+habit.
+
+looking for porcini or chanterelles. What
+
+for example, causes a disease in which the
+
+Much about fungal viruses remains un-
+
+interests this Natural Resources Institute
+
+base and root system of a spruce tree can
+
+known. One thing, however, is certain:
+
+rot several metres up the trunk.
+
+there are a great many of them. As detec-
+
+Wood-decay fungi rarely top anyone’s
+
+tion techniques have improved, new virus-
+
+list of welcome finds. Besides being most-
+
+es keep turning up. According to Vainio, al-
+
+ly inedible, they cost Finnish forestry tens
+
+most every fungus examined so far has been
+
+of millions of euros a year. A single root-rot
+
+found to carry viruses.
+
+individual has been known to infect more
+
+“Not necessarily every single individual,
+
+than 50 trees. Honey fungus, meanwhile,
+
+but nearly all the species we’ve studied have
+
+sends long root-like threads through the
+
+them,” Vainio says.
+
+soil, reaching from one tree to the next.
+“For a researcher, wood-decay fungi are
+
+possible that fungi previously declared vi-
+
+far more fascinating than the edible kind,”
+
+rus-free would turn out to harbour viruses
+
+Vainio insists.
+
+too, if we analysed them again with today’s
+
+Fungi plagued by viruses
+Research Professor Eeva Vainio at the
+Natural Resources Institute Finland studies
 viruses that infect wood-decay fungi.
-gus to another typically requires physical           ecules inside it.                                 sion between virus-infected and virus-free
-contact or some kind of external carrier,              Unfortunately, the process also chops           parts of the same fungal individual.
-such as an insect that picks up the virus from       that RNA into fragments roughly 100 base            Vainio speaks highly of CSC’s services.
-an infected cell and delivers it to a new indi-      pairs long. From this mass, ribosomal RNA —         “The Chipster training course I attended
-vidual. A virus that kills its host quickly, then,   responsible for the structure of the RNA —        years ago, for instance, was excellent.”
-doesn’t have great prospects of its own.             is identified and filtered out. What remains
-  Even within a single individual, a virus           is around 100 million fragments of about a        The aim: controlled infection
-may not spread all that effectively. A root-         hundred base pairs each. Researchers then         The search for fungal viruses is not purely
-rot fungus that covers an entire hectare,            try to computationally reassemble these           basic research. The idea behind these pro-
-for instance, might have parts where infec-          into intact sequences a few thousand bas-         jects is to find viruses that could be used to
-tion stunts growth right alongside perfectly         es long.                                          control root-rot fungi and other wood-de-
-healthy sections.                                      Putting together a puzzle like that is im-      cay species that cause major damage.
-  “You can have an individual where half is          possible without supercomputers.                  So is the plan to wipe out decay fungi with
-infected and half isn’t. And yet it goes on liv-       Reassembling the RNA from a single fun-         a pandemic?
-ing like that for decades or even centuries.”        gal cell takes trillions of calculations. A su-     “I’d say the aim is to prevent root rot and
-  Still, Vainio says she sometimes marvels           percomputer can do it in a matter of hours.       other fungal diseases from spreading at the
-at the sheer number of viruses.                                                                        scale they do today,” Vainio replies.
-  “You’d think it would interfere with the           Unknown species from                                Fungal viruses generally spread too weak-
-cell’s functioning.”                                 a nearby forest                                   ly for the word “pandemic” to apply. They
-                                                     The use of supercomputers in fungal virus         don’t appear to be particularly lethal, either.
-A 100-million-piece puzzle that                      research is fairly recent. As a government          “But a virus that could stop an existing
-needs a supercomputer                                agency, the Natural Resources Institute           disease pocket from spreading or releas-
-Finding viruses in fungi is no easy task,            Finland gained affordable access to one           ing spores would already be a good, natural
-because infection often leaves no visible            only in 2020. It has, however, revolution-        control method. It could limit the disease
-trace. Viruses are also far too small to see         ised virus discovery: new ones keep ap-           from passing on to the next generation of
-under an ordinary microscope.                        pearing.                                          trees.”
-  To find them, you have to look inside the            “For a biologist, it’s always exciting to
-cell. The most effective approach is to exam-        keep finding things that are new and un-          Towards a more natural balance
-ine the RNA contained in a fungal cell. RNA          known to science,” Vainio says.                   Using viruses to combat wild fungi may
-can be thought of as a working copy of the             “It’s a bit like going on an expedition with-   sound like a drastic intervention in the
-genetic information stored in DNA.                   out having to travel to the Amazon.”              cycles of nature. In reality, however, the
-  Unlike DNA, which contains the entire                Her research group has discovered doz-          current spread of root rot is itself largely
-genome, a single strand of RNA covers just           ens of previously unknown viruses.                a consequence of human activity.
-one gene. It carries that gene’s instructions          Discovering viruses is only the beginning,        A clear-cut carried out in summer, leav-
-from the DNA onward, telling the cell which          though. After that, Vainio and her colleagues     ing above-ground stumps behind, creates
-protein to produce.                                  try to work out how the viruses spread and        ideal conditions for decay fungi to spread.
-  Not all RNA in a cell necessarily comes            how they affect fungal behaviour.                 A fungus growing in a stump can propagate
-from the cell’s own DNA, however. If a vi-             One key question, for example, is whether       via both spores and underground root-like
-rus is present, it produces RNA of its own           a virus spreads via fungal spores and how         threads to nearby seedlings, which in a com-
-in an attempt to hijack the cell into making         effectively it transmits vegetatively to other    mercial forest are often the same species.
-copies of it. When viral RNA is detected in a        fungal individuals.                                 “In biodiverse natural forests, root rot has
-cell, the virus itself can be identified.              In their analyses, Vainio and her team          far fewer opportunities to spread,” Vainio
-  This amounts to assembling quite a jigsaw          have also used Chipster, a software platform      points out.
-puzzle. An RNA analysis begins by breaking           developed by CSC. It can be used, for exam-         “The stumps are surrounded by broadleaf
-open the cell and collecting all the RNA mol-        ple, to compare differences in gene expres-       trees that are less suitable as food for root
-   Root rot does not spread independently through the soil, but spreads from tree and stump to another via root systems.
 
+“And as our knowledge grows, it’s quite
 
+methods.”
+Unlike animal viruses, fungal viruses rare-
 
-   rot, and the competing fungal communities        through root systems.
-   are more diverse.”                                 Using viruses as a control measure, then,
-      Root rot became more common in step           would be less about disrupting nature and
-   with the rise of summer felling. Treatment       more about restoring a more natural state
-   programmes introduced in the 1990s               of affairs.
-   blocked spore-borne infections but did
-                                                                                                                                 Text: Juha Merimaa
-   nothing to stop the fungus spreading                                                                          Photos: Juha Merimaa, Eeva Vainio /
-                                                                                                                 Natural Resources Institute Finland
-                                                                                                                                          28.5.2026
+But fungi, captivating as they are, aren’t
 
-                                                                  MORE INFORMATION
+ly cause aggressive, fatal diseases in their
 
-   SOFTWARE AND TRAINING                            CSC – IT Center for Science Ltd                  ELIXIR
-   Chipster is a bioinformatics analysis software   is a non-profit limited company owned by the     is a distributed European infrastructure serving
-   developed by CSC, providing access to over       state and administered by the Ministry of        life science research. It offers, in a combined
-   500 analysis tools.                              Education and Culture. CSC maintains and de-     way, data resources, software tools, training,
-                                                    velops the state-owned centralised information   cloud services and high-performance compu-
-   https://chipster.csc.fi/                         technology infrastructure.                       ting resources from 23 countries and the Euro-
-   CSC and ELIXIR Finland offer bioinformatics                                                       pean Molecular Biology Laboratory EMBL. Its
-                                                    http://www.csc.fi/                               Finnish node is CSC – IT Center for Science Ltd.
-   analysis training open to all.                   https://research.csc.fi/cloud-computing
-   https://csc.fi/en/training/                                                                       https://www.elixir-finland.org/
-   https://tess.elixir-europe.org/                                                                   http://www.elixir-europe.org/
+actually Vainio’s main focus. Her real in-
 
+hosts. Fungal viruses simply don’t spread
 
+terest lies inside them. Wild fungi harbour
 
-ELIXIR FINLAND                                                          ELIXIR HEAD OFFICE
-Tel. +358 9 457 28 21 | E-mail: servicedesk@csc.fi                      EMBL-European Bioinformatics Institute
-www.elixir-europe-org/about-us/who-we-are/nodes/finland                 www.elixir-europe.org
+very efficiently: transmission from one fun-
+
+gus to another typically requires physical
+
+ecules inside it.
+
+contact or some kind of external carrier,
+
+Unfortunately, the process also chops
+
+such as an insect that picks up the virus from
+
+that RNA into fragments roughly 100 base
+
+an infected cell and delivers it to a new indi-
+
+pairs long. From this mass, ribosomal RNA —
+
+vidual. A virus that kills its host quickly, then,
+
+responsible for the structure of the RNA —
+
+doesn’t have great prospects of its own.
+
+is identified and filtered out. What remains
+
+sion between virus-infected and virus-free
+parts of the same fungal individual.
+Vainio speaks highly of CSC’s services.
+“The Chipster training course I attended
+years ago, for instance, was excellent.”
+
+Even within a single individual, a virus
+
+is around 100 million fragments of about a
+
+The aim: controlled infection
+
+may not spread all that effectively. A root-
+
+hundred base pairs each. Researchers then
+
+The search for fungal viruses is not purely
+
+rot fungus that covers an entire hectare,
+
+try to computationally reassemble these
+
+basic research. The idea behind these pro-
+
+for instance, might have parts where infec-
+
+into intact sequences a few thousand bas-
+
+jects is to find viruses that could be used to
+
+tion stunts growth right alongside perfectly
+
+es long.
+
+control root-rot fungi and other wood-de-
+
+healthy sections.
+“You can have an individual where half is
+
+Putting together a puzzle like that is impossible without supercomputers.
+
+cay species that cause major damage.
+So is the plan to wipe out decay fungi with
+a pandemic?
+
+infected and half isn’t. And yet it goes on liv-
+
+Reassembling the RNA from a single fun-
+
+ing like that for decades or even centuries.”
+
+gal cell takes trillions of calculations. A su-
+
+“I’d say the aim is to prevent root rot and
+
+Still, Vainio says she sometimes marvels
+
+percomputer can do it in a matter of hours.
+
+other fungal diseases from spreading at the
+
+at the sheer number of viruses.
+“You’d think it would interfere with the
+cell’s functioning.”
+
+A 100-million-piece puzzle that
+needs a supercomputer
+
+Unknown species from
+a nearby forest
+
+scale they do today,” Vainio replies.
+Fungal viruses generally spread too weakly for the word “pandemic” to apply. They
+
+The use of supercomputers in fungal virus
+
+don’t appear to be particularly lethal, either.
+
+research is fairly recent. As a government
+
+“But a virus that could stop an existing
+
+agency, the Natural Resources Institute
+
+disease pocket from spreading or releas-
+
+Finding viruses in fungi is no easy task,
+
+Finland gained affordable access to one
+
+ing spores would already be a good, natural
+
+because infection often leaves no visible
+
+only in 2020. It has, however, revolution-
+
+control method. It could limit the disease
+
+trace. Viruses are also far too small to see
+
+ised virus discovery: new ones keep ap-
+
+from passing on to the next generation of
+
+under an ordinary microscope.
+
+pearing.
+
+trees.”
+
+To find them, you have to look inside the
+
+“For a biologist, it’s always exciting to
+
+cell. The most effective approach is to exam-
+
+keep finding things that are new and un-
+
+Towards a more natural balance
+
+ine the RNA contained in a fungal cell. RNA
+
+known to science,” Vainio says.
+
+Using viruses to combat wild fungi may
+
+can be thought of as a working copy of the
+genetic information stored in DNA.
+Unlike DNA, which contains the entire
+genome, a single strand of RNA covers just
+
+“It’s a bit like going on an expedition without having to travel to the Amazon.”
+Her research group has discovered dozens of previously unknown viruses.
+
+sound like a drastic intervention in the
+cycles of nature. In reality, however, the
+current spread of root rot is itself largely
+a consequence of human activity.
+
+one gene. It carries that gene’s instructions
+
+Discovering viruses is only the beginning,
+
+A clear-cut carried out in summer, leav-
+
+from the DNA onward, telling the cell which
+
+though. After that, Vainio and her colleagues
+
+ing above-ground stumps behind, creates
+
+protein to produce.
+
+try to work out how the viruses spread and
+
+ideal conditions for decay fungi to spread.
+
+how they affect fungal behaviour.
+
+A fungus growing in a stump can propagate
+
+Not all RNA in a cell necessarily comes
+from the cell’s own DNA, however. If a vi-
+
+One key question, for example, is whether
+
+via both spores and underground root-like
+
+rus is present, it produces RNA of its own
+
+a virus spreads via fungal spores and how
+
+threads to nearby seedlings, which in a com-
+
+in an attempt to hijack the cell into making
+
+effectively it transmits vegetatively to other
+
+mercial forest are often the same species.
+
+copies of it. When viral RNA is detected in a
+
+fungal individuals.
+
+cell, the virus itself can be identified.
+
+In their analyses, Vainio and her team
+
+“In biodiverse natural forests, root rot has
+far fewer opportunities to spread,” Vainio
+points out.
+
+This amounts to assembling quite a jigsaw
+
+have also used Chipster, a software platform
+
+puzzle. An RNA analysis begins by breaking
+
+developed by CSC. It can be used, for exam-
+
+“The stumps are surrounded by broadleaf
+
+open the cell and collecting all the RNA mol-
+
+ple, to compare differences in gene expres-
+
+trees that are less suitable as food for root
+
+Root rot does not spread independently through the soil, but spreads from tree and stump to another via root systems.
+
+rot, and the competing fungal communities
+are more diverse.”
+
+through root systems.
+Using viruses as a control measure, then,
+
+Root rot became more common in step
+
+would be less about disrupting nature and
+
+with the rise of summer felling. Treatment
+
+more about restoring a more natural state
+
+programmes introduced in the 1990s
+
+of affairs.
+
+blocked spore-borne infections but did
+
+Text: Juha Merimaa
+Photos: Juha Merimaa, Eeva Vainio /
+Natural Resources Institute Finland
+28.5.2026
+
+nothing to stop the fungus spreading
+
+MORE INFORMATION
+SOFTWARE AND TRAINING
+
+CSC – IT Center for Science Ltd
+
+ELIXIR
+
+Chipster is a bioinformatics analysis software
+developed by CSC, providing access to over
+500 analysis tools.
+https://chipster.csc.fi/
+
+is a non-profit limited company owned by the
+state and administered by the Ministry of
+Education and Culture. CSC maintains and develops the state-owned centralised information
+technology infrastructure.
+
+CSC and ELIXIR Finland offer bioinformatics
+analysis training open to all.
+
+http://www.csc.fi/
+https://research.csc.fi/cloud-computing
+
+is a distributed European infrastructure serving
+life science research. It offers, in a combined
+way, data resources, software tools, training,
+cloud services and high-performance computing resources from 23 countries and the European Molecular Biology Laboratory EMBL. Its
+Finnish node is CSC – IT Center for Science Ltd.
+
+https://csc.fi/en/training/
+https://tess.elixir-europe.org/
+
+ELIXIR FINLAND
+Tel. +358 9 457 28 21 | E-mail: servicedesk@csc.fi
+www.elixir-europe-org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+https://www.elixir-finland.org/
+http://www.elixir-europe.org/
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 
 
 Sienten virukset ja 100 miljoonan palan palapeli
@@ -121,114 +420,403 @@ Luonnonvarakeskuksen tutkimusprofessori Eeva Vainio etsii lahottajasienten viruk
 niiden ominaisuuksia. Tavoitteena on tautien käyttö lahottajien torjunnassa ja kymmenien
 miljoonien säästöt metsäteollisuudelle.
 
-
-
-
 Juurikääpä aiheuttaa metsäteollisuudelle kymmenien miljoonien eurojen tappiot vuosittain.
+Jos näet tutkimusprofessori Eeva Vainion
 
+vät, mesisienet ja muut puiden lahottajasi-
 
-Jos näet tutkimusprofessori Eeva Vainion        vät, mesisienet ja muut puiden lahottajasi-    erityinen mielenkiinnon aihe löytyy sien-
-sienestämässä, ei ehkä kannata vakoilla         enet. Ja eivät ne mitättömiä sieniä olekaan.   ten sisältä. Luonnonvaraisissa sienissä
-hänen parhaita sienestyspaikkojaan. Sillä       Esimerkiksi kuusenjuurikääpä aiheuttaa         elää runsaasti niihin erikoistuneita viruk-
-Vainiota eivät Espoon metsissä kiinnosta        maannousematautia, jossa puun tyvi ja          sia. Näiden taudinaiheuttajien avulla Vai-
-herkkutatit tai kanttarellit. Luonnonvara-      juuristo voivat lahota jopa useiden met-       nio toivoo vielä jonakin päivänä torjuvansa
-keskuksen tutkijaa kiinnostavat juurikää-       rien korkeuteen.                               lahottajasienten tuhoja.
-                                                  Lahottajasienet eivät yleensä ole toivo-       Sienten viruksista ei tiedetä vielä lähes-
-                                                tuimpien sienilöytöjen listalla. Paitsi että   kään kaikkea. Yksi asia on kuitenkin varma:
-                                                niitä ei useimmiten voi syödä, ne aiheutta-    niitä on paljon. Kun tekniikat virusten löy-
-                                                vat Suomen metsätaloudelle kymmenien           tämiseksi sienistä ovat kehittyneet, viruk-
-                                                miljoonien tappiot vuosittain. Yhden ai-       sia löytyy koko ajan lisää. Vainion mukaan
-                                                noan juurikäävän tiedetään tartuttaneen        melkein jokaisessa tutkitussa sienessä elää
-                                                yli 50 puuta. Mesisieni puolestaan tekee       viruksia.
-                                                maahan pitkiä rihmastoja, joilla se kurot-       ”Tai ihan kaikissa sieniyksilöissä ei ole,
-                                                taa puusta toiseen.                            mutta lähes kaikilla tutkimillamme lajeilla
-                                                  ”Tutkijan näkökulmasta lahottajasienet       on”, Vainio kertoo.
-                                                ovat silti paljon kiinnostavampia kuin syö-      ”Ja tiedon lisääntyessä voi käydä niinkin,
-                                                tävät sienet”, Vainio vakuuttaa.               että jos aiemmin viruksettomiksi todettuja
-                                                                                               sieniä analysoitaisiin uudelleen ja tutkittai-
-                                                Virusten vaivaamat sienet                      siin uusimman tiedon valossa, tunnistettai-
-                                                Mutta oikeastaan sienet, vaikka kiehto-        siin niistäkin viruksia.”
-Luonnonvarakeskuksen tutkimusprofessori         via ovatkin, eivät ole Vainion varsinainen       Toisin kuin eläinten virukset, sienten
-Eeva Vainio tutkii lahottajasienten viruksia.   kiinnostuksen kohde. Tutkimusprofessorin       virukset aiheuttavat harvoin ärhäköitä,
-koko sieniyksilölle kohtalokkaita taute-          RNA:ta, voidaan sen pohjalta tunnistaa         se, leviääkö virus sienen itiöissä ja kuin-
-ja. Sienten virukset eivät leviä kovinkaan        myös soluun päässyt virus.                     ka hyvin se tarttuu kasvullisesti toisiin
-tehokkaasti: viruksen leviäminen sienes-            Tämä tarkoittaa kuitenkin melkoisen pa-      sieniyksilöihin.
-tä toiseen vaatii tyypillisesti kontaktin         lapelin kasaamista. RNA-analyysi tehdään         Analyyseissa Vainio ryhmineen on käyt-
-tai jonkinlaisen ulkopuolisen kuljettajan,        hajottamalla solu ja keräämällä talteen        tänyt myös CSC:n kehittämää Chipster-oh-
-kuten infektoituneesta solusta viruksen           kaikki sen sisältämät RNA-molekyylit.          jelmistoa. Sillä esimerkiksi verrata viruksel-
-saaneen ja sen eteenpäin toiseen yksilöön           Valitettavasti tekniikka tuottaa solun       lisen ja viruksettoman saman sieniyksilön
-siirtäneen hyönteisen. Niinpä isäntänsä           sisältämästä RNA:sta noin 100 emäsparin        geenien ilmentymisen eroavaisuuksia.
-nopeasti tappavan viruksen omatkaan tu-           mittaista silppua. Tästä massasta tunnis-        CSC:n palveluista Vainiolla on hyvä
-levaisuudennäkymät eivät ole kummoisia.           tetaan ja siivotaan pois RNA:n rakentees-      käsitys.
-  Edes samassa yksilössä virus ei aina leviä      ta vastaava ribosomaalinen RNA. Tämän            ”Esimerkiksi Chipster-koulutus, jossa kä-
-kovinkaan tehokkaasti. Esimerkiksi juuri-         jälkeen jäljelle jää noin 100 miljoonaa noin   vin jo vuosia sitten, oli erinomainen.”
-käävässä, joka voi kasvaa hehtaarin laajui-       sadan emäsparin pätkää. Näistä pyritään
-seksi, saattaa olla samaan aikaan osia, joita     sitten laskennallisesti rakentamaan uudel-     Tavoitteena tartunnat
-infektio estää kasvamasta, ja toisaalla täy-      leen ehyitä, muutaman tuhannen emäksen         Sienivirusten etsiminen ei kuitenkaan ole
-sin terveitä osia.                                mittaisia pätkiä.                              pelkkää perustutkimusta. Tutkimushank-
-  ”Voi esimerkiksi olla yksilö, josta puolet        Tällaisen palapelin kokoaminen ei onnis-     keiden ajatuksena on löytää viruksia, joilla
-on infektoitunut ja puolet ei. Ja silti se elää   tu ilman supertietokoneita.                    voitaisiin torjua suuria tuhoja aiheuttavia
-sellaisena kymmeniä tai satoja vuosia.”             Yhden sienisolun RNA-massan kasaami-         juurilahosieniä.
-  Silti Vainio kertoo joskus ihmettelevänsä       nen alkuperäiseen muotoonsa vie biljoonia        Onko ideana siis tappaa lahottajasienet
-virusten määrää.                                  laskutoimituksia. Supertietokoneelta se vie    pandemialla?
-  ”Luulisi, että se haittaisi solun toimintaa.”   muutamia tunteja.                                ”Sanoisin, että tarkoitus on estää juuri-
-                                                                                                 käävän ja muiden sienten puille aiheutta-
-100 miljoonan palan palapeli                      Tuntemattomia lajeja                           mien tautien leviäminen nykyisessä mitta-
-vaatii supertietokonetta                          lähimetsästä                                   kaavassa”, Vainio vastaa.
-Virusten löytäminen sienistä ei ole ihan          Supertietokoneiden käyttö sienivirusten          Sienten virukset leviävät yleensä sen
-helppoa, koska tartuntaa ei läheskään             tutkimuksessa on melko uutta. Viranomai-       verran heikosti, että pandemiasta puhumi-
-aina näe ulospäin. Virukset ovat myös liian       sena Luonnonvarakeskus sai kohtuuhintai-       nen on liioittelua. Kovin tappavia ne eivät
-pieniä tavallisilla mikroskoopeilla havait-       sen käyttöoikeuden koneelle vasta vuonna       näytä myöskään olevan.
-taviksi.                                          2020. Se on kuitenkin mullistanut virusten       ”Mutta esimerkiksi virus, joka estäisi jo
-  Niinpä viruksen löytääkseen täytyy kat-         etsimisen: niitä löytyy jatkuvasti uusia.      olemassa olevaa tautipesäkettä leviämästä
-soa solun sisään. Tehokkain tapa tähän on           ”Biologille on aina jännittävää, kun koko    tai laittamasta itiöitä liikkeelle, olisi hyvä,
-tutkia sienisolun sisältämää RNA:ta. Kaik-        ajan löytää jotain uutta ja tieteelle tunte-   luonnollinen torjuntamenetelmä. Sen avul-
-kien elollisten olentojen soluissa olevan         matonta”, Vainio kuvaa.                        la voisi rajoittaa taudin tarttumista uuteen
-RNA:n voi ajatella eräänlaisena käyttöko-           ”Tässä voi vähän kuin tehdä tutkimus-        puusukupolveen.”
-piona solun perimän sisältävästä DNA:sta.         matkoja menemättä Amazonille.”
-  Toisin kuin koko perimän sisältävä DNA,           Hänen tutkimusryhmänsä on löytänyt           Kohti luonnollista tilannetta
-kattaa yksi RNA-pätkä vain yhden geenin.          kymmeniä uusia, ennen tuntemattomia            Luonnonvaraisten sienten torjuminen
-Sen se välittää DNA:lta eteenpäin ohjeeksi,       viruksia.                                      viruksilla voi kuulostaa järeältä keinol-
-jonka mukaan solu tuottaa proteiineja.              Virusten tutkiminen ei kuitenkaan jää        ta puuttua luonnon kiertokulkuun. Tosi-
-  Kaikki RNA ei kuitenkaan ole aina pe-           pelkkään löytämiseen. Sen jälkeen Vainio       asiassa juurikäävän nykyinen levinneisyys
-räisin solun omasta DNA:sta. Jos solussa          kollegoineen yrittää selvittää, miten viruk-   on kuitenkin sekin paljolti ihmistoiminnan
-on virus, tuottaa se RNA:ta, jolla se pyrkii      set leviävät ja miten ne vaikuttavat sienen    seurausta.
-alistamaan solun tuottamaan itsestään ko-         toimintaan.                                      Kesällä tehty avohakkuu, jonka alueelle
-pioita. Jos solusta löydetään virusperäistä         Yksi keskeinen kysymys on esimerkiksi        jää maanpäällisiä kantoja, on lahottajasie-
-   Juurikääpä ei leviä maaperässä itsenäisesti, vaan leviää puusta ja kannosta toiseen juurien kautta.
+erityinen mielenkiinnon aihe löytyy sien-
 
+sienestämässä, ei ehkä kannata vakoilla
 
+enet. Ja eivät ne mitättömiä sieniä olekaan.
 
-   nelle erinomainen paikka levitä. Kannossa            ”Kantojen ympärillä on juurikäävälle             tartunnat, mutta ei rihmaston leviämistä
-   kasvava sieni voi levittää itseään niin iti-       huonommin ravinnoksi sopivia lehtipuita,           juuristojen kautta.
-   öiden kuin rihmastonkin kautta läheisiin           ja juurikäävän kanssa kilpailevat sieniyh-           Niinpä virusten käyttö torjuntaan olisi
-   taimiin, jotka ovat talousmetsässä usein           teisöt ovat monimuotoisempia.”                     pikemminkin luonnonmukaisemman tilan
-   samaa lajia.                                         Juurikääpä yleistyikin samaan aikaan             palauttamista kuin sen uhkaamista.
-      ”Monimuotoisissa luonnonmetsissä juu-           kesähakkuiden kanssa. 1990-luvulla alka-
-                                                                                                                                    Teksti: Juha Merimaa
-   rikäävän mahdollisuus levitä on paljon ra-         nut kantojen käsittely esti itiövälitteiset                      Kuvat: Juha Merimaa, Eeva Vainio /
-   joitetumpaa”, Vainio huomauttaa.                                                                                                  Luonnonvarakeskus
-                                                                                                                                               28.5.2026
+ten sisältä. Luonnonvaraisissa sienissä
 
-                                                                      LISÄTIETOJA
+hänen parhaita sienestyspaikkojaan. Sillä
 
-   OHJELMISTOJA JA KOULUTUSTA                         CSC – Tieteen tietotekniikan keskus Oy             ELIXIR
-   Chipster on CSC:n kehittämä bioinformatiikan       on valtion omistama, opetus- ja kulttuurimi-       on hajautettu eurooppalainen bioalan tutki-
-   analyysiohjelmisto, joka tarjoaa käyttöliittymän   nisteriön hallinnoima, voittoa tavoittelematon     musta palveleva infrastruktuuri. Se tarjoaa
-   yli 500 analyysityökaluun.                         osakeyhtiö. CSC ylläpitää ja kehittää valtion      yhdistetysti 23 maan ja Euroopan molekyyli-
-                                                      omistamaa keskitettyä tietotekniikkainfra-         biologian laboratorion EMBL:n dataresursseja,
-   https://chipster.csc.fi/                           struktuuria.                                       ohjelmistotyökaluja, koulutusta, pilvipalveluita
-   CSC ja ELIXIR Suomi tarjoavat kaikille avoimia                                                        ja suurteholaskentaresursseja. Sen Suomen kes-
-                                                      http://www.csc.fi/                                 kus on CSC – Tieteen tietotekniikan keskus Oy.
-   bioinformatiikan analyysikoulutuksia.              https://research.csc.fi/cloud-computing
-   https://csc.fi/koulutukset/                                                                           https://www.elixir-finland.org/
-   https://tess.elixir-europe.org/                                                                       http://www.elixir-europe.org/
+Esimerkiksi kuusenjuurikääpä aiheuttaa
 
+elää runsaasti niihin erikoistuneita viruk-
 
+Vainiota eivät Espoon metsissä kiinnosta
 
-SUOMEN ELIXIR                                                             ELIXIR PÄÄMAJA
-Puh. +358 9 457 28 21 | Sähköposti: servicedesk@csc.fi                    EMBL-Eupean Bioinformatics Institute
-www.elixir-europe-org/about-us/who-we-are/nodes/finland                   www.elixir-europe.org
+maannousematautia, jossa puun tyvi ja
+
+sia. Näiden taudinaiheuttajien avulla Vai-
+
+herkkutatit tai kanttarellit. Luonnonvara-
+
+juuristo voivat lahota jopa useiden met-
+
+nio toivoo vielä jonakin päivänä torjuvansa
+
+keskuksen tutkijaa kiinnostavat juurikää-
+
+rien korkeuteen.
+
+lahottajasienten tuhoja.
+
+Lahottajasienet eivät yleensä ole toivo-
+
+Sienten viruksista ei tiedetä vielä lähes-
+
+tuimpien sienilöytöjen listalla. Paitsi että
+
+kään kaikkea. Yksi asia on kuitenkin varma:
+
+niitä ei useimmiten voi syödä, ne aiheutta-
+
+niitä on paljon. Kun tekniikat virusten löy-
+
+vat Suomen metsätaloudelle kymmenien
+
+tämiseksi sienistä ovat kehittyneet, viruk-
+
+miljoonien tappiot vuosittain. Yhden ai-
+
+sia löytyy koko ajan lisää. Vainion mukaan
+
+noan juurikäävän tiedetään tartuttaneen
+
+melkein jokaisessa tutkitussa sienessä elää
+
+yli 50 puuta. Mesisieni puolestaan tekee
+
+viruksia.
+
+maahan pitkiä rihmastoja, joilla se kurottaa puusta toiseen.
+”Tutkijan näkökulmasta lahottajasienet
+ovat silti paljon kiinnostavampia kuin syötävät sienet”, Vainio vakuuttaa.
+
+Virusten vaivaamat sienet
+Mutta oikeastaan sienet, vaikka kiehtoLuonnonvarakeskuksen tutkimusprofessori
+Eeva Vainio tutkii lahottajasienten viruksia.
+
+”Tai ihan kaikissa sieniyksilöissä ei ole,
+mutta lähes kaikilla tutkimillamme lajeilla
+on”, Vainio kertoo.
+”Ja tiedon lisääntyessä voi käydä niinkin,
+että jos aiemmin viruksettomiksi todettuja
+sieniä analysoitaisiin uudelleen ja tutkittaisiin uusimman tiedon valossa, tunnistettaisiin niistäkin viruksia.”
+
+via ovatkin, eivät ole Vainion varsinainen
+
+Toisin kuin eläinten virukset, sienten
+
+kiinnostuksen kohde. Tutkimusprofessorin
+
+virukset aiheuttavat harvoin ärhäköitä,
+
+koko sieniyksilölle kohtalokkaita taute-
+
+RNA:ta, voidaan sen pohjalta tunnistaa
+
+se, leviääkö virus sienen itiöissä ja kuin-
+
+ja. Sienten virukset eivät leviä kovinkaan
+
+myös soluun päässyt virus.
+
+ka hyvin se tarttuu kasvullisesti toisiin
+
+tehokkaasti: viruksen leviäminen sienes-
+
+Tämä tarkoittaa kuitenkin melkoisen pa-
+
+tä toiseen vaatii tyypillisesti kontaktin
+
+lapelin kasaamista. RNA-analyysi tehdään
+
+Analyyseissa Vainio ryhmineen on käyt-
+
+tai jonkinlaisen ulkopuolisen kuljettajan,
+
+hajottamalla solu ja keräämällä talteen
+
+tänyt myös CSC:n kehittämää Chipster-oh-
+
+kuten infektoituneesta solusta viruksen
+
+kaikki sen sisältämät RNA-molekyylit.
+
+jelmistoa. Sillä esimerkiksi verrata viruksel-
+
+sieniyksilöihin.
+
+saaneen ja sen eteenpäin toiseen yksilöön
+
+Valitettavasti tekniikka tuottaa solun
+
+siirtäneen hyönteisen. Niinpä isäntänsä
+
+sisältämästä RNA:sta noin 100 emäsparin
+
+nopeasti tappavan viruksen omatkaan tu-
+
+mittaista silppua. Tästä massasta tunnis-
+
+levaisuudennäkymät eivät ole kummoisia.
+
+tetaan ja siivotaan pois RNA:n rakentees-
+
+Edes samassa yksilössä virus ei aina leviä
+
+ta vastaava ribosomaalinen RNA. Tämän
+
+kovinkaan tehokkaasti. Esimerkiksi juuri-
+
+jälkeen jäljelle jää noin 100 miljoonaa noin
+
+käävässä, joka voi kasvaa hehtaarin laajui-
+
+sadan emäsparin pätkää. Näistä pyritään
+
+seksi, saattaa olla samaan aikaan osia, joita
+
+sitten laskennallisesti rakentamaan uudel-
+
+Tavoitteena tartunnat
+
+infektio estää kasvamasta, ja toisaalla täy-
+
+leen ehyitä, muutaman tuhannen emäksen
+
+Sienivirusten etsiminen ei kuitenkaan ole
+
+sin terveitä osia.
+
+mittaisia pätkiä.
+
+pelkkää perustutkimusta. Tutkimushank-
+
+”Voi esimerkiksi olla yksilö, josta puolet
+on infektoitunut ja puolet ei. Ja silti se elää
+sellaisena kymmeniä tai satoja vuosia.”
+Silti Vainio kertoo joskus ihmettelevänsä
+virusten määrää.
+”Luulisi, että se haittaisi solun toimintaa.”
+
+Tällaisen palapelin kokoaminen ei onnistu ilman supertietokoneita.
+Yhden sienisolun RNA-massan kasaaminen alkuperäiseen muotoonsa vie biljoonia
+laskutoimituksia. Supertietokoneelta se vie
+muutamia tunteja.
+
+lisen ja viruksettoman saman sieniyksilön
+geenien ilmentymisen eroavaisuuksia.
+CSC:n palveluista Vainiolla on hyvä
+käsitys.
+”Esimerkiksi Chipster-koulutus, jossa kävin jo vuosia sitten, oli erinomainen.”
+
+keiden ajatuksena on löytää viruksia, joilla
+voitaisiin torjua suuria tuhoja aiheuttavia
+juurilahosieniä.
+Onko ideana siis tappaa lahottajasienet
+pandemialla?
+”Sanoisin, että tarkoitus on estää juurikäävän ja muiden sienten puille aiheutta-
+
+100 miljoonan palan palapeli
+vaatii supertietokonetta
+
+Tuntemattomia lajeja
+lähimetsästä
+
+Virusten löytäminen sienistä ei ole ihan
+
+Supertietokoneiden käyttö sienivirusten
+
+Sienten virukset leviävät yleensä sen
+
+helppoa, koska tartuntaa ei läheskään
+
+tutkimuksessa on melko uutta. Viranomai-
+
+verran heikosti, että pandemiasta puhumi-
+
+aina näe ulospäin. Virukset ovat myös liian
+
+sena Luonnonvarakeskus sai kohtuuhintai-
+
+nen on liioittelua. Kovin tappavia ne eivät
+
+pieniä tavallisilla mikroskoopeilla havait-
+
+sen käyttöoikeuden koneelle vasta vuonna
+
+näytä myöskään olevan.
+
+taviksi.
+
+2020. Se on kuitenkin mullistanut virusten
+
+Niinpä viruksen löytääkseen täytyy kat-
+
+etsimisen: niitä löytyy jatkuvasti uusia.
+
+mien tautien leviäminen nykyisessä mittakaavassa”, Vainio vastaa.
+
+”Mutta esimerkiksi virus, joka estäisi jo
+olemassa olevaa tautipesäkettä leviämästä
+
+soa solun sisään. Tehokkain tapa tähän on
+
+”Biologille on aina jännittävää, kun koko
+
+tai laittamasta itiöitä liikkeelle, olisi hyvä,
+
+tutkia sienisolun sisältämää RNA:ta. Kaik-
+
+ajan löytää jotain uutta ja tieteelle tunte-
+
+luonnollinen torjuntamenetelmä. Sen avul-
+
+kien elollisten olentojen soluissa olevan
+
+matonta”, Vainio kuvaa.
+
+la voisi rajoittaa taudin tarttumista uuteen
+
+RNA:n voi ajatella eräänlaisena käyttökopiona solun perimän sisältävästä DNA:sta.
+
+”Tässä voi vähän kuin tehdä tutkimusmatkoja menemättä Amazonille.”
+
+puusukupolveen.”
+
+Kohti luonnollista tilannetta
+
+Toisin kuin koko perimän sisältävä DNA,
+
+Hänen tutkimusryhmänsä on löytänyt
+
+kattaa yksi RNA-pätkä vain yhden geenin.
+
+kymmeniä uusia, ennen tuntemattomia
+
+Luonnonvaraisten sienten torjuminen
+
+Sen se välittää DNA:lta eteenpäin ohjeeksi,
+
+viruksia.
+
+viruksilla voi kuulostaa järeältä keinol-
+
+Virusten tutkiminen ei kuitenkaan jää
+
+ta puuttua luonnon kiertokulkuun. Tosi-
+
+Kaikki RNA ei kuitenkaan ole aina pe-
+
+pelkkään löytämiseen. Sen jälkeen Vainio
+
+asiassa juurikäävän nykyinen levinneisyys
+
+räisin solun omasta DNA:sta. Jos solussa
+
+kollegoineen yrittää selvittää, miten viruk-
+
+on kuitenkin sekin paljolti ihmistoiminnan
+
+on virus, tuottaa se RNA:ta, jolla se pyrkii
+
+set leviävät ja miten ne vaikuttavat sienen
+
+seurausta.
+
+alistamaan solun tuottamaan itsestään ko-
+
+toimintaan.
+
+jonka mukaan solu tuottaa proteiineja.
+
+pioita. Jos solusta löydetään virusperäistä
+
+Yksi keskeinen kysymys on esimerkiksi
+
+Kesällä tehty avohakkuu, jonka alueelle
+jää maanpäällisiä kantoja, on lahottajasie-
+
+Juurikääpä ei leviä maaperässä itsenäisesti, vaan leviää puusta ja kannosta toiseen juurien kautta.
+
+nelle erinomainen paikka levitä. Kannossa
+
+”Kantojen ympärillä on juurikäävälle
+
+kasvava sieni voi levittää itseään niin iti-
+
+huonommin ravinnoksi sopivia lehtipuita,
+
+öiden kuin rihmastonkin kautta läheisiin
+
+ja juurikäävän kanssa kilpailevat sieniyh-
+
+taimiin, jotka ovat talousmetsässä usein
+
+teisöt ovat monimuotoisempia.”
+
+samaa lajia.
+
+Juurikääpä yleistyikin samaan aikaan
+
+”Monimuotoisissa luonnonmetsissä juu-
+
+kesähakkuiden kanssa. 1990-luvulla alka-
+
+rikäävän mahdollisuus levitä on paljon ra-
+
+nut kantojen käsittely esti itiövälitteiset
+
+tartunnat, mutta ei rihmaston leviämistä
+juuristojen kautta.
+Niinpä virusten käyttö torjuntaan olisi
+pikemminkin luonnonmukaisemman tilan
+palauttamista kuin sen uhkaamista.
+Teksti: Juha Merimaa
+Kuvat: Juha Merimaa, Eeva Vainio /
+Luonnonvarakeskus
+28.5.2026
+
+joitetumpaa”, Vainio huomauttaa.
+LISÄTIETOJA
+OHJELMISTOJA JA KOULUTUSTA
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+Chipster on CSC:n kehittämä bioinformatiikan
+analyysiohjelmisto, joka tarjoaa käyttöliittymän
+yli 500 analyysityökaluun.
+https://chipster.csc.fi/
+
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon
+osakeyhtiö. CSC ylläpitää ja kehittää valtion
+omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+CSC ja ELIXIR Suomi tarjoavat kaikille avoimia
+bioinformatiikan analyysikoulutuksia.
+
+http://www.csc.fi/
+https://research.csc.fi/cloud-computing
+
+on hajautettu eurooppalainen bioalan tutkimusta palveleva infrastruktuuri. Se tarjoaa
+yhdistetysti 23 maan ja Euroopan molekyylibiologian laboratorion EMBL:n dataresursseja,
+ohjelmistotyökaluja, koulutusta, pilvipalveluita
+ja suurteholaskentaresursseja. Sen Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+
+https://csc.fi/koulutukset/
+https://tess.elixir-europe.org/
+
+SUOMEN ELIXIR
+Puh. +358 9 457 28 21 | Sähköposti: servicedesk@csc.fi
+www.elixir-europe-org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+https://www.elixir-finland.org/
+http://www.elixir-europe.org/
+
+ELIXIR PÄÄMAJA
+EMBL-Eupean Bioinformatics Institute
+www.elixir-europe.org
+
 

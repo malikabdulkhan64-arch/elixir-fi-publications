@@ -1,0 +1,269 @@
+Bioinformatiikan uudet menetelmät ja tekniikat
+edellyttävät jatkuvasti päivittyvää kurssitarjontaa
+Biolääketieteen menetelmät kehittyvät koko ajan. Uudet mittausinstrumentit tuottavat valtavasti
+dataa, jota pitäisi osata analysoida oikein. Jatkuvassa muutoksessa ja kehityksessä oleva biolääketiede tarvitsee myös asiantuntijoita, jotka osaavat kouluttaa alan tutkijoita uusiin analyysimenetelmiin.
+
+ELIXIR-Suomen koulutuskoordinaattori
+Eija Korpelainen on jo vuosia opettanut
+tutkijoita käyttämään datankäsittelyohjelmistoja- ja menetelmiä.
+”Bio- ja lääketieteen opintoihin ei kuulu
+kovin paljon data-analyysia. Nykyaikaisten
+mittausmenetelmien hyödyntäminen tutkimuksessa vaatii kuitenkin vahvaa osaamista
+data-analyysissa, joten koulutan tutkijoita
+analysoimaan dataa. Koska esim. geenien
+säätelydataa analysoidaan eri menetelmil-
+
+lä kuin geenien aktiivisuusdataa, tarvitaan
+paljon erilaisia kursseja. ELIXIR järjestää
+myös koulutusta kouluttajille.”
+Näiden kurssien sisältöjä ja opetusmateriaaleja on saatavilla ELIXIRin TeSS-koulutusportaalissa. Siellä on nähtävissä
+ELIXIRin eri jäsenorganisaatioiden tarjoamaa bioinformatiikan kurssitarjontaa.
+Mukana on myös kurssitarjontaa ja -materiaalia ELIXIR-organisaatioiden ulkopuolelta.
+
+ELIXIR EXCELERATE scRNA-seq-kurssi.
+Suomen ELIXIR-keskus CSC järjestää keskimäärin 15 bioinformatiikan kurssia vuodessa. scRNA-seq -menetelmästä kävi vuoden
+2019 toukokuussa puhumassa 10 kansainvälistä asiantuntijaa. Esitelmät videoitiin ja
+niitä on katsottu puolessa vuodessa (kesäkuu-lokakuu 2019) yli 3000 kertaa.
+
+Suurikapasiteettinen
+sekvensointi
+Kursseja pitää päivittää koko ajan johtuen
+bioinformatiikan menetelmien nopeasta
+kehityksestä. Tämä asettaa paineita myös
+CSC:ssä kehitetyn Chipster-analyysiohjelmiston kehitykselle, sillä uusia analyysityökaluja täytyy lisätä jatkuvasti. Korpelainen mukaan jopa ohjelmiston nimi pitäisi
+päivittää:
+”Chipster-nimi viittaa mikrosiruihin,
+jolla analysoidaan geenien aktiivisuutta.
+Nykyään geenien aktiivisuutta voidaan tutkia sekvensoinnilla. Suurikapasiteetttinen
+sekvensointi, HTS (high throughput sequencing) viittaa uusin laitteisiin ja menetelmiin,
+joilla sekvensointi tehdään entistä nopeammin ja tehokkaammin.”
+HTS-tekniikoilla voidaan tutkia monia
+asioita. Sekvenoimalla esim. genomin proteiineja koodaavia alueita eli eksomeita
+voidaan selvittää sairauksiin liittyviä geenivariantteja.
+Chipster-alusta sisältää yli 400 analysointityökaluja ja laajan kokoelman referenssidataa. Chipster-ohjelmistolla käyttäjät voivat analysoida, visualisoida ja jakaa
+dataa interaktiivisesti.
+”Mittausteknologia muuttuu koko ajan.
+Data on myös erityyppistä, joten sitä pitää
+analysoida eri tavoin. Tämän vuoksi Chipsteriinkiin pitää lisätä uusia työkaluja jatkuvasti,” sanoo Eija Korpelainen.
+
+Chipster on tieteenala-agnostinen alusta, sillä siihen voidaan integroida mitä tahansa analyysityökaluja. Esimerkiksi CSC:llä
+on Chipsteristä erillinen versio kielitieteen
+analyyseihin.
+
+Yksittäisen solun sekvensointi
+Nature-lehti valitsi yksittäisen solun sekvensoinnin vuoden tieteelliseksi menetelmäksi 2013, ja se on mittausteknologioiden
+kehittyessä tullut jokaisen tutkijan saataville.
+
+“Mittausteknologia
+muuttuu koko ajan.
+Data on myös erityyppistä,
+joten sitä pitää analysoida
+eri tavoin.”
+Yksittäisen solun RNA-sekvensointi
+(scRNA-seq) voi paljastaa monimutkaisia
+ja harvinaisia solupopulaatioita. Se mittaa
+kaikkien geenien aktiivisuudet jokaisessa
+solussa erikseen, joten saadaan tarkempi
+kuva solujen eroavaisuuksista.
+Yksittäisen solun RNA-sekvensointia
+voidaan hyödyntää analysoidessa kuinka
+transkriptomi (solun sisältämien lähetti-RNA -molekyylien joukko) muuttuu. Ensimmäinen tällainen analyysi julkaistiin
+
+vuonna 2009 ja siinä kuvailtiin soluja varhaisissa kehitysvaiheissa.
+”Ekspressioprofiilien avulla voidaan esimerkiksi löytää syöpäsoluja ja saada tietoa lääkeresistenssistä tai syöpähoitojen
+vasteesta.”
+Chipster-ohjelmistossa on tarjolla paljon scRNA-seq -analyysityökaluja.
+
+Kurssitarjonta muuttuu
+koko ajan
+scRNA-seq ja HTS-tekniikat ylipäätään ovat
+hyviä esimerkkejä siitä, miten nopeasti tutkimus menee uusien keksintöjen kautta
+eteenpäin. Jotta tutkijat saisivat kaiken
+hyödyn irti uusista tekniikoista, niiden tuottamaa dataa on osattava analysoida uusimpia menetelmiä käyttäen. Koulutusta
+siis tarvitaan paljon, ja ELIXIRin tarjoama
+kurssitarjonta on tästä hyvä osoitus.
+”Joudumme päivittämään koko ajan
+olemassa olevia kursseja ja tekemään uusia”, sanoo Eija Korpelainen ja kertoo, että
+bioinformatiikan kehittyvien menetelmien seuraaminen on haastavaa mutta kiinnostavaa.
+”On mielenkiintoista jutella eri asiantuntijoiden kanssa ja lukea artikkeleita, joissa
+on puolueettomasti vertailtu eri menetelmiä. Bio/lääketieteen data-analyysi on nykyään niin haastavaa, että se on houkutellut
+paljon tilastotieteilijöitä juuri tälle alalle.”
+Ari Turunen
+
+LISÄTIETOJA:
+http://bit.ly/scRNA-seq
+https://tess.elixir-europe.org
+http://chipster.csc.fi
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen tueksi. Se
+yhdistää 21 Euroopan maan ja Euroopan molekyylibiologian laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen
+Suomen keskus on CSC – Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+New bioinformatics methods and
+measurement technologies call for continuously
+updated courses and analysis software
+Laboratory technologies evolve all the time. New measurement instruments are producing a huge
+amount of data that needs to be analysed correctly. Being in a continuous state of change and development, biomedicine needs experts who can train researchers in the latest analysis methods.
+
+For several years, ELIXIR Finland’s training
+coordinator, Eija Korpelainen, has been
+teaching researchers to analyse data.
+”Life science and medical degrees don’t
+include much data analysis studies. However, the use of modern measurement techniques requires solid data analysis skills,
+which is why we give courses at CSC. Different types of data require different analysis methods, so a number of courses are
+
+required. ELIXIR also organises courses
+for trainers.”
+The content and teaching material of
+these courses are available via ELIXIR’s
+TeSS training portal. The portal includes
+bioinformatics courses offered by ELIXIR’s
+member organisations. Courses and course
+material are also provided by non-ELIXIR
+organisations.
+
+ELIXIR EXCELERATE scRNA-seq course. The
+Finnish ELIXIR centre CSC organises an average of 15 bioinformatics courses a year.
+Ten international experts gave lectures on
+the scRNA-seq data analysis methods in
+May 2019. The presentations were recorded
+on video and have been viewed more than
+3,000 times in a period of around six months
+(June to October 2019).
+
+High-throughput sequencing
+Courses must be updated regularly owing to the rapid development of bioinformatics methods. This puts pressure on the
+development of CSC’s Chipster analysis
+software, because new analysis tools must
+be added continuously. Korpelainen says
+that even the name of the software should
+be updated:
+”Chipster refers to the microarrays or
+“chips” used to analyse the activity of genes.
+Gene activity is nowadays measured with
+high-throughput sequencing (HTS). HTS
+refers to new equipment and techniques
+that enable faster and more efficient sequencing.”
+HTS techniques can be used to study a
+number of topics. By sequencing exomes,
+i.e. the genomic areas that code proteins,
+it is possible to learn about gene variants
+related to illnesses.
+The Chipster software consists of more
+than 400 analysis tools and an extensive
+collection of reference data. Chipster can
+be used to analyse, visualise and share data
+interactively.
+”Measurement technology is changing
+all the time. In addition, because data comes
+in various types, it must be analysed in different ways,” says Eija Korpelainen.
+As a platform, Chipster can be used for
+the full range of scientific disciplines, be-
+
+cause it can be integrated with any analysis tool. For example, CSC has a separate
+version of Chipster for linguistic analyses.
+
+Single cell sequencing
+Nature magazine selected the sequencing
+of single cells as the method of the year
+in 2013; this technique has since become
+available to all researchers as measurement
+technologies have improved. The RNA-sequencing of a single cell (scRNA-seq) can
+reveal complex and rare cell populations.
+
+“Measurement
+technology is changing
+all the time. In addition,
+because data comes
+in various types,
+it must be analysed
+in different ways.”
+It measures the expression levels of all the
+genes in each cell separately, thereby providing a more accurate picture of the differences between cells.
+The sequencing of a single cell can be
+used when analysing changes in a transcriptome (set of messenger RNA molecules in
+one cell). The first analysis of this kind was
+
+published in 2009, describing cells at the
+early stages of development.
+”Expression profiles can be used, for
+example, to reveal cancer cells or obtain
+information about drug resistance or the
+response to cancer treatment.”
+Chipster software offers a range of
+scRNA-seq analysis tools.
+
+Range of courses
+continuously changing
+scRNA-seq and HTS techniques are good
+examples of how rapidly research is progressing thanks to inventions. In order to
+make the most of the new techniques, researchers must be able to use the latest
+methods to analyse the data they produce.
+This means that a lot of training is needed,
+as indicated by the courses provided by
+ELIXIR.
+”We must regularly update existing
+courses and develop new ones,” says Eija
+Korpelainen, who goes on to explain that
+keeping up with bioinformatics methods is
+both challenging and interesting.
+”It is interesting to talk to various experts and read articles that impartially
+compare various methods. Data analysis
+in the life sciences and medicine is now so
+challenging that it attracts data scientists
+to the field.”
+Ari Turunen
+
+MORE INFORMATION:
+http://bit.ly/scRNA-seq
+https://tess.elixir-europe.org
+http://chipster.csc.fi
+
+CSC – IT Center for Science
+is a non-profit, state-owned company administered
+by the Ministry of Education and Culture. CSC maintains and develops the state-owned, centralised IT
+infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular Biology Laboratory to form a common infrastructure for
+biological information. CSC – IT Center for Science is
+the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

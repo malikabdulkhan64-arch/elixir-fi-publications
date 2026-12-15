@@ -1,0 +1,345 @@
+BIGPICTURE mahdollistaa patologian
+muuttumisen digitaaliseksi
+Helmikuussa 2021 alkanut kuusivuotinen BIGPICTURE-projekti kerää kolme miljoonaa skannattua
+ja digitalisoitua patologian kuvaleikettä Euroopan eri sairaaloista, tutkimusorganisaatioista ja lääkealan yrityksistä.
+
+Yksi hankkeeseen osallistuva tutkija on Helsingin Biopankin (HUS) patologi Yossra HS
+Zidi-Mouaffak, joka on toinen koordinaattori
+BIGPICTURE-projektin Suomen solmupisteessä. Hän keskittyy siihen, miten tekoälyä
+voidaan käyttää patologiassa.
+Hankkeeseen osallistuu 45 organisaatiota 15 maasta. Suomesta mukana on Helsingin yliopistollinen sairaala HUS ja erityisesti
+Helsingin Biopankki sekä CSC – Tieteen tietotekniikan keskus. BIGPICTURE-alustaa rakennetaan patologien, tutkijoiden, tekoälyn
+kehittäjien, potilaiden ja teollisuuden edustajien yhteistyönä. Tiedostot tallennetaan
+
+arkistoon tietokannaksi, joka mahdollistaa
+uudet ja tehokkaat tekoälysovellukset. Tämä
+edesauttaa patologian diagnostiikan digitalisaatiota ja tuo uusia menetelmiä kudosten
+analysoimiseen Näytteitä voidaan analysoida
+tekoälyn avulla.
+Yossra HS Zidi-Mouaffak on Helsingin
+Biopankin (HUS) patologi ja väitöskirjatutkija professori Olli Carpénin tutkimusryhmässä Helsingin yliopistossa. Yksi Zidi-Mouaffakin projekteista liittyy digitaaliseen patologiaan ja paksunsuolen syöpään.
+”Paksunsuolen syöpä on toiseksi tappavin ja kolmanneksi yleisin diagnosoitu
+
+syöpä maailmassa. Se on myös toiseksi yleisin syöpätyyppi Suomessa. Syöpäpotilaita
+hoidetaan pääsääntöisesti kirurgisilla ja
+onkologisilla toimenpiteillä riippuen taudin
+asteesta,” sanoo Zidi-Mouaffak.
+Onkologiset toimenpiteet voivat sisältää
+kemoterapiaa ja sädehoitoa.
+”Projektissamme keskitymme erityisesti
+niihin potilaisiin, joilla on II asteen paksunsuolensyöpä ja joilla tehostetun kemoterapian riski-hyöty-suhde on usein marginaalinen. Tätä voidaan parantaa luokittelemalla
+potilaat korkeammin ja alhaisemman riskin
+ryhmiin.”
+
+BIGPICTURE on eurooppalainen yhteenliittymä, jonka tarkoituksena on luoda tietoturvallinen ja eurooppalaista tietosuojaa
+noudattava tallennuspaikka ja alusta. Alustalle voi tallentaa kokonaisia mikroskooppileikekuvia sekä koneoppimisen algoritmeja,
+joiden ansiosta kuvien analysoiminen tekoälyn avulla onnistuu. Suomen ELIXIR keskus CSC rakentaa yhdessä Linköpingin ja
+Uppsalan yliopistojen kanssa patologisen
+datan tietokannan sisältäen turvallisen luvittamismekanismin patologisten kuvien ja
+niitä kuvailevien tietojen vastaanottamiseksi ja tallentamiseksi. Datan kuvailulla on
+keskeinen osa myös sen luvituksessa. BIGPICTURE nojaa ELIXIR AAI:n teknologioihin
+kuvantamisdatan luvittamisessa. Hankkeeseen osallistuvat organisaatiot ovat lupautuneet tuottamaan ja jakamaan kuvadataa.
+
+Työkalu syövän hoitotuloksen
+ennustamiseen edellyttää
+dataa ja kuvia
+II asteen paksunsuolen syöpää pidetään sairauden varhaisena vaiheena, jolloin kasvaimen tunkeutuminen pysyy ”paikallisena”
+ilman, että etäpesäkkeet olisivat levinneet
+muualle kehoon. Kasvain voi myös ulottua
+rasvakudokseen tai viereiseen elimeen, mutta
+se ei ole levinnyt imusolmukkeisiin. Noin 75
+prosentilla II asteen potilaista syöpä ei uusiudu, kun leikkauksesta on kulunut viisi vuotta.
+”Valitettavasti 25 prosentilla potilaista
+syöpä uusiutuu, mutta nämä potilaat voisivat hyötyä operaation jälkeisestä kemoterapiasta. Kysymys onkin: kuinka arvioida, keillä potilaista on korkea riski saada syöpä uudestaan? Projektimme perimmäinen tavoite
+on tarjota paksunsuolen syövän ennustava
+työkalu. Luotettavien tulosten saamiseksi
+tarvitaan merkittävä määrä dataa ja kuvia.
+BIGPICTURE auttaa tarjoamalla tutkijoiden
+käyttöön suuret määrät dataa ja tekoälyyn
+liittyviä työkaluja. Tämä edistää luonnollisesti nopeammin tämän alan tutkimusta.”
+Zidi-Mouaffak valitsee, annotoi ja analysoi skannattuja mikroskooppikuvia, jotka
+on saatu syöpäpotilaiden kirurgisista kudosnäytteistä. Kudosnäytteet on värjätty
+hematoksyliini-eosiini -tekniikalla, jolloin
+kudosten osat värjäytyvät pH:n mukaisesti.
+Kaksi suomalaista biopankkia, Auria
+ja Helsingin Biopankki, toimittavat dataaineistoja, jotka sisältävät kokoleikeku-
+
+via varustettuna kuratoidulla metadatalla.
+Tällaisia tietoaineistoja käytetään koneoppimisen malleiksi konvoluuvio-neuroverkkojen avulla.
+Auria Biopankista ja Helsingin Biopankista toimitetut kokoleikekuvat ovat dataa, jolla luodaan koneoppimisen malleja.
+Tekoälymallit analysoivat kuvia, jotka on
+aiemmin valittu ja annotoitu.
+“Patologina uskon, että koneoppimisella
+on potentiaalia patologien työn parantamisessa. Koneoppimisen algoritmeja voidaan
+
+käyttää diagnostiikan työkaluina rutiinitöissä, joissa ne olisivat ilmeisen nopeampia ja
+tarkempia kuin ihmissilmä.”
+Zidi-Mouaffak antaa muutamia esimerkkejä tekoälyn mahdollistamasta diagnostiikasta: solunjakautumisen tunnistaminen ja laskeminen (mitoosi), tiettyjen
+immuunisolujen laskeminen tietyillä alueilla tai solujen leviämisindeksien tarkka
+arvioiminen.
+“Kuvadataan perustuvia tekoälytyökaluja, joita voidaan käyttää päätöksenteossa
+
+Kaksi algoritmin tuottamaa lämpökarttaa (kuumat alueet punaisella ja kylmät sinisellä). Punaiset
+alueet sisältävät algoritmin tunnistamia piirteitä, jotka indikoivat korkeaa todennäköisyyttä (riskiä) syövän uusiutumisesta, siniset alueet puolestaan matalaa riskiä. Mitä suuremmat punaiset
+alueet, sitä korkeampi riski potilaalla on syövän uusiutumiseen.
+
+ennustettaessa sairauden lopputulemaa, on
+kuitenkin erittäin haasteellisia kehittää. Ne
+edelleenkin vaativat pitkiä testausjaksoja ja
+validointia ennen kuin niitä voidaan varsinaisesti käyttää kliinisessä työssä.”
+
+Valtava määrä kuvia mahdollistaa
+tehokkaan tekoälyn kehittämisen
+BIGPICTURE-projektissa luodaan ensimmäiseksi tallentamiseen tarkoitettu infrastruktuuri, joka mahdollistaa miljoonien
+erittäin isojen kuvatiedostojen käsittelyn,
+tallentamisen ja jakamisen. Patologiset kuvat voivat olla jopa gigatavujen suuruisia.
+Leikekuvat on varustettu metadatalla. Tämän materiaalin avulla voidaan kehittää tekoälytyökaluja, kuten algoritmeja. Syväoppimisen algoritmit opetetaan luokittelemaan
+morfologisesti samankaltaiset kohortit eli
+ne analysoivat näytteiden muotoja ja rakenteita. Tekoäly pystyy löytämään syöpään
+viittaavia piirteitä eli biomarkkereita ja ne
+voidaan todentaa.
+“Viimeaikaisten tutkimusten perusteella
+uskomme, että tekoälyn soveltaminen etukäteen valittuihin digitaalisiin leikekuviin, jotka on saatu hyvin kuratoiduista kohorteista,
+voisi tarjota mielenkiintoisen vaihtoehdon
+käytössäoleville molekulaarisille ja morfologisille ennustaville markkereille.”
+Tutkimusryhmän, jossa Zidi-Mouaffak on mukana, tavoitteena on kehittää
+
+Esimerkki annotoidusta hematoksyliini-eosiini-tekniikalla värjätystä digitaalisesta leikekuvasta.
+ja todentaa uusi erilainen ja ennustava
+markkeri, joka voisi helpottaa II asteen
+paksunsuolen syöpää sairastavien potilaiden luokittelua.
+Zidi-Mouaffakin mukaan syväoppimisen
+algoritmit voivat antaa yllättävän ja riittävän tarkkoja ennusteita tietyille syöpätyypeille, mutta monissa tapauksissa ei tiedetä,
+mihin algoritmi perustaa päätöksensä.
+
+“Se on jonkinlainen musta laatikko. Tälle
+on selvästi lisätutkimuksen tarve ja säilytyspaikat, kuten BIGPICTURE-projetktissa kehitetään, tulevat äärimmäisen relevanteiksi.
+Tämän tapainen tutkimus tarvitsee valtavia
+korkealaatuisia digitaalisia leikekuvia ja metadataa sisältäviä tietokantoja, mikä onkin
+BIGPICTURE-hankkeen tarkoitus.”
+Ari Turunen
+
+LISÄTIETOJA:
+BIGPICTURE
+https://bigpicture.eu
+HUS Helsingin yliopistollinen sairaala
+https://www.hus.fi/en
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+BIGPICTURE helps pathology go digital
+The six-year BIGPICTURE project that began in February 2021 will collect three million scanned,
+digital pathology slides from various European hospitals, research organisations and pharmaceutical companies.
+
+One of the participating scientists is pathologist Yossra HS Zidi-Mouaffak, co-coordinator of BIGPICTURE’s Finnish node. She is
+focusing on how artificial intelligence can be
+used in pathology.
+The project is participated in by 45 organisations from 15 countries. Finland’s
+contribution to the project is provided by
+Helsinki University Hospital (HUS), mainly
+through the Helsinki Biobank, and CSC – IT
+Center for Science. The BIGPICTURE platform is being built collectively by pathologists, researchers, AI developers, patient
+advocates, and industry representatives.
+
+The files are stored in a repository, which
+enables the creation of new, efficient AI
+applications to promote digitalization of
+diagnostic pathology and to bring novel
+methods for tissue analyses. Samples can
+be analysed with artificial intelligence.
+Yossra HS Zidi-Mouaffak currently
+works as a pathologist for Helsinki Biobank (HUS) and is also a PhD student and
+researcher at the University of Helsinki in
+Professor Olli Carpén’s research group.
+One of Yossra Zidi-Mouaffak’s projects
+involves digital pathology and colorectal
+cancer.
+
+“Colorectal cancer (CRC) is the second
+most deadly and the third most commonly
+diagnosed cancer in the world. It is also the
+second most common type of cancer in Finland. Most of the CRC patients are treated
+with surgery and oncological treatments
+depending on the stage of the disease,” says
+Zidi-Mouaffak.
+Oncological treatments can involve
+chemotherapy and radiation therapy.
+”In our project, we are focusing on a particular set of patients with stage II colorectal cancer for whom the risk benefit ratio of
+adjuvant chemotherapy in often marginal.”
+
+BIGPICTURE is a European consortium, the
+purpose of which is to create a secure storage place and platform under European data
+security principles. Whole slide images and
+machine learning algorithms can be stored
+in the platform, enabling image analysis by
+means of artificial intelligence. The ELIXIR
+Node in Finland is working together with
+the universities of Linköping and Uppsala to
+build a database of pathological data, consisting of a secure authorisation mechanism
+for receiving and storing pathological images
+and data that describe them. The data description also plays a key part in the authorisation process. BIGPICTURE relies on ELIXIR
+AAI’s technologies regarding the authorisation of imaging data. The organisations
+taking part in the project are committed to
+producing and sharing image data.
+
+Tool for cancer outcome prediction requires data and images
+Stage II colorectal cancer is considered as
+an early stage of the disease where tumor
+invasion remains “local” without metastatic
+dissemination to other distant parts of the
+body. The tumor will penetrate through the
+entire intestinal wall and may also extend
+to adipose tissue or an adjacent organ, but
+it does not yet spread to lymph nodes or to
+distant organs. About 75% of patients with
+stage II will remain cancer-free 5 years after surgery.
+“Unfortunately, 25% of the patients
+will not and these patients could benefit
+from post-operative chemotherapy”, says
+Zidi-Mouaffak.
+“ The question thus is: how to assess
+which patients are at high risk of recurrence?” Our project’s ultimate aim is to provide a predictive tool in stage II colorectal cancer, requiring ideally a considerable
+amount of data and images for more reliable
+results. BIGPICTURE is providing both large
+amounts of data and AI tools for researchers. This obviously makes progress much
+faster in this area of research.”
+Zidi-Mouaffak selects, annotates and analyses scanned microscope images obtained
+from cancer patients’ surgical tissue samples
+stained with Hematoxylin and Eosin (H&E).
+This results in tissue parts dyed according to
+their PH. H&E is a routine stain for pathologists that allows them to analyse through the
+
+microscope, the morphology of the cells as
+well as the other components of the tissue.
+Two Finnish biobanks, Auria and Helsinki Biobank, are among institutions providing datasets, which include whole slide
+images and associated curated metadata.
+Such datasets are used to create machine
+learning models by means of convolutional
+neural networks. The artificial intelligence
+models analyse the images that have been
+previously selected and annotated.
+“As a pathologist, I believe that machine
+
+learning has the potential of improving pathologists’ output. The machine learning
+algorithms can be used as diagnostic tools
+to achieve routine tasks where they would
+be obviously faster, more accurate and reproducible than a human eye.”
+Zidi-Mouaffak gives a few simple examples of AI diagnostic tools: recognize
+and count cell divisions (called mitosis),
+count the number of certain immune cells
+in specific areas, or accurately assess cell
+proliferation indexes.
+
+Two heatmaps provided by the algorithm (hot areas in red and cold areas in blue). Red areas contain features identified by the algorithm as indicating a higher probability (risk) of recurrence of the
+cancer as opposed to the blue areas that indicate a lower riski. The larger the red areas, the higher
+the risk for the patient to have a recurrence of the disease.
+
+“However, AI tools used for making predictions of a disease’s outcome based on
+image data, are very challenging to develop.
+They still require long phases of testing and
+validation before they can actually be used
+in clinical practice.”
+
+Huge volume of images enables
+effective AI development
+The BIGPICTURE project first creates a storage infrastructure that enables processing,
+storage and sharing of extremely large image files. Pathological images may be up to
+several gigabytes in size. Slide images are
+provided with metadata. This material can be
+used to develop artificial intelligence tools,
+such as algorithms. Deep-learning algorithms are taught to classify morphologically
+similar cohorts, that is, they analyse shapes
+and structures in the samples. Artificial intelligence is able to detect cancer signs, or
+biomarkers, and they can then be verified.
+“Based on recent studies, we believe
+that artificial intelligence applied on pre-selected digital slides from well-curated cohorts, could provide an interesting alternative to the existing molecular and morphological predictive markers.”
+The purpose of the research team that
+Zidi-Mouaffak is part of is to develop and
+verify a new, “predictive marker” that
+could facilitate the stratification of stage
+
+An example of an annotated hematoxylin-eosin digital slide.
+II colorectal cancer patients. The focus is on
+the morphological features of the tumour.
+According to Zidi-Mouaffak, deep-learning algorithms can make surprisingly accurate predictions of certain types of cancer,
+but in many cases it is not known how the
+algorithm reaches its decision.
+“It is a sort of black box. This clearly
+deserves more research, and here is where
+
+repositories like the oned developed by
+BIGPICTURE become extremely relevant.
+This kind of research requires huge databases with very big numbers of high quality
+digital slides and metadata, which is the aim
+of BIGPICTURE.”
+Ari Turunen
+
+MORE INFORMATION:
+BIGPICTURE
+https://bigpicture.eu
+HUS Helsinki University Hospital
+https://www.hus.fi/en
+
+CSC – Tieteen tietotekniikan keskus Oy
+
+ELIXIR
+
+on valtion omistama, opetus- ja kulttuuriministeriön
+hallinnoima, voittoa tavoittelematon osakeyhtiö.
+CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC
+Tieteen tietotekniikan keskus Oy.
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+

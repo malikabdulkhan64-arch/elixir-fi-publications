@@ -1,0 +1,335 @@
+BBMRI.fi: an IT Infrastructure for Shared Biobanks
+The BBMRI (Biobanking and Biomolecular Resources Research Infrastructure) is an infrastructure
+established by 16 European states. Its aim is to promote the high quality, research-based use of the
+sample collections and associated data of European biobanks. Use of such collections assists in the
+development of diagnostics and treatment, as well as health promotion and disease prevention. Finland has several biobanks in operation. A common IT infrastructure is being created for these based
+on cooperation between the BBMRI and ELIXIR.
+
+The BBMRI operates through national centres that coordinate the biobanks of member states. Service centres serving the customers of biobanks are also being established in member countries and under the
+BBMRI. BBMRI.fi is a national cooperative
+body belonging to the BBMRI Network; its
+membership is made up of Finnish biobanks.
+
+Finland’s biobanks
+Five biobanks were operating in Finland in
+2015. New ones will be set up in the near
+future. More than 100,000 Finnish sample collections were transferred to the National Institute for Health (THL) in June
+2015. Sample collections can be used to
+identify the causes of diseases and the related impact of heredity,
+
+A total of 50 percent of samples from
+the Auria Biobank are cancer samples. The
+Auria Biobank focuses on cardiovascular,
+metabolic and cancer research, as well as
+research into neurological diseases. The
+biobank was established by the University
+of Turku and the University Hospital Districts of Southwest Finland, Satakunta and
+Vaasa.
+The FHRB – the Finnish Hematology
+Registry and Biobank – operates throughout the country and collects blood and bone
+marrow samples from patients with haematological diseases. Such samples are required for research into methods of treating
+serious haematological diseases, particularly leukaemia. The FHRB biobank is owned
+by the Finnish Association of Haematology,
+
+the Institute for Molecular Medicine Finland
+(FIMM) and the Finnish Red Cross Blood
+Service. The Association of Finnish Cancer
+Patients is also involved in its activities.
+The mission of the Academic Medical
+Center Helsinki (AMCH) is to support research aimed at health promotion and the
+understanding of disease mechanisms, as
+well as the development of products, diagnostic methods and treatment practices
+used in healthcare.
+The HUB Biobank focuses on urological
+diseases and supports research in this field,
+based on biobank samples. The Biobank began sample collection at the beginning of
+2015. Research based on samples and data is aimed at improving the prevention,
+diagnostics and treatment of urological
+
+diseases. The HUB Biobank was founded by
+FIMM and the Hospital District of Helsinki
+and Uusimaa (HUS).
+
+IT infrastructure of biobanks
+Biobanks manage huge and important data
+sets. Tasks such as the alignment and management of genome data and imaging datasets are challenging. The aim is to create
+a national, web-based availability service
+for biobank data, based on which users can
+search for materials suitable for research
+and product development.
+Juha Knuuttila, Enterprise IT Architect
+at THL, coordinates IT cooperation between
+biobanks in Finland. Knuuttila views the biobanks’ IT infrastructure as central to national cooperation within the BBMRI.fi network.
+”In Finland, IT infrastructure is highly
+developed in comparison to many other European countries. BBMRI.fi and the ELIXIR
+Centre in Finland are good examples of this.
+Both have a clear role to play. ELIXIR provides a good cloud service while the BBMRI
+offers specialised IT systems in support of
+biobank activities. The virtualised computing clusters of FIMM and CSC – IT Center
+for Science are available via a cloud service.
+Cooperation as smooth as this is still rare at
+European level,” states Knuuttila.
+
+Database pilots begun
+The aim of the biobanks cooperation network is to agree on uniform practices relating to quality criteria, and to organise
+nationally consistent data transfer practices. Consistent ethical principles and
+maintaining the confidence of the persons
+involved in research are another important
+area of national biobank activity.
+In terms of IT, cooperation has been initiated through database pilots. For example, pathology archives form the key sample data of most Finnish hospital biobanks
+and biobank projects. A national digital
+pathology infrastructure has been created by digitalising pathology samples from
+university hospital archives, based on inter-biobank cooperation.
+
+Digitalisation fosters the use of new applications such as DNA microchip technology and the development of tools for the
+analysis of large data sets, thereby promoting individualised health care. These services are part of the European BBMRI infrastructure.
+”The goal is to create a unified Finnish
+interface connecting us to the European infrastructure.”
+
+Harmonisation of data into
+a common database
+However, much work remains to be done.
+With health care systems of several types
+in use, information is fragmented. Knuuttila believes that the greatest task lies in the
+harmonisation of data.
+”To facilitate research cooperation,
+clinical data, demographic data and sample data should be combined in one place
+and an easily searchable format. Biobanks
+should therefore agree on which variables
+can be combined in the databases in a realistic and useful manner.”
+Knuuttila believes that this would
+force the biobanks to work together,
+which would also benefit researchers and
+pharmaceutical companies. Knuuttila is
+leading the biobanks’ joint IT group.
+”Obtaining patient data in a structured
+format would be useful to both the biobanks and hospitals.”
+
+Towards a sample and
+data search service
+THL, FIMM and CSC entered into Biomedinfra cooperation to meet the need for a
+joint organisation to exploit genetic data
+obtained from biobanks. This also required
+joint IT solutions. The project was sponsored by the Academy of Finland and Ministry of Education and Culture.
+Four different services can currently
+be used through common interfaces. They
+comprise the sample and data register (National Institute for Health and Welfare,
+THL), the code, consent and event register
+(FIMM), the research access management
+
+ELIXIR FINLAND
+Tel. +358 9 457 2821 ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+service, i.e. REMS (CSC) and the availability
+database (FIMM).
+”Each has a programming interface allowing them to exchange information.”
+According to Knuuttila, no one else has
+created a programme like the one completed by the THL, CSC and FIMM.
+”Open source solutions of this kind may
+also be attractive to biobanks.”
+Knuuttila believes that the next key
+tasks are the creation of a common, webbased availability service through which users can explore the availability of samples
+and data belonging to different biobanks.
+”This and next year, the focus will be on
+the creation of a joint availability service.”
+Ari Turunen
+FURTHER INFORMATION:
+The National Institute for Health
+and Welfare (THL)
+The THL is a national centre of expertise that provides reliable information
+in support of decision-making and action in the health and welfare sectors.
+https://www.thl.fi
+http://www.bbmri.fi
+CSC – IT Center for Science
+is a non-profit, state-owned company
+administered by the Ministry of Education and Culture. CSC maintains and
+develops the state-owned, centralised
+IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+ELIXIR
+builds infrastructure in support of the
+biological sector. It brings together the
+leading organisations of 21 European countries and the EMBL European
+Molecular Biology Laboratory to form
+a common infrastructure for biological
+information. CSC – IT Center for Science is the Finnish centre within this
+infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
+BBMRI.fi: yhteinen biopankkien
+IT-infrastruktuuri
+
+BBMRI (Biobanking and Biomolecular Resources Research Infrastructure) on 16 eurooppalaisen valtion perustama infrastruktuuri, jonka
+tavoitteena on edistää eurooppalaisten biopankkien näytekokoelmien
+ja niihin liittyvien tietojen korkeatasoista tutkimuskäyttöä. Kokoelmien
+hyödyntäminen auttaa diagnostiikan ja hoitojen kehittämistä sekä terveyden edistämistä ja sairauksien ehkäisyä. Suomessa on toiminnassa
+jo useita biopankkeja, joille luodaan BBMRI:n ja ELIXIRin yhteistyönä
+yhteinen tietotekninen infrastruktuuri.
+BBMRI toimii kansallisten keskusten kautta, jotka koordinoivat jäsenmaiden biopankkeja. Jäsenmaihin ja BBMRI:n alaisuuteen perustetaan myös palvelukeskuksia,
+jotka palvelevat biopankkien asiakkaita.
+BBMRI.fi on BBMRI-verkoston kansallinen
+yhteistyöelin, jonka jäseniä ovat suomalaiset biopankit.
+
+Suomen biopankit
+Suomessa on vuonna 2015 toiminnassa viisi
+biopankkia. Uusia perustetaan lähitulevaisuudessa.
+
+Terveyden ja hyvinvoinnin laitoksen THL
+Biopankkiin siirrettiin kesäkuussa 2015 yli
+100 000 suomalaisen näytekokoelmat. Kokoelmien avulla voidaan selvittää sairauksien
+syitä ja perimän, ympäristön ja elintapojen
+vaikutusta niihin.
+Auria Biopankin näytteistä 50 prosenttia on syöpänäytteitä. Auria Biopankki
+keskittyy erityisesti verenkierto-, aineenvaihdunta-, syöpä- sekä neurologisten
+sairauksien tutkimukseen. Auria Biopankin ovat perustaneet Turun yliopisto sekä
+Varsinais-Suomen, Satakunnan ja Vaasan
+sairaanhoitopiirit.
+
+FHRB eli Suomen hematologinen rekisteri ja biopankki toimii koko maassa ja kerää
+veritautipotilaiden veri- ja luuydinnäytteitä.
+Näytteitä tarvitaan tutkimuksiin, joissa etsitään keinoja vaikeiden veritautien, erityisesti leukemian hoitoon. FHRB-biopankin
+omistavat Suomen Hematologiyhdistys,
+Suomen molekyylilääketieteen instituutti
+(FIMM) ja Suomen Punaisen Ristin Veripalvelu. Toiminnassa on mukana myös Suomen
+Syöpäpotilaat ry.
+Helsingissä toimivan Akateemisen lääketiedeyhdistyksen AMCH:n tehtävänä on
+tukea tutkimusta, jonka tavoitteena on terveyden edistäminen, tautimekanismien ymmärtäminen tai terveyden- ja sairaanhoidossa
+käytettävien tuotteiden, diagnostisten menetelmien tai hoitokäytäntöjen kehittäminen.
+HUB-biopankki keskittyy urologisiin
+sairauksiin ja se palvelee tämän tutkimusalueen biopankkinäytteistä hyötyvää
+tutkimusta. Biopankki aloitti näytekeräyksen vuoden 2015 alusta. Näytteitä ja
+tietoja hyödyntävien tutkimushankkeiden
+
+Elixir Finland Node
+
+1
+
+pyrkimyksenä on parantaa urologisten
+tautien ennaltaehkäisyä, diagnostiikkaa ja
+hoitoa. HUB-biopankin perustivat FIMM ja
+Helsingin ja Uudenmaan sairaanhoitopiirin
+kuntayhtymä (HUS).
+
+Biopankkien
+IT-infrastruktuuri
+Biopankit hallinnoivat erittäin suuria ja tärkeitä tietoaineistoja. Esimerkiksi genomitiedon ja kuvantamisen tietoaineistojen
+yhdenmukaistaminen ja hallinta on vaativa
+tehtävä. Tarkoituksena on tuottaa kansallinen web-pohjainen biopankkitietojen saatavuuspalvelu, josta voi etsiä sopivia aineistoja
+tutkimus- ja tuotekehityskäyttöön.
+THL:n erikoissuunnittelija Juha Knuuttila
+koordinoi biopankkien IT-yhteistyötä Suomessa. Juha Knuuttilan mielestä BBMRI.fi
+-verkoston keskeistä kansallista yhteistyötä
+on biopankkien IT-infrastruktuuri.
+“Suomessa tietotekninen infrastruktuuri
+on suhteessa moneen muuhun eurooppalaiseen maahan kehittyneessä vaiheessa.
+Suomen BBMRI.fi ja Suomen ELIXIR-keskus
+ovat tästä hyviä esimerkkejä. Molemmilla
+on selkeä roolinsa. ELIXIR toteuttaa hyvän
+pilvipalvelun ja biopankkitoimintaa tukevat
+erikoistuneet tietokonejärjestelmät tulevat
+BBMRI:ltä. Pilvipalvelussa ovat käytössä
+FIMM:n ja CSC – Tieteen tietotekniikan
+keskus Oy:n virtualisoidut laskentaklusterit.
+Euroopan tasolla näin toimiva yhteistyö on
+vielä harvinaista”, Knuuttila toteaa.
+
+Tietokantapilotit
+käynnistyneet
+Biopankkien yhteistyöverkoston tavoitteena on sopia yhtenäisistä toimintatavoista,
+
+jotka liittyvät laatuvaatimuksiin sekä järjestää kansallisesti yhtenäiset aineistojen
+luovutuskäytännöt. Yhtenäiset eettiset
+periaatteet ja tutkimuksiin osallistuneiden
+henkilöiden luottamuksen säilyttäminen
+ovat myös tärkeä osa kansallista biopankkitoimintaa.
+IT-puolella yhteistyö on käynnistetty
+tietokantapiloteilla. Esimerkiksi patologian
+arkistot ovat useimpien suomalaisten sairaalabiopankkien tai biopankkihankkeiden
+tärkeimpiä näyteaineistoja. Biopankkien
+yhteistyönä on aloitettu kansallinen digitaalisen patologian infrastruktuuri digitalisoimalla yliopistosairaaloiden patologian
+arkistojen näytteet.
+Digitalisointi edesauttaa uusien sovellusten kuten kudos-mikrosiruteknologian
+hyödyntämistä sekä työkalujen kehittämistä
+suurten tietoaineistojen analysointiin, mikä
+edistää yksilöllistettyä terveydenhoitoa.
+Palvelut ovat osa eurooppalaista BBMRI-infrastruktuuria.
+”Tavoitteena on luoda yhtenäinen suomalainen rajapinta eurooppalaiseen infrastruktuuriin.”
+
+Datan harmonisoiminen
+yhteiseen tietokantaan
+Työtä kuitenkin riittää. Käytössä on monia
+erilaisia terveydenhuollon järjestelmiä ja tieto on hajanaista. Knuuttilan mielestä suurin
+työ on tiedon harmonisoinnissa.
+”Tutkimusyhteistyön mahdollistamiseksi kliininen data, väestödata ja näytedata pitäisi saada yhteen paikkaan ja helposti
+haettavaan muotoon. Siksi biopankkien
+pitää sopia, mitä muuttujia yhdistetään
+realistisella ja hyödyllisellä tavalla tietokantoihin.”
+
+Knuuttilan mielestä tämä pakottaa
+biopankit toimimaan yhdessä, jolloin siitä
+on hyötyä myös tutkijoille ja lääkefirmoille. Knuuttila johtaa biopankkien yhteistä
+IT-ryhmää.
+”Sekä biopankeille että sairaaloille on
+hyödyllistä, että potilastieto saadaan strukturoituun muotoon.”
+
+Tavoitteena näytteiden ja
+tietojen hakupalvelu
+THL, FIMM ja CSC loivat Biomedinfra-yhteistyön, koska tunnistettiin tarve luoda yhteinen kokonaisuus biopankeista saadun geenitiedon hyödyntämiseksi. Se edellytti myös
+yhteisiä IT-ratkaisuja. Suomen Akatemia ja
+opetus- ja kulttuuriministeriö asettuivat tukemaan hanketta.
+Tällä hetkellä neljää eri palvelua voidaan hyödyntää yhteisten rajapintojen
+avulla. Ne ovat näyte- ja tietorekisteri
+(THL), koodi- suostumus- ja tapahtumarekisteri (FIMM), luovutuspyyntöjen hallinta
+eli REMS-palvelu (CSC) sekä saatavuustietokanta (FIMM).
+”Kaikissa on ohjelmointirajapinta, jonka
+avulla ne voivat vaihtaa tietoa keskenään.”
+Knuuttilan mukaan tällaista THL:n,
+CSC:n ja FIMM:n luomaa ohjelmistokokonaisuutta ei ole kukaan muu vielä tehnyt.
+”Tällaiset avoimen lähdekoodin ratkaisut voivat olla houkuttelevia myös biopankeille.”
+Knuuttilan mielestä seuraavia tärkeimpiä tehtäviä on luoda yhteinen verkkopohjainen saatavuuspalvelu, josta voidaan tehdä
+hakuja eri biopankkien näytteiden ja tietojen
+saatavuudesta.
+”Yhteisen saatavuuspalvelun tekoon
+keskitytään tänä ja ensi vuonna.”
+
+LISäTIETOja:
+Terveyden ja hyvinvoinnin
+laitos (THL)
+
+CSC – Tieteen tietotekniikan
+keskus Oy
+
+THL on kansallinen asiantuntijalaitos, joka
+tarjoaa luotettavaa tietoa terveys- ja hyvinvointialan päätöksenteon ja toiminnan
+tueksi.
+https://www.thl.fi
+http://www.bbmri.fi
+
+CSC – Tieteen tietotekniikan keskus Oy on
+valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää
+valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+Katso video ▶
+
+ELIXIR
+ELIXIR rakentaa infrastruktuurin bioalan
+tutkimuksen tueksi. Se yhdistää 17 Euroopan maan ja Euroopan molekyylibiologian
+laboratorion EMBL:n johtavat organisaatiot yhteiseksi biologisen informaation infrastruktuuriksi. Sen Suomen keskus on CSC
+– Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+

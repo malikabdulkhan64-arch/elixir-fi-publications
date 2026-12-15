@@ -1,89 +1,287 @@
+Uusi koneoppimisen menetelmä nopeuttaa
+lääkeaineiden seulontaa satakertaisesti
+Itä-Suomen yliopistossa seulottiin virtuaalisesti 1,56 miljardia molekyyliä kahdelle lääkekohdeehdokkaalle. Seulonta oli maailman suurin lajissaan.
+
+Suurin osa käytössä olevista lääkkeistä on
+suunniteltu niin, että niiden kohdemolekyyleinä ovat elimistön proteiinit. Kun proteiiniperheen yhden jäsenen rakenne on selvitetty, voidaan muiden samaan perheeseen kuuluvien
+proteiinien rakenne ennustaa mallintamalla.
+Toimiva lääke voidaan kehittää esimerkiksi siten, että seulotaan isosta kirjastosta molekyyli, jonka kolmiulotteinen rakenne mahdollistaa
+vuorovaikutuksen kohdeproteiinin kanssa.
+Professori Antti Poson tutkimusryhmässä etsittiin kahden lääkevaikutuskandidaatin, SurA-kaperonin ja GAK-kinaasin kanssa
+reagoivia molekyylejä. Hankkeessa testattiin
+seulontaan kehitetyn HASTEN-algoritmin toimivuutta ja luotiin uusi koneoppimisen malli.
+”Nämä kohdeproteiinit, eli SurA ja GAk,
+olivat meille entuudestaan tuttuja, olemassa
+olevista akateemisista tutkimushankkeista.
+Massiivisten seulontojen tuloksia voidaan
+nyt hyödyntää muissa tutkimuksissa. Emme
+siis pelkästään validoineet menetelmää vaan
+voimme myös auttaa erillisiä akateemisia tutkimushankkeita”, sanoo Poso.
+Kaperonit auttavat proteiinien laskostumisessa ja säätelevät proteiinien välisiä vuorovaikutuksia. Kinaasit toimivat mm. solujen
+signaalienvälittäjinä.
+
+”SurA–kaperoni liittyy Tübingenin yliopiston yhteistyöhankkeeseen, jossa tavoitteena on kehittää uusia antibiootteja.
+Kinaasit taas ovat iso proteiiniperhe. Syöpälääkkeistä iso osa on kinaasi-inhibiittoreita. Kinaaseja on noin 500 erilaista ja GAK
+(Cyclin-G-associated kinase) on yksi niistä.
+GAK:n potentiaali on syöpälääkkeissä ja virusinfektoiden torjunnassa.”
+Poson ryhmässä tutkitaan lääkeaineiden
+vuorovaikutuksia proteiinien kanssa ja rakennetaan kohdeproteiinimalleja. Kohdeproteiinin rakenteesta voidaan yleensä tunnistaa
+lääkeaineen sitoutumispaikka proteiinin ja
+saada siten lääkeaine toimimaan. Mallia voidaan erityisesti käyttää virtuaaliseulontaan,
+jossa suurista molekyylitietokannoista etsitään uusia ideoita lääkekehitykseen.
+”Kaperoni on proteiinirakenteeltaan hyvin erityyppinen kuin kinaasi. Kyseessä on siis
+kaksi hyvin erilaista kohdeproteiinia, joita oli
+hyvä testata yhdessä.”
+
+Tekoäly osasi ennustaa molekyylien sitoutumisen proteiineihin
+Kahden lääkeaihion rakenteen erilaisuus oli
+tärkeä tekijä, koska algoritmin pitää toimia
+kaikissa proteiiniperheissä.
+
+”Kahdella lääkeaineaihiolla testattiin, miten Orionin Tuomo Kalliokosken kehittämä
+HASTEN-algoritmi toimisi CSC:n superlaskentaympäristössä. Skaalautuvuus onnistui.”
+Kohdeproteiinien seulontaa tehtiin vertailun vuoksi HASTEN-algoritmilla ja perinteisellä telakointi -menetelmällä (docking).
+Telakoinnissa hakualgoritmi laskee vuorovaikutukset proteiinin ja tietokannassa olevan
+lääkeainekandidaatin välillä. Algoritmin antama lukuarvo kertoo, miten hyvin lääkeaine
+sitoutuu proteiiniin.
+Poson ryhmässä seulottiin 1,56 miljardia
+lääkeainekandidaattia sisältävää molekyyliä. Molekyylit seulottiin ukrainalaisen ison
+kemian alan yrityksen Enaminen REAL-tietokannasta.
+”Ensin laskettiin joka ikinen tietokannassa oleva piirretty kaksiulotteinen molekyyli
+ja ne muutettiin kolmiulotteiseen muotoon.
+Sitten tietokoneohjelma yritti sovittaa kunkin
+molekyylin GAK:n tai SurA:n sisään. Yksittäinen sovitus voi käsittää jopa satojatuhansia
+potentiaalisia vaihtoehtoja.”
+Sitten tutkijat kokeilivat, miten koneoppimisen malli pärjäsi telakointiin verrattuna.
+Koneoppimiseen käytettiin HASTEN-algoritmia.
+
+Kuva: Ina Pöhner
+
+Enamine Real tietokannan täysi versio sisältää jo 48 miljardia rakennetta. Pelkästään molekyylirakenteiden muuttaminen kolmiulotteiseen
+muotoon on aikaavievää ja työlästä näin ison datamäärän ollessa kyseessä, mutta HASTEN-algoritmin avulla tämä vaihe voidaan ”ohittaa”
+ja materiaali käydään läpi muutamassa päivässä.
+”Valitsimme ensin satunnaisesti miljoona
+molekyyliä ja katsoimme, miten telakointi
+sujui. Sitten tämä tulos kerrottiin tekoälylle. Kone siis opetteli miljoonan molekyylin
+perusteella ennustamaan tuloksen. Eli kun
+molekyyli näyttää tietynlaiselta, se telakoituu tiettyyn kohtaan.”
+Tämän jälkeen tekoälylle syötettiin kaikki 1,56 miljardia molekyyliä ja ennustetiin
+tulokset perustuen miljoonan molekyylin tuloksiin. Parhaiksi ennustetut telakoitiin ja tulosten perusteella koneoppimine
+tehtiin uudelleen. Muutaman kierroksen
+jälkeen tekoäly ennusti telakoinnin 90%
+tarkkuudella.
+
+”Opetettu kone pystyi tekemään seulonnan huomattavasti nopeammin kuin perinteisen telakointimenetelmän avulla. Kun
+telakoinnin laskemiseen meni pari kuukautta
+tehokkaillakin tietokoneilla, koneoppimisen
+avulla oppimisprosessi ja ennustaminen vei
+muutaman päivän.”
+Poson mukaan nyt tutkijat pystyvät rutiininomaisesti seulomaan miljardeja molekyylejä samassa ajassa kuin missä aiemmin
+seulottiin miljoona. Lisäksi koneoppimisen
+mallin takia miljardien molekyylien seulonnan voi nyt tehdä ilman supertietokonetta.
+”Nyt tietenkin voidaan supertietokoneella
+seuloa vieläkin suuremmista tietokannoista
+
+tuhansia miljardeja molekyylejä tämän menetelmän avulla. ”
+Poson ryhmä tutkii seuraavaksi ns. vivid
+screening-menetelmää. ”Sen sijaan, että ennustetaan jokin tietty yksittäinen aktiivisuus
+tai telakointi, voidaankin samaan aikaan ennustaa useita erilaisia ominaisuuksia, esim.
+välttää jotakin sivuvaikutuksen omaavaa
+sitoutumispaikkaa samalla kun pidetään sitoutuminen oikeaan kohteeseen hyvänä.”
+Tutkimuksessa käytettiin Suomen ELIXIRkeskuksen CSC:n superlaskentaresursseja,
+datantallennusta sekä tarvittavien työkalujen kontitusta.
+29.8.2024 | Ari Turunen
+
+LISÄTIETOJA:
+Toni Sivula, Laxman Yetukuri, Tuomo Kalliokoski, Heikki Käsnänen, Antti Poso & Ina Pöhner (2023): Machine
+Learning-Boosted Docking Enables the Efficient Structure-Based Virtual Screening of Giga-Scale Enumerated Chemical Libraries. J. Chem. Inf. Model. DOI: 10.1021/
+acs.jcim.3c01239.
+
+CSC – Tieteen tietotekniikan keskus Oy
+on valtion omistama, opetus- ja kulttuuriministeriön hallinnoima, voittoa tavoittelematon osakeyhtiö. CSC ylläpitää ja kehittää valtion omistamaa keskitettyä tietotekniikkainfrastruktuuria.
+
+HASTEN-algoritmi
+https://github.com/TuomoKalliokoski/HASTEN
+
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
+
+Itä-Suomen yliopisto
+https://www.uef.fi/fi
+
+ELIXIR
+rakentaa infrastruktuurin bioalan tutkimuksen
+tueksi. Se yhdistää 21 Euroopan maan ja Euroopan
+molekyylibiologian laboratorion EMBL:n johtavat
+organisaatiot yhteiseksi biologisen informaation
+infrastruktuuriksi. Sen Suomen keskus on CSC –
+Tieteen tietotekniikan keskus Oy.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+https://doi.org/10.1038/s41588-024-01695-w
+
+SUOMEN ELIXIR
+Puh. +358 9 457 2821 e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
+
+www.elixir-finland.org
+
+ELIXIR PÄÄMAJA
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
+
+
 New machine learning method speeds up drug
 screening hundred-fold
 The University of Eastern Finland performed a virtual search of 1.56 billion molecules to test two
 drug candidates. This was the world’s most extensive screening of its kind.
 
+Most drugs available today have been designed so that the target molecules are the
+body’s own proteins. Once the structure of
+one member of a protein family has been
+determined, the structure of other proteins
+in the same family can be predicted through
+modelling. A successful drug can be developed, for example, by screening a large library to find a molecule with a three-dimensional structure enabling interaction with
+the target protein.
+Professor Antti Poso’s research team
+were looking for molecules that would react
+with SurA chaperone and cyclin-G-associated
+kinase (GAK), two candidates with medicinal
+effect. The project tested the HASTEN algorithm developed for the screening, and created a new machine learning model.
+“These target proteins, SurA and GAK,
+were already known to us from existing academic research projects. The results of the
+massive screenings can be used in other research. We not only just validated a method
+but are also able to help various academic
+research projects,” says Poso.
+Chaperones contribute to protein folding and regulate protein interaction. Kinases have a role in cellular signalling, among
+other things.
 
+“The SurA chaperone is related to a collaborative project with the University of
+Tübingen, with the aim of developing new
+antibiotics. Kinases, on the other hand, are a
+large family of proteins. Most cancer drugs are
+kinase inhibitors. There are some 500 types
+of kinase, with cyclin-G-associated kinase,
+or GAK, being one of them. GAK’s potential
+lies in cancer drugs and the treatment of viral infections.”
+Poso’s team is studying the interaction of
+drugs and proteins, and creating target protein models. The point at which a drug binds
+to a protein can usually be identified in the
+target protein structure, thereby making the
+drug work. The model can be used specifically
+in virtual screening. This involves searching
+large molecular databases for new ideas for
+drug development.
+“Chaperone’s protein structure is very
+different from that of kinase. So we are talking about two very different target proteins
+that were worth testing together.”
 
+AI predicted binding of molecules
+to proteins
+The structural difference of two drug candidates was a key factor, because the algorithm
+must work in all protein families.
 
-Most drugs available today have been de-            “The SurA chaperone is related to a col-          “Two drug candidates were used to test
-signed so that the target molecules are the    laborative project with the University of         how the HASTEN algorithm developed by
-body’s own proteins. Once the structure of     Tübingen, with the aim of developing new          Tuomo Kalliokoski at Orion works in the CSC
-one member of a protein family has been        antibiotics. Kinases, on the other hand, are a    supercomputing environment. The scalability
-determined, the structure of other proteins    large family of proteins. Most cancer drugs are   was successful.”
-in the same family can be predicted through    kinase inhibitors. There are some 500 types            The target protein screening was per-
-modelling. A successful drug can be devel-     of kinase, with cyclin-G-associated kinase,       formed, for purposes of comparison, with the
-oped, for example, by screening a large li-    or GAK, being one of them. GAK’s potential        HASTEN algorithm and the traditional dock-
-brary to find a molecule with a three-dimen-   lies in cancer drugs and the treatment of vi-     ing method. In docking, the search algorithm
-sional structure enabling interaction with     ral infections.”                                  calculates the interactions between the pro-
-the target protein.                                 Poso’s team is studying the interaction of   tein and the drug candidate in the database.
-    Professor Antti Poso’s research team       drugs and proteins, and creating target pro-      The value given by the algorithm shows how
-were looking for molecules that would react    tein models. The point at which a drug binds      well the drug binds to the protein.
-with SurA chaperone and cyclin-G-associated    to a protein can usually be identified in the          Poso’s team screened 1.56 billion mol-
-kinase (GAK), two candidates with medicinal    target protein structure, thereby making the      ecules containing the drug candidate. The
-effect. The project tested the HASTEN algo-    drug work. The model can be used specifically     molecules were screened from the REAL da-
-rithm developed for the screening, and cre-    in virtual screening. This involves searching     tabase of Enamine, a large Ukrainian chem-
-ated a new machine learning model.             large molecular databases for new ideas for       ical company.
-    “These target proteins, SurA and GAK,      drug development.                                      “First we calculated every two-dimen-
-were already known to us from existing ac-          “Chaperone’s protein structure is very       sional molecule drawn in the database and
-ademic research projects. The results of the   different from that of kinase. So we are talk-    converted them into three-dimensional for-
-massive screenings can be used in other re-    ing about two very different target proteins      mat. After that the software tried to fit each
-search. We not only just validated a method    that were worth testing together.”                molecule inside GAK or SurA. An individual
-but are also able to help various academic                                                       fitting can have hundreds of thousands of
-research projects,” says Poso.                 AI predicted binding of molecules                 alternatives.”
-    Chaperones contribute to protein fold-     to proteins                                            Then the researchers tested how ma-
-ing and regulate protein interaction. Kinas-   The structural difference of two drug candi-      chine learning fared compared to docking.
-es have a role in cellular signalling, among   dates was a key factor, because the algorithm     The HASTEN algorithm was used for ma-
-other things.                                  must work in all protein families.                chine learning.
-                                                                                                                                                                 illustration: Ina Pöhner
+“Two drug candidates were used to test
+how the HASTEN algorithm developed by
+Tuomo Kalliokoski at Orion works in the CSC
+supercomputing environment. The scalability
+was successful.”
+The target protein screening was performed, for purposes of comparison, with the
+HASTEN algorithm and the traditional docking method. In docking, the search algorithm
+calculates the interactions between the protein and the drug candidate in the database.
+The value given by the algorithm shows how
+well the drug binds to the protein.
+Poso’s team screened 1.56 billion molecules containing the drug candidate. The
+molecules were screened from the REAL database of Enamine, a large Ukrainian chemical company.
+“First we calculated every two-dimensional molecule drawn in the database and
+converted them into three-dimensional format. After that the software tried to fit each
+molecule inside GAK or SurA. An individual
+fitting can have hundreds of thousands of
+alternatives.”
+Then the researchers tested how machine learning fared compared to docking.
+The HASTEN algorithm was used for machine learning.
 
-
-
+illustration: Ina Pöhner
 
 The full version of the Enamine Real database already contains 48 billion structures. Just to convert molecular structures into three-dimensional
 format is time-consuming and laborious with such a huge amount of data, but with the HASTEN algorithm this stage can be “bypassed”, with the
 material processed in a matter of days.
+“We first chose a million molecules at
+random to see how the docking worked.
+We then fed the results to AI. So what
+the machine did was learn to predict the
+result on the basis of a million molecules,
+meaning that when a molecule has a specific shape, it docks into a specific location.”
+After this, all 1.56 billion molecules were
+fed in to the AI to predict results using the
+results of the initial million molecules. The
+ones that had the highest prediction were
+docked again, followed by another round of
+machine learning. After a few rounds the AI
+was able to predict docking to the accuracy
+of 90 per cent.
 
-    “We first chose a million molecules at                      “The machine that had been trained             bases and screen thousands of billions of
-random to see how the docking worked.                       completed the screening much more quickly          molecules with this method.”
-We then fed the results to AI. So what                      than would have been possible with the tra-            The next thing Poso’s team will be look-
-the machine did was learn to predict the                    ditional docking method. While the calcula-        ing at is what is known as the vivid screen-
-result on the basis of a million molecules,                 tion of docking took a couple of months even       ing method.
-meaning that when a molecule has a spe-                     using powerful computers, with machine                 “Instead of just predicting a single activ-
-cific shape, it docks into a specific loca-                 learning the learning process and prediction       ity or docking, we can simultaneously pre-
-tion.”                                                      only took a few days.”                             dict a number of different properties, such
-    After this, all 1.56 billion molecules were                 According to Poso, researchers can new         as predicting a docking that can cause side
-fed in to the AI to predict results using the               routinely screen billions of molecules in the      effects, while maintaining solid docking to
-results of the initial million molecules. The               same time that previously only managed a           a good location.”
-ones that had the highest prediction were                   million. And thanks to the machine learn-              The research made use of the super-
-docked again, followed by another round of                  ing model, billions of molecules can now be        computing resources, data storage and tool
-machine learning. After a few rounds the AI                 screened without a supercomputer.                  containerisation of the Finnish ELIXIR Node,
-was able to predict docking to the accuracy                     “Obviously it follows that with super-         CSC – IT Center for Science.
-of 90 per cent.                                             computers we can take even bigger data-                                29.8.2024 | Ari Turunen
+“The machine that had been trained
+completed the screening much more quickly
+than would have been possible with the traditional docking method. While the calculation of docking took a couple of months even
+using powerful computers, with machine
+learning the learning process and prediction
+only took a few days.”
+According to Poso, researchers can new
+routinely screen billions of molecules in the
+same time that previously only managed a
+million. And thanks to the machine learning model, billions of molecules can now be
+screened without a supercomputer.
+“Obviously it follows that with supercomputers we can take even bigger data-
 
+bases and screen thousands of billions of
+molecules with this method.”
+The next thing Poso’s team will be looking at is what is known as the vivid screening method.
+“Instead of just predicting a single activity or docking, we can simultaneously predict a number of different properties, such
+as predicting a docking that can cause side
+effects, while maintaining solid docking to
+a good location.”
+The research made use of the supercomputing resources, data storage and tool
+containerisation of the Finnish ELIXIR Node,
+CSC – IT Center for Science.
+29.8.2024 | Ari Turunen
 
-                                                                      MORE INFORMATION:
+MORE INFORMATION:
+Toni Sivula, Laxman Yetukuri, Tuomo Kalliokoski, Heikki Käsnänen, Antti Poso & Ina Pöhner (2023): Machine
+Learning-Boosted Docking Enables the Efficient Structure-Based Virtual Screening of Giga-Scale Enumerated Chemical Libraries. J. Chem. Inf. Model. DOI: 10.1021/
+acs.jcim.3c01239.
 
-Toni Sivula, Laxman Yetukuri, Tuomo Kalliokoski, Heik-      CSC – IT Center for Science                   ELIXIR
-ki Käsnänen, Antti Poso & Ina Pöhner (2023): Machine        is a non-profit, state-owned company ad-      builds infrastructure in support of the biological sector.
-Learning-Boosted Docking Enables the Efficient Struc-
-ture-Based Virtual Screening of Giga-Scale Enumerat-        ministered by the Ministry of Education       It brings together the leading organisations of 21 Eu-
-ed Chemical Libraries. J. Chem. Inf. Model. DOI: 10.1021/   and Culture. CSC maintains and develops       ropean countries and the EMBL European Molecular
-acs.jcim.3c01239.                                           the state-owned, centralised IT infrastruc-   Biology Laboratory to form a common infrastructure
-HASTEN algorithm                                            ture.                                         for biological information. CSC – IT Center for Science
-https://github.com/TuomoKalliokoski/HASTEN                  http://www.csc.fi                             is the Finnish centre within this infrastructure.
-                                                            https://research.csc.fi/cloud-computing       http://www.elixir-finland.org
+HASTEN algorithm
+https://github.com/TuomoKalliokoski/HASTEN
 University of Eastern Finland
-                                                                                                          http://www.elixir-europe.org
 https://www.uef.fi/en
 
+CSC – IT Center for Science
+is a non-profit, state-owned company administered by the Ministry of Education
+and Culture. CSC maintains and develops
+the state-owned, centralised IT infrastructure.
+http://www.csc.fi
+https://research.csc.fi/cloud-computing
 
-
-
-ELIXIR FINLAND                                                                ELIXIR HEAD OFFICE
-Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi                            EMBL-European Bioinformatics Institute
-www.elixir-europe.org/about-us/who-we-are/nodes/finland                       www.elixir-europe.org
-
+ELIXIR FINLAND
+Tel. +358 9 457 2821s ● e-mail: servicedesk@csc.fi
+www.elixir-europe.org/about-us/who-we-are/nodes/finland
 
 www.elixir-finland.org
+
+ELIXIR
+builds infrastructure in support of the biological sector.
+It brings together the leading organisations of 21 European countries and the EMBL European Molecular
+Biology Laboratory to form a common infrastructure
+for biological information. CSC – IT Center for Science
+is the Finnish centre within this infrastructure.
+http://www.elixir-finland.org
+http://www.elixir-europe.org
+
+ELIXIR HEAD OFFICE
+EMBL-European Bioinformatics Institute
+www.elixir-europe.org
+
 
