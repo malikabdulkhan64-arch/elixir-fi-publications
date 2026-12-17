@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main            # always start from the newest main, also on re-runs
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -46,5 +48,15 @@ jobs:
             echo "No new or changed records."
           else
             git commit -m "Sync Zenodo elixir-fi ($(cat records/LAST_SYNC))"
-            git push
+            # main may have moved during the long download: rebase onto it,
+            # keeping this run's (newer) records if the same file changed.
+            for attempt in 1 2 3; do
+              if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
+                exit 0
+              fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 15))
+            done
+            echo "Push failed after 3 attempts" >&2
+            exit 1
           fi
