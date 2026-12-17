@@ -349,7 +349,7 @@ def main():
         rid = str(rec.get("id"))
         old = entries.get(rid)
         same = old and old.get("updated") == rec.get("updated", "")
-        if a.incremental and same:
+        if a.incremental and same and old.get("text_file"):
             kept += 1
             continue
         if a.max_new and new >= a.max_new:
