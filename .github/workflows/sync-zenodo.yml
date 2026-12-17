@@ -32,7 +32,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: |
           python scripts/fetch_zenodo.py --community elixir-fi \
-            --all --incremental --text-only --max-mb 25 \
+            --all --incremental --text-only --max-mb 150 \
             --out records
       - name: Save progress
         if: always()
