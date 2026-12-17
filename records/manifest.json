@@ -1609,8 +1609,11 @@
     "url": "https://zenodo.org/records/8135413",
     "updated": "2024-07-11T18:03:48.085908+00:00",
     "pdfs": [],
-    "pdf_urls": [],
-    "text_file": ""
+    "pdf_urls": [
+      "https://zenodo.org/api/records/8135413/files/Patient%20data%20creating%20better%20FIN.pdf/content",
+      "https://zenodo.org/api/records/8135413/files/Patient%20data%20creating%20better%20artificial%20intelligence%20models.pdf/content"
+    ],
+    "text_file": "records/8135413.txt"
   },
   {
     "id": "8135239",
